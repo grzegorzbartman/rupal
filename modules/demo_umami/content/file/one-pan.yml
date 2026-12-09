@@ -1,0 +1,21 @@
+_meta:
+  version: '1.0'
+  entity_type: 'file'
+  uuid: '4468ae2b-0d40-57de-b179-9aa8875dd7ac'
+  default_langcode: 'en'
+default:
+  filename:
+    -
+      value: 'one-pan.jpg'
+  uri:
+    -
+      value: 'public://demo/one-pan.jpg'
+  status:
+    -
+      value: true
+  filemime:
+    -
+      value: 'image/jpeg'
+  filesize:
+    -
+      value: 27296

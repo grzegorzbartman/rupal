@@ -1,0 +1,74 @@
+{
+ "config": {},
+ "key_value": {
+  "migrate_last_imported": {
+   "rmt_field_storages": "<time>"
+  }
+ },
+ "rows": {
+  "migrate_map_rmt_field_storages": {
+   "added": [
+    {
+     "destid1": "node",
+     "destid2": "field_rmt_count",
+     "hash": "",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "4efe453c45ea1508788ff1d60db5d1e1b0a2e03b0845d2a4c09c83f11de6214c",
+     "source_row_status": 3,
+     "sourceid1": "field_rmt_count"
+    },
+    {
+     "destid1": "node",
+     "destid2": "field_rmt_note",
+     "hash": "",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "e6d6698a197436390e0e930c477d40e02d5333fcc1577bbc44b412e957a9454f",
+     "source_row_status": 3,
+     "sourceid1": "field_rmt_note"
+    }
+   ],
+   "removed": [
+    {
+     "destid1": "node",
+     "destid2": "field_rmt_count",
+     "hash": "",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "4efe453c45ea1508788ff1d60db5d1e1b0a2e03b0845d2a4c09c83f11de6214c",
+     "source_row_status": 0,
+     "sourceid1": "field_rmt_count"
+    },
+    {
+     "destid1": "node",
+     "destid2": "field_rmt_note",
+     "hash": "",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "e6d6698a197436390e0e930c477d40e02d5333fcc1577bbc44b412e957a9454f",
+     "source_row_status": 0,
+     "sourceid1": "field_rmt_note"
+    }
+   ]
+  },
+  "migrate_message_rmt_field_storages": {
+   "added": [
+    {
+     "level": 1,
+     "message": "'field_storage_config' entity with ID 'node.field_rmt_count' already exists.",
+     "msgid": 2,
+     "source_ids_hash": "4efe453c45ea1508788ff1d60db5d1e1b0a2e03b0845d2a4c09c83f11de6214c"
+    },
+    {
+     "level": 1,
+     "message": "'field_storage_config' entity with ID 'node.field_rmt_note' already exists.",
+     "msgid": 1,
+     "source_ids_hash": "e6d6698a197436390e0e930c477d40e02d5333fcc1577bbc44b412e957a9454f"
+    }
+   ],
+   "removed": []
+  }
+ },
+ "tables": {}
+}

@@ -1,0 +1,124 @@
+_meta:
+  version: '1.0'
+  entity_type: 'node'
+  uuid: '46dc43a9-dd1c-5ffa-8af0-efa59bd433cd'
+  bundle: 'recipe'
+  default_langcode: 'en'
+  depends:
+    c00cdb8f-c638-5848-a38a-676cb2bf03a2: 'media'
+    f3c4dac7-3538-5109-9005-2f1db058b686: 'taxonomy_term'
+    cee903d5-ff0b-5bde-99a2-0d4042d7a522: 'taxonomy_term'
+    e7895602-8b55-5faf-86eb-d6128fca41ae: 'taxonomy_term'
+    efb87211-e3c5-55da-8c24-0b742be41908: 'taxonomy_term'
+default:
+  title:
+    -
+      value: 'Crunchy apple crumble'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  created:
+    -
+      value: 1793865600
+  changed:
+    -
+      value: 1793865600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  moderation_state:
+    -
+      value: 'published'
+  path:
+    -
+      alias: '/recipes/crunchy-apple-crumble'
+      langcode: 'en'
+  field_summary:
+    -
+      value: '<p>Soft cinnamon apples under a buttery oat topping. Serve warm with cream or yogurt.</p>'
+      format: 'basic_html'
+  field_ingredients:
+    -
+      value: '6 apples'
+    -
+      value: '1 tsp cinnamon'
+    -
+      value: '2 tbsp brown sugar'
+    -
+      value: 'For the topping: 150 g flour'
+    -
+      value: '100 g cold butter'
+    -
+      value: '80 g rolled oats'
+    -
+      value: '80 g brown sugar'
+  field_recipe_instruction:
+    -
+      value: '<ol><li>Heat the oven to 190 °C.</li><li>Peel and slice the apples, mix with the cinnamon and sugar and put them in a baking dish.</li><li>Rub the butter into the flour until it looks like breadcrumbs, then stir in the oats and sugar.</li><li>Scatter the topping over the apples.</li><li>Bake for 35 minutes until golden and bubbling.</li></ol>'
+      format: 'basic_html'
+  field_media_image:
+    -
+      entity: 'c00cdb8f-c638-5848-a38a-676cb2bf03a2'
+  field_recipe_category:
+    -
+      entity: 'f3c4dac7-3538-5109-9005-2f1db058b686'
+  field_tags:
+    -
+      entity: 'cee903d5-ff0b-5bde-99a2-0d4042d7a522'
+    -
+      entity: 'e7895602-8b55-5faf-86eb-d6128fca41ae'
+    -
+      entity: 'efb87211-e3c5-55da-8c24-0b742be41908'
+  field_difficulty:
+    -
+      value: 'easy'
+  field_preparation_time:
+    -
+      value: 20
+  field_cooking_time:
+    -
+      value: 35
+  field_number_of_servings:
+    -
+      value: 6
+translations:
+  es:
+    title:
+      -
+        value: 'Crumble crujiente de manzana'
+    moderation_state:
+      -
+        value: 'published'
+    path:
+      -
+        alias: '/recetas/crumble-crujiente-de-manzana'
+        langcode: 'es'
+    field_summary:
+      -
+        value: '<p>Manzanas tiernas con canela bajo una cobertura de avena y mantequilla. Sírvelo templado con nata o yogur.</p>'
+        format: 'basic_html'
+    field_ingredients:
+      -
+        value: '6 manzanas'
+      -
+        value: '1 cucharadita de canela'
+      -
+        value: '2 cucharadas de azúcar moreno'
+      -
+        value: 'Para la cobertura: 150 g de harina'
+      -
+        value: '100 g de mantequilla fría'
+      -
+        value: '80 g de copos de avena'
+      -
+        value: '80 g de azúcar moreno'
+    field_recipe_instruction:
+      -
+        value: '<ol><li>Calienta el horno a 190 °C.</li><li>Pela y corta las manzanas, mézclalas con la canela y el azúcar y ponlas en una fuente.</li><li>Frota la mantequilla con la harina hasta que parezca pan rallado y añade la avena y el azúcar.</li><li>Reparte la cobertura sobre las manzanas.</li><li>Hornea 35 minutos hasta que esté dorado y burbujee.</li></ol>'
+        format: 'basic_html'

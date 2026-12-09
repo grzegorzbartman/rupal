@@ -1,0 +1,25 @@
+[package]
+name = "rupal-routing"
+description = "Drupal routing: *.routing.yml route model, route compiler (fit, pattern outline), route provider and URL matcher."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+rupal-component.workspace = true
+rupal-extension = { path = "../rupal-extension" }
+rupal-php-compat = { path = "../rupal-php-compat" }
+rupal-yaml = { path = "../rupal-yaml" }
+# PCRE features in route requirements: lookahead (`(?!(module|theme)).*`) and possessive quantifiers.
+fancy-regex = "0.20"
+thiserror.workspace = true
+
+[dev-dependencies]
+serde_json = { workspace = true, features = ["preserve_order"] }
+flate2 = "1.1.11"

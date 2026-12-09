@@ -1,0 +1,10 @@
+# The media display on the media scratch site (docs/guides/modules/media.md; parity/journeys/media/scratch.sh up: node 1
+# references two image media and one document media through the
+# entity_reference_entity_view formatter). Run with scripts/parity-html-admin.sh
+# and the scratch site variables (SITE_URI, RUPAL_PARITY_HOST, RUPAL_DB, PHP_URL,
+# SCENARIOS=parity/scenarios-html-media).
+name: media-anonymous
+user: anonymous
+requests:
+  - GET /node/1
+  - GET /media/1

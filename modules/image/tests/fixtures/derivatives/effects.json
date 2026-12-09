@@ -1,0 +1,18 @@
+{
+  "sources": ["img-photo.jpg", "img-alpha.png", "img-palette.gif", "img-banner.webp", "img-gray.png", "img-druplicon.png"],
+  "cases": {
+    "crop": [{"id": "image_crop", "data": {"width": 120, "height": 80, "anchor": "center-center"}}],
+    "crop_rb": [{"id": "image_crop", "data": {"width": 70, "height": 50, "anchor": "right-bottom"}}],
+    "resize": [{"id": "image_resize", "data": {"width": 150, "height": 100}}],
+    "scale_and_crop": [{"id": "image_scale_and_crop", "data": {"width": 100, "height": 100, "anchor": "center-center"}}],
+    "scale_and_crop_lt": [{"id": "image_scale_and_crop", "data": {"width": 160, "height": 90, "anchor": "left-top"}}],
+    "scale_upscale": [{"id": "image_scale", "data": {"width": 240, "height": null, "upscale": true}}],
+    "desaturate": [{"id": "image_scale", "data": {"width": 200, "height": 200, "upscale": false}}, {"id": "image_desaturate", "data": {}}],
+    "rotate90": [{"id": "image_scale", "data": {"width": 200, "height": 200, "upscale": false}}, {"id": "image_rotate", "data": {"degrees": 90, "bgcolor": "", "random": false}}],
+    "convert_png": [{"id": "image_scale", "data": {"width": 200, "height": 200, "upscale": false}}, {"id": "image_convert", "data": {"extension": "png"}}],
+    "convert_jpg": [{"id": "image_scale", "data": {"width": 200, "height": 200, "upscale": false}}, {"id": "image_convert", "data": {"extension": "jpg"}}],
+    "convert_webp": [{"id": "image_scale", "data": {"width": 200, "height": 200, "upscale": false}}, {"id": "image_convert", "data": {"extension": "webp"}}],
+    "convert_gif": [{"id": "image_scale", "data": {"width": 200, "height": 200, "upscale": false}}, {"id": "image_convert", "data": {"extension": "gif"}}],
+    "convert_avif": [{"id": "image_scale", "data": {"width": 200, "height": 200, "upscale": false}}, {"id": "image_convert_avif", "data": {"extension": "webp"}}]
+  }
+}

@@ -1,0 +1,4182 @@
+{
+    "drupal": "12.0.0-rc1",
+    "cases": [
+        {
+            "name": "container_simple",
+            "input": {
+                "#type": "container",
+                "a": {
+                    "#markup": "Hello"
+                }
+            }
+        },
+        {
+            "name": "container_attributes",
+            "input": {
+                "#type": "container",
+                "#attributes": {
+                    "class": [
+                        "one",
+                        "two"
+                    ],
+                    "id": "box"
+                },
+                "a": {
+                    "#markup": "A"
+                },
+                "b": {
+                    "#markup": "B",
+                    "#weight": -1
+                }
+            }
+        },
+        {
+            "name": "container_form_parents",
+            "input": {
+                "#type": "container",
+                "#array_parents": [
+                    "x"
+                ],
+                "#id": "edit-x",
+                "a": {
+                    "#plain_text": "<b>"
+                }
+            }
+        },
+        {
+            "name": "container_wrapper",
+            "input": {
+                "#theme_wrappers": [
+                    "container"
+                ],
+                "#markup": "wrapped"
+            }
+        },
+        {
+            "name": "container_nested",
+            "input": {
+                "#type": "container",
+                "#attributes": {
+                    "class": [
+                        "outer"
+                    ]
+                },
+                "in": {
+                    "#type": "container",
+                    "#attributes": {
+                        "class": [
+                            "inner"
+                        ]
+                    },
+                    "x": {
+                        "#markup": "X",
+                        "#cache": {
+                            "tags": [
+                                "inner_tag"
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "name": "container_empty",
+            "input": {
+                "#type": "container"
+            }
+        },
+        {
+            "name": "container_html_tag",
+            "input": {
+                "#type": "container",
+                "t": {
+                    "#type": "html_tag",
+                    "#tag": "span",
+                    "#value": "tag",
+                    "#attributes": {
+                        "class": [
+                            "t"
+                        ]
+                    }
+                }
+            }
+        },
+        {
+            "name": "item_list_strings",
+            "input": {
+                "#theme": "item_list",
+                "#items": [
+                    "one",
+                    "two",
+                    "<b>three</b>"
+                ]
+            }
+        },
+        {
+            "name": "item_list_render_arrays",
+            "input": {
+                "#theme": "item_list",
+                "#title": "My list",
+                "#list_type": "ol",
+                "#attributes": {
+                    "class": [
+                        "my-list"
+                    ]
+                },
+                "#wrapper_attributes": {
+                    "class": [
+                        "wrap"
+                    ]
+                },
+                "#items": [
+                    {
+                        "#markup": "<em>x</em>"
+                    },
+                    {
+                        "#plain_text": "y <z>",
+                        "#wrapper_attributes": {
+                            "class": [
+                                "li-class"
+                            ]
+                        }
+                    },
+                    {
+                        "__markup": "<strong>safe</strong>"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "item_list_empty",
+            "input": {
+                "#theme": "item_list",
+                "#items": {},
+                "#empty": "Nothing here"
+            }
+        },
+        {
+            "name": "item_list_empty_no_text",
+            "input": {
+                "#theme": "item_list",
+                "#items": {}
+            }
+        },
+        {
+            "name": "item_list_nested",
+            "input": {
+                "#theme": "item_list",
+                "#items": [
+                    "a",
+                    {
+                        "#markup": "Parent",
+                        "sub": [
+                            "c1",
+                            "c2"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "name": "item_list_suggestion",
+            "input": {
+                "#theme": "item_list__unknown_suggestion",
+                "#items": [
+                    "s"
+                ],
+                "#context": {
+                    "list_style": "comma-list"
+                }
+            }
+        },
+        {
+            "name": "item_list_metadata",
+            "input": {
+                "#theme": "item_list",
+                "#items": [
+                    {
+                        "#markup": "m",
+                        "#cache": {
+                            "tags": [
+                                "item_tag"
+                            ],
+                            "contexts": [
+                                "url.path"
+                            ]
+                        },
+                        "#attached": {
+                            "library": [
+                                "core/once"
+                            ]
+                        }
+                    }
+                ],
+                "#cache": {
+                    "tags": [
+                        "list_tag"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "item_list_html_tag_items",
+            "input": {
+                "#theme": "item_list",
+                "#items": [
+                    {
+                        "#type": "html_tag",
+                        "#tag": "code",
+                        "#value": "c"
+                    },
+                    "plain & text"
+                ]
+            }
+        },
+        {
+            "name": "item_list_title_markup",
+            "input": {
+                "#theme": "item_list",
+                "#title": {
+                    "__markup": "<span>T</span>"
+                },
+                "#items": [
+                    "x"
+                ]
+            }
+        },
+        {
+            "name": "links_text_only",
+            "input": {
+                "#theme": "links",
+                "#links": {
+                    "a": {
+                        "title": "Alpha"
+                    },
+                    "b": {
+                        "title": "Beta",
+                        "attributes": {
+                            "class": [
+                                "x"
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "name": "links_heading_string",
+            "input": {
+                "#theme": "links",
+                "#heading": "Heading",
+                "#attributes": {
+                    "class": [
+                        "menu"
+                    ]
+                },
+                "#links": {
+                    "one": {
+                        "title": "One"
+                    }
+                }
+            }
+        },
+        {
+            "name": "links_heading_array",
+            "input": {
+                "#theme": "links",
+                "#heading": {
+                    "text": "H3",
+                    "level": "h3",
+                    "attributes": {
+                        "class": [
+                            "visually-hidden"
+                        ]
+                    }
+                },
+                "#links": [
+                    {
+                        "title": "Numeric key"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "links_empty",
+            "input": {
+                "#theme": "links",
+                "#links": {},
+                "#heading": "Never"
+            }
+        },
+        {
+            "name": "links_urls",
+            "input": {
+                "#theme": "links",
+                "#links": {
+                    "front": {
+                        "title": "Home",
+                        "url": {
+                            "__url": {
+                                "route": "<front>"
+                            }
+                        }
+                    },
+                    "login": {
+                        "title": "Log in",
+                        "url": {
+                            "__url": {
+                                "route": "user.login",
+                                "options": {
+                                    "query": {
+                                        "destination": "/node"
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "ext": {
+                        "title": "Drupal",
+                        "url": {
+                            "__url": {
+                                "uri": "https://www.drupal.org"
+                            }
+                        },
+                        "attributes": {
+                            "rel": "external"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "name": "links_nolink",
+            "input": {
+                "#theme": "links",
+                "#links": {
+                    "n": {
+                        "title": "No link",
+                        "url": {
+                            "__url": {
+                                "route": "<nolink>"
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "name": "links_markup_title",
+            "input": {
+                "#theme": "links",
+                "#links": {
+                    "m": {
+                        "title": {
+                            "__markup": "<em>Em</em>"
+                        }
+                    },
+                    "p": {
+                        "title": "<em>escaped</em>"
+                    }
+                }
+            }
+        },
+        {
+            "name": "links_active_class",
+            "input": {
+                "#theme": "links",
+                "#set_active_class": true,
+                "#links": {
+                    "front": {
+                        "title": "Home",
+                        "url": {
+                            "__url": {
+                                "route": "<front>"
+                            }
+                        }
+                    },
+                    "node": {
+                        "title": "Node 7",
+                        "url": {
+                            "__url": {
+                                "route": "entity.node.canonical",
+                                "params": {
+                                    "node": 7
+                                }
+                            }
+                        },
+                        "query": {
+                            "b": "2",
+                            "a": "<1>"
+                        }
+                    },
+                    "admin": {
+                        "title": "Content",
+                        "url": {
+                            "__url": {
+                                "route": "system.admin_content"
+                            }
+                        }
+                    },
+                    "ext": {
+                        "title": "Ext",
+                        "url": {
+                            "__url": {
+                                "uri": "https://example.com/x"
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "name": "links_node_suggestion",
+            "input": {
+                "#theme": "links__node",
+                "#links": {
+                    "node-readmore": {
+                        "title": "Read more",
+                        "url": {
+                            "__url": {
+                                "route": "entity.node.canonical",
+                                "params": {
+                                    "node": 1
+                                }
+                            }
+                        }
+                    }
+                },
+                "#attributes": {
+                    "class": [
+                        "links",
+                        "inline"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "links_dropbutton_suggestion",
+            "input": {
+                "#theme": "links__dropbutton",
+                "#links": {
+                    "edit": {
+                        "title": "Edit",
+                        "url": {
+                            "__url": {
+                                "route": "entity.node.edit_form",
+                                "params": {
+                                    "node": 1
+                                }
+                            }
+                        }
+                    },
+                    "delete": {
+                        "title": "Delete",
+                        "url": {
+                            "__url": {
+                                "route": "entity.node.delete_form",
+                                "params": {
+                                    "node": 1
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "name": "container_suggestion_wrapper",
+            "input": {
+                "#theme_wrappers": [
+                    "container__media_library_content"
+                ],
+                "#attributes": {
+                    "id": "media-library-content"
+                },
+                "x": {
+                    "#markup": "Media"
+                }
+            }
+        },
+        {
+            "name": "item_list_suggestion_registered",
+            "input": {
+                "#theme": "item_list__media_library_add_form_media_list",
+                "#items": [
+                    "m1"
+                ]
+            }
+        },
+        {
+            "name": "links_button",
+            "input": {
+                "#theme": "links",
+                "#links": {
+                    "b": {
+                        "title": "Button",
+                        "url": {
+                            "__url": {
+                                "route": "<button>"
+                            }
+                        },
+                        "attributes": {
+                            "class": [
+                                "btn"
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "name": "link_element",
+            "input": {
+                "#type": "link",
+                "#title": "Edit",
+                "#url": {
+                    "__url": {
+                        "route": "entity.node.edit_form",
+                        "params": {
+                            "node": 3
+                        },
+                        "options": {
+                            "query": {
+                                "destination": "/admin/content"
+                            }
+                        }
+                    }
+                },
+                "#attributes": {
+                    "class": [
+                        "button"
+                    ]
+                },
+                "#options": {
+                    "attributes": {
+                        "class": [
+                            "opt"
+                        ]
+                    }
+                }
+            }
+        },
+        {
+            "name": "link_element_absolute",
+            "input": {
+                "#type": "link",
+                "#title": {
+                    "__markup": "<span>Login</span>"
+                },
+                "#url": {
+                    "__url": {
+                        "route": "user.login",
+                        "options": {
+                            "absolute": true,
+                            "fragment": "top"
+                        }
+                    }
+                },
+                "#id": "login-link"
+            }
+        },
+        {
+            "name": "link_element_external",
+            "input": {
+                "#type": "link",
+                "#title": "Drupal & co",
+                "#url": {
+                    "__url": {
+                        "uri": "https://www.drupal.org/a b",
+                        "options": {
+                            "query": {
+                                "x": "y"
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "name": "table_responsive_priority",
+            "input": {
+                "#theme": "table",
+                "#header": [
+                    {
+                        "data": "Low",
+                        "class": [
+                            "priority-low"
+                        ]
+                    },
+                    {
+                        "data": "Medium",
+                        "class": [
+                            "priority-medium"
+                        ]
+                    },
+                    "Normal"
+                ],
+                "#rows": [
+                    [
+                        "a",
+                        "b",
+                        "c"
+                    ]
+                ]
+            }
+        },
+        {
+            "name": "table_row_no_striping",
+            "input": {
+                "#theme": "table",
+                "#rows": [
+                    {
+                        "data": [
+                            "x"
+                        ],
+                        "no_striping": true
+                    }
+                ]
+            }
+        },
+        {
+            "name": "table_field_multiple",
+            "input": {
+                "#theme": "table",
+                "#attributes": {
+                    "class": [
+                        "field-multiple-table"
+                    ]
+                },
+                "#header": [
+                    "H"
+                ],
+                "#rows": [
+                    [
+                        "v"
+                    ]
+                ]
+            }
+        },
+        {
+            "name": "table_simple",
+            "input": {
+                "#theme": "table",
+                "#header": [
+                    "Name",
+                    "Value"
+                ],
+                "#rows": [
+                    [
+                        "a",
+                        "1"
+                    ],
+                    [
+                        "b",
+                        "2"
+                    ]
+                ]
+            }
+        },
+        {
+            "name": "table_cells",
+            "input": {
+                "#theme": "table",
+                "#caption": "Caption",
+                "#attributes": {
+                    "class": [
+                        "t"
+                    ]
+                },
+                "#header": [
+                    {
+                        "data": "H1",
+                        "class": [
+                            "h1"
+                        ]
+                    },
+                    "H2"
+                ],
+                "#rows": [
+                    {
+                        "data": [
+                            {
+                                "data": "c1",
+                                "class": [
+                                    "c"
+                                ]
+                            },
+                            {
+                                "data": {
+                                    "#markup": "<em>c2</em>"
+                                }
+                            }
+                        ],
+                        "class": [
+                            "row-class"
+                        ]
+                    },
+                    [
+                        {
+                            "data": "Head cell",
+                            "header": true
+                        },
+                        "x"
+                    ]
+                ]
+            }
+        },
+        {
+            "name": "table_empty",
+            "input": {
+                "#theme": "table",
+                "#header": [
+                    "A",
+                    "B"
+                ],
+                "#rows": {},
+                "#empty": "No rows."
+            }
+        },
+        {
+            "name": "table_footer_sticky",
+            "input": {
+                "#theme": "table",
+                "#header": [
+                    "A"
+                ],
+                "#rows": [
+                    [
+                        "1"
+                    ]
+                ],
+                "#footer": [
+                    [
+                        "f"
+                    ]
+                ],
+                "#sticky": true,
+                "#responsive": false
+            }
+        },
+        {
+            "name": "table_no_header",
+            "input": {
+                "#theme": "table",
+                "#rows": [
+                    [
+                        "only"
+                    ]
+                ]
+            }
+        },
+        {
+            "name": "table_colspan",
+            "input": {
+                "#theme": "table",
+                "#header": [
+                    "A",
+                    "B",
+                    "C"
+                ],
+                "#rows": [
+                    [
+                        {
+                            "data": "wide",
+                            "colspan": 2
+                        },
+                        "c"
+                    ]
+                ]
+            }
+        },
+        {
+            "name": "details_open",
+            "input": {
+                "#theme_wrappers": [
+                    "details"
+                ],
+                "#title": "Summary",
+                "#attributes": {
+                    "open": "open",
+                    "id": "det"
+                },
+                "a": {
+                    "#markup": "Body"
+                }
+            }
+        },
+        {
+            "name": "details_closed_description",
+            "input": {
+                "#theme_wrappers": [
+                    "details"
+                ],
+                "#title": "Closed",
+                "#description": "Describe",
+                "a": {
+                    "#markup": "Inside"
+                }
+            }
+        },
+        {
+            "name": "details_no_title",
+            "input": {
+                "#theme_wrappers": [
+                    "details"
+                ],
+                "a": {
+                    "#markup": "x"
+                }
+            }
+        },
+        {
+            "name": "form_element_basic",
+            "input": {
+                "#theme_wrappers": [
+                    "form_element"
+                ],
+                "#title": "Name",
+                "#markup": "<input name=\"n\">",
+                "#id": "edit-name"
+            }
+        },
+        {
+            "name": "form_element_description",
+            "input": {
+                "#theme_wrappers": [
+                    "form_element"
+                ],
+                "#title": "Mail",
+                "#markup": "x",
+                "#id": "edit-mail",
+                "#description": "Help text",
+                "#description_display": "after",
+                "#required": true
+            }
+        },
+        {
+            "name": "form_element_no_title",
+            "input": {
+                "#theme_wrappers": [
+                    "form_element"
+                ],
+                "#markup": "bare"
+            }
+        },
+        {
+            "name": "form_element_title_after",
+            "input": {
+                "#theme_wrappers": [
+                    "form_element"
+                ],
+                "#title": "After",
+                "#title_display": "after",
+                "#markup": "v",
+                "#field_prefix": "pre",
+                "#field_suffix": "suf"
+            }
+        },
+        {
+            "name": "field_single_above",
+            "input": {
+                "0": {
+                    "#markup": "<p>Text</p>"
+                },
+                "#theme": "field",
+                "#title": "Body",
+                "#label_display": "above",
+                "#view_mode": "full",
+                "#language": "en",
+                "#field_name": "body",
+                "#field_type": "text_with_summary",
+                "#field_translatable": false,
+                "#entity_type": "node",
+                "#bundle": "article",
+                "#is_multiple": false,
+                "#items": {},
+                "#formatter": "text_default"
+            }
+        },
+        {
+            "name": "field_hidden_label",
+            "input": {
+                "#label_display": "hidden",
+                "0": {
+                    "#markup": "Hidden label"
+                },
+                "#theme": "field",
+                "#title": "Body",
+                "#view_mode": "full",
+                "#language": "en",
+                "#field_name": "body",
+                "#field_type": "text_with_summary",
+                "#field_translatable": false,
+                "#entity_type": "node",
+                "#bundle": "article",
+                "#is_multiple": false,
+                "#items": {},
+                "#formatter": "text_default"
+            }
+        },
+        {
+            "name": "field_inline_multiple",
+            "input": {
+                "#label_display": "inline",
+                "#is_multiple": true,
+                "#field_name": "field_tags",
+                "#field_type": "entity_reference",
+                "0": {
+                    "#markup": "one"
+                },
+                "1": {
+                    "#markup": "two"
+                },
+                "#theme": "field",
+                "#title": "Body",
+                "#view_mode": "full",
+                "#language": "en",
+                "#field_translatable": false,
+                "#entity_type": "node",
+                "#bundle": "article",
+                "#items": {},
+                "#formatter": "text_default"
+            }
+        },
+        {
+            "name": "field_multiple_above",
+            "input": {
+                "#is_multiple": true,
+                "#field_name": "field_tags",
+                "#field_type": "entity_reference",
+                "0": {
+                    "#markup": "A"
+                },
+                "1": {
+                    "#markup": "B"
+                },
+                "#theme": "field",
+                "#title": "Body",
+                "#label_display": "above",
+                "#view_mode": "full",
+                "#language": "en",
+                "#field_translatable": false,
+                "#entity_type": "node",
+                "#bundle": "article",
+                "#items": {},
+                "#formatter": "text_default"
+            }
+        },
+        {
+            "name": "field_user_name",
+            "input": {
+                "#title": "Name",
+                "#entity_type": "user",
+                "#bundle": "user",
+                "#field_name": "name",
+                "#field_type": "string",
+                "#label_display": "visually_hidden",
+                "0": {
+                    "#plain_text": "admin"
+                },
+                "#theme": "field",
+                "#view_mode": "full",
+                "#language": "en",
+                "#field_translatable": false,
+                "#is_multiple": false,
+                "#items": {},
+                "#formatter": "text_default"
+            }
+        },
+        {
+            "name": "field_taxonomy",
+            "input": {
+                "#title": "Description",
+                "#entity_type": "taxonomy_term",
+                "#bundle": "tags",
+                "#field_name": "description",
+                "#field_type": "text_long",
+                "0": {
+                    "#markup": "D",
+                    "#cache": {
+                        "tags": [
+                            "taxonomy_term:1"
+                        ]
+                    }
+                },
+                "#theme": "field",
+                "#label_display": "above",
+                "#view_mode": "full",
+                "#language": "en",
+                "#field_translatable": false,
+                "#is_multiple": false,
+                "#items": {},
+                "#formatter": "text_default"
+            }
+        },
+        {
+            "name": "block_label_visible",
+            "input": {
+                "#theme": "block",
+                "#configuration": {
+                    "id": "system_powered_by_block",
+                    "label": "Powered",
+                    "label_display": "visible",
+                    "provider": "system"
+                },
+                "#plugin_id": "system_powered_by_block",
+                "#base_plugin_id": "system_powered_by_block",
+                "#derivative_plugin_id": null,
+                "content": {
+                    "#markup": "Powered by Drupal"
+                }
+            }
+        },
+        {
+            "name": "block_label_hidden",
+            "input": {
+                "#configuration": {
+                    "id": "x",
+                    "label": "Hidden",
+                    "label_display": "0",
+                    "provider": "system"
+                },
+                "#id": "mytheme_powered",
+                "#theme": "block",
+                "#plugin_id": "system_powered_by_block",
+                "#base_plugin_id": "system_powered_by_block",
+                "#derivative_plugin_id": null,
+                "content": {
+                    "#markup": "Powered by Drupal"
+                }
+            }
+        },
+        {
+            "name": "block_with_id",
+            "input": {
+                "#id": "stark_powered",
+                "#theme": "block",
+                "#configuration": {
+                    "id": "system_powered_by_block",
+                    "label": "Powered",
+                    "label_display": "visible",
+                    "provider": "system"
+                },
+                "#plugin_id": "system_powered_by_block",
+                "#base_plugin_id": "system_powered_by_block",
+                "#derivative_plugin_id": null,
+                "content": {
+                    "#markup": "Powered by Drupal"
+                }
+            }
+        },
+        {
+            "name": "block_derivative",
+            "input": {
+                "#plugin_id": "system_menu_block:main",
+                "#base_plugin_id": "system_menu_block",
+                "#derivative_plugin_id": "main",
+                "#id": "main_menu",
+                "#configuration": {
+                    "id": "system_menu_block:main",
+                    "label": "Main",
+                    "label_display": "visible",
+                    "provider": "system"
+                },
+                "#theme": "block",
+                "content": {
+                    "#markup": "Powered by Drupal"
+                }
+            }
+        },
+        {
+            "name": "block_user_login",
+            "input": {
+                "#plugin_id": "user_login_block",
+                "#base_plugin_id": "user_login_block",
+                "#configuration": {
+                    "id": "user_login_block",
+                    "label": "Login",
+                    "label_display": "visible",
+                    "provider": "user"
+                },
+                "#id": "login",
+                "#theme": "block",
+                "#derivative_plugin_id": null,
+                "content": {
+                    "#markup": "Powered by Drupal"
+                }
+            }
+        },
+        {
+            "name": "block_menu_ui",
+            "input": {
+                "#configuration": {
+                    "id": "m",
+                    "label": "Menu",
+                    "label_display": "visible",
+                    "provider": "menu_ui"
+                },
+                "#theme": "block",
+                "#plugin_id": "system_powered_by_block",
+                "#base_plugin_id": "system_powered_by_block",
+                "#derivative_plugin_id": null,
+                "content": {
+                    "#markup": "Powered by Drupal"
+                }
+            }
+        },
+        {
+            "name": "block_help",
+            "input": {
+                "#plugin_id": "help_block",
+                "#base_plugin_id": "help_block",
+                "#configuration": {
+                    "id": "help_block",
+                    "label": "Help",
+                    "label_display": "0",
+                    "provider": "help"
+                },
+                "#theme": "block",
+                "#derivative_plugin_id": null,
+                "content": {
+                    "#markup": "Powered by Drupal"
+                }
+            }
+        },
+        {
+            "name": "block_content_title",
+            "input": {
+                "content": {
+                    "#markup": "c",
+                    "#title": "Content title"
+                },
+                "#theme": "block",
+                "#configuration": {
+                    "id": "system_powered_by_block",
+                    "label": "Powered",
+                    "label_display": "visible",
+                    "provider": "system"
+                },
+                "#plugin_id": "system_powered_by_block",
+                "#base_plugin_id": "system_powered_by_block",
+                "#derivative_plugin_id": null
+            }
+        },
+        {
+            "name": "page_content_only",
+            "input": {
+                "#theme": "page",
+                "content": {
+                    "#region": "content",
+                    "#theme_wrappers": [
+                        "region"
+                    ],
+                    "main": {
+                        "#markup": "Main content"
+                    }
+                }
+            }
+        },
+        {
+            "name": "page_regions",
+            "input": {
+                "#theme": "page",
+                "#title": "Page",
+                "header": {
+                    "#region": "header",
+                    "#theme_wrappers": [
+                        "region"
+                    ],
+                    "h": {
+                        "#markup": "Head"
+                    }
+                },
+                "sidebar_first": {
+                    "#region": "sidebar_first",
+                    "#theme_wrappers": [
+                        "region"
+                    ],
+                    "s": {
+                        "#markup": "Side"
+                    }
+                },
+                "content": {
+                    "#region": "content",
+                    "#theme_wrappers": [
+                        "region"
+                    ],
+                    "c": {
+                        "#markup": "C",
+                        "#cache": {
+                            "tags": [
+                                "node:1"
+                            ]
+                        }
+                    }
+                },
+                "help": {
+                    "#region": "help",
+                    "#theme_wrappers": [
+                        "region"
+                    ],
+                    "x": {
+                        "#markup": "Help"
+                    }
+                }
+            }
+        },
+        {
+            "name": "page_type",
+            "input": {
+                "#type": "page",
+                "content": {
+                    "#region": "content",
+                    "#theme_wrappers": [
+                        "region"
+                    ],
+                    "main": {
+                        "#markup": "Typed page"
+                    }
+                }
+            }
+        },
+        {
+            "name": "page_with_blocks",
+            "input": {
+                "#theme": "page",
+                "content": {
+                    "#region": "content",
+                    "#theme_wrappers": [
+                        "region"
+                    ],
+                    "b1": {
+                        "#id": "b_one",
+                        "#theme": "block",
+                        "#configuration": {
+                            "id": "system_powered_by_block",
+                            "label": "Powered",
+                            "label_display": "visible",
+                            "provider": "system"
+                        },
+                        "#plugin_id": "system_powered_by_block",
+                        "#base_plugin_id": "system_powered_by_block",
+                        "#derivative_plugin_id": null,
+                        "content": {
+                            "#markup": "Powered by Drupal"
+                        }
+                    },
+                    "b2": {
+                        "#id": "b_two",
+                        "#weight": -5,
+                        "content": {
+                            "#markup": "Second",
+                            "#cache": {
+                                "contexts": [
+                                    "url.path"
+                                ]
+                            }
+                        },
+                        "#theme": "block",
+                        "#configuration": {
+                            "id": "system_powered_by_block",
+                            "label": "Powered",
+                            "label_display": "visible",
+                            "provider": "system"
+                        },
+                        "#plugin_id": "system_powered_by_block",
+                        "#base_plugin_id": "system_powered_by_block",
+                        "#derivative_plugin_id": null
+                    }
+                }
+            }
+        },
+        {
+            "name": "form_element_errors_disabled",
+            "input": {
+                "#theme_wrappers": [
+                    "form_element"
+                ],
+                "#title": "Bad",
+                "#markup": "x",
+                "#errors": "Wrong value",
+                "#attributes": {
+                    "disabled": "disabled"
+                },
+                "#id": "edit-bad"
+            }
+        },
+        {
+            "name": "form_element_type",
+            "input": {
+                "#theme_wrappers": [
+                    "form_element"
+                ],
+                "#title": "Typed",
+                "#markup": "x",
+                "#type": "item",
+                "#name": "typed",
+                "#label_for": "edit-typed",
+                "#id": "edit-typed"
+            }
+        },
+        {
+            "name": "item_list_comma_context",
+            "input": {
+                "#theme": "item_list",
+                "#items": [
+                    "a",
+                    "b"
+                ],
+                "#context": {
+                    "list_style": "comma-list"
+                }
+            }
+        },
+        {
+            "name": "status_messages_empty",
+            "input": {
+                "#theme": "status_messages",
+                "#message_list": {},
+                "#status_headings": {}
+            }
+        },
+        {
+            "name": "field_item_metadata",
+            "input": {
+                "#is_multiple": true,
+                "#field_name": "field_tags",
+                "#field_type": "entity_reference",
+                "0": {
+                    "#markup": "T1",
+                    "#cache": {
+                        "tags": [
+                            "taxonomy_term:1"
+                        ]
+                    },
+                    "#attached": {
+                        "library": [
+                            "core/drupal"
+                        ]
+                    }
+                },
+                "1": {
+                    "#markup": "T2",
+                    "#cache": {
+                        "tags": [
+                            "taxonomy_term:2"
+                        ],
+                        "max-age": 300
+                    }
+                },
+                "#theme": "field",
+                "#title": "Body",
+                "#label_display": "above",
+                "#view_mode": "full",
+                "#language": "en",
+                "#field_translatable": false,
+                "#entity_type": "node",
+                "#bundle": "article",
+                "#items": {},
+                "#formatter": "text_default"
+            }
+        },
+        {
+            "name": "details_html_tag",
+            "input": {
+                "#theme_wrappers": [
+                    "details"
+                ],
+                "#title": {
+                    "__markup": "<em>Rich</em> title"
+                },
+                "#attributes": {
+                    "id": "rich"
+                },
+                "tag": {
+                    "#type": "html_tag",
+                    "#tag": "p",
+                    "#value": "para"
+                }
+            }
+        },
+        {
+            "name": "container_children_weights",
+            "input": {
+                "#type": "container",
+                "z": {
+                    "#markup": "Z",
+                    "#weight": 10
+                },
+                "a": {
+                    "#markup": "A",
+                    "#weight": -10
+                },
+                "m": {
+                    "#markup": "M"
+                }
+            }
+        },
+        {
+            "name": "region_content",
+            "input": {
+                "#theme_wrappers": [
+                    "region"
+                ],
+                "#region": "content",
+                "a": {
+                    "#markup": "Region content"
+                }
+            }
+        },
+        {
+            "name": "region_header",
+            "input": {
+                "#theme_wrappers": [
+                    "region"
+                ],
+                "#region": "header",
+                "a": {
+                    "#markup": "H"
+                },
+                "b": {
+                    "#markup": "I",
+                    "#cache": {
+                        "contexts": [
+                            "url.path"
+                        ]
+                    }
+                }
+            }
+        },
+        {
+            "name": "region_empty",
+            "input": {
+                "#theme_wrappers": [
+                    "region"
+                ],
+                "#region": "sidebar_first"
+            }
+        },
+        {
+            "name": "username_anonymous",
+            "input": {
+                "#theme": "username",
+                "#account": {
+                    "__account": "anonymous"
+                }
+            }
+        },
+        {
+            "name": "status_messages",
+            "input": {
+                "#theme": "status_messages",
+                "#message_list": {
+                    "status": [
+                        "Saved.",
+                        {
+                            "__markup": "<em>Safe</em> message"
+                        }
+                    ],
+                    "error": [
+                        "Bad"
+                    ]
+                },
+                "#status_headings": {
+                    "status": "Status message",
+                    "error": "Error message",
+                    "warning": "Warning message"
+                }
+            }
+        },
+        {
+            "name": "status_messages_single",
+            "input": {
+                "#theme": "status_messages",
+                "#message_list": {
+                    "warning": [
+                        "Careful"
+                    ]
+                },
+                "#status_headings": {
+                    "warning": "Warning message"
+                }
+            }
+        },
+        {
+            "name": "mark_new",
+            "input": {
+                "#theme": "mark",
+                "#status": 1
+            }
+        },
+        {
+            "name": "progress_bar",
+            "input": {
+                "#theme": "progress_bar",
+                "#label": "Progress",
+                "#percent": 40,
+                "#message": "Working"
+            }
+        },
+        {
+            "name": "feed_icon",
+            "input": {
+                "#theme": "feed_icon",
+                "#url": "/rss.xml",
+                "#title": "Feed"
+            }
+        },
+        {
+            "name": "indentation",
+            "input": {
+                "#theme": "indentation",
+                "#size": 2
+            }
+        },
+        {
+            "name": "unknown_hook",
+            "input": {
+                "#theme": "no_such_hook_anywhere",
+                "#markup": "fallback?"
+            }
+        },
+        {
+            "name": "theme_array_candidates",
+            "input": {
+                "#theme": [
+                    "no_such_hook",
+                    "item_list"
+                ],
+                "#items": [
+                    "first found"
+                ]
+            }
+        }
+    ],
+    "themes": {
+        "default_admin": {
+            "path": "core/themes/default_admin",
+            "regions": [
+                "header",
+                "pre_content",
+                "breadcrumb",
+                "highlighted",
+                "help",
+                "content",
+                "page_top",
+                "page_bottom",
+                "sidebar_first"
+            ]
+        },
+        "stark": {
+            "path": "core/themes/stark",
+            "regions": [
+                "sidebar_first",
+                "sidebar_second",
+                "content",
+                "header",
+                "primary_menu",
+                "secondary_menu",
+                "footer",
+                "highlighted",
+                "help",
+                "page_top",
+                "page_bottom",
+                "breadcrumb"
+            ]
+        }
+    },
+    "results": {
+        "default_admin": [
+            {
+                "name": "container_simple",
+                "output": "<div>Hello</div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "container_attributes",
+                "output": "<div class=\"one two\" id=\"box\">BA</div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "container_form_parents",
+                "output": "<div id=\"edit-x\" class=\"js-form-wrapper form-wrapper\">&lt;b&gt;</div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "container_wrapper",
+                "output": "<div>wrapped</div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "container_nested",
+                "output": "<div class=\"outer\"><div class=\"inner\">X</div>\n</div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": [
+                        "inner_tag"
+                    ],
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "container_empty",
+                "output": "<div></div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "container_html_tag",
+                "output": "<div><span class=\"t\">tag</span>\n</div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "item_list_strings",
+                "output": "<div class=\"item-list\"><ul><li>one</li><li>two</li><li>&lt;b&gt;three&lt;/b&gt;</li></ul></div>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {
+                    "library": [
+                        "core/drupal.item-list"
+                    ]
+                }
+            },
+            {
+                "name": "item_list_render_arrays",
+                "output": "<div class=\"wrap item-list\"><h3>My list</h3><ol class=\"my-list\"><li><em>x</em></li><li class=\"li-class\">y &lt;z&gt;</li><li><strong>safe</strong></li></ol></div>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {
+                    "library": [
+                        "core/drupal.item-list"
+                    ]
+                }
+            },
+            {
+                "name": "item_list_empty",
+                "output": "<div class=\"item-list\">Nothing here</div>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {
+                    "library": [
+                        "core/drupal.item-list"
+                    ]
+                }
+            },
+            {
+                "name": "item_list_empty_no_text",
+                "output": "",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {
+                    "library": [
+                        "core/drupal.item-list"
+                    ]
+                }
+            },
+            {
+                "name": "item_list_nested",
+                "output": "<div class=\"item-list\"><ul><li>a</li><li>Parent<div class=\"item-list\"><ul><li>c1</li><li>c2</li></ul></div></li></ul></div>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {
+                    "library": [
+                        "core/drupal.item-list",
+                        "core/drupal.item-list"
+                    ]
+                }
+            },
+            {
+                "name": "item_list_suggestion",
+                "output": "<div class=\"item-list--comma-list item-list\"><ul class=\"item-list__comma-list\"><li>s</li></ul></div>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {
+                    "library": [
+                        "core/drupal.item-list"
+                    ]
+                }
+            },
+            {
+                "name": "item_list_metadata",
+                "output": "<div class=\"item-list\"><ul><li>m</li></ul></div>",
+                "cache": {
+                    "tags": [
+                        "list_tag",
+                        "item_tag"
+                    ],
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions",
+                        "url.path"
+                    ],
+                    "max-age": -1
+                },
+                "attached": {
+                    "library": [
+                        "core/once",
+                        "core/drupal.item-list"
+                    ]
+                }
+            },
+            {
+                "name": "item_list_html_tag_items",
+                "output": "<div class=\"item-list\"><ul><li><code>c</code>\n</li><li>plain &amp; text</li></ul></div>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {
+                    "library": [
+                        "core/drupal.item-list"
+                    ]
+                }
+            },
+            {
+                "name": "item_list_title_markup",
+                "output": "<div class=\"item-list\"><h3><span>T</span></h3><ul><li>x</li></ul></div>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {
+                    "library": [
+                        "core/drupal.item-list"
+                    ]
+                }
+            },
+            {
+                "name": "links_text_only",
+                "output": "<ul class=\"links\"><li class=\"a\">Alpha</li><li class=\"b\"><span class=\"x\">Beta</span></li></ul>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "links_heading_string",
+                "output": "<h2>Heading</h2><ul class=\"menu\"><li class=\"one\">One</li></ul>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "links_heading_array",
+                "output": "<h3 class=\"visually-hidden\">H3</h3><ul class=\"links\"><li>Numeric key</li></ul>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "links_empty",
+                "output": "",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "links_urls",
+                "output": "<ul class=\"links\"><li class=\"front\"><a href=\"/\">Home</a></li><li class=\"login\"><a href=\"/user/login?destination=/node\">Log in</a></li><li class=\"ext\"><a href=\"https://www.drupal.org\" rel=\"external\">Drupal</a></li></ul>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "links_nolink",
+                "output": "<ul class=\"links\"><li class=\"n\"><span>No link</span></li></ul>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "links_markup_title",
+                "output": "<ul class=\"links\"><li class=\"m\"><em>Em</em></li><li class=\"p\">&lt;em&gt;escaped&lt;/em&gt;</li></ul>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "links_active_class",
+                "output": "<ul class=\"links\"><li data-drupal-link-system-path=\"&lt;front&gt;\" class=\"front\"><a href=\"/\" data-drupal-link-system-path=\"&lt;front&gt;\">Home</a></li><li data-drupal-link-query=\"{&quot;a&quot;:&quot;\\u003C1\\u003E&quot;,&quot;b&quot;:&quot;2&quot;}\" data-drupal-link-system-path=\"node/7\" class=\"node\"><a href=\"/node/7?b=2&amp;a=%3C1%3E\" data-drupal-link-query=\"{&quot;a&quot;:&quot;\\u003C1\\u003E&quot;,&quot;b&quot;:&quot;2&quot;}\" data-drupal-link-system-path=\"node/7\">Node 7</a></li><li data-drupal-link-system-path=\"admin/content\" class=\"admin\"><a href=\"/admin/content\" data-drupal-link-system-path=\"admin/content\">Content</a></li><li class=\"ext\"><a href=\"https://example.com/x\">Ext</a></li></ul>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "links_node_suggestion",
+                "output": "  <div class=\"node__links\">\n    <ul class=\"links inline\"><li class=\"node-readmore\"><a href=\"/node/1\">Read more</a></li></ul>\n  </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "links_dropbutton_suggestion",
+                "output": "<ul class=\"links dropbutton--multiple dropbutton--admin\">      <li class=\"edit dropbutton__item\"><a href=\"/node/1/edit\">Edit</a></li>\n            <li class=\"dropbutton__item\">\n        <ul class=\"dropbutton__items\">\n            <li class=\"delete dropbutton__item\"><a href=\"/node/1/delete\">Delete</a></li>\n              </ul>\n      </li>\n      </ul>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "container_suggestion_wrapper",
+                "output": "<div id=\"media-library-content\" class=\"media-library-content\">Media</div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "item_list_suggestion_registered",
+                "exception": "TypeError: Cannot access offset of type string on string"
+            },
+            {
+                "name": "links_button",
+                "output": "<ul class=\"links\"><li class=\"b\"><button class=\"btn\" type=\"button\">Button</button></li></ul>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "link_element",
+                "output": "<a href=\"/node/3/edit?destination=/admin/content\" class=\"opt button\">Edit</a>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "link_element_absolute",
+                "output": "<a href=\"http://rupal-ref.ddev.site/user/login#top\" id=\"login-link\"><span>Login</span></a>",
+                "cache": {
+                    "contexts": [
+                        "url.site",
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "link_element_external",
+                "output": "<a href=\"https://www.drupal.org/a b?x=y\">Drupal &amp; co</a>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "table_responsive_priority",
+                "output": "\n\n\n<div class=\"layer-wrapper\">\n        <div class=\"table-scroll-wrapper horizontal-scroll-shadow syncscroll\" name=\"sticky-header\">\n      <table data-striping=\"1\">\n      \n      \n                <thead>\n    <tr>\n                                        <th class=\"priority-low th__low\">Low        </th>\n                                        <th class=\"priority-medium th__medium\">Medium        </th>\n                                        <th class=\"th__normal\">Normal        </th>\n          </tr>\n  </thead>\n\n      \n              <tbody>\n                                  <tr class=\"odd\">\n                              <td class=\"priority-low\">a</td>\n                              <td class=\"priority-medium\">b</td>\n                              <td>c</td>\n                          </tr>\n                  </tbody>\n                </table>\n    </div>\n  </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "table_row_no_striping",
+                "output": "\n\n\n<div class=\"layer-wrapper\">\n      <table>\n      \n      \n      \n              <tbody>\n                                  <tr>\n                              <td>x</td>\n                          </tr>\n                  </tbody>\n                </table>\n  </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "table_field_multiple",
+                "output": "<table class=\"field-multiple-table\" data-striping=\"1\">\n  \n  \n      <thead>\n      <tr>\n                            <th>H</th>\n              </tr>\n    </thead>\n  \n      <tbody>\n                      <tr class=\"odd\">\n                      <td>v</td>\n                  </tr>\n          </tbody>\n    </table>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "table_simple",
+                "output": "\n\n\n<div class=\"layer-wrapper\">\n        <div class=\"table-scroll-wrapper horizontal-scroll-shadow syncscroll\" name=\"sticky-header\">\n      <table data-striping=\"1\">\n      \n      \n                <thead>\n    <tr>\n                                        <th class=\"th__name\">Name        </th>\n                                        <th class=\"th__value\">Value        </th>\n          </tr>\n  </thead>\n\n      \n              <tbody>\n                                  <tr class=\"odd\">\n                              <td>a</td>\n                              <td>1</td>\n                          </tr>\n                                  <tr class=\"even\">\n                              <td>b</td>\n                              <td>2</td>\n                          </tr>\n                  </tbody>\n                </table>\n    </div>\n  </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "table_cells",
+                "output": "\n\n\n<div class=\"layer-wrapper\">\n        <div class=\"table-scroll-wrapper horizontal-scroll-shadow syncscroll\" name=\"sticky-header\">\n      <table class=\"t\" data-striping=\"1\">\n              <caption>Caption</caption>\n      \n      \n                <thead>\n    <tr>\n                                        <th class=\"h1 th__h1\">H1        </th>\n                                        <th class=\"th__h2\">H2        </th>\n          </tr>\n  </thead>\n\n      \n              <tbody>\n                                  <tr class=\"row-class odd\">\n                              <td class=\"c\">c1</td>\n                              <td><em>c2</em></td>\n                          </tr>\n                                  <tr class=\"even\">\n                              <th>Head cell</th>\n                              <td>x</td>\n                          </tr>\n                  </tbody>\n                </table>\n    </div>\n  </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "table_empty",
+                "output": "\n\n\n<div class=\"layer-wrapper\">\n        <div class=\"table-scroll-wrapper horizontal-scroll-shadow syncscroll\" name=\"sticky-header\">\n      <table data-striping=\"1\">\n      \n      \n                <thead>\n    <tr>\n                                        <th class=\"th__a\">A        </th>\n                                        <th class=\"th__b\">B        </th>\n          </tr>\n  </thead>\n\n      \n              <tbody>\n          <tr class=\"odd\">\n            <td colspan=\"2\" class=\"empty message\">No rows.</td>\n          </tr>\n        </tbody>\n                </table>\n    </div>\n  </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "table_footer_sticky",
+                "output": "\n\n\n<div class=\"layer-wrapper\">\n            <table class=\"sticky-table-header syncscroll\" name=\"sticky-header\" hidden>\n          <thead>\n    <tr>\n                                        <th class=\"th__a\">A        </th>\n          </tr>\n  </thead>\n\n      </table>\n      <div class=\"table-scroll-wrapper horizontal-scroll-shadow syncscroll\" name=\"sticky-header\">\n      <table data-striping=\"1\">\n      \n      \n                <thead>\n    <tr>\n                                        <th class=\"th__a\">A        </th>\n          </tr>\n  </thead>\n\n      \n              <tbody>\n                                  <tr class=\"odd\">\n                              <td>1</td>\n                          </tr>\n                  </tbody>\n                    <tfoot>\n                      <tr>\n                              <td>f</td>\n                          </tr>\n                  </tfoot>\n          </table>\n    </div>\n  </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "table_no_header",
+                "output": "\n\n\n<div class=\"layer-wrapper\">\n      <table data-striping=\"1\">\n      \n      \n      \n              <tbody>\n                                  <tr class=\"odd\">\n                              <td>only</td>\n                          </tr>\n                  </tbody>\n                </table>\n  </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "table_colspan",
+                "output": "\n\n\n<div class=\"layer-wrapper\">\n        <div class=\"table-scroll-wrapper horizontal-scroll-shadow syncscroll\" name=\"sticky-header\">\n      <table data-striping=\"1\">\n      \n      \n                <thead>\n    <tr>\n                                        <th class=\"th__a\">A        </th>\n                                        <th class=\"th__b\">B        </th>\n                                        <th class=\"th__c\">C        </th>\n          </tr>\n  </thead>\n\n      \n              <tbody>\n                                  <tr class=\"odd\">\n                              <td colspan=\"2\">wide</td>\n                              <td>c</td>\n                          </tr>\n                  </tbody>\n                </table>\n    </div>\n  </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "details_open",
+                "output": "<details open=\"open\" id=\"det\" class=\"details\">    <summary role=\"button\" aria-controls=\"det\" aria-expanded=\"true\" class=\"details__summary\">Summary<span class=\"required-mark\"></span>\n          </summary><div class=\"details__wrapper details-wrapper\">\n    \n      Body  </div>\n</details>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "details_closed_description",
+                "output": "<details>    <summary role=\"button\" aria-expanded=\"false\" class=\"details__summary\">Closed<span class=\"required-mark\"></span>\n          </summary><div class=\"details__wrapper details-wrapper\">\n    \n      <div class=\"details__description\">Describe</div>Inside  </div>\n</details>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "details_no_title",
+                "output": "<details><div class=\"details__wrapper details-wrapper\">\n    \n      x  </div>\n</details>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "form_element_basic",
+                "output": "<div id=\"edit-name\" class=\"js-form-item form-item js-form-type- form-type-- js-form-item- form-item--\">\n            <label for=\"edit-name\" class=\"form-item__label\">Name</label>\n              \n          </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "form_element_description",
+                "output": "<div id=\"edit-mail\" class=\"js-form-item form-item js-form-type- form-type-- js-form-item- form-item--\">\n            <label for=\"edit-mail\" class=\"form-item__label js-form-required form-required\">Mail</label>\n              x\n              <div id=\"edit-mail--description\" class=\"form-item__description\">\n      Help text\n    </div>\n  </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "form_element_no_title",
+                "output": "<div class=\"js-form-item form-item js-form-type- form-type-- js-form-item- form-item-- form-item--no-label\">\n          bare\n          </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "form_element_title_after",
+                "output": "<div class=\"js-form-item form-item js-form-type- form-type-- js-form-item- form-item--\">\n          <span class=\"form-item__prefix\">pre</span>\n      v\n      <span class=\"form-item__suffix\">suf</span>\n              <label class=\"form-item__label option\">After</label>\n            </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "field_single_above",
+                "output": "\n  <div class=\"clearfix text-formatted field field--name-body field--type-text-with-summary field--label-above\">\n    <div class=\"field__label\">Body</div>\n              <div class=\"field__item\"><p>Text</p></div>\n          </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "field_hidden_label",
+                "output": "\n            <div class=\"clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item\">Hidden label</div>\n      ",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "field_inline_multiple",
+                "output": "\n  <div class=\"field field--name-field-tags field--type-entity-reference field--label-inline clearfix\">\n    <div class=\"field__label\">Body</div>\n          <div class=\"field__items\">\n              <div class=\"field__item\">one</div>\n          <div class=\"field__item\">two</div>\n              </div>\n      </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "field_multiple_above",
+                "output": "\n  <div class=\"field field--name-field-tags field--type-entity-reference field--label-above\">\n    <div class=\"field__label\">Body</div>\n          <div class=\"field__items\">\n              <div class=\"field__item\">A</div>\n          <div class=\"field__item\">B</div>\n              </div>\n      </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "field_user_name",
+                "output": "\n  <div class=\"field field--name-name field--type-string field--label-visually_hidden\">\n    <div class=\"field__label visually-hidden\">Name</div>\n              <div class=\"field__item\">admin</div>\n          </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "field_taxonomy",
+                "output": "\n  <div class=\"clearfix text-formatted field field--name-description field--type-text-long field--label-above\">\n    <div class=\"field__label\">Description</div>\n              <div class=\"field__item\">D</div>\n          </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": [
+                        "taxonomy_term:1"
+                    ],
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "block_label_visible",
+                "output": "<div class=\"block block-system block-system-powered-by-block\">\n  \n      <h2>Powered</h2>\n    \n      Powered by Drupal\n  </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "block_label_hidden",
+                "output": "<div id=\"block-mytheme-powered\" class=\"block block-system block-system-powered-by-block\">\n  \n    \n      Powered by Drupal\n  </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "block_with_id",
+                "output": "<div id=\"block-stark-powered\" class=\"block block-system block-system-powered-by-block\">\n  \n      <h2>Powered</h2>\n    \n      Powered by Drupal\n  </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "block_derivative",
+                "output": "<nav aria-labelledby=\"block-main-menu-menu\" id=\"block-main-menu\" class=\"block block-menu navigation menu--main\">\n      \n  <h2 id=\"block-main-menu-menu\">Main</h2>\n  \n\n        Powered by Drupal\n  </nav>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "block_user_login",
+                "output": "<div id=\"block-login\" role=\"form\" class=\"block block-user block-user-login-block\">\n  \n      <h2>Login</h2>\n    \n      \n      </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "block_menu_ui",
+                "output": "<div role=\"navigation\" class=\"block block-menu-ui block-system-powered-by-block\">\n  \n      <h2>Menu</h2>\n    \n      Powered by Drupal\n  </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "block_help",
+                "output": "<div role=\"complementary\" class=\"block block-help block-help-block\">\n  \n    \n      Powered by Drupal\n  </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "block_content_title",
+                "output": "<div class=\"block block-system block-system-powered-by-block\">\n  \n      <h2>Content title</h2>\n    \n      c\n  </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "page_content_only",
+                "output": "\n  <header class=\"region admin--navigation-top-bar--offset \">\n    <div class=\"layout-container region-sticky__items\">\n      <div class=\"region-sticky__items__inner\">\n        \n                \n      </div>\n    </div>\n  </header>\n\n<div class=\"content-header clearfix\">\n  <div class=\"layout-container\">\n    \n  </div>\n</div>\n\n<div class=\"layout-container\">\n  \n  <main class=\"page-content clearfix\" role=\"main\">\n    <div class=\"visually-hidden\"><a id=\"main-content\" tabindex=\"-1\"></a></div>\n    \n        \n  <div class=\"region region-content\">\n    Main content\n  </div>\n\n  </main>\n</div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "page_regions",
+                "output": "\n  <header class=\"region admin--navigation-top-bar--offset \">\n    <div class=\"layout-container region-sticky__items\">\n      <div class=\"region-sticky__items__inner\">\n        \n                \n      </div>\n    </div>\n  </header>\n\n<div class=\"content-header clearfix\">\n  <div class=\"layout-container\">\n    \n  <div class=\"region region-header\">\n    Head\n  </div>\n\n  </div>\n</div>\n\n<div class=\"layout-container\">\n  \n  <main class=\"page-content clearfix\" role=\"main\">\n    <div class=\"visually-hidden\"><a id=\"main-content\" tabindex=\"-1\"></a></div>\n    \n          <div class=\"help\">\n        \n  <div class=\"region region-help\">\n    Help\n  </div>\n\n      </div>\n        \n  <div class=\"region region-content\">\n    C\n  </div>\n\n  </main>\n</div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": [
+                        "node:1"
+                    ],
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "page_type",
+                "output": "  <div class=\"page-wrapper dialog-off-canvas-main-canvas\" data-off-canvas-main-canvas>\n    \n  <header class=\"region admin--navigation-top-bar--offset \">\n    <div class=\"layout-container region-sticky__items\">\n      <div class=\"region-sticky__items__inner\">\n        \n                \n      </div>\n    </div>\n  </header>\n\n<div class=\"content-header clearfix\">\n  <div class=\"layout-container\">\n    \n  </div>\n</div>\n\n<div class=\"layout-container\">\n  \n  <main class=\"page-content clearfix\" role=\"main\">\n    <div class=\"visually-hidden\"><a id=\"main-content\" tabindex=\"-1\"></a></div>\n    \n        \n  <div class=\"region region-content\">\n    Typed page\n  </div>\n\n  </main>\n</div>\n\n  </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "page_with_blocks",
+                "output": "\n  <header class=\"region admin--navigation-top-bar--offset \">\n    <div class=\"layout-container region-sticky__items\">\n      <div class=\"region-sticky__items__inner\">\n        \n                \n      </div>\n    </div>\n  </header>\n\n<div class=\"content-header clearfix\">\n  <div class=\"layout-container\">\n    \n  </div>\n</div>\n\n<div class=\"layout-container\">\n  \n  <main class=\"page-content clearfix\" role=\"main\">\n    <div class=\"visually-hidden\"><a id=\"main-content\" tabindex=\"-1\"></a></div>\n    \n        \n  <div class=\"region region-content\">\n    <div id=\"block-b-two\" class=\"block block-system block-system-powered-by-block\">\n  \n      <h2>Powered</h2>\n    \n      Second\n  </div>\n<div id=\"block-b-one\" class=\"block block-system block-system-powered-by-block\">\n  \n      <h2>Powered</h2>\n    \n      Powered by Drupal\n  </div>\n\n  </div>\n\n  </main>\n</div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions",
+                        "url.path"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "form_element_errors_disabled",
+                "output": "<div id=\"edit-bad\" class=\"js-form-item form-item js-form-type- form-type-- js-form-item- form-item-- form-item--disabled\">\n            <label class=\"has-error is-disabled form-item__label\" for=\"edit-bad\">Bad</label>\n              x\n          </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "form_element_type",
+                "output": "<div id=\"edit-typed\" class=\"js-form-item form-item js-form-type-item form-type--item js-form-item-typed form-item--typed\">\n            <label for=\"edit-typed\" id=\"edit-typed--label\" class=\"form-item__label\">Typed</label>\n              x\n          </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "item_list_comma_context",
+                "output": "<div class=\"item-list--comma-list item-list\"><ul class=\"item-list__comma-list\"><li>a</li><li>b</li></ul></div>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {
+                    "library": [
+                        "core/drupal.item-list"
+                    ]
+                }
+            },
+            {
+                "name": "status_messages_empty",
+                "output": "<div data-drupal-messages class=\"messages-list\">\n  <div class=\"messages__wrapper\">\n      </div>\n</div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "field_item_metadata",
+                "output": "\n  <div class=\"field field--name-field-tags field--type-entity-reference field--label-above\">\n    <div class=\"field__label\">Body</div>\n          <div class=\"field__items\">\n              <div class=\"field__item\">T1</div>\n          <div class=\"field__item\">T2</div>\n              </div>\n      </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": [
+                        "taxonomy_term:2",
+                        "taxonomy_term:1"
+                    ],
+                    "max-age": 300
+                },
+                "attached": {
+                    "library": [
+                        "core/drupal"
+                    ]
+                }
+            },
+            {
+                "name": "details_html_tag",
+                "output": "<details id=\"rich\" class=\"details\">    <summary role=\"button\" aria-controls=\"rich\" aria-expanded=\"false\" class=\"details__summary\"><em>Rich</em> title<span class=\"required-mark\"></span>\n          </summary><div class=\"details__wrapper details-wrapper\">\n    \n      <p>para</p>\n  </div>\n</details>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "container_children_weights",
+                "output": "<div>AMZ</div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "region_content",
+                "output": "\n  <div class=\"region region-content\">\n    Region content\n  </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "region_header",
+                "output": "\n  <div class=\"region region-header\">\n    HI\n  </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions",
+                        "url.path"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "region_empty",
+                "output": "\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "username_anonymous",
+                "output": "<span>Anonymous (not verified)</span>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "status_messages",
+                "output": "<div data-drupal-messages class=\"messages-list\">\n  <div class=\"messages__wrapper\">\n                      \n      <div role=\"status\" aria-labelledby=\"message-status-title\" class=\"messages-list__item messages messages--status\">\n                  <div class=\"messages__header\">\n                          <h2 id=\"message-status-title\" class=\"messages__title\">\n                Status message\n              </h2>\n                      </div>\n                <div class=\"messages__content\">\n                      <ul class=\"messages__list\">\n                              <li class=\"messages__item\">Saved.</li>\n                              <li class=\"messages__item\"><em>Safe</em> message</li>\n                          </ul>\n                  </div>\n        <button type=\"button\" class=\"button button--dismiss js-message-button-hide\" title=\"Hide\">\n          <span class=\"icon-close\"></span>\n          Hide\n        </button>\n      </div>\n                                  \n      <div role=\"alert\" aria-labelledby=\"message-error-title\" class=\"messages-list__item messages messages--error\">\n                  <div class=\"messages__header\">\n                          <h2 id=\"message-error-title\" class=\"messages__title\">\n                Error message\n              </h2>\n                      </div>\n                <div class=\"messages__content\">\n                      Bad\n                  </div>\n        <button type=\"button\" class=\"button button--dismiss js-message-button-hide\" title=\"Hide\">\n          <span class=\"icon-close\"></span>\n          Hide\n        </button>\n      </div>\n                  </div>\n</div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "status_messages_single",
+                "output": "<div data-drupal-messages class=\"messages-list\">\n  <div class=\"messages__wrapper\">\n                      \n      <div role=\"alert\" aria-labelledby=\"message-warning-title\" class=\"messages-list__item messages messages--warning\">\n                  <div class=\"messages__header\">\n                          <h2 id=\"message-warning-title\" class=\"messages__title\">\n                Warning message\n              </h2>\n                      </div>\n                <div class=\"messages__content\">\n                      Careful\n                  </div>\n        <button type=\"button\" class=\"button button--dismiss js-message-button-hide\" title=\"Hide\">\n          <span class=\"icon-close\"></span>\n          Hide\n        </button>\n      </div>\n                  </div>\n</div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "mark_new",
+                "output": "",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "progress_bar",
+                "output": "\n<div class=\"progress\" data-drupal-progress>\n      <div class=\"progress__label\">Progress</div>\n    <div class=\"progress__track\"><div class=\"progress__bar\" style=\"width: 40%\"></div></div>\n  <div class=\"progress__percentage\">40%</div>\n  <div class=\"progress__description\">Working</div>\n</div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {
+                    "library": [
+                        "default_admin/progress"
+                    ]
+                }
+            },
+            {
+                "name": "feed_icon",
+                "output": "<a href=\"/rss.xml\" class=\"feed-icon\">\n  Subscribe to Feed\n</a>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "indentation",
+                "output": "<div class=\"js-indentation indentation\">\n  <svg\n    xmlns=\"http://www.w3.org/2000/svg\"\n    class=\"tree\"\n    width=\"25\"\n    height=\"25\"\n    viewBox=\"0 0 25 25\">\n    <path\n      class=\"tree__item tree__item-child-ltr tree__item-child-last-ltr tree__item-horizontal tree__item-horizontal-right\"\n      d=\"M12,12.5 H25\"\n      stroke=\"#888\"/>\n    <path\n      class=\"tree__item tree__item-child-rtl tree__item-child-last-rtl tree__item-horizontal tree__horizontal-left\"\n      d=\"M0,12.5 H13\"\n      stroke=\"#888\"/>\n    <path\n      class=\"tree__item tree__item-child-ltr tree__item-child-rtl tree__item-child-last-ltr tree__item-child-last-rtl tree__vertical tree__vertical-top\"\n      d=\"M12.5,12 v-99\"\n      stroke=\"#888\"/>\n    <path\n      class=\"tree__item tree__item-child-ltr tree__item-child-rtl tree__vertical tree__vertical-bottom\"\n      d=\"M12.5,12 v99\"\n      stroke=\"#888\"/>\n  </svg>\n</div><div class=\"js-indentation indentation\">\n  <svg\n    xmlns=\"http://www.w3.org/2000/svg\"\n    class=\"tree\"\n    width=\"25\"\n    height=\"25\"\n    viewBox=\"0 0 25 25\">\n    <path\n      class=\"tree__item tree__item-child-ltr tree__item-child-last-ltr tree__item-horizontal tree__item-horizontal-right\"\n      d=\"M12,12.5 H25\"\n      stroke=\"#888\"/>\n    <path\n      class=\"tree__item tree__item-child-rtl tree__item-child-last-rtl tree__item-horizontal tree__horizontal-left\"\n      d=\"M0,12.5 H13\"\n      stroke=\"#888\"/>\n    <path\n      class=\"tree__item tree__item-child-ltr tree__item-child-rtl tree__item-child-last-ltr tree__item-child-last-rtl tree__vertical tree__vertical-top\"\n      d=\"M12.5,12 v-99\"\n      stroke=\"#888\"/>\n    <path\n      class=\"tree__item tree__item-child-ltr tree__item-child-rtl tree__vertical tree__vertical-bottom\"\n      d=\"M12.5,12 v99\"\n      stroke=\"#888\"/>\n  </svg>\n</div>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "unknown_hook",
+                "output": "fallback?",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "theme_array_candidates",
+                "output": "<div class=\"item-list\"><ul><li>first found</li></ul></div>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {
+                    "library": [
+                        "core/drupal.item-list"
+                    ]
+                }
+            }
+        ],
+        "stark": [
+            {
+                "name": "container_simple",
+                "output": "<div>Hello</div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "container_attributes",
+                "output": "<div class=\"one two\" id=\"box\">BA</div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "container_form_parents",
+                "output": "<div id=\"edit-x\" class=\"js-form-wrapper form-wrapper\">&lt;b&gt;</div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "container_wrapper",
+                "output": "<div>wrapped</div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "container_nested",
+                "output": "<div class=\"outer\"><div class=\"inner\">X</div>\n</div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": [
+                        "inner_tag"
+                    ],
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "container_empty",
+                "output": "<div></div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "container_html_tag",
+                "output": "<div><span class=\"t\">tag</span>\n</div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "item_list_strings",
+                "output": "<ul><li>one</li><li>two</li><li>&lt;b&gt;three&lt;/b&gt;</li></ul>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {
+                    "library": [
+                        "core/drupal.item-list"
+                    ]
+                }
+            },
+            {
+                "name": "item_list_render_arrays",
+                "output": "<h3>My list</h3><ol class=\"my-list\"><li><em>x</em></li><li class=\"li-class\">y &lt;z&gt;</li><li><strong>safe</strong></li></ol>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {
+                    "library": [
+                        "core/drupal.item-list"
+                    ]
+                }
+            },
+            {
+                "name": "item_list_empty",
+                "output": "Nothing here",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {
+                    "library": [
+                        "core/drupal.item-list"
+                    ]
+                }
+            },
+            {
+                "name": "item_list_empty_no_text",
+                "output": "",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {
+                    "library": [
+                        "core/drupal.item-list"
+                    ]
+                }
+            },
+            {
+                "name": "item_list_nested",
+                "output": "<ul><li>a</li><li>Parent<ul><li>c1</li><li>c2</li></ul></li></ul>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {
+                    "library": [
+                        "core/drupal.item-list",
+                        "core/drupal.item-list"
+                    ]
+                }
+            },
+            {
+                "name": "item_list_suggestion",
+                "output": "<ul class=\"item-list__comma-list\"><li>s</li></ul>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {
+                    "library": [
+                        "core/drupal.item-list"
+                    ]
+                }
+            },
+            {
+                "name": "item_list_metadata",
+                "output": "<ul><li>m</li></ul>",
+                "cache": {
+                    "tags": [
+                        "list_tag",
+                        "item_tag"
+                    ],
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions",
+                        "url.path"
+                    ],
+                    "max-age": -1
+                },
+                "attached": {
+                    "library": [
+                        "core/once",
+                        "core/drupal.item-list"
+                    ]
+                }
+            },
+            {
+                "name": "item_list_html_tag_items",
+                "output": "<ul><li><code>c</code>\n</li><li>plain &amp; text</li></ul>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {
+                    "library": [
+                        "core/drupal.item-list"
+                    ]
+                }
+            },
+            {
+                "name": "item_list_title_markup",
+                "output": "<h3><span>T</span></h3><ul><li>x</li></ul>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {
+                    "library": [
+                        "core/drupal.item-list"
+                    ]
+                }
+            },
+            {
+                "name": "links_text_only",
+                "output": "<ul class=\"links\"><li>Alpha</li><li><span class=\"x\">Beta</span></li></ul>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "links_heading_string",
+                "output": "<h2>Heading</h2><ul class=\"menu\"><li>One</li></ul>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "links_heading_array",
+                "output": "<h3 class=\"visually-hidden\">H3</h3><ul class=\"links\"><li>Numeric key</li></ul>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "links_empty",
+                "output": "",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "links_urls",
+                "output": "<ul class=\"links\"><li><a href=\"/\">Home</a></li><li><a href=\"/user/login?destination=/node\">Log in</a></li><li><a href=\"https://www.drupal.org\" rel=\"external\">Drupal</a></li></ul>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "links_nolink",
+                "output": "<ul class=\"links\"><li><span>No link</span></li></ul>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "links_markup_title",
+                "output": "<ul class=\"links\"><li><em>Em</em></li><li>&lt;em&gt;escaped&lt;/em&gt;</li></ul>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "links_active_class",
+                "output": "<ul class=\"links\"><li data-drupal-link-system-path=\"&lt;front&gt;\"><a href=\"/\" data-drupal-link-system-path=\"&lt;front&gt;\">Home</a></li><li data-drupal-link-query=\"{&quot;a&quot;:&quot;\\u003C1\\u003E&quot;,&quot;b&quot;:&quot;2&quot;}\" data-drupal-link-system-path=\"node/7\"><a href=\"/node/7?b=2&amp;a=%3C1%3E\" data-drupal-link-query=\"{&quot;a&quot;:&quot;\\u003C1\\u003E&quot;,&quot;b&quot;:&quot;2&quot;}\" data-drupal-link-system-path=\"node/7\">Node 7</a></li><li data-drupal-link-system-path=\"admin/content\"><a href=\"/admin/content\" data-drupal-link-system-path=\"admin/content\">Content</a></li><li><a href=\"https://example.com/x\">Ext</a></li></ul>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "links_node_suggestion",
+                "output": "<ul class=\"links inline\"><li><a href=\"/node/1\">Read more</a></li></ul>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "links_dropbutton_suggestion",
+                "output": "<ul class=\"links\"><li><a href=\"/node/1/edit\">Edit</a></li><li><a href=\"/node/1/delete\">Delete</a></li></ul>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "container_suggestion_wrapper",
+                "output": "<div id=\"media-library-content\">Media</div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "item_list_suggestion_registered",
+                "output": "<ul><li>m1</li></ul>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {
+                    "library": [
+                        "core/drupal.item-list"
+                    ]
+                }
+            },
+            {
+                "name": "links_button",
+                "output": "<ul class=\"links\"><li><button class=\"btn\" type=\"button\">Button</button></li></ul>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "link_element",
+                "output": "<a href=\"/node/3/edit?destination=/admin/content\" class=\"opt button\">Edit</a>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "link_element_absolute",
+                "output": "<a href=\"http://rupal-ref.ddev.site/user/login#top\" id=\"login-link\"><span>Login</span></a>",
+                "cache": {
+                    "contexts": [
+                        "url.site",
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "link_element_external",
+                "output": "<a href=\"https://www.drupal.org/a b?x=y\">Drupal &amp; co</a>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "table_responsive_priority",
+                "output": "<table data-striping=\"1\">\n  \n  \n      <thead>\n      <tr>\n                  <th class=\"priority-low\">Low</th>\n                  <th class=\"priority-medium\">Medium</th>\n                  <th>Normal</th>\n              </tr>\n    </thead>\n  \n      <tbody>\n              <tr>\n                      <td class=\"priority-low\">a</td>\n                      <td class=\"priority-medium\">b</td>\n                      <td>c</td>\n                  </tr>\n          </tbody>\n    </table>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "table_row_no_striping",
+                "output": "<table>\n  \n  \n  \n      <tbody>\n              <tr>\n                      <td>x</td>\n                  </tr>\n          </tbody>\n    </table>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "table_field_multiple",
+                "output": "<table class=\"field-multiple-table\" data-striping=\"1\">\n  \n  \n      <thead>\n      <tr>\n                  <th>H</th>\n              </tr>\n    </thead>\n  \n      <tbody>\n              <tr>\n                      <td>v</td>\n                  </tr>\n          </tbody>\n    </table>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "table_simple",
+                "output": "<table data-striping=\"1\">\n  \n  \n      <thead>\n      <tr>\n                  <th>Name</th>\n                  <th>Value</th>\n              </tr>\n    </thead>\n  \n      <tbody>\n              <tr>\n                      <td>a</td>\n                      <td>1</td>\n                  </tr>\n              <tr>\n                      <td>b</td>\n                      <td>2</td>\n                  </tr>\n          </tbody>\n    </table>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "table_cells",
+                "output": "<table class=\"t\" data-striping=\"1\">\n      <caption>Caption</caption>\n  \n  \n      <thead>\n      <tr>\n                  <th class=\"h1\">H1</th>\n                  <th>H2</th>\n              </tr>\n    </thead>\n  \n      <tbody>\n              <tr class=\"row-class\">\n                      <td class=\"c\">c1</td>\n                      <td><em>c2</em></td>\n                  </tr>\n              <tr>\n                      <th>Head cell</th>\n                      <td>x</td>\n                  </tr>\n          </tbody>\n    </table>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "table_empty",
+                "output": "<table data-striping=\"1\">\n  \n  \n      <thead>\n      <tr>\n                  <th>A</th>\n                  <th>B</th>\n              </tr>\n    </thead>\n  \n      <tbody>\n      <tr>\n        <td colspan=\"2\">No rows.</td>\n      </tr>\n    </tbody>\n    </table>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "table_footer_sticky",
+                "output": "<table data-striping=\"1\">\n  \n  \n      <thead>\n      <tr>\n                  <th>A</th>\n              </tr>\n    </thead>\n  \n      <tbody>\n              <tr>\n                      <td>1</td>\n                  </tr>\n          </tbody>\n        <tfoot>\n              <tr>\n                      <td>f</td>\n                  </tr>\n          </tfoot>\n  </table>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "table_no_header",
+                "output": "<table data-striping=\"1\">\n  \n  \n  \n      <tbody>\n              <tr>\n                      <td>only</td>\n                  </tr>\n          </tbody>\n    </table>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "table_colspan",
+                "output": "<table data-striping=\"1\">\n  \n  \n      <thead>\n      <tr>\n                  <th>A</th>\n                  <th>B</th>\n                  <th>C</th>\n              </tr>\n    </thead>\n  \n      <tbody>\n              <tr>\n                      <td colspan=\"2\">wide</td>\n                      <td>c</td>\n                  </tr>\n          </tbody>\n    </table>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "details_open",
+                "output": "<details open=\"open\" id=\"det\">\n  <summary role=\"button\" aria-controls=\"det\" aria-expanded=\"true\">Summary</summary>Body\n  \n</details>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "details_closed_description",
+                "output": "<details>\n  <summary role=\"button\" aria-expanded=\"false\">Closed</summary>    <div>Describe</div>Inside\n  \n</details>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "details_no_title",
+                "output": "<details>\n  x\n  \n</details>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "form_element_basic",
+                "output": "<div id=\"edit-name\" class=\"js-form-item form-item form-type- js-form-type- form-item- js-form-item-\">\n      <label for=\"edit-name\">Name</label>\n        \n        </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "form_element_description",
+                "output": "<div id=\"edit-mail\" class=\"js-form-item form-item form-type- js-form-type- form-item- js-form-item-\">\n      <label for=\"edit-mail\" class=\"js-form-required form-required\">Mail</label>\n        x\n            <div id=\"edit-mail--description\" class=\"description\">\n      Help text\n    </div>\n  </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "form_element_no_title",
+                "output": "<div class=\"js-form-item form-item form-type- js-form-type- form-item- js-form-item- form-no-label\">\n        bare\n        </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "form_element_title_after",
+                "output": "<div class=\"js-form-item form-item form-type- js-form-type- form-item- js-form-item-\">\n          <span class=\"field-prefix\">pre</span>\n    v\n      <span class=\"field-suffix\">suf</span>\n        <label class=\"option\">After</label>\n      </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "field_single_above",
+                "output": "\n  <div>\n    <div>Body</div>\n              <div><p>Text</p></div>\n          </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "field_hidden_label",
+                "output": "\n            <div>Hidden label</div>\n      ",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "field_inline_multiple",
+                "output": "\n  <div>\n    <div>Body</div>\n          <div>\n              <div>one</div>\n          <div>two</div>\n              </div>\n      </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "field_multiple_above",
+                "output": "\n  <div>\n    <div>Body</div>\n          <div>\n              <div>A</div>\n          <div>B</div>\n              </div>\n      </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "field_user_name",
+                "output": "\n  <div>\n    <div class=\"visually-hidden\">Name</div>\n              <div>admin</div>\n          </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "field_taxonomy",
+                "output": "\n  <div>\n    <div>Description</div>\n              <div>D</div>\n          </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": [
+                        "taxonomy_term:1"
+                    ],
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "block_label_visible",
+                "output": "<div>\n  \n      <h2>Powered</h2>\n    \n      Powered by Drupal\n  </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "block_label_hidden",
+                "output": "<div id=\"block-mytheme-powered\">\n  \n    \n      Powered by Drupal\n  </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "block_with_id",
+                "output": "<div id=\"block-stark-powered\">\n  \n      <h2>Powered</h2>\n    \n      Powered by Drupal\n  </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "block_derivative",
+                "output": "<nav aria-labelledby=\"block-main-menu-menu\" id=\"block-main-menu\">\n      \n  <h2 id=\"block-main-menu-menu\">Main</h2>\n  \n\n        Powered by Drupal\n  </nav>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "block_user_login",
+                "output": "<div id=\"block-login\" role=\"form\">\n  \n      <h2>Login</h2>\n    \n      Powered by Drupal\n  </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "block_menu_ui",
+                "output": "<div role=\"navigation\">\n  \n      <h2>Menu</h2>\n    \n      Powered by Drupal\n  </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "block_help",
+                "output": "<div role=\"complementary\">\n  \n    \n      Powered by Drupal\n  </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "block_content_title",
+                "output": "<div>\n  \n      <h2>Content title</h2>\n    \n      c\n  </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "page_content_only",
+                "output": "<div class=\"layout-container\">\n\n  <header>\n    \n  </header>\n\n  \n  \n\n  \n\n  \n\n  \n\n  <main>\n    <a id=\"main-content\" tabindex=\"-1\"></a>\n    <div class=\"layout-content\">\n        <div>\n    Main content\n  </div>\n\n    </div>\n    \n    \n  </main>\n\n  \n</div>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "page_regions",
+                "output": "<div class=\"layout-container\">\n\n  <header>\n      <div>\n    Head\n  </div>\n\n  </header>\n\n  \n  \n\n  \n\n  \n\n    <div>\n    Help\n  </div>\n\n\n  <main>\n    <a id=\"main-content\" tabindex=\"-1\"></a>\n    <div class=\"layout-content\">\n        <div>\n    C\n  </div>\n\n    </div>\n          <aside class=\"layout-sidebar-first\">\n          <div>\n    Side\n  </div>\n\n      </aside>\n    \n    \n  </main>\n\n  \n</div>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": [
+                        "node:1"
+                    ],
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "page_type",
+                "output": "  <div class=\"dialog-off-canvas-main-canvas\" data-off-canvas-main-canvas>\n    <div class=\"layout-container\">\n\n  <header>\n    \n  </header>\n\n  \n  \n\n  \n\n  \n\n  \n\n  <main>\n    <a id=\"main-content\" tabindex=\"-1\"></a>\n    <div class=\"layout-content\">\n        <div>\n    Typed page\n  </div>\n\n    </div>\n    \n    \n  </main>\n\n  \n</div>\n  </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "page_with_blocks",
+                "output": "<div class=\"layout-container\">\n\n  <header>\n    \n  </header>\n\n  \n  \n\n  \n\n  \n\n  \n\n  <main>\n    <a id=\"main-content\" tabindex=\"-1\"></a>\n    <div class=\"layout-content\">\n        <div>\n    <div id=\"block-b-two\">\n  \n      <h2>Powered</h2>\n    \n      Second\n  </div>\n<div id=\"block-b-one\">\n  \n      <h2>Powered</h2>\n    \n      Powered by Drupal\n  </div>\n\n  </div>\n\n    </div>\n    \n    \n  </main>\n\n  \n</div>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions",
+                        "url.path"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "form_element_errors_disabled",
+                "output": "<div id=\"edit-bad\" class=\"js-form-item form-item form-type- js-form-type- form-item- js-form-item- form-disabled\">\n      <label for=\"edit-bad\">Bad</label>\n        x\n        </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "form_element_type",
+                "output": "<div id=\"edit-typed\" class=\"js-form-item form-item form-type-item js-form-type-item form-item-typed js-form-item-typed\">\n      <label for=\"edit-typed\" id=\"edit-typed--label\">Typed</label>\n        x\n        </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "item_list_comma_context",
+                "output": "<ul class=\"item-list__comma-list\"><li>a</li><li>b</li></ul>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {
+                    "library": [
+                        "core/drupal.item-list"
+                    ]
+                }
+            },
+            {
+                "name": "status_messages_empty",
+                "output": "<div data-drupal-messages>\n</div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "field_item_metadata",
+                "output": "\n  <div>\n    <div>Body</div>\n          <div>\n              <div>T1</div>\n          <div>T2</div>\n              </div>\n      </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": [
+                        "taxonomy_term:2",
+                        "taxonomy_term:1"
+                    ],
+                    "max-age": 300
+                },
+                "attached": {
+                    "library": [
+                        "core/drupal"
+                    ]
+                }
+            },
+            {
+                "name": "details_html_tag",
+                "output": "<details id=\"rich\">\n  <summary role=\"button\" aria-controls=\"rich\" aria-expanded=\"false\"><em>Rich</em> title</summary><p>para</p>\n\n  \n</details>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "container_children_weights",
+                "output": "<div>AMZ</div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "region_content",
+                "output": "  <div>\n    Region content\n  </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "region_header",
+                "output": "  <div>\n    HI\n  </div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions",
+                        "url.path"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "region_empty",
+                "output": "",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "username_anonymous",
+                "output": "<span>Anonymous (not verified)</span>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "status_messages",
+                "output": "<div data-drupal-messages>\n  <div role=\"status\" aria-label=\"Status message\">\n          <h2 class=\"visually-hidden\">Status message</h2>\n              <ul>\n                  <li>Saved.</li>\n                  <li><em>Safe</em> message</li>\n              </ul>\n      </div>\n  <div role=\"alert\" aria-label=\"Error message\">\n          <h2 class=\"visually-hidden\">Error message</h2>\n              Bad\n      </div>\n</div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "status_messages_single",
+                "output": "<div data-drupal-messages>\n  <div role=\"alert\" aria-label=\"Warning message\">\n          <h2 class=\"visually-hidden\">Warning message</h2>\n              Careful\n      </div>\n</div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "mark_new",
+                "output": "",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "progress_bar",
+                "output": "<div class=\"progress\" data-drupal-progress>\n      <div class=\"progress__label\">Progress</div>\n    <div class=\"progress__track\"><div class=\"progress__bar\" style=\"width: 40%\"></div></div>\n  <div class=\"progress__percentage\">40%</div>\n  <div class=\"progress__description\">Working</div>\n</div>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "feed_icon",
+                "output": "<a href=\"/rss.xml\" class=\"feed-icon\">\n  Subscribe to Feed\n</a>\n",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "indentation",
+                "output": "<div class=\"js-indentation indentation\">&nbsp;</div><div class=\"js-indentation indentation\">&nbsp;</div>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "unknown_hook",
+                "output": "fallback?",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {}
+            },
+            {
+                "name": "theme_array_candidates",
+                "output": "<ul><li>first found</li></ul>",
+                "cache": {
+                    "contexts": [
+                        "languages:language_interface",
+                        "theme",
+                        "user.permissions"
+                    ],
+                    "tags": {},
+                    "max-age": -1
+                },
+                "attached": {
+                    "library": [
+                        "core/drupal.item-list"
+                    ]
+                }
+            }
+        ]
+    },
+    "templates": [
+        "core/themes/default_admin/templates/block/block.html.twig",
+        "core/modules/field_ui/templates/form-element--new-storage-type.html.twig",
+        "core/modules/navigation/templates/block--navigation.html.twig",
+        "core/themes/default_admin/templates/field/field--node--title.html.twig",
+        "core/themes/default_admin/templates/field/field--node--uid.html.twig",
+        "core/themes/default_admin/templates/field/field--node--created.html.twig",
+        "core/themes/default_admin/templates/page/page.html.twig",
+        "core/themes/default_admin/templates/content/page-title.html.twig",
+        "core/themes/default_admin/templates/regions/region.html.twig",
+        "core/themes/default_admin/templates/misc/status-messages.html.twig",
+        "core/modules/system/templates/links.html.twig",
+        "core/themes/default_admin/templates/dataset/table.html.twig",
+        "core/themes/default_admin/templates/content/mark.html.twig",
+        "core/themes/default_admin/templates/dataset/item-list.html.twig",
+        "core/modules/system/templates/feed-icon.html.twig",
+        "core/themes/default_admin/templates/misc/progress-bar.html.twig",
+        "core/themes/default_admin/templates/admin/indentation.html.twig",
+        "core/themes/default_admin/templates/form/details.html.twig",
+        "core/themes/default_admin/templates/form/form-element.html.twig",
+        "core/themes/default_admin/templates/form/form-element-label.html.twig",
+        "core/modules/system/templates/container.html.twig",
+        "core/themes/default_admin/templates/field/field.html.twig",
+        "core/themes/default_admin/templates/system/off-canvas-page-wrapper.html.twig",
+        "core/themes/default_admin/templates/block/block--system-branding-block.html.twig",
+        "core/modules/system/templates/block--system-messages-block.html.twig",
+        "core/themes/default_admin/templates/block/block--system-menu-block.html.twig",
+        "core/themes/default_admin/templates/user/username.html.twig",
+        "core/themes/default_admin/templates/block/block--local-tasks-block.html.twig",
+        "core/themes/default_admin/templates/block/block--user-login-block.html.twig",
+        "core/themes/default_admin/templates/block/block--local-actions-block.html.twig",
+        "core/themes/default_admin/templates/page/page--node--revisions.html.twig",
+        "core/themes/default_admin/templates/page/page--node.html.twig",
+        "core/themes/default_admin/templates/page/page--layout-builder.html.twig",
+        "core/themes/default_admin/templates/page/page--node-add.html.twig",
+        "core/themes/default_admin/templates/regions/region--breadcrumb.html.twig",
+        "core/themes/default_admin/templates/media-library/links--media-library-menu.html.twig",
+        "core/themes/default_admin/templates/form/links--dropbutton.html.twig",
+        "core/themes/default_admin/templates/content/links--node.html.twig",
+        "core/themes/default_admin/templates/links--action-links.html.twig",
+        "core/themes/default_admin/templates/dataset/table--simple.html.twig",
+        "core/themes/default_admin/templates/media-library/item-list--media-library-add-form-media-list.html.twig",
+        "core/themes/default_admin/templates/media-library/details--media-library-add-form-selected-media.html.twig",
+        "core/themes/default_admin/templates/navigation/details--vertical-tabs.html.twig",
+        "core/themes/default_admin/templates/form/form-element--password-confirm.html.twig",
+        "core/themes/default_admin/templates/form/form-element--password.html.twig",
+        "core/themes/default_admin/templates/media-library/container--media-library-widget-selection.html.twig",
+        "core/themes/default_admin/templates/media-library/container--media-library-content.html.twig",
+        "core/themes/default_admin/templates/text_format/container--text-format-filter-help.html.twig",
+        "core/themes/default_admin/templates/text_format/container--text-format-filter-wrapper.html.twig",
+        "core/themes/default_admin/templates/text_format/container--text-format-filter-guidelines.html.twig",
+        "core/themes/default_admin/templates/navigation/container--administration-menu.html.twig",
+        "core/themes/default_admin/templates/field/field--comment.html.twig",
+        "core/themes/default_admin/templates/field/field--text.html.twig",
+        "core/themes/default_admin/templates/field/field--text-long.html.twig",
+        "core/themes/default_admin/templates/field/field--text-with-summary.html.twig",
+        "core/modules/block/templates/block.html.twig",
+        "core/modules/node/templates/field--node--title.html.twig",
+        "core/modules/node/templates/field--node--uid.html.twig",
+        "core/modules/node/templates/field--node--created.html.twig",
+        "core/modules/system/templates/page.html.twig",
+        "core/modules/system/templates/page-title.html.twig",
+        "core/modules/system/templates/region.html.twig",
+        "core/modules/system/templates/status-messages.html.twig",
+        "core/modules/system/templates/table.html.twig",
+        "core/modules/system/templates/mark.html.twig",
+        "core/modules/system/templates/item-list.html.twig",
+        "core/modules/system/templates/progress-bar.html.twig",
+        "core/modules/system/templates/indentation.html.twig",
+        "core/modules/system/templates/details.html.twig",
+        "core/modules/system/templates/form-element.html.twig",
+        "core/modules/system/templates/form-element-label.html.twig",
+        "core/modules/system/templates/field.html.twig",
+        "core/modules/system/templates/off-canvas-page-wrapper.html.twig",
+        "core/modules/system/templates/block--system-branding-block.html.twig",
+        "core/modules/system/templates/block--system-menu-block.html.twig",
+        "core/modules/user/templates/username.html.twig"
+    ]
+}

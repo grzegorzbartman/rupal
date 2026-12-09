@@ -1,0 +1,41 @@
+# Spanish interface strings for the locale import/export journey. Handcrafted: interface strings, a plural item, a
+# context item, strings of shipped configuration (the refresh step updates
+# their `language.es` config), an empty translation (not imported) and an
+# item with disallowed HTML (skipped).
+msgid ""
+msgstr ""
+"Project-Id-Version: Rupal locale journey\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Log in"
+msgstr "Iniciar sesión"
+
+msgid "Username"
+msgstr "Nombre de usuario"
+
+msgid "Main navigation"
+msgstr "Navegación principal"
+
+msgid "Tags"
+msgstr "Etiquetas"
+
+msgid "Help"
+msgstr "Ayuda"
+
+msgid "1 item"
+msgid_plural "@count items"
+msgstr[0] "1 elemento"
+msgstr[1] "@count elementos"
+
+msgctxt "Long month name"
+msgid "January"
+msgstr "Enero"
+
+msgid "Not translated here"
+msgstr ""
+
+msgid "Unsafe <em>string</em>"
+msgstr "Inseguro <script>alert(1)</script>"

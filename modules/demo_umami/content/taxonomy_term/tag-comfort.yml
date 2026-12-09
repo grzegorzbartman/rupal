@@ -1,0 +1,21 @@
+_meta:
+  version: '1.0'
+  entity_type: 'taxonomy_term'
+  uuid: 'efb87211-e3c5-55da-8c24-0b742be41908'
+  bundle: 'tags'
+  default_langcode: 'en'
+default:
+  name:
+    -
+      value: 'Comfort food'
+  weight:
+    -
+      value: 6
+  status:
+    -
+      value: true
+translations:
+  es:
+    name:
+      -
+        value: 'Comida reconfortante'

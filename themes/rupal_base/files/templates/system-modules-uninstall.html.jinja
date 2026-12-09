@@ -1,0 +1,47 @@
+{#
+  system_modules_uninstall: the uninstall form (/admin/modules/uninstall).
+  `form`: filters, modules, uninstall (checkboxes), actions. `modules`: rows
+  of the preprocess (name, description, module_name, checkbox, checkbox_id,
+  validation_reasons, required_by, reasons_count, attributes).
+#}
+{{ form.filters }}
+<div class="r-table-wrapper">
+<table class="r-table r-modules r-modules--uninstall">
+  <thead>
+    <tr>
+      <th scope="col" class="r-modules__checkbox">{{ 'Uninstall'|t }}</th>
+      <th scope="col">{{ 'Name'|t }}</th>
+      <th scope="col">{{ 'Description'|t }}</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for module in modules %}
+      <tr{{ module.attributes.addClass('r-modules__row') }} data-r-filter-row>
+        <td class="r-modules__checkbox">{{ module.checkbox }}</td>
+        <td class="r-modules__name">
+          <label for="{{ module.checkbox_id }}" class="r-modules__label table-filter-text-source">{{ module.name }}</label>
+        </td>
+        <td class="r-modules__description">
+          <span class="r-modules__text table-filter-text-source">{{ module.description }}</span>
+          {% if module.reasons_count > 0 %}
+            <div class="r-modules__reasons">
+              {% if module.reasons_count == 1 %}
+                {{ 'The following reason prevents @module from being uninstalled:'|t({'@module': module.module_name}) }}
+              {% else %}
+                {{ 'The following reasons prevent @module from being uninstalled:'|t({'@module': module.module_name}) }}
+              {% endif %}
+              <ul>
+                {% for reason in module.validation_reasons|default([])|values %}<li>{{ reason }}</li>{% endfor %}
+                {% if module.required_by %}<li>{{ 'Required by: @module-list'|t({'@module-list': module.required_by|safe_join(', ')}) }}</li>{% endif %}
+              </ul>
+            </div>
+          {% endif %}
+        </td>
+      </tr>
+    {% else %}
+      <tr class="r-table__empty"><td colspan="3">{{ 'No modules are available to uninstall.'|t }}</td></tr>
+    {% endfor %}
+  </tbody>
+</table>
+</div>
+{{ form|without('filters', 'modules', 'uninstall') }}

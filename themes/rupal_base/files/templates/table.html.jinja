@@ -1,0 +1,43 @@
+<div class="r-table-wrapper">
+<table{{ attributes.addClass('r-table', 'r-table--sticky' if sticky) }}>
+  {% if caption %}<caption>{{ caption }}</caption>{% endif %}
+  {% for colgroup in colgroups %}
+    {% if colgroup.cols %}
+      <colgroup{{ colgroup.attributes }}>{% for col in colgroup.cols %}<col{{ col.attributes }} />{% endfor %}</colgroup>
+    {% else %}
+      <colgroup{{ colgroup.attributes }} />
+    {% endif %}
+  {% endfor %}
+  {% if header %}
+    <thead>
+      <tr>
+        {% for key, cell in header|items %}
+          <{{ cell.tag }}{{ cell.attributes.addClass('r-table__sorted' if cell.active_table_sort) }}{{ ' scope="col"'|safe if cell.tag == 'th' }}>{{ cell.content }}</{{ cell.tag }}>
+        {% endfor %}
+      </tr>
+    </thead>
+  {% endif %}
+  {% if rows %}
+    <tbody>
+      {% for key, row in rows|items %}
+        <tr{{ row.attributes }}>
+          {% for k, cell in row.cells|items %}
+            <{{ cell.tag }}{{ cell.attributes.addClass('r-table__sorted' if cell.active_table_sort) }}>{{ cell.content }}</{{ cell.tag }}>
+          {% endfor %}
+        </tr>
+      {% endfor %}
+    </tbody>
+  {% elif empty %}
+    <tbody>
+      <tr class="r-table__empty"><td colspan="{{ header_columns }}">{{ empty }}</td></tr>
+    </tbody>
+  {% endif %}
+  {% if footer %}
+    <tfoot>
+      {% for key, row in footer|items %}
+        <tr{{ row.attributes }}>{% for k, cell in row.cells|items %}<{{ cell.tag }}{{ cell.attributes }}>{{ cell.content }}</{{ cell.tag }}>{% endfor %}</tr>
+      {% endfor %}
+    </tfoot>
+  {% endif %}
+</table>
+</div>

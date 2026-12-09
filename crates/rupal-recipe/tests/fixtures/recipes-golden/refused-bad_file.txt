@@ -1,0 +1,21 @@
+
+In RecipeFileException.php line 56:
+                                                                               
+  Validation errors were found in                                              
+  /var/www/html/web/sites/rcp-php/recipes/bad_file/recipe.yml:                 
+  - [name]: This field is missing.                                             
+  - [description]: The recipe description cannot contain control characters,   
+  only visible characters.                                                     
+  - [recipes][1]: The not_a_recipe recipe does not exist.                      
+  - [install][0]: "not_a_module" is not a known module or theme.               
+  - [install][1]: This value should not be blank.                              
+  - [config][import][node]: This value should satisfy at least one of the      
+  following constraints: [1] This value should be identical to string "*".     
+  [2] Each element of this collection should satisfy its own set of            
+  constraints.                                                                 
+  - [config][strict]: This value must be a boolean, or a list of config        
+  names.                                                                       
+  - [extra]: bad-name is not a valid extension name.                           
+                                                                               
+
+Failed to run drush --uri=http://rcp-php recipe /var/www/html/web/sites/rcp-php/recipes/bad_file: exit status 1

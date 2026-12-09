@@ -1,0 +1,54 @@
+[package]
+name = "rupal-form"
+description = "Rupal Form API: FormBuilder (build, process, validate, submit, rebuild), FormState, form cache, form element types, user login and password forms."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[features]
+# The legacy Drupal-theme path: the Twig render tests.
+drupal-themes = ["rupal-theme/drupal-themes"]
+
+[dependencies]
+# Rupal's library map: the names of the attached core libraries.
+rupal-template = { path = "../rupal-template" }
+async-trait = "0.1"
+indexmap = "2"
+inventory = "0.3"
+regex = "1"
+rupal-component.workspace = true
+rupal-database = { path = "../rupal-database" }
+rupal-hook = { path = "../rupal-hook" }
+rupal-kernel = { path = "../rupal-kernel" }
+rupal-keyvalue = { path = "../rupal-keyvalue" }
+rupal-password = { path = "../rupal-password" }
+rupal-php-compat = { path = "../rupal-php-compat" }
+rupal-render = { path = "../rupal-render" }
+rupal-routing = { path = "../rupal-routing" }
+rupal-session = { path = "../rupal-session" }
+rupal-string-translation = { path = "../rupal-string-translation" }
+rupal-theme = { path = "../rupal-theme" }
+serde_json = { workspace = true, features = ["preserve_order"] }
+thiserror.workspace = true
+
+[dev-dependencies]
+rupal-test-support = { path = "../rupal-test-support" }
+async-trait = "0.1"
+rupal-cache = { path = "../rupal-cache", default-features = false }
+# The theme registry of the form goldens is built from the hook_theme()
+# registrations of the module crates (rupal-theme tests/common).
+rupal-module-block = { path = "../../modules/block" }
+rupal-module-filter = { path = "../../modules/filter" }
+rupal-module-image = { path = "../../modules/image" }
+rupal-module-layout-discovery = { path = "../../modules/layout_discovery" }
+rupal-module-link = { path = "../../modules/link" }
+rupal-module-node = { path = "../../modules/node" }
+rupal-module-system = { path = "../../modules/system" }
+rupal-module-user = { path = "../../modules/user" }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }

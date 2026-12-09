@@ -1,0 +1,893 @@
+{
+  "entity_types": [
+    {
+      "id": "content_moderation_state",
+      "provider": "content_moderation",
+      "label": "Content moderation state",
+      "entity_keys": {
+        "id": "id",
+        "revision": "revision_id",
+        "uuid": "uuid",
+        "uid": "uid",
+        "owner": "uid",
+        "langcode": "langcode",
+        "bundle": "",
+        "default_langcode": "default_langcode",
+        "revision_translation_affected": "revision_translation_affected"
+      },
+      "revision_metadata_keys": {
+        "revision_default": "revision_default"
+      },
+      "base_table": "content_moderation_state",
+      "data_table": "content_moderation_state_field_data",
+      "revision_table": "content_moderation_state_revision",
+      "revision_data_table": "content_moderation_state_field_revision",
+      "translatable": true,
+      "revisionable": true,
+      "bundle_entity_type": null,
+      "admin_permission": false,
+      "constraints": {
+        "EntityUntranslatableFields": null
+      },
+      "base_fields": [
+        {
+          "name": "id",
+          "type": "integer",
+          "label": "ID",
+          "description": null,
+          "provider": "content_moderation",
+          "cardinality": 1,
+          "required": false,
+          "translatable": false,
+          "revisionable": false,
+          "read_only": true,
+          "computed": false,
+          "has_custom_storage": false,
+          "settings": {
+            "unsigned": true,
+            "size": "normal",
+            "min": "",
+            "max": "",
+            "prefix": "",
+            "suffix": ""
+          },
+          "default_value": [],
+          "default_value_callback": null,
+          "constraints": [],
+          "item_constraints": [],
+          "main_property": "value",
+          "properties": [
+            {
+              "name": "value",
+              "type": "integer",
+              "label": "Integer value",
+              "required": true,
+              "computed": false,
+              "read_only": false,
+              "internal": false,
+              "constraints": {
+                "PrimitiveType": [],
+                "NotNull": []
+              },
+              "settings": []
+            }
+          ],
+          "columns": {
+            "value": {
+              "type": "int",
+              "unsigned": true,
+              "size": "normal"
+            }
+          }
+        },
+        {
+          "name": "uuid",
+          "type": "uuid",
+          "label": "UUID",
+          "description": null,
+          "provider": "content_moderation",
+          "cardinality": 1,
+          "required": false,
+          "translatable": false,
+          "revisionable": false,
+          "read_only": true,
+          "computed": false,
+          "has_custom_storage": false,
+          "settings": {
+            "max_length": 128,
+            "is_ascii": true,
+            "case_sensitive": false
+          },
+          "default_value": [],
+          "default_value_callback": null,
+          "constraints": [],
+          "item_constraints": {
+            "ComplexData": {
+              "properties": {
+                "value": {
+                  "Uuid": []
+                }
+              }
+            }
+          },
+          "main_property": "value",
+          "properties": [
+            {
+              "name": "value",
+              "type": "string",
+              "label": "Text value",
+              "required": true,
+              "computed": false,
+              "read_only": false,
+              "internal": false,
+              "constraints": {
+                "PrimitiveType": [],
+                "NotNull": []
+              },
+              "settings": {
+                "case_sensitive": false
+              }
+            }
+          ],
+          "columns": {
+            "value": {
+              "type": "varchar_ascii",
+              "length": 128,
+              "binary": false
+            }
+          }
+        },
+        {
+          "name": "revision_id",
+          "type": "integer",
+          "label": "Revision ID",
+          "description": null,
+          "provider": "content_moderation",
+          "cardinality": 1,
+          "required": false,
+          "translatable": false,
+          "revisionable": false,
+          "read_only": true,
+          "computed": false,
+          "has_custom_storage": false,
+          "settings": {
+            "unsigned": true,
+            "size": "normal",
+            "min": "",
+            "max": "",
+            "prefix": "",
+            "suffix": ""
+          },
+          "default_value": [],
+          "default_value_callback": null,
+          "constraints": [],
+          "item_constraints": [],
+          "main_property": "value",
+          "properties": [
+            {
+              "name": "value",
+              "type": "integer",
+              "label": "Integer value",
+              "required": true,
+              "computed": false,
+              "read_only": false,
+              "internal": false,
+              "constraints": {
+                "PrimitiveType": [],
+                "NotNull": []
+              },
+              "settings": []
+            }
+          ],
+          "columns": {
+            "value": {
+              "type": "int",
+              "unsigned": true,
+              "size": "normal"
+            }
+          }
+        },
+        {
+          "name": "langcode",
+          "type": "language",
+          "label": "Language",
+          "description": null,
+          "provider": "content_moderation",
+          "cardinality": 1,
+          "required": false,
+          "translatable": true,
+          "revisionable": true,
+          "read_only": false,
+          "computed": false,
+          "has_custom_storage": false,
+          "settings": [],
+          "default_value": [],
+          "default_value_callback": null,
+          "constraints": [],
+          "item_constraints": {
+            "ComplexData": {
+              "properties": {
+                "value": {
+                  "Length": {
+                    "max": 12
+                  }
+                }
+              }
+            },
+            "AllowedValues": []
+          },
+          "main_property": "value",
+          "properties": [
+            {
+              "name": "value",
+              "type": "string",
+              "label": "Language code",
+              "required": true,
+              "computed": false,
+              "read_only": false,
+              "internal": false,
+              "constraints": {
+                "PrimitiveType": [],
+                "NotNull": []
+              },
+              "settings": []
+            },
+            {
+              "name": "language",
+              "type": "language_reference",
+              "label": "Language object",
+              "required": false,
+              "computed": true,
+              "read_only": false,
+              "internal": true,
+              "constraints": [],
+              "settings": []
+            }
+          ],
+          "columns": {
+            "value": {
+              "type": "varchar_ascii",
+              "length": 12
+            }
+          }
+        },
+        {
+          "name": "uid",
+          "type": "entity_reference",
+          "label": "User",
+          "description": "The username of the entity creator.",
+          "provider": "content_moderation",
+          "cardinality": 1,
+          "required": false,
+          "translatable": true,
+          "revisionable": true,
+          "read_only": false,
+          "computed": false,
+          "has_custom_storage": false,
+          "settings": {
+            "target_type": "user",
+            "handler": "default",
+            "handler_settings": []
+          },
+          "default_value": [],
+          "default_value_callback": "Drupal\\content_moderation\\Entity\\ContentModerationState::getDefaultEntityOwner",
+          "constraints": [],
+          "item_constraints": {
+            "AllowedValues": []
+          },
+          "main_property": "target_id",
+          "properties": [
+            {
+              "name": "target_id",
+              "type": "integer",
+              "label": "User ID",
+              "required": true,
+              "computed": false,
+              "read_only": false,
+              "internal": false,
+              "constraints": {
+                "PrimitiveType": []
+              },
+              "settings": {
+                "unsigned": true
+              }
+            },
+            {
+              "name": "entity",
+              "type": "entity_reference",
+              "label": "User",
+              "required": false,
+              "computed": true,
+              "read_only": false,
+              "internal": true,
+              "constraints": {
+                "EntityType": {
+                  "type": "user"
+                }
+              },
+              "settings": []
+            }
+          ],
+          "columns": {
+            "target_id": {
+              "description": "The ID of the target entity.",
+              "type": "int",
+              "unsigned": true
+            }
+          }
+        },
+        {
+          "name": "workflow",
+          "type": "entity_reference",
+          "label": "Workflow",
+          "description": "The workflow the moderation state is in.",
+          "provider": "content_moderation",
+          "cardinality": 1,
+          "required": true,
+          "translatable": false,
+          "revisionable": true,
+          "read_only": false,
+          "computed": false,
+          "has_custom_storage": false,
+          "settings": {
+            "target_type": "workflow",
+            "handler": "default",
+            "handler_settings": []
+          },
+          "default_value": [],
+          "default_value_callback": null,
+          "constraints": {
+            "NotNull": []
+          },
+          "item_constraints": {
+            "AllowedValues": []
+          },
+          "main_property": "target_id",
+          "properties": [
+            {
+              "name": "target_id",
+              "type": "string",
+              "label": "Workflow ID",
+              "required": true,
+              "computed": false,
+              "read_only": false,
+              "internal": false,
+              "constraints": {
+                "PrimitiveType": []
+              },
+              "settings": []
+            },
+            {
+              "name": "entity",
+              "type": "entity_reference",
+              "label": "Workflow",
+              "required": false,
+              "computed": true,
+              "read_only": false,
+              "internal": true,
+              "constraints": {
+                "EntityType": {
+                  "type": "workflow"
+                }
+              },
+              "settings": []
+            }
+          ],
+          "columns": {
+            "target_id": {
+              "description": "The ID of the target entity.",
+              "type": "varchar_ascii",
+              "length": 255
+            }
+          }
+        },
+        {
+          "name": "moderation_state",
+          "type": "string",
+          "label": "Moderation state",
+          "description": "The moderation state of the referenced content.",
+          "provider": "content_moderation",
+          "cardinality": 1,
+          "required": true,
+          "translatable": true,
+          "revisionable": true,
+          "read_only": false,
+          "computed": false,
+          "has_custom_storage": false,
+          "settings": {
+            "max_length": 255,
+            "is_ascii": false,
+            "case_sensitive": false
+          },
+          "default_value": [],
+          "default_value_callback": null,
+          "constraints": {
+            "NotNull": []
+          },
+          "item_constraints": [],
+          "main_property": "value",
+          "properties": [
+            {
+              "name": "value",
+              "type": "string",
+              "label": "Text value",
+              "required": true,
+              "computed": false,
+              "read_only": false,
+              "internal": false,
+              "constraints": {
+                "PrimitiveType": [],
+                "NotNull": []
+              },
+              "settings": {
+                "case_sensitive": false
+              }
+            }
+          ],
+          "columns": {
+            "value": {
+              "type": "varchar",
+              "length": 255,
+              "binary": false
+            }
+          }
+        },
+        {
+          "name": "content_entity_type_id",
+          "type": "string",
+          "label": "Content entity type ID",
+          "description": "The ID of the content entity type this moderation state is for.",
+          "provider": "content_moderation",
+          "cardinality": 1,
+          "required": true,
+          "translatable": false,
+          "revisionable": true,
+          "read_only": false,
+          "computed": false,
+          "has_custom_storage": false,
+          "settings": {
+            "max_length": 32,
+            "is_ascii": false,
+            "case_sensitive": false
+          },
+          "default_value": [],
+          "default_value_callback": null,
+          "constraints": {
+            "NotNull": []
+          },
+          "item_constraints": [],
+          "main_property": "value",
+          "properties": [
+            {
+              "name": "value",
+              "type": "string",
+              "label": "Text value",
+              "required": true,
+              "computed": false,
+              "read_only": false,
+              "internal": false,
+              "constraints": {
+                "PrimitiveType": [],
+                "NotNull": []
+              },
+              "settings": {
+                "case_sensitive": false
+              }
+            }
+          ],
+          "columns": {
+            "value": {
+              "type": "varchar",
+              "length": 32,
+              "binary": false
+            }
+          }
+        },
+        {
+          "name": "content_entity_id",
+          "type": "integer",
+          "label": "Content entity ID",
+          "description": "The ID of the content entity this moderation state is for.",
+          "provider": "content_moderation",
+          "cardinality": 1,
+          "required": true,
+          "translatable": false,
+          "revisionable": true,
+          "read_only": false,
+          "computed": false,
+          "has_custom_storage": false,
+          "settings": {
+            "unsigned": false,
+            "size": "normal",
+            "min": "",
+            "max": "",
+            "prefix": "",
+            "suffix": ""
+          },
+          "default_value": [],
+          "default_value_callback": null,
+          "constraints": {
+            "NotNull": []
+          },
+          "item_constraints": [],
+          "main_property": "value",
+          "properties": [
+            {
+              "name": "value",
+              "type": "integer",
+              "label": "Integer value",
+              "required": true,
+              "computed": false,
+              "read_only": false,
+              "internal": false,
+              "constraints": {
+                "PrimitiveType": [],
+                "NotNull": []
+              },
+              "settings": []
+            }
+          ],
+          "columns": {
+            "value": {
+              "type": "int",
+              "unsigned": false,
+              "size": "normal"
+            }
+          }
+        },
+        {
+          "name": "content_entity_revision_id",
+          "type": "integer",
+          "label": "Content entity revision ID",
+          "description": "The revision ID of the content entity this moderation state is for.",
+          "provider": "content_moderation",
+          "cardinality": 1,
+          "required": true,
+          "translatable": false,
+          "revisionable": true,
+          "read_only": false,
+          "computed": false,
+          "has_custom_storage": false,
+          "settings": {
+            "unsigned": false,
+            "size": "normal",
+            "min": "",
+            "max": "",
+            "prefix": "",
+            "suffix": ""
+          },
+          "default_value": [],
+          "default_value_callback": null,
+          "constraints": {
+            "NotNull": []
+          },
+          "item_constraints": [],
+          "main_property": "value",
+          "properties": [
+            {
+              "name": "value",
+              "type": "integer",
+              "label": "Integer value",
+              "required": true,
+              "computed": false,
+              "read_only": false,
+              "internal": false,
+              "constraints": {
+                "PrimitiveType": [],
+                "NotNull": []
+              },
+              "settings": []
+            }
+          ],
+          "columns": {
+            "value": {
+              "type": "int",
+              "unsigned": false,
+              "size": "normal"
+            }
+          }
+        },
+        {
+          "name": "default_langcode",
+          "type": "boolean",
+          "label": "Default translation",
+          "description": "A flag indicating whether this is the default translation.",
+          "provider": "content_moderation",
+          "cardinality": 1,
+          "required": false,
+          "translatable": true,
+          "revisionable": true,
+          "read_only": false,
+          "computed": false,
+          "has_custom_storage": false,
+          "settings": {
+            "on_label": "On",
+            "off_label": "Off"
+          },
+          "default_value": [
+            {
+              "value": true
+            }
+          ],
+          "default_value_callback": null,
+          "constraints": [],
+          "item_constraints": {
+            "AllowedValues": []
+          },
+          "main_property": "value",
+          "properties": [
+            {
+              "name": "value",
+              "type": "boolean",
+              "label": "Boolean value",
+              "required": true,
+              "computed": false,
+              "read_only": false,
+              "internal": false,
+              "constraints": {
+                "PrimitiveType": [],
+                "NotNull": []
+              },
+              "settings": []
+            }
+          ],
+          "columns": {
+            "value": {
+              "type": "int",
+              "size": "tiny"
+            }
+          }
+        },
+        {
+          "name": "revision_default",
+          "type": "boolean",
+          "label": "Default revision",
+          "description": "A flag indicating whether this was a default revision when it was saved.",
+          "provider": "content_moderation",
+          "cardinality": 1,
+          "required": false,
+          "translatable": false,
+          "revisionable": true,
+          "read_only": false,
+          "computed": false,
+          "has_custom_storage": false,
+          "settings": {
+            "on_label": "On",
+            "off_label": "Off"
+          },
+          "default_value": [],
+          "default_value_callback": null,
+          "constraints": [],
+          "item_constraints": {
+            "AllowedValues": []
+          },
+          "main_property": "value",
+          "properties": [
+            {
+              "name": "value",
+              "type": "boolean",
+              "label": "Boolean value",
+              "required": true,
+              "computed": false,
+              "read_only": false,
+              "internal": false,
+              "constraints": {
+                "PrimitiveType": [],
+                "NotNull": []
+              },
+              "settings": []
+            }
+          ],
+          "columns": {
+            "value": {
+              "type": "int",
+              "size": "tiny"
+            }
+          }
+        },
+        {
+          "name": "revision_translation_affected",
+          "type": "boolean",
+          "label": "Revision translation affected",
+          "description": "Indicates if the last edit of a translation belongs to current revision.",
+          "provider": "content_moderation",
+          "cardinality": 1,
+          "required": false,
+          "translatable": true,
+          "revisionable": true,
+          "read_only": true,
+          "computed": false,
+          "has_custom_storage": false,
+          "settings": {
+            "on_label": "On",
+            "off_label": "Off"
+          },
+          "default_value": [],
+          "default_value_callback": null,
+          "constraints": [],
+          "item_constraints": {
+            "AllowedValues": []
+          },
+          "main_property": "value",
+          "properties": [
+            {
+              "name": "value",
+              "type": "boolean",
+              "label": "Boolean value",
+              "required": true,
+              "computed": false,
+              "read_only": false,
+              "internal": false,
+              "constraints": {
+                "PrimitiveType": [],
+                "NotNull": []
+              },
+              "settings": []
+            }
+          ],
+          "columns": {
+            "value": {
+              "type": "int",
+              "size": "tiny"
+            }
+          }
+        }
+      ],
+      "configurable_fields": [],
+      "tables": [
+        {
+          "name": "content_moderation_state",
+          "columns": [
+            "id",
+            "revision_id",
+            "uuid",
+            "langcode"
+          ],
+          "fields": {
+            "id": {
+              "value": "id"
+            },
+            "revision_id": {
+              "value": "revision_id"
+            },
+            "uuid": {
+              "value": "uuid"
+            },
+            "langcode": {
+              "value": "langcode"
+            }
+          },
+          "extra_columns": []
+        },
+        {
+          "name": "content_moderation_state_field_data",
+          "columns": [
+            "id",
+            "revision_id",
+            "langcode",
+            "uid",
+            "workflow",
+            "moderation_state",
+            "content_entity_type_id",
+            "content_entity_id",
+            "content_entity_revision_id",
+            "default_langcode",
+            "revision_translation_affected"
+          ],
+          "fields": {
+            "id": {
+              "value": "id"
+            },
+            "revision_id": {
+              "value": "revision_id"
+            },
+            "langcode": {
+              "value": "langcode"
+            },
+            "uid": {
+              "target_id": "uid"
+            },
+            "workflow": {
+              "target_id": "workflow"
+            },
+            "moderation_state": {
+              "value": "moderation_state"
+            },
+            "content_entity_type_id": {
+              "value": "content_entity_type_id"
+            },
+            "content_entity_id": {
+              "value": "content_entity_id"
+            },
+            "content_entity_revision_id": {
+              "value": "content_entity_revision_id"
+            },
+            "default_langcode": {
+              "value": "default_langcode"
+            },
+            "revision_translation_affected": {
+              "value": "revision_translation_affected"
+            }
+          },
+          "extra_columns": []
+        },
+        {
+          "name": "content_moderation_state_revision",
+          "columns": [
+            "id",
+            "revision_id",
+            "langcode",
+            "revision_default"
+          ],
+          "fields": {
+            "id": {
+              "value": "id"
+            },
+            "revision_id": {
+              "value": "revision_id"
+            },
+            "langcode": {
+              "value": "langcode"
+            },
+            "revision_default": {
+              "value": "revision_default"
+            }
+          },
+          "extra_columns": []
+        },
+        {
+          "name": "content_moderation_state_field_revision",
+          "columns": [
+            "id",
+            "revision_id",
+            "langcode",
+            "uid",
+            "workflow",
+            "moderation_state",
+            "content_entity_type_id",
+            "content_entity_id",
+            "content_entity_revision_id",
+            "default_langcode",
+            "revision_translation_affected"
+          ],
+          "fields": {
+            "id": {
+              "value": "id"
+            },
+            "revision_id": {
+              "value": "revision_id"
+            },
+            "langcode": {
+              "value": "langcode"
+            },
+            "uid": {
+              "target_id": "uid"
+            },
+            "workflow": {
+              "target_id": "workflow"
+            },
+            "moderation_state": {
+              "value": "moderation_state"
+            },
+            "content_entity_type_id": {
+              "value": "content_entity_type_id"
+            },
+            "content_entity_id": {
+              "value": "content_entity_id"
+            },
+            "content_entity_revision_id": {
+              "value": "content_entity_revision_id"
+            },
+            "default_langcode": {
+              "value": "default_langcode"
+            },
+            "revision_translation_affected": {
+              "value": "revision_translation_affected"
+            }
+          },
+          "extra_columns": []
+        }
+      ]
+    }
+  ]
+}

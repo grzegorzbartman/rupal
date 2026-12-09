@@ -1,0 +1,34 @@
+_meta:
+  version: '1.0'
+  entity_type: 'media'
+  uuid: '404a0c33-dbde-5fe1-be79-e81174fa45c7'
+  bundle: 'image'
+  default_langcode: 'en'
+  depends:
+    37469233-fca9-53f3-916c-e4ae4facf043: 'file'
+default:
+  name:
+    -
+      value: 'Golden chicken pieces with potatoes, lemon slices and herbs on a plate'
+  status:
+    -
+      value: true
+  field_media_image:
+    -
+      entity: '37469233-fca9-53f3-916c-e4ae4facf043'
+      alt: 'Golden chicken pieces with potatoes, lemon slices and herbs on a plate'
+      title: ''
+      width: 1200
+      height: 800
+translations:
+  es:
+    name:
+      -
+        value: 'Trozos de pollo dorado con patatas, rodajas de limón y hierbas en un plato'
+    field_media_image:
+      -
+        entity: '37469233-fca9-53f3-916c-e4ae4facf043'
+        alt: 'Trozos de pollo dorado con patatas, rodajas de limón y hierbas en un plato'
+        title: ''
+        width: 1200
+        height: 800

@@ -1,0 +1,108 @@
+{
+ "config_added": {
+  "editor.editor.full_html": "a:9:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:2:{s:6:\"config\";a:1:{i:0;s:23:\"filter.format.full_html\";}s:6:\"module\";a:1:{i:0;s:9:\"ckeditor5\";}}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"lurcn8yf33g3Dkzdc55cTfJa9salGp9ytSYyG1s7QMI\";}s:6:\"format\";s:9:\"full_html\";s:6:\"editor\";s:9:\"ckeditor5\";s:8:\"settings\";a:2:{s:7:\"toolbar\";a:1:{s:5:\"items\";a:21:{i:0;s:4:\"bold\";i:1;s:6:\"italic\";i:2;s:13:\"strikethrough\";i:3;s:11:\"superscript\";i:4;s:9:\"subscript\";i:5;s:12:\"removeFormat\";i:6;s:1:\"|\";i:7;s:4:\"link\";i:8;s:1:\"|\";i:9;s:12:\"bulletedList\";i:10;s:12:\"numberedList\";i:11;s:1:\"|\";i:12;s:10:\"blockQuote\";i:13;s:17:\"drupalInsertImage\";i:14;s:11:\"insertTable\";i:15;s:14:\"horizontalLine\";i:16;s:1:\"|\";i:17;s:7:\"heading\";i:18;s:9:\"codeBlock\";i:19;s:1:\"|\";i:20;s:13:\"sourceEditing\";}}s:7:\"plugins\";a:5:{s:19:\"ckeditor5_codeBlock\";a:1:{s:9:\"languages\";a:14:{i:0;a:2:{s:5:\"label\";s:10:\"Plain text\";s:8:\"language\";s:9:\"plaintext\";}i:1;a:2:{s:5:\"label\";s:1:\"C\";s:8:\"language\";s:1:\"c\";}i:2;a:2:{s:5:\"label\";s:2:\"C#\";s:8:\"language\";s:2:\"cs\";}i:3;a:2:{s:5:\"label\";s:3:\"C++\";s:8:\"language\";s:3:\"cpp\";}i:4;a:2:{s:5:\"label\";s:3:\"CSS\";s:8:\"language\";s:3:\"css\";}i:5;a:2:{s:5:\"label\";s:4:\"Diff\";s:8:\"language\";s:4:\"diff\";}i:6;a:2:{s:5:\"label\";s:4:\"HTML\";s:8:\"language\";s:4:\"html\";}i:7;a:2:{s:5:\"label\";s:4:\"Java\";s:8:\"language\";s:4:\"java\";}i:8;a:2:{s:5:\"label\";s:10:\"JavaScript\";s:8:\"language\";s:10:\"javascript\";}i:9;a:2:{s:5:\"label\";s:3:\"PHP\";s:8:\"language\";s:3:\"php\";}i:10;a:2:{s:5:\"label\";s:6:\"Python\";s:8:\"language\";s:6:\"python\";}i:11;a:2:{s:5:\"label\";s:4:\"Ruby\";s:8:\"language\";s:4:\"ruby\";}i:12;a:2:{s:5:\"label\";s:10:\"TypeScript\";s:8:\"language\";s:10:\"typescript\";}i:13;a:2:{s:5:\"label\";s:3:\"XML\";s:8:\"language\";s:3:\"xml\";}}}s:17:\"ckeditor5_heading\";a:1:{s:16:\"enabled_headings\";a:5:{i:0;s:8:\"heading2\";i:1;s:8:\"heading3\";i:2;s:8:\"heading4\";i:3;s:8:\"heading5\";i:4;s:8:\"heading6\";}}s:21:\"ckeditor5_imageResize\";a:1:{s:12:\"allow_resize\";b:1;}s:14:\"ckeditor5_list\";a:2:{s:10:\"properties\";a:3:{s:8:\"reversed\";b:1;s:10:\"startIndex\";b:1;s:6:\"styles\";b:1;}s:10:\"multiBlock\";b:1;}s:23:\"ckeditor5_sourceEditing\";a:1:{s:12:\"allowed_tags\";a:0:{}}}}s:12:\"image_upload\";a:5:{s:6:\"status\";b:1;s:6:\"scheme\";s:6:\"public\";s:9:\"directory\";s:13:\"inline-images\";s:8:\"max_size\";N;s:14:\"max_dimensions\";a:2:{s:5:\"width\";N;s:6:\"height\";N;}}}",
+  "filter.format.full_html": "a:9:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:1:{s:6:\"module\";a:1:{i:0;s:6:\"editor\";}}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"H9eVV5rpNoL_UXnrdUIaSEHy7LeZXQd9OtDMcR4Ag0A\";}s:4:\"name\";s:9:\"Full HTML\";s:6:\"format\";s:9:\"full_html\";s:6:\"weight\";i:2;s:7:\"filters\";a:5:{s:21:\"editor_file_reference\";a:5:{s:2:\"id\";s:21:\"editor_file_reference\";s:8:\"provider\";s:6:\"editor\";s:6:\"status\";b:1;s:6:\"weight\";i:11;s:8:\"settings\";a:0:{}}s:12:\"filter_align\";a:5:{s:2:\"id\";s:12:\"filter_align\";s:8:\"provider\";s:6:\"filter\";s:6:\"status\";b:1;s:6:\"weight\";i:8;s:8:\"settings\";a:0:{}}s:14:\"filter_caption\";a:5:{s:2:\"id\";s:14:\"filter_caption\";s:8:\"provider\";s:6:\"filter\";s:6:\"status\";b:1;s:6:\"weight\";i:9;s:8:\"settings\";a:0:{}}s:20:\"filter_htmlcorrector\";a:5:{s:2:\"id\";s:20:\"filter_htmlcorrector\";s:8:\"provider\";s:6:\"filter\";s:6:\"status\";b:1;s:6:\"weight\";i:10;s:8:\"settings\";a:0:{}}s:22:\"filter_image_lazy_load\";a:5:{s:2:\"id\";s:22:\"filter_image_lazy_load\";s:8:\"provider\";s:6:\"filter\";s:6:\"status\";b:1;s:6:\"weight\";i:15;s:8:\"settings\";a:0:{}}}}"
+ },
+ "config_changed": {},
+ "config_removed": [],
+ "content_rows": {},
+ "key_value": {
+  "config.checkpoint.#2": {
+   "editor.editor.full_html": false,
+   "filter.format.full_html": false
+  },
+  "config.entity.key_store.editor": {
+   "uuid:<[\"editor.editor.full_html\"]>": [
+    "editor.editor.full_html"
+   ]
+  },
+  "config.entity.key_store.filter_format": {
+   "uuid:<[\"filter.format.full_html\"]>": [
+    "filter.format.full_html"
+   ]
+  },
+  "state": {
+   "config.checkpoints": {
+    "#0": {
+     "__class": "Drupal\\Core\\Config\\Checkpoint\\Checkpoint",
+     "id": "#0",
+     "label": "Backup before the 'Restricted HTML' recipe.",
+     "parent": null,
+     "timestamp": "<time>"
+    },
+    "#1": {
+     "__class": "Drupal\\Core\\Config\\Checkpoint\\Checkpoint",
+     "id": "#1",
+     "label": "Backup before the 'Basic HTML editor' recipe.",
+     "parent": "#0",
+     "timestamp": "<time>"
+    },
+    "#2": {
+     "__class": "Drupal\\Core\\Config\\Checkpoint\\Checkpoint",
+     "id": "#2",
+     "label": "Backup before the 'Full HTML editor' recipe.",
+     "parent": "#1",
+     "timestamp": "<time>"
+    }
+   },
+   "system.theme.files": "<removed>"
+  }
+ },
+ "menu_tree_added": [],
+ "menu_tree_removed": [],
+ "menu_tree_rows": {},
+ "runtime_counts": {
+  "cache_bootstrap": [
+   7,
+   7
+  ],
+  "cache_config": [
+   17,
+   19
+  ],
+  "cache_container": [
+   1,
+   1
+  ],
+  "cache_default": [
+   2,
+   3
+  ],
+  "cache_discovery": [
+   41,
+   41
+  ],
+  "cache_file_parsing": [
+   3,
+   3
+  ],
+  "cache_menu": [
+   0,
+   0
+  ],
+  "cachetags": [
+   20,
+   20
+  ],
+  "menu_tree": [
+   41,
+   41
+  ],
+  "router": [
+   182,
+   182
+  ],
+  "semaphore": [
+   0,
+   0
+  ],
+  "watchdog": [
+   18,
+   18
+  ]
+ },
+ "runtime_key_value": {},
+ "tables_added": {},
+ "tables_changed": {},
+ "tables_removed": []
+}

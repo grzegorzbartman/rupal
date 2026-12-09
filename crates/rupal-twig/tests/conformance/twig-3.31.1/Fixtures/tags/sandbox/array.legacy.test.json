@@ -1,0 +1,16 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "a": "b"
+            },
+            "config": {
+                "autoescape": false,
+                "debug": true
+            },
+            "objects": [],
+            "skip": null
+        }
+    ]
+}

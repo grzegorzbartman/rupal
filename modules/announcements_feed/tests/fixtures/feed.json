@@ -1,0 +1,81 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Drupal Announcements Feed",
+  "home_page_url": "https://www.drupal.org",
+  "feed_url": "https://www.drupal.org/announcements.json",
+  "favicon": "https://www.drupal.org/favicon.ico",
+  "items": [
+    {
+      "id": "3001",
+      "title": "Drupal 12 release candidate is out",
+      "content_html": "<p>Try the <strong>release candidate</strong> & report issues.</p>",
+      "url": "https://www.drupal.org/about/announcements/rc",
+      "date_modified": "2026-11-20T10:00:00+00:00",
+      "date_published": "2026-11-19T09:30:00+00:00",
+      "_drupalorg": {
+        "featured": true,
+        "version": "^12"
+      }
+    },
+    {
+      "id": "3002",
+      "title": "DrupalCon <Europe> 2026",
+      "content_html": "<p>Meet the community.</p>",
+      "url": "https://events.drupal.org/europe2026",
+      "date_modified": "2026-10-02T08:00:00+00:00",
+      "date_published": "2026-10-01T08:00:00+00:00",
+      "_drupalorg": {
+        "featured": false,
+        "version": "^11 || ^12"
+      }
+    },
+    {
+      "id": "3003",
+      "title": "Only for Drupal 10",
+      "content_html": "<p>Not shown on Drupal 12.</p>",
+      "url": "https://www.drupal.org/about/announcements/d10",
+      "date_modified": "2026-09-02T08:00:00+00:00",
+      "date_published": "2026-09-01T08:00:00+00:00",
+      "_drupalorg": {
+        "featured": false,
+        "version": "^10"
+      }
+    },
+    {
+      "id": "3004",
+      "title": "Not on drupal.org",
+      "content_html": "<p>Filtered out.</p>",
+      "url": "https://example.com/drupal.org",
+      "date_modified": "2026-08-02T08:00:00+00:00",
+      "date_published": "2026-08-01T08:00:00+00:00",
+      "_drupalorg": {
+        "featured": false,
+        "version": "^12"
+      }
+    },
+    {
+      "id": "3005",
+      "title": "Security release window",
+      "content_html": "Wednesdays.",
+      "url": "https://www.drupal.org/security",
+      "date_modified": "2026-07-02T08:00:00+00:00",
+      "date_published": "2026-07-01T23:45:00+02:00",
+      "_drupalorg": {
+        "featured": false,
+        "version": ">=11.1"
+      }
+    },
+    {
+      "id": "3006",
+      "title": "Second featured item",
+      "content_html": "<p>Featured too.</p>",
+      "url": "https://drupal.org/about/announcements/second",
+      "date_modified": "2026-06-02T08:00:00+00:00",
+      "date_published": "2026-06-01T08:00:00+00:00",
+      "_drupalorg": {
+        "featured": true,
+        "version": "^12.0"
+      }
+    }
+  ]
+}

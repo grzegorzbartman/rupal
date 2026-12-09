@@ -1,0 +1,1 @@
+{% macro m(a, b = 1) %}{{ a ~ b }}{% if a > 0 %}{{ _self.m(a - 1) }}{% endif %}{% endmacro %}{% import _self as s %}{{ s.m(3) }}{% embed 'block.html.twig' %}{% block content %}E{{ parent() }}{% endblock %}{% endembed %}{{ include('self.html.twig') }}

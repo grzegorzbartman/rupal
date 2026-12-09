@@ -1,0 +1,12 @@
+name: 'Translatable articles (ct_columns.sh)'
+description: 'Enables content translation for articles (ContentTranslationHooks::languageContentSettingsUpdate()).'
+type: 'Content type'
+install:
+  - content_translation
+config:
+  actions:
+    language.content_settings.node.article:
+      setThirdPartySetting:
+        module: content_translation
+        key: enabled
+        value: true

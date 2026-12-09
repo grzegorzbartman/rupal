@@ -1,0 +1,24 @@
+{
+ "source": "core/modules/system/templates/page.html.twig",
+ "vars": {
+  "page": {
+   "header": {
+    "__markup": "<div>Header</div>"
+   },
+   "primary_menu": {
+    "#markup": "<nav>Menu</nav>"
+   },
+   "breadcrumb": "Crumb <b>",
+   "content": {
+    "__markup": "<p>Content</p>"
+   },
+   "sidebar_first": {
+    "__markup": "<div>Side</div>"
+   },
+   "sidebar_second": "",
+   "footer": {
+    "__markup": "<div>Foot</div>"
+   }
+  }
+ }
+}

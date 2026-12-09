@@ -1,0 +1,20 @@
+{#- Rupal Admin: status messages as banners with a visible title and an
+    icon (css/content.css). -#}
+<div data-drupal-messages class="r-messages">
+  {% for type, messages in message_list|items %}
+    <div role="{{ 'alert' if type == 'error' else 'status' }}" aria-labelledby="r-message-{{ type|clean_class }}-title" class="r-message r-message--{{ type|clean_class }}">
+      <div class="r-message__header">
+        <h2 id="r-message-{{ type|clean_class }}-title" class="r-message__title">{{ status_headings[type] }}</h2>
+      </div>
+      <div class="r-message__content">
+        {% if messages|length > 1 %}
+          <ul class="r-message__list">
+            {% for k, message in messages|items %}<li>{{ message }}</li>{% endfor %}
+          </ul>
+        {% else %}
+          {% for k, message in messages|items %}<p class="r-message__text">{{ message }}</p>{% endfor %}
+        {% endif %}
+      </div>
+    </div>
+  {% endfor %}
+</div>

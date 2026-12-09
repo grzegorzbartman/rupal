@@ -1,0 +1,16 @@
+# The page that parity/journeys/views-ui/build_journey.sh builds through the
+# Views UI only: a table style with two
+# rewritten fields (title, nid), an exposed title filter (`t`), a nid
+# contextual filter and a header area. Run on the scratch site after the
+# journey (Rupal's saved view, `drush cr` on PHP, Rupal restarted) with
+# scripts/parity-html-admin.sh (SCENARIOS=this folder, SITE_URI,
+# RUPAL_PARITY_HOST, RUPAL_DB, PHP_URL).
+name: views-ui-build-journey
+user: admin
+requests:
+  - GET /vu4-journey
+  - GET /vu4-journey?t=lph
+  - GET /vu4-journey/2
+  - GET /vu4-journey?order=title&sort=asc
+  - GET /vu4-journey?order=title&sort=desc&t=a
+  - GET /admin/structure/views/view/vu4_journey/edit/page_1

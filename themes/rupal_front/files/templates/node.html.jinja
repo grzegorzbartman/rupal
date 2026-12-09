@@ -1,0 +1,52 @@
+{#- Rupal Front: a node. Teasers are cards (picture, title, date and author,
+    summary, tags, links); the full view is an article page (author line,
+    large picture, readable text column, tags, links, comments). -#}
+{% set classes = [
+  'r-node',
+  'r-node--' ~ node.bundle|clean_class,
+  'r-node--' ~ view_mode|clean_class,
+  'r-node--unpublished' if not node.isPublished(),
+  'r-node--promoted' if node.isPromoted(),
+  'r-node--sticky' if node.isSticky(),
+] %}
+{% set picture = content.field_image|render %}
+{% if view_mode == 'teaser' %}
+  <article{{ attributes.addClass(classes, 'r-card', 'r-card--with-media' if picture|trim) }}>
+    {% if picture|trim %}<div class="r-card__media">{{ picture }}</div>{% endif %}
+    <div class="r-card__body">
+      {{ title_prefix }}
+      <h2{{ title_attributes.addClass('r-card__title') }}><a href="{{ url }}" rel="bookmark">{{ label }}</a></h2>
+      {{ title_suffix }}
+      {% if display_submitted %}
+        <p class="r-card__meta"><span{{ author_attributes.addClass('r-card__author') }}>{{ author_name }}</span><span class="r-card__date">{{ date }}</span></p>
+      {% endif %}
+      {% if not node.isPublished() %}<p class="r-badge r-badge--warning">{{ 'Unpublished'|t }}</p>{% endif %}
+      <div{{ content_attributes.addClass('r-card__content') }}>{{ content|without('field_image', 'field_tags', 'links') }}</div>
+      {{ content.field_tags }}
+      {{ content.links }}
+    </div>
+  </article>
+{% else %}
+  <article{{ attributes.addClass(classes, 'r-article') }}>
+    {{ title_prefix }}
+    {% if label and not page %}<h2{{ title_attributes.addClass('r-article__title') }}><a href="{{ url }}" rel="bookmark">{{ label }}</a></h2>{% endif %}
+    {{ title_suffix }}
+    {% if not node.isPublished() %}<p class="r-badge r-badge--warning">{{ 'Unpublished'|t }}</p>{% endif %}
+    {% if display_submitted %}
+      {% set portrait = author_picture|render %}
+      <div class="r-article__meta">
+        {% if portrait|trim %}<div class="r-article__portrait">{{ portrait }}</div>{% endif %}
+        <p class="r-article__byline"><span{{ author_attributes.addClass('r-article__author') }}>{{ 'By @name'|t({'@name': author_name}) }}</span><span class="r-article__date">{{ date }}</span></p>
+        {{ metadata }}
+      </div>
+    {% endif %}
+    {% if picture|trim %}<figure class="r-article__media">{{ picture }}</figure>{% endif %}
+    <div{{ content_attributes.addClass('r-article__content') }}>
+      {{ content|without('field_image', 'field_tags', 'links', 'comment') }}
+    </div>
+    {% set tags = content.field_tags|render %}
+    {% if tags|trim %}<div class="r-article__tags">{{ tags }}</div>{% endif %}
+    {{ content.links }}
+    {{ content.comment }}
+  </article>
+{% endif %}

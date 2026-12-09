@@ -1,0 +1,35 @@
+{
+ "source": "core/modules/system/templates/form-element.html.twig",
+ "vars": {
+  "attributes": {
+   "__attribute": {
+    "class": [
+     "extra"
+    ]
+   }
+  },
+  "type": "textfield",
+  "name": "field_title[0][value]",
+  "title_display": "before",
+  "disabled": null,
+  "errors": "",
+  "description_display": "after",
+  "description": {
+   "content": "Enter a title.",
+   "attributes": {
+    "__attribute": {
+     "id": "edit-title--description"
+    }
+   }
+  },
+  "label_display": "before",
+  "label": {
+   "__markup": "<label for=\"edit-title\">Title</label>"
+  },
+  "prefix": "",
+  "suffix": "kg",
+  "children": {
+   "__markup": "<input type=\"text\" id=\"edit-title\">"
+  }
+ }
+}

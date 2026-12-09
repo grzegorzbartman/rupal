@@ -1,0 +1,10 @@
+{# update_report: /admin/reports/updates. `last_checked`, `project_types` (label, table), `no_updates_message` (noData()). #}
+<div class="r-update-report">
+  {{ last_checked }}
+  {% for type in project_types|values %}
+    <h2 class="r-update-report__type">{{ type.label }}</h2>
+    {{ type.table }}
+  {% else %}
+    <p>{{ no_updates_message }}</p>
+  {% endfor %}
+</div>

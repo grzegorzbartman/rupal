@@ -1,0 +1,84 @@
+[package]
+name = "rupal-installer"
+description = "Rupal installer: `site:install` of a profile into an empty database (core/includes/install.core.inc, ModuleInstaller, ConfigInstaller)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+rupal-component.workspace = true
+rupal-cache = { path = "../rupal-cache" }
+rupal-config = { path = "../rupal-config" }
+rupal-database = { path = "../rupal-database" }
+rupal-extension = { path = "../rupal-extension" }
+rupal-entity = { path = "../rupal-entity" }
+rupal-field = { path = "../rupal-field" }
+rupal-hook = { path = "../rupal-hook" }
+rupal-keyvalue = { path = "../rupal-keyvalue" }
+rupal-kernel = { path = "../rupal-kernel" }
+rupal-logger = { path = "../rupal-logger" }
+# menu_tree deletes of a synced menu delete.
+rupal-menu = { path = "../rupal-menu" }
+rupal-password = { path = "../rupal-password" }
+rupal-php-compat = { path = "../rupal-php-compat" }
+# Rupal's own themes: installed by `site:install` with Rupal's defaults.
+rupal-template = { path = "../rupal-template" }
+rupal-update = { path = "../rupal-update" }
+rupal-yaml = { path = "../rupal-yaml" }
+indexmap = "2"
+regex = "1"
+serde_json = { workspace = true, features = ["preserve_order"] }
+thiserror.workspace = true
+
+[dev-dependencies]
+rupal-test-support = { path = "../rupal-test-support" }
+# The crates that register default config, config schema and update facts,
+# linked by tests/parity.rs; a dev-dependency cycle is allowed.
+rupal-module-announcements-feed = { path = "../../modules/announcements_feed" }
+rupal-module-automated-cron = { path = "../../modules/automated_cron" }
+rupal-module-big-pipe = { path = "../../modules/big_pipe" }
+rupal-module-block = { path = "../../modules/block" }
+rupal-module-block-content = { path = "../../modules/block_content" }
+rupal-module-ckeditor5 = { path = "../../modules/ckeditor5" }
+rupal-module-comment = { path = "../../modules/comment" }
+rupal-module-content-moderation = { path = "../../modules/content_moderation" }
+rupal-module-content-translation = { path = "../../modules/content_translation" }
+rupal-module-contextual = { path = "../../modules/contextual" }
+rupal-module-dblog = { path = "../../modules/dblog" }
+rupal-module-editor = { path = "../../modules/editor" }
+rupal-module-field-ui = { path = "../../modules/field_ui" }
+rupal-module-file = { path = "../../modules/file" }
+rupal-module-filter = { path = "../../modules/filter" }
+rupal-module-help = { path = "../../modules/help" }
+rupal-module-image = { path = "../../modules/image" }
+rupal-module-jsonapi = { path = "../../modules/jsonapi" }
+rupal-module-language = { path = "../../modules/language" }
+rupal-module-layout-builder = { path = "../../modules/layout_builder" }
+rupal-module-layout-discovery = { path = "../../modules/layout_discovery" }
+rupal-module-link = { path = "../../modules/link" }
+rupal-module-locale = { path = "../../modules/locale" }
+rupal-module-media = { path = "../../modules/media" }
+rupal-module-media-library = { path = "../../modules/media_library" }
+rupal-module-menu-link-content = { path = "../../modules/menu_link_content" }
+rupal-module-menu-ui = { path = "../../modules/menu_ui" }
+rupal-module-migrate = { path = "../../modules/migrate" }
+rupal-module-navigation = { path = "../../modules/navigation" }
+rupal-module-node = { path = "../../modules/node" }
+rupal-module-responsive-image = { path = "../../modules/responsive_image" }
+rupal-module-rest = { path = "../../modules/rest" }
+rupal-module-serialization = { path = "../../modules/serialization" }
+rupal-module-standard = { path = "../../modules/standard" }
+rupal-module-system = { path = "../../modules/system" }
+rupal-module-taxonomy = { path = "../../modules/taxonomy" }
+rupal-module-update = { path = "../../modules/update" }
+rupal-module-user = { path = "../../modules/user" }
+rupal-module-views = { path = "../../modules/views" }
+rupal-module-workflows = { path = "../../modules/workflows" }
+rupal-module-workspaces = { path = "../../modules/workspaces" }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }

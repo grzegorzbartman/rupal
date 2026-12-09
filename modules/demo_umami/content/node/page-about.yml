@@ -1,0 +1,52 @@
+_meta:
+  version: '1.0'
+  entity_type: 'node'
+  uuid: '95acb9e3-b852-5a50-aec2-a34d37641a65'
+  bundle: 'page'
+  default_langcode: 'en'
+default:
+  title:
+    -
+      value: 'About Rupal Kitchen'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  created:
+    -
+      value: 1793520000
+  changed:
+    -
+      value: 1793520000
+  promote:
+    -
+      value: false
+  moderation_state:
+    -
+      value: 'published'
+  path:
+    -
+      alias: '/about'
+      langcode: 'en'
+  field_body:
+    -
+      value: '<p>Rupal Kitchen is the demo site of Rupal, a Rust implementation of Drupal core. Everything you see here (recipes, articles, pictures and this page) was made for the demo and installs with <code>rupal site:install demo_umami</code>.</p><p>Log in to edit the content, try the editorial workflow, add a translation or change the menus. Install the site again to start over.</p><p>The recipes are simple home cooking. Please check the ingredients for allergies before you cook.</p>'
+      format: 'basic_html'
+translations:
+  es:
+    title:
+      -
+        value: 'Acerca de Rupal Kitchen'
+    moderation_state:
+      -
+        value: 'published'
+    path:
+      -
+        alias: '/acerca-de'
+        langcode: 'es'
+    field_body:
+      -
+        value: '<p>Rupal Kitchen es el sitio de demostración de Rupal, una implementación en Rust del núcleo de Drupal. Todo lo que ves aquí (recetas, artículos, imágenes y esta página) se hizo para la demostración y se instala con <code>rupal site:install demo_umami</code>.</p><p>Inicia sesión para editar el contenido, probar el flujo editorial, añadir una traducción o cambiar los menús. Instala el sitio de nuevo para empezar desde cero.</p><p>Las recetas son cocina casera sencilla. Revisa los ingredientes por si hay alergias antes de cocinar.</p>'
+        format: 'basic_html'

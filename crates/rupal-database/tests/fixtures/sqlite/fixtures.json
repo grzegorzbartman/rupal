@@ -1,0 +1,3748 @@
+{
+    "driver": "sqlite",
+    "version": "3.46.1",
+    "identifier_quotes": [
+        "\"",
+        "\""
+    ],
+    "escape": [
+        {
+            "input": "node",
+            "escapeTable": "node",
+            "escapeField": "\"node\"",
+            "escapeAlias": "\"node\""
+        },
+        {
+            "input": "node.nid",
+            "escapeTable": "node.nid",
+            "escapeField": "\"node\".\"nid\"",
+            "escapeAlias": "\"nodenid\""
+        },
+        {
+            "input": "n.nid",
+            "escapeTable": "n.nid",
+            "escapeField": "\"n\".\"nid\"",
+            "escapeAlias": "\"nnid\""
+        },
+        {
+            "input": "my-table!",
+            "escapeTable": "mytable",
+            "escapeField": "\"mytable\"",
+            "escapeAlias": "\"mytable\""
+        },
+        {
+            "input": "a b.c",
+            "escapeTable": "ab.c",
+            "escapeField": "\"ab\".\"c\"",
+            "escapeAlias": "\"abc\""
+        },
+        {
+            "input": "db.schema.table",
+            "escapeTable": "db.schema.table",
+            "escapeField": "\"db\".\"schema\".\"table\"",
+            "escapeAlias": "\"dbschematable\""
+        },
+        {
+            "input": "\"x\"",
+            "escapeTable": "x",
+            "escapeField": "\"x\"",
+            "escapeAlias": "\"x\""
+        },
+        {
+            "input": "`y`",
+            "escapeTable": "y",
+            "escapeField": "\"y\"",
+            "escapeAlias": "\"y\""
+        }
+    ],
+    "queries": [
+        {
+            "name": "insert_single",
+            "raw": "INSERT INTO {rupal_test_users} (\"uid\", \"name\") VALUES (?, ?)",
+            "sql": "INSERT INTO \"rupal_test_users\" (\"uid\", \"name\") VALUES (?, ?)",
+            "result": "0",
+            "executed": [
+                {
+                    "sql": "INSERT INTO \"rupal_test_users\" (\"uid\", \"name\") VALUES (?, ?)",
+                    "args": [
+                        [
+                            "0",
+                            0
+                        ],
+                        [
+                            "1",
+                            ""
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "insert_fields_values",
+            "raw": "INSERT INTO {rupal_test_users} (\"uid\", \"name\") VALUES (?, ?)",
+            "sql": "INSERT INTO \"rupal_test_users\" (\"uid\", \"name\") VALUES (?, ?)",
+            "result": "1",
+            "executed": [
+                {
+                    "sql": "INSERT INTO \"rupal_test_users\" (\"uid\", \"name\") VALUES (?, ?)",
+                    "args": [
+                        [
+                            "0",
+                            1
+                        ],
+                        [
+                            "1",
+                            "admin"
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "insert_multi",
+            "raw": "INSERT INTO {rupal_test_users} (\"uid\", \"name\") VALUES (?, ?)",
+            "sql": "INSERT INTO \"rupal_test_users\" (\"uid\", \"name\") VALUES (?, ?)",
+            "result": "4",
+            "executed": [
+                {
+                    "sql": "INSERT INTO \"rupal_test_users\" (\"uid\", \"name\") VALUES (?, ?)",
+                    "args": [
+                        [
+                            "0",
+                            2
+                        ],
+                        [
+                            "1",
+                            "editor"
+                        ]
+                    ]
+                },
+                {
+                    "sql": "INSERT INTO \"rupal_test_users\" (\"uid\", \"name\") VALUES (?, ?)",
+                    "args": [
+                        [
+                            "0",
+                            3
+                        ],
+                        [
+                            "1",
+                            "writer"
+                        ]
+                    ]
+                },
+                {
+                    "sql": "INSERT INTO \"rupal_test_users\" (\"uid\", \"name\") VALUES (?, ?)",
+                    "args": [
+                        [
+                            "0",
+                            4
+                        ],
+                        [
+                            "1",
+                            "50%_off"
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "insert_multi_serial",
+            "raw": "INSERT INTO {rupal_test_node} (\"type\", \"title\", \"uid\", \"status\", \"created\") VALUES (?, ?, ?, ?, ?)",
+            "sql": "INSERT INTO \"rupal_test_node\" (\"type\", \"title\", \"uid\", \"status\", \"created\") VALUES (?, ?, ?, ?, ?)",
+            "result": "5",
+            "executed": [
+                {
+                    "sql": "INSERT INTO \"rupal_test_node\" (\"type\", \"title\", \"uid\", \"status\", \"created\") VALUES (?, ?, ?, ?, ?)",
+                    "args": [
+                        [
+                            "0",
+                            "article"
+                        ],
+                        [
+                            "1",
+                            "First article"
+                        ],
+                        [
+                            "2",
+                            1
+                        ],
+                        [
+                            "3",
+                            1
+                        ],
+                        [
+                            "4",
+                            100
+                        ]
+                    ]
+                },
+                {
+                    "sql": "INSERT INTO \"rupal_test_node\" (\"type\", \"title\", \"uid\", \"status\", \"created\") VALUES (?, ?, ?, ?, ?)",
+                    "args": [
+                        [
+                            "0",
+                            "page"
+                        ],
+                        [
+                            "1",
+                            "About us"
+                        ],
+                        [
+                            "2",
+                            1
+                        ],
+                        [
+                            "3",
+                            1
+                        ],
+                        [
+                            "4",
+                            200
+                        ]
+                    ]
+                },
+                {
+                    "sql": "INSERT INTO \"rupal_test_node\" (\"type\", \"title\", \"uid\", \"status\", \"created\") VALUES (?, ?, ?, ?, ?)",
+                    "args": [
+                        [
+                            "0",
+                            "article"
+                        ],
+                        [
+                            "1",
+                            "Second article"
+                        ],
+                        [
+                            "2",
+                            2
+                        ],
+                        [
+                            "3",
+                            0
+                        ],
+                        [
+                            "4",
+                            300
+                        ]
+                    ]
+                },
+                {
+                    "sql": "INSERT INTO \"rupal_test_node\" (\"type\", \"title\", \"uid\", \"status\", \"created\") VALUES (?, ?, ?, ?, ?)",
+                    "args": [
+                        [
+                            "0",
+                            "article"
+                        ],
+                        [
+                            "1",
+                            "50% off sale"
+                        ],
+                        [
+                            "2",
+                            3
+                        ],
+                        [
+                            "3",
+                            1
+                        ],
+                        [
+                            "4",
+                            400
+                        ]
+                    ]
+                },
+                {
+                    "sql": "INSERT INTO \"rupal_test_node\" (\"type\", \"title\", \"uid\", \"status\", \"created\") VALUES (?, ?, ?, ?, ?)",
+                    "args": [
+                        [
+                            "0",
+                            "page"
+                        ],
+                        [
+                            "1",
+                            "Contact"
+                        ],
+                        [
+                            "2",
+                            2
+                        ],
+                        [
+                            "3",
+                            1
+                        ],
+                        [
+                            "4",
+                            500
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "insert_kv",
+            "raw": "INSERT INTO {rupal_test_kv} (\"collection\", \"name\", \"value\") VALUES (?, ?, ?)",
+            "sql": "INSERT INTO \"rupal_test_kv\" (\"collection\", \"name\", \"value\") VALUES (?, ?, ?)",
+            "result": "1",
+            "executed": [
+                {
+                    "sql": "INSERT INTO \"rupal_test_kv\" (\"collection\", \"name\", \"value\") VALUES (?, ?, ?)",
+                    "args": [
+                        [
+                            "0",
+                            "state"
+                        ],
+                        [
+                            "1",
+                            "system.cron_last"
+                        ],
+                        [
+                            "2",
+                            "i:1;"
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "insert_default_serial",
+            "raw": "INSERT INTO {rupal_test_node} (\"type\", \"title\") VALUES (?, ?)",
+            "sql": "INSERT INTO \"rupal_test_node\" (\"type\", \"title\") VALUES (?, ?)",
+            "result": "6",
+            "executed": [
+                {
+                    "sql": "INSERT INTO \"rupal_test_node\" (\"type\", \"title\") VALUES (?, ?)",
+                    "args": [
+                        [
+                            "0",
+                            "page"
+                        ],
+                        [
+                            "1",
+                            "Defaults"
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "insert_from_query",
+            "raw": "INSERT INTO {rupal_test_copy} (\"nid\", \"title\") SELECT \"n\".\"nid\" AS \"nid\", \"n\".\"title\" AS \"title\"\nFROM\n{rupal_test_node} \"n\"\nWHERE \"n\".\"type\" = :db_condition_placeholder_0",
+            "sql": "INSERT INTO \"rupal_test_copy\" (\"nid\", \"title\") SELECT \"n\".\"nid\" AS \"nid\", \"n\".\"title\" AS \"title\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"type\" = :db_condition_placeholder_0",
+            "rows": [],
+            "executed": [
+                {
+                    "sql": "INSERT INTO \"rupal_test_copy\" (\"nid\", \"title\") SELECT \"n\".\"nid\" AS \"nid\", \"n\".\"title\" AS \"title\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"type\" = :db_condition_placeholder_0",
+                    "args": [
+                        [
+                            ":db_condition_placeholder_0",
+                            "article"
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "insert_comment",
+            "raw": "/* Rupal  *  test. insert */ INSERT INTO {rupal_test_users} (\"uid\", \"name\") VALUES (?, ?)",
+            "sql": "/* Rupal  *  test. insert */ INSERT INTO \"rupal_test_users\" (\"uid\", \"name\") VALUES (?, ?)",
+            "result": "9",
+            "executed": [
+                {
+                    "sql": "/* Rupal  *  test. insert */ INSERT INTO \"rupal_test_users\" (\"uid\", \"name\") VALUES (?, ?)",
+                    "args": [
+                        [
+                            "0",
+                            9
+                        ],
+                        [
+                            "1",
+                            "commented"
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "select_fields",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\", \"n\".\"title\" AS \"title\"\nFROM\n{rupal_test_node} \"n\"\nORDER BY \"n\".\"nid\" ASC",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\", \"n\".\"title\" AS \"title\"\nFROM\n\"rupal_test_node\" \"n\"\nORDER BY \"n\".\"nid\" ASC",
+            "args": [],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "1",
+                    "title": "First article"
+                },
+                {
+                    "nid": "2",
+                    "title": "About us"
+                },
+                {
+                    "nid": "3",
+                    "title": "Second article"
+                },
+                {
+                    "nid": "4",
+                    "title": "50% off sale"
+                },
+                {
+                    "nid": "5",
+                    "title": "Contact"
+                },
+                {
+                    "nid": "6",
+                    "title": "Defaults"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\", \"n\".\"title\" AS \"title\"\nFROM\n\"rupal_test_node\" \"n\"\nORDER BY \"n\".\"nid\" ASC",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "select_all_fields",
+            "raw": "SELECT \"n\".*\nFROM\n{rupal_test_node} \"n\"\nORDER BY \"n\".\"nid\" ASC",
+            "sql": "SELECT \"n\".*\nFROM\n\"rupal_test_node\" \"n\"\nORDER BY \"n\".\"nid\" ASC",
+            "args": [],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "1",
+                    "type": "article",
+                    "title": "First article",
+                    "uid": "1",
+                    "status": "1",
+                    "created": "100"
+                },
+                {
+                    "nid": "2",
+                    "type": "page",
+                    "title": "About us",
+                    "uid": "1",
+                    "status": "1",
+                    "created": "200"
+                },
+                {
+                    "nid": "3",
+                    "type": "article",
+                    "title": "Second article",
+                    "uid": "2",
+                    "status": "0",
+                    "created": "300"
+                },
+                {
+                    "nid": "4",
+                    "type": "article",
+                    "title": "50% off sale",
+                    "uid": "3",
+                    "status": "1",
+                    "created": "400"
+                },
+                {
+                    "nid": "5",
+                    "type": "page",
+                    "title": "Contact",
+                    "uid": "2",
+                    "status": "1",
+                    "created": "500"
+                },
+                {
+                    "nid": "6",
+                    "type": "page",
+                    "title": "Defaults",
+                    "uid": "0",
+                    "status": "1",
+                    "created": "0"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".*\nFROM\n\"rupal_test_node\" \"n\"\nORDER BY \"n\".\"nid\" ASC",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "select_add_field_alias",
+            "raw": "SELECT \"n\".\"title\" AS \"t\", \"n\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nORDER BY \"nid\" ASC",
+            "sql": "SELECT \"n\".\"title\" AS \"t\", \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nORDER BY \"nid\" ASC",
+            "args": [],
+            "tags": [],
+            "rows": [
+                {
+                    "t": "First article",
+                    "nid": "1"
+                },
+                {
+                    "t": "About us",
+                    "nid": "2"
+                },
+                {
+                    "t": "Second article",
+                    "nid": "3"
+                },
+                {
+                    "t": "50% off sale",
+                    "nid": "4"
+                },
+                {
+                    "t": "Contact",
+                    "nid": "5"
+                },
+                {
+                    "t": "Defaults",
+                    "nid": "6"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"title\" AS \"t\", \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nORDER BY \"nid\" ASC",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "select_expression",
+            "raw": "SELECT COUNT(n.nid) AS \"cnt\"\nFROM\n{rupal_test_node} \"n\"",
+            "sql": "SELECT COUNT(n.nid) AS \"cnt\"\nFROM\n\"rupal_test_node\" \"n\"",
+            "args": [],
+            "tags": [],
+            "rows": [
+                {
+                    "cnt": "6"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT COUNT(n.nid) AS \"cnt\"\nFROM\n\"rupal_test_node\" \"n\"",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "select_expression_args",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\", n.created + :offset AS \"later\"\nFROM\n{rupal_test_node} \"n\"\nORDER BY \"n\".\"nid\" ASC",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\", n.created + :offset AS \"later\"\nFROM\n\"rupal_test_node\" \"n\"\nORDER BY \"n\".\"nid\" ASC",
+            "args": [
+                [
+                    ":offset",
+                    10
+                ]
+            ],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "1",
+                    "later": "110"
+                },
+                {
+                    "nid": "2",
+                    "later": "210"
+                },
+                {
+                    "nid": "3",
+                    "later": "310"
+                },
+                {
+                    "nid": "4",
+                    "later": "410"
+                },
+                {
+                    "nid": "5",
+                    "later": "510"
+                },
+                {
+                    "nid": "6",
+                    "later": "10"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\", n.created + :offset AS \"later\"\nFROM\n\"rupal_test_node\" \"n\"\nORDER BY \"n\".\"nid\" ASC",
+                    "args": [
+                        [
+                            ":offset",
+                            10
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "select_expression_default_alias",
+            "raw": "SELECT MAX(n.created) AS \"expression\", MIN(n.created) AS \"expression_2\"\nFROM\n{rupal_test_node} \"n\"",
+            "sql": "SELECT MAX(n.created) AS \"expression\", MIN(n.created) AS \"expression_2\"\nFROM\n\"rupal_test_node\" \"n\"",
+            "args": [],
+            "tags": [],
+            "rows": [
+                {
+                    "expression": "500",
+                    "expression_2": "0"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT MAX(n.created) AS \"expression\", MIN(n.created) AS \"expression_2\"\nFROM\n\"rupal_test_node\" \"n\"",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "select_join_alias_clash",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\", \"n\".\"uid\" AS \"uid\", \"u\".\"uid\" AS \"u_uid\", \"u\".\"name\" AS \"name\"\nFROM\n{rupal_test_node} \"n\"\nINNER JOIN {rupal_test_users} \"u\" ON [u].[uid] = [n].[uid]\nORDER BY \"n\".\"nid\" ASC",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\", \"n\".\"uid\" AS \"uid\", \"u\".\"uid\" AS \"u_uid\", \"u\".\"name\" AS \"name\"\nFROM\n\"rupal_test_node\" \"n\"\nINNER JOIN \"rupal_test_users\" \"u\" ON \"u\".\"uid\" = \"n\".\"uid\"\nORDER BY \"n\".\"nid\" ASC",
+            "args": [],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "1",
+                    "uid": "1",
+                    "u_uid": "1",
+                    "name": "admin"
+                },
+                {
+                    "nid": "2",
+                    "uid": "1",
+                    "u_uid": "1",
+                    "name": "admin"
+                },
+                {
+                    "nid": "3",
+                    "uid": "2",
+                    "u_uid": "2",
+                    "name": "editor"
+                },
+                {
+                    "nid": "4",
+                    "uid": "3",
+                    "u_uid": "3",
+                    "name": "writer"
+                },
+                {
+                    "nid": "5",
+                    "uid": "2",
+                    "u_uid": "2",
+                    "name": "editor"
+                },
+                {
+                    "nid": "6",
+                    "uid": "0",
+                    "u_uid": "0",
+                    "name": ""
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\", \"n\".\"uid\" AS \"uid\", \"u\".\"uid\" AS \"u_uid\", \"u\".\"name\" AS \"name\"\nFROM\n\"rupal_test_node\" \"n\"\nINNER JOIN \"rupal_test_users\" \"u\" ON \"u\".\"uid\" = \"n\".\"uid\"\nORDER BY \"n\".\"nid\" ASC",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "select_left_join_args",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\", \"u\".\"name\" AS \"name\"\nFROM\n{rupal_test_node} \"n\"\nLEFT OUTER JOIN {rupal_test_users} \"u\" ON [u].[uid] = [n].[uid] AND [u].[name] = :name\nORDER BY \"n\".\"nid\" ASC",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\", \"u\".\"name\" AS \"name\"\nFROM\n\"rupal_test_node\" \"n\"\nLEFT OUTER JOIN \"rupal_test_users\" \"u\" ON \"u\".\"uid\" = \"n\".\"uid\" AND \"u\".\"name\" = :name\nORDER BY \"n\".\"nid\" ASC",
+            "args": [
+                [
+                    ":name",
+                    "admin"
+                ]
+            ],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "1",
+                    "name": "admin"
+                },
+                {
+                    "nid": "2",
+                    "name": "admin"
+                },
+                {
+                    "nid": "3",
+                    "name": null
+                },
+                {
+                    "nid": "4",
+                    "name": null
+                },
+                {
+                    "nid": "5",
+                    "name": null
+                },
+                {
+                    "nid": "6",
+                    "name": null
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\", \"u\".\"name\" AS \"name\"\nFROM\n\"rupal_test_node\" \"n\"\nLEFT OUTER JOIN \"rupal_test_users\" \"u\" ON \"u\".\"uid\" = \"n\".\"uid\" AND \"u\".\"name\" = :name\nORDER BY \"n\".\"nid\" ASC",
+                    "args": [
+                        [
+                            ":name",
+                            "admin"
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "select_join_alias_dedupe",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\", \"n_2\".\"name\" AS \"name\"\nFROM\n{rupal_test_node} \"n\"\nINNER JOIN {rupal_test_users} \"n_2\" ON n_2.uid = n.uid\nORDER BY \"n\".\"nid\" ASC",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\", \"n_2\".\"name\" AS \"name\"\nFROM\n\"rupal_test_node\" \"n\"\nINNER JOIN \"rupal_test_users\" \"n_2\" ON n_2.uid = n.uid\nORDER BY \"n\".\"nid\" ASC",
+            "args": [],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "1",
+                    "name": "admin"
+                },
+                {
+                    "nid": "2",
+                    "name": "admin"
+                },
+                {
+                    "nid": "3",
+                    "name": "editor"
+                },
+                {
+                    "nid": "4",
+                    "name": "writer"
+                },
+                {
+                    "nid": "5",
+                    "name": "editor"
+                },
+                {
+                    "nid": "6",
+                    "name": ""
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\", \"n_2\".\"name\" AS \"name\"\nFROM\n\"rupal_test_node\" \"n\"\nINNER JOIN \"rupal_test_users\" \"n_2\" ON n_2.uid = n.uid\nORDER BY \"n\".\"nid\" ASC",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "select_eq",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nWHERE \"n\".\"status\" = :db_condition_placeholder_0\nORDER BY \"n\".\"nid\" ASC",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"status\" = :db_condition_placeholder_0\nORDER BY \"n\".\"nid\" ASC",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    1
+                ]
+            ],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "1"
+                },
+                {
+                    "nid": "2"
+                },
+                {
+                    "nid": "4"
+                },
+                {
+                    "nid": "5"
+                },
+                {
+                    "nid": "6"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"status\" = :db_condition_placeholder_0\nORDER BY \"n\".\"nid\" ASC",
+                    "args": [
+                        [
+                            ":db_condition_placeholder_0",
+                            1
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "select_ne",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nWHERE \"n\".\"type\" <> :db_condition_placeholder_0\nORDER BY \"n\".\"nid\" ASC",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"type\" <> :db_condition_placeholder_0\nORDER BY \"n\".\"nid\" ASC",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    "page"
+                ]
+            ],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "1"
+                },
+                {
+                    "nid": "3"
+                },
+                {
+                    "nid": "4"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"type\" <> :db_condition_placeholder_0\nORDER BY \"n\".\"nid\" ASC",
+                    "args": [
+                        [
+                            ":db_condition_placeholder_0",
+                            "page"
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "select_gt_lt",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nWHERE (\"n\".\"created\" > :db_condition_placeholder_0) AND (\"n\".\"created\" <= :db_condition_placeholder_1)\nORDER BY \"n\".\"nid\" ASC",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE (\"n\".\"created\" > :db_condition_placeholder_0) AND (\"n\".\"created\" <= :db_condition_placeholder_1)\nORDER BY \"n\".\"nid\" ASC",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    100
+                ],
+                [
+                    ":db_condition_placeholder_1",
+                    500
+                ]
+            ],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "2"
+                },
+                {
+                    "nid": "3"
+                },
+                {
+                    "nid": "4"
+                },
+                {
+                    "nid": "5"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE (\"n\".\"created\" > :db_condition_placeholder_0) AND (\"n\".\"created\" <= :db_condition_placeholder_1)\nORDER BY \"n\".\"nid\" ASC",
+                    "args": [
+                        [
+                            ":db_condition_placeholder_0",
+                            100
+                        ],
+                        [
+                            ":db_condition_placeholder_1",
+                            500
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "select_in",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nWHERE \"n\".\"nid\" IN (:db_condition_placeholder_0, :db_condition_placeholder_1, :db_condition_placeholder_2)\nORDER BY \"n\".\"nid\" ASC",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"nid\" IN (:db_condition_placeholder_0, :db_condition_placeholder_1, :db_condition_placeholder_2)\nORDER BY \"n\".\"nid\" ASC",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    1
+                ],
+                [
+                    ":db_condition_placeholder_1",
+                    2
+                ],
+                [
+                    ":db_condition_placeholder_2",
+                    3
+                ]
+            ],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "1"
+                },
+                {
+                    "nid": "2"
+                },
+                {
+                    "nid": "3"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"nid\" IN (:db_condition_placeholder_0, :db_condition_placeholder_1, :db_condition_placeholder_2)\nORDER BY \"n\".\"nid\" ASC",
+                    "args": [
+                        [
+                            ":db_condition_placeholder_0",
+                            1
+                        ],
+                        [
+                            ":db_condition_placeholder_1",
+                            2
+                        ],
+                        [
+                            ":db_condition_placeholder_2",
+                            3
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "select_not_in",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nWHERE \"n\".\"nid\" NOT IN (:db_condition_placeholder_0, :db_condition_placeholder_1)\nORDER BY \"n\".\"nid\" ASC",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"nid\" NOT IN (:db_condition_placeholder_0, :db_condition_placeholder_1)\nORDER BY \"n\".\"nid\" ASC",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    1
+                ],
+                [
+                    ":db_condition_placeholder_1",
+                    2
+                ]
+            ],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "3"
+                },
+                {
+                    "nid": "4"
+                },
+                {
+                    "nid": "5"
+                },
+                {
+                    "nid": "6"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"nid\" NOT IN (:db_condition_placeholder_0, :db_condition_placeholder_1)\nORDER BY \"n\".\"nid\" ASC",
+                    "args": [
+                        [
+                            ":db_condition_placeholder_0",
+                            1
+                        ],
+                        [
+                            ":db_condition_placeholder_1",
+                            2
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "select_between",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nWHERE \"n\".\"created\" BETWEEN :db_condition_placeholder_0 AND :db_condition_placeholder_1\nORDER BY \"n\".\"nid\" ASC",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"created\" BETWEEN :db_condition_placeholder_0 AND :db_condition_placeholder_1\nORDER BY \"n\".\"nid\" ASC",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    150
+                ],
+                [
+                    ":db_condition_placeholder_1",
+                    450
+                ]
+            ],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "2"
+                },
+                {
+                    "nid": "3"
+                },
+                {
+                    "nid": "4"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"created\" BETWEEN :db_condition_placeholder_0 AND :db_condition_placeholder_1\nORDER BY \"n\".\"nid\" ASC",
+                    "args": [
+                        [
+                            ":db_condition_placeholder_0",
+                            150
+                        ],
+                        [
+                            ":db_condition_placeholder_1",
+                            450
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "select_not_between",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nWHERE \"n\".\"created\" NOT BETWEEN :db_condition_placeholder_0 AND :db_condition_placeholder_1\nORDER BY \"n\".\"nid\" ASC",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"created\" NOT BETWEEN :db_condition_placeholder_0 AND :db_condition_placeholder_1\nORDER BY \"n\".\"nid\" ASC",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    150
+                ],
+                [
+                    ":db_condition_placeholder_1",
+                    450
+                ]
+            ],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "1"
+                },
+                {
+                    "nid": "5"
+                },
+                {
+                    "nid": "6"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"created\" NOT BETWEEN :db_condition_placeholder_0 AND :db_condition_placeholder_1\nORDER BY \"n\".\"nid\" ASC",
+                    "args": [
+                        [
+                            ":db_condition_placeholder_0",
+                            150
+                        ],
+                        [
+                            ":db_condition_placeholder_1",
+                            450
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "select_like",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nWHERE \"n\".\"title\" LIKE :db_condition_placeholder_0 ESCAPE '\\'\nORDER BY \"n\".\"nid\" ASC",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"title\" LIKE :db_condition_placeholder_0 ESCAPE '\\'\nORDER BY \"n\".\"nid\" ASC",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    "%50\\%%"
+                ]
+            ],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "4"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"title\" LIKE :db_condition_placeholder_0 ESCAPE '\\'\nORDER BY \"n\".\"nid\" ASC",
+                    "args": [
+                        [
+                            ":db_condition_placeholder_0",
+                            "%50\\%%"
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "select_like_case",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nWHERE \"n\".\"title\" LIKE :db_condition_placeholder_0 ESCAPE '\\'\nORDER BY \"n\".\"nid\" ASC",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"title\" LIKE :db_condition_placeholder_0 ESCAPE '\\'\nORDER BY \"n\".\"nid\" ASC",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    "first%"
+                ]
+            ],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "1"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"title\" LIKE :db_condition_placeholder_0 ESCAPE '\\'\nORDER BY \"n\".\"nid\" ASC",
+                    "args": [
+                        [
+                            ":db_condition_placeholder_0",
+                            "first%"
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "select_not_like",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nWHERE \"n\".\"title\" NOT LIKE :db_condition_placeholder_0 ESCAPE '\\'\nORDER BY \"n\".\"nid\" ASC",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"title\" NOT LIKE :db_condition_placeholder_0 ESCAPE '\\'\nORDER BY \"n\".\"nid\" ASC",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    "%article%"
+                ]
+            ],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "2"
+                },
+                {
+                    "nid": "4"
+                },
+                {
+                    "nid": "5"
+                },
+                {
+                    "nid": "6"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"title\" NOT LIKE :db_condition_placeholder_0 ESCAPE '\\'\nORDER BY \"n\".\"nid\" ASC",
+                    "args": [
+                        [
+                            ":db_condition_placeholder_0",
+                            "%article%"
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "select_like_lowercase_op",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nWHERE \"n\".\"title\" LIKE :db_condition_placeholder_0 ESCAPE '\\\\'\nORDER BY \"n\".\"nid\" ASC",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"title\" LIKE :db_condition_placeholder_0 ESCAPE '\\\\'\nORDER BY \"n\".\"nid\" ASC",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    "About%"
+                ]
+            ],
+            "tags": [],
+            "exec_error": "Drupal\\Core\\Database\\DatabaseExceptionWrapper: SQLSTATE[HY000]: General error: 1 ESCAPE expression must be a single character: SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"title\" LIKE :db_condition_placeholder_0 ESCAPE '\\\\'\nORDER BY \"n\".\"nid\" ASC; Array\n(\n    [:db_condition_placeholder_0] => About%\n)\n",
+            "executed": []
+        },
+        {
+            "name": "select_is_null",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nWHERE (\"n\".\"title\" IS NULL) AND (\"n\".\"uid\" IS NOT NULL)\nORDER BY \"n\".\"nid\" ASC",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE (\"n\".\"title\" IS NULL) AND (\"n\".\"uid\" IS NOT NULL)\nORDER BY \"n\".\"nid\" ASC",
+            "args": [],
+            "tags": [],
+            "rows": [],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE (\"n\".\"title\" IS NULL) AND (\"n\".\"uid\" IS NOT NULL)\nORDER BY \"n\".\"nid\" ASC",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "select_nested_groups",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nWHERE (\"n\".\"status\" = :db_condition_placeholder_0) OR ((\"n\".\"uid\" > :db_condition_placeholder_1) AND (\"n\".\"type\" = :db_condition_placeholder_2))\nORDER BY \"n\".\"nid\" ASC",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE (\"n\".\"status\" = :db_condition_placeholder_0) OR ((\"n\".\"uid\" > :db_condition_placeholder_1) AND (\"n\".\"type\" = :db_condition_placeholder_2))\nORDER BY \"n\".\"nid\" ASC",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    0
+                ],
+                [
+                    ":db_condition_placeholder_1",
+                    1
+                ],
+                [
+                    ":db_condition_placeholder_2",
+                    "page"
+                ]
+            ],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "3"
+                },
+                {
+                    "nid": "5"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE (\"n\".\"status\" = :db_condition_placeholder_0) OR ((\"n\".\"uid\" > :db_condition_placeholder_1) AND (\"n\".\"type\" = :db_condition_placeholder_2))\nORDER BY \"n\".\"nid\" ASC",
+                    "args": [
+                        [
+                            ":db_condition_placeholder_0",
+                            0
+                        ],
+                        [
+                            ":db_condition_placeholder_1",
+                            1
+                        ],
+                        [
+                            ":db_condition_placeholder_2",
+                            "page"
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "select_single_or_group",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nWHERE \"n\".\"nid\" = :db_condition_placeholder_0\nORDER BY \"n\".\"nid\" ASC",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"nid\" = :db_condition_placeholder_0\nORDER BY \"n\".\"nid\" ASC",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    1
+                ]
+            ],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "1"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"nid\" = :db_condition_placeholder_0\nORDER BY \"n\".\"nid\" ASC",
+                    "args": [
+                        [
+                            ":db_condition_placeholder_0",
+                            1
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "select_where",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nWHERE ([n].[created] > :ts)\nORDER BY \"n\".\"nid\" ASC",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE (\"n\".\"created\" > :ts)\nORDER BY \"n\".\"nid\" ASC",
+            "args": [
+                [
+                    ":ts",
+                    250
+                ]
+            ],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "3"
+                },
+                {
+                    "nid": "4"
+                },
+                {
+                    "nid": "5"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE (\"n\".\"created\" > :ts)\nORDER BY \"n\".\"nid\" ASC",
+                    "args": [
+                        [
+                            ":ts",
+                            250
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "select_field_without_table",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nWHERE \"nid\" = :db_condition_placeholder_0\nORDER BY \"nid\" ASC",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"nid\" = :db_condition_placeholder_0\nORDER BY \"nid\" ASC",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    2
+                ]
+            ],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "2"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"nid\" = :db_condition_placeholder_0\nORDER BY \"nid\" ASC",
+                    "args": [
+                        [
+                            ":db_condition_placeholder_0",
+                            2
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "select_group_having",
+            "raw": "SELECT \"n\".\"type\" AS \"type\", COUNT(*) AS \"cnt\"\nFROM\n{rupal_test_node} \"n\"\nGROUP BY \"n\".\"type\"\nHAVING (COUNT(*) > :min)\nORDER BY \"n\".\"type\" ASC",
+            "sql": "SELECT \"n\".\"type\" AS \"type\", COUNT(*) AS \"cnt\"\nFROM\n\"rupal_test_node\" \"n\"\nGROUP BY \"n\".\"type\"\nHAVING (COUNT(*) > :min)\nORDER BY \"n\".\"type\" ASC",
+            "args": [
+                [
+                    ":min",
+                    1
+                ]
+            ],
+            "tags": [],
+            "rows": [
+                {
+                    "type": "article",
+                    "cnt": "3"
+                },
+                {
+                    "type": "page",
+                    "cnt": "3"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"type\" AS \"type\", COUNT(*) AS \"cnt\"\nFROM\n\"rupal_test_node\" \"n\"\nGROUP BY \"n\".\"type\"\nHAVING (COUNT(*) > :min)\nORDER BY \"n\".\"type\" ASC",
+                    "args": [
+                        [
+                            ":min",
+                            1
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "select_having_condition",
+            "raw": "SELECT \"n\".\"type\" AS \"type\", COUNT(n.nid) AS \"cnt\"\nFROM\n{rupal_test_node} \"n\"\nGROUP BY \"n\".\"type\"\nHAVING \"n\".\"type\" = :db_condition_placeholder_0",
+            "sql": "SELECT \"n\".\"type\" AS \"type\", COUNT(n.nid) AS \"cnt\"\nFROM\n\"rupal_test_node\" \"n\"\nGROUP BY \"n\".\"type\"\nHAVING \"n\".\"type\" = :db_condition_placeholder_0",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    "article"
+                ]
+            ],
+            "tags": [],
+            "rows": [
+                {
+                    "type": "article",
+                    "cnt": "3"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"type\" AS \"type\", COUNT(n.nid) AS \"cnt\"\nFROM\n\"rupal_test_node\" \"n\"\nGROUP BY \"n\".\"type\"\nHAVING \"n\".\"type\" = :db_condition_placeholder_0",
+                    "args": [
+                        [
+                            ":db_condition_placeholder_0",
+                            "article"
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "select_order_desc",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\", \"n\".\"created\" AS \"created\"\nFROM\n{rupal_test_node} \"n\"\nORDER BY \"n\".\"created\" DESC, \"n\".\"nid\" ASC",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\", \"n\".\"created\" AS \"created\"\nFROM\n\"rupal_test_node\" \"n\"\nORDER BY \"n\".\"created\" DESC, \"n\".\"nid\" ASC",
+            "args": [],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "5",
+                    "created": "500"
+                },
+                {
+                    "nid": "4",
+                    "created": "400"
+                },
+                {
+                    "nid": "3",
+                    "created": "300"
+                },
+                {
+                    "nid": "2",
+                    "created": "200"
+                },
+                {
+                    "nid": "1",
+                    "created": "100"
+                },
+                {
+                    "nid": "6",
+                    "created": "0"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\", \"n\".\"created\" AS \"created\"\nFROM\n\"rupal_test_node\" \"n\"\nORDER BY \"n\".\"created\" DESC, \"n\".\"nid\" ASC",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "select_order_invalid_direction",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nORDER BY \"n\".\"nid\" ASC",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nORDER BY \"n\".\"nid\" ASC",
+            "args": [],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "1"
+                },
+                {
+                    "nid": "2"
+                },
+                {
+                    "nid": "3"
+                },
+                {
+                    "nid": "4"
+                },
+                {
+                    "nid": "5"
+                },
+                {
+                    "nid": "6"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nORDER BY \"n\".\"nid\" ASC",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "select_range",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nORDER BY \"n\".\"nid\" ASC\nLIMIT 2 OFFSET 1",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nORDER BY \"n\".\"nid\" ASC\nLIMIT 2 OFFSET 1",
+            "args": [],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "2"
+                },
+                {
+                    "nid": "3"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nORDER BY \"n\".\"nid\" ASC\nLIMIT 2 OFFSET 1",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "select_range_zero",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nORDER BY \"n\".\"nid\" ASC\nLIMIT 3 OFFSET 0",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nORDER BY \"n\".\"nid\" ASC\nLIMIT 3 OFFSET 0",
+            "args": [],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "1"
+                },
+                {
+                    "nid": "2"
+                },
+                {
+                    "nid": "3"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nORDER BY \"n\".\"nid\" ASC\nLIMIT 3 OFFSET 0",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "select_distinct",
+            "raw": "SELECT DISTINCT \"n\".\"type\" AS \"type\"\nFROM\n{rupal_test_node} \"n\"\nORDER BY \"n\".\"type\" ASC",
+            "sql": "SELECT DISTINCT \"n\".\"type\" AS \"type\"\nFROM\n\"rupal_test_node\" \"n\"\nORDER BY \"n\".\"type\" ASC",
+            "args": [],
+            "tags": [],
+            "rows": [
+                {
+                    "type": "article"
+                },
+                {
+                    "type": "page"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT DISTINCT \"n\".\"type\" AS \"type\"\nFROM\n\"rupal_test_node\" \"n\"\nORDER BY \"n\".\"type\" ASC",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "select_union",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nWHERE \"n\".\"type\" = :db_condition_placeholder_0 UNION SELECT \"m\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"m\"\nWHERE \"m\".\"status\" = :db_condition_placeholder_1",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"type\" = :db_condition_placeholder_0 UNION SELECT \"m\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"m\"\nWHERE \"m\".\"status\" = :db_condition_placeholder_1",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    "page"
+                ],
+                [
+                    ":db_condition_placeholder_1",
+                    0
+                ]
+            ],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "2"
+                },
+                {
+                    "nid": "3"
+                },
+                {
+                    "nid": "5"
+                },
+                {
+                    "nid": "6"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"type\" = :db_condition_placeholder_0 UNION SELECT \"m\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"m\"\nWHERE \"m\".\"status\" = :db_condition_placeholder_1",
+                    "args": [
+                        [
+                            ":db_condition_placeholder_0",
+                            "page"
+                        ],
+                        [
+                            ":db_condition_placeholder_1",
+                            0
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "select_union_all",
+            "raw": "SELECT \"n\".\"uid\" AS \"uid\"\nFROM\n{rupal_test_node} \"n\" UNION ALL SELECT \"u\".\"uid\" AS \"uid\"\nFROM\n{rupal_test_users} \"u\"",
+            "sql": "SELECT \"n\".\"uid\" AS \"uid\"\nFROM\n\"rupal_test_node\" \"n\" UNION ALL SELECT \"u\".\"uid\" AS \"uid\"\nFROM\n\"rupal_test_users\" \"u\"",
+            "args": [],
+            "tags": [],
+            "rows": [
+                {
+                    "uid": "1"
+                },
+                {
+                    "uid": "1"
+                },
+                {
+                    "uid": "2"
+                },
+                {
+                    "uid": "3"
+                },
+                {
+                    "uid": "2"
+                },
+                {
+                    "uid": "0"
+                },
+                {
+                    "uid": "0"
+                },
+                {
+                    "uid": "1"
+                },
+                {
+                    "uid": "2"
+                },
+                {
+                    "uid": "3"
+                },
+                {
+                    "uid": "4"
+                },
+                {
+                    "uid": "9"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"uid\" AS \"uid\"\nFROM\n\"rupal_test_node\" \"n\" UNION ALL SELECT \"u\".\"uid\" AS \"uid\"\nFROM\n\"rupal_test_users\" \"u\"",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "select_count_query",
+            "raw": "SELECT COUNT(*) AS \"expression\"\nFROM\n(SELECT 1 AS \"expression\"\nFROM\n{rupal_test_node} \"n\"\nWHERE \"n\".\"type\" = :db_condition_placeholder_0) \"subquery\"",
+            "sql": "SELECT COUNT(*) AS \"expression\"\nFROM\n(SELECT 1 AS \"expression\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"type\" = :db_condition_placeholder_0) \"subquery\"",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    "article"
+                ]
+            ],
+            "tags": [],
+            "rows": [
+                {
+                    "expression": "3"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT COUNT(*) AS \"expression\"\nFROM\n(SELECT 1 AS \"expression\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"type\" = :db_condition_placeholder_0) \"subquery\"",
+                    "args": [
+                        [
+                            ":db_condition_placeholder_0",
+                            "article"
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "select_count_query_distinct",
+            "raw": "SELECT COUNT(*) AS \"expression\"\nFROM\n(SELECT DISTINCT \"n\".\"type\" AS \"type\", 1 AS \"expression\"\nFROM\n{rupal_test_node} \"n\") \"subquery\"",
+            "sql": "SELECT COUNT(*) AS \"expression\"\nFROM\n(SELECT DISTINCT \"n\".\"type\" AS \"type\", 1 AS \"expression\"\nFROM\n\"rupal_test_node\" \"n\") \"subquery\"",
+            "args": [],
+            "tags": [],
+            "rows": [
+                {
+                    "expression": "2"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT COUNT(*) AS \"expression\"\nFROM\n(SELECT DISTINCT \"n\".\"type\" AS \"type\", 1 AS \"expression\"\nFROM\n\"rupal_test_node\" \"n\") \"subquery\"",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "select_tags",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nORDER BY \"n\".\"nid\" ASC",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nORDER BY \"n\".\"nid\" ASC",
+            "args": [],
+            "tags": [
+                "rupal_tag",
+                "node_access"
+            ],
+            "rows": [
+                {
+                    "nid": "1"
+                },
+                {
+                    "nid": "2"
+                },
+                {
+                    "nid": "3"
+                },
+                {
+                    "nid": "4"
+                },
+                {
+                    "nid": "5"
+                },
+                {
+                    "nid": "6"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nORDER BY \"n\".\"nid\" ASC",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "select_comment",
+            "raw": "/* Rupal  * / comment. */ SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nORDER BY \"n\".\"nid\" ASC",
+            "sql": "/* Rupal  * / comment. */ SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nORDER BY \"n\".\"nid\" ASC",
+            "args": [],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "1"
+                },
+                {
+                    "nid": "2"
+                },
+                {
+                    "nid": "3"
+                },
+                {
+                    "nid": "4"
+                },
+                {
+                    "nid": "5"
+                },
+                {
+                    "nid": "6"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "/* Rupal  * / comment. */ SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nORDER BY \"n\".\"nid\" ASC",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "select_in_subquery",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nWHERE \"n\".\"uid\" IN (SELECT \"u\".\"uid\" AS \"uid\"\nFROM\n{rupal_test_users} \"u\"\nWHERE \"u\".\"name\" = :db_condition_placeholder_0)\nORDER BY \"n\".\"nid\" ASC",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"uid\" IN (SELECT \"u\".\"uid\" AS \"uid\"\nFROM\n\"rupal_test_users\" \"u\"\nWHERE \"u\".\"name\" = :db_condition_placeholder_0)\nORDER BY \"n\".\"nid\" ASC",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    "admin"
+                ]
+            ],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "1"
+                },
+                {
+                    "nid": "2"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"uid\" IN (SELECT \"u\".\"uid\" AS \"uid\"\nFROM\n\"rupal_test_users\" \"u\"\nWHERE \"u\".\"name\" = :db_condition_placeholder_0)\nORDER BY \"n\".\"nid\" ASC",
+                    "args": [
+                        [
+                            ":db_condition_placeholder_0",
+                            "admin"
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "select_exists",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nWHERE EXISTS (SELECT \"u\".\"uid\" AS \"uid\"\nFROM\n{rupal_test_users} \"u\"\nWHERE (([u].[uid] = [n].[uid])) AND (\"u\".\"name\" = :db_condition_placeholder_0))\nORDER BY \"n\".\"nid\" ASC",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE EXISTS (SELECT \"u\".\"uid\" AS \"uid\"\nFROM\n\"rupal_test_users\" \"u\"\nWHERE ((\"u\".\"uid\" = \"n\".\"uid\")) AND (\"u\".\"name\" = :db_condition_placeholder_0))\nORDER BY \"n\".\"nid\" ASC",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    "editor"
+                ]
+            ],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "3"
+                },
+                {
+                    "nid": "5"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE EXISTS (SELECT \"u\".\"uid\" AS \"uid\"\nFROM\n\"rupal_test_users\" \"u\"\nWHERE ((\"u\".\"uid\" = \"n\".\"uid\")) AND (\"u\".\"name\" = :db_condition_placeholder_0))\nORDER BY \"n\".\"nid\" ASC",
+                    "args": [
+                        [
+                            ":db_condition_placeholder_0",
+                            "editor"
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "select_not_exists",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nWHERE NOT EXISTS (SELECT \"u\".\"uid\" AS \"uid\"\nFROM\n{rupal_test_users} \"u\"\nWHERE ([u].[uid] = [n].[uid]))\nORDER BY \"n\".\"nid\" ASC",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE NOT EXISTS (SELECT \"u\".\"uid\" AS \"uid\"\nFROM\n\"rupal_test_users\" \"u\"\nWHERE (\"u\".\"uid\" = \"n\".\"uid\"))\nORDER BY \"n\".\"nid\" ASC",
+            "args": [],
+            "tags": [],
+            "rows": [],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE NOT EXISTS (SELECT \"u\".\"uid\" AS \"uid\"\nFROM\n\"rupal_test_users\" \"u\"\nWHERE (\"u\".\"uid\" = \"n\".\"uid\"))\nORDER BY \"n\".\"nid\" ASC",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "select_from_subquery",
+            "raw": "SELECT \"s\".\"type\" AS \"type\", COUNT(*) AS \"cnt\"\nFROM\n(SELECT \"n\".\"nid\" AS \"nid\", \"n\".\"type\" AS \"type\"\nFROM\n{rupal_test_node} \"n\"\nWHERE \"n\".\"status\" = :db_condition_placeholder_0) \"s\"\nGROUP BY \"s\".\"type\"\nORDER BY \"s\".\"type\" ASC",
+            "sql": "SELECT \"s\".\"type\" AS \"type\", COUNT(*) AS \"cnt\"\nFROM\n(SELECT \"n\".\"nid\" AS \"nid\", \"n\".\"type\" AS \"type\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"status\" = :db_condition_placeholder_0) \"s\"\nGROUP BY \"s\".\"type\"\nORDER BY \"s\".\"type\" ASC",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    1
+                ]
+            ],
+            "tags": [],
+            "rows": [
+                {
+                    "type": "article",
+                    "cnt": "2"
+                },
+                {
+                    "type": "page",
+                    "cnt": "3"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"s\".\"type\" AS \"type\", COUNT(*) AS \"cnt\"\nFROM\n(SELECT \"n\".\"nid\" AS \"nid\", \"n\".\"type\" AS \"type\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"status\" = :db_condition_placeholder_0) \"s\"\nGROUP BY \"s\".\"type\"\nORDER BY \"s\".\"type\" ASC",
+                    "args": [
+                        [
+                            ":db_condition_placeholder_0",
+                            1
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "select_for_update",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nWHERE \"n\".\"nid\" = :db_condition_placeholder_0",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"nid\" = :db_condition_placeholder_0",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    1
+                ]
+            ],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "1"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE \"n\".\"nid\" = :db_condition_placeholder_0",
+                    "args": [
+                        [
+                            ":db_condition_placeholder_0",
+                            1
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "select_expression_alias_like_field",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\", n.uid AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nORDER BY \"n\".\"nid\" ASC",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\", n.uid AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nORDER BY \"n\".\"nid\" ASC",
+            "args": [],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "1"
+                },
+                {
+                    "nid": "1"
+                },
+                {
+                    "nid": "2"
+                },
+                {
+                    "nid": "3"
+                },
+                {
+                    "nid": "2"
+                },
+                {
+                    "nid": "0"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\", n.uid AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nORDER BY \"n\".\"nid\" ASC",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "select_mixed_placeholders",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nWHERE (\"n\".\"type\" IN (:db_condition_placeholder_0)) AND (\"n\".\"uid\" >= :db_condition_placeholder_1) AND ((\"n\".\"title\" IS NULL) OR (\"n\".\"title\" <> :db_condition_placeholder_2))\nORDER BY \"n\".\"nid\" ASC",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE (\"n\".\"type\" IN (:db_condition_placeholder_0)) AND (\"n\".\"uid\" >= :db_condition_placeholder_1) AND ((\"n\".\"title\" IS NULL) OR (\"n\".\"title\" <> :db_condition_placeholder_2))\nORDER BY \"n\".\"nid\" ASC",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    "article"
+                ],
+                [
+                    ":db_condition_placeholder_1",
+                    1
+                ],
+                [
+                    ":db_condition_placeholder_2",
+                    ""
+                ]
+            ],
+            "tags": [],
+            "rows": [
+                {
+                    "nid": "1"
+                },
+                {
+                    "nid": "3"
+                },
+                {
+                    "nid": "4"
+                }
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"rupal_test_node\" \"n\"\nWHERE (\"n\".\"type\" IN (:db_condition_placeholder_0)) AND (\"n\".\"uid\" >= :db_condition_placeholder_1) AND ((\"n\".\"title\" IS NULL) OR (\"n\".\"title\" <> :db_condition_placeholder_2))\nORDER BY \"n\".\"nid\" ASC",
+                    "args": [
+                        [
+                            ":db_condition_placeholder_0",
+                            "article"
+                        ],
+                        [
+                            ":db_condition_placeholder_1",
+                            1
+                        ],
+                        [
+                            ":db_condition_placeholder_2",
+                            ""
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "select_prefixed",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nWHERE \"n\".\"nid\" = :db_condition_placeholder_0",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"pfx_\".\"rupal_test_node\" \"n\"\nWHERE \"n\".\"nid\" = :db_condition_placeholder_0",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    1
+                ]
+            ],
+            "tags": []
+        },
+        {
+            "name": "select_prefixed_join",
+            "raw": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n{rupal_test_node} \"n\"\nINNER JOIN {rupal_test_users} \"u\" ON [u].[uid] = [n].[uid]",
+            "sql": "SELECT \"n\".\"nid\" AS \"nid\"\nFROM\n\"pfx_\".\"rupal_test_node\" \"n\"\nINNER JOIN \"pfx_\".\"rupal_test_users\" \"u\" ON \"u\".\"uid\" = \"n\".\"uid\"",
+            "args": [],
+            "tags": []
+        },
+        {
+            "name": "update_simple",
+            "raw": "UPDATE {rupal_test_node} SET \"status\"=:db_update_placeholder_0\nWHERE \"nid\" = :db_condition_placeholder_0",
+            "sql": "UPDATE \"rupal_test_node\" SET \"status\"=:db_update_placeholder_0\nWHERE \"nid\" = :db_condition_placeholder_0",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    1
+                ],
+                [
+                    ":db_update_placeholder_0",
+                    0
+                ]
+            ],
+            "result": "1",
+            "executed": [
+                {
+                    "sql": "UPDATE \"rupal_test_node\" SET \"status\"=:db_update_placeholder_0\nWHERE \"nid\" = :db_condition_placeholder_0",
+                    "args": [
+                        [
+                            ":db_update_placeholder_0",
+                            0
+                        ],
+                        [
+                            ":db_condition_placeholder_0",
+                            1
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "update_multi_fields",
+            "raw": "UPDATE {rupal_test_node} SET \"title\"=:db_update_placeholder_0, \"uid\"=:db_update_placeholder_1\nWHERE \"nid\" IN (:db_condition_placeholder_0, :db_condition_placeholder_1)",
+            "sql": "UPDATE \"rupal_test_node\" SET \"title\"=:db_update_placeholder_0, \"uid\"=:db_update_placeholder_1\nWHERE \"nid\" IN (:db_condition_placeholder_0, :db_condition_placeholder_1)",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    2
+                ],
+                [
+                    ":db_condition_placeholder_1",
+                    3
+                ],
+                [
+                    ":db_update_placeholder_0",
+                    "Renamed"
+                ],
+                [
+                    ":db_update_placeholder_1",
+                    2
+                ]
+            ],
+            "result": "2",
+            "executed": [
+                {
+                    "sql": "UPDATE \"rupal_test_node\" SET \"title\"=:db_update_placeholder_0, \"uid\"=:db_update_placeholder_1\nWHERE \"nid\" IN (:db_condition_placeholder_0, :db_condition_placeholder_1)",
+                    "args": [
+                        [
+                            ":db_update_placeholder_0",
+                            "Renamed"
+                        ],
+                        [
+                            ":db_update_placeholder_1",
+                            2
+                        ],
+                        [
+                            ":db_condition_placeholder_0",
+                            2
+                        ],
+                        [
+                            ":db_condition_placeholder_1",
+                            3
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "update_expression",
+            "raw": "UPDATE {rupal_test_node} SET \"created\"=[created] + :inc\nWHERE \"type\" = :db_condition_placeholder_0",
+            "sql": "UPDATE \"rupal_test_node\" SET \"created\"=\"created\" + :inc\nWHERE \"type\" = :db_condition_placeholder_0",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    "page"
+                ]
+            ],
+            "result": "3",
+            "executed": [
+                {
+                    "sql": "UPDATE \"rupal_test_node\" SET \"created\"=\"created\" + :inc\nWHERE \"type\" = :db_condition_placeholder_0",
+                    "args": [
+                        [
+                            ":inc",
+                            5
+                        ],
+                        [
+                            ":db_condition_placeholder_0",
+                            "page"
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "update_expression_and_field",
+            "raw": "UPDATE {rupal_test_node} SET \"created\"=[created] * 2, \"status\"=:db_update_placeholder_0, \"title\"=:db_update_placeholder_1\nWHERE \"nid\" = :db_condition_placeholder_0",
+            "sql": "UPDATE \"rupal_test_node\" SET \"created\"=\"created\" * 2, \"status\"=:db_update_placeholder_0, \"title\"=:db_update_placeholder_1\nWHERE \"nid\" = :db_condition_placeholder_0",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    4
+                ],
+                [
+                    ":db_update_placeholder_0",
+                    1
+                ],
+                [
+                    ":db_update_placeholder_1",
+                    "X"
+                ]
+            ],
+            "result": "1",
+            "executed": [
+                {
+                    "sql": "UPDATE \"rupal_test_node\" SET \"created\"=\"created\" * 2, \"status\"=:db_update_placeholder_0, \"title\"=:db_update_placeholder_1\nWHERE \"nid\" = :db_condition_placeholder_0",
+                    "args": [
+                        [
+                            ":db_update_placeholder_0",
+                            1
+                        ],
+                        [
+                            ":db_update_placeholder_1",
+                            "X"
+                        ],
+                        [
+                            ":db_condition_placeholder_0",
+                            4
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "update_no_condition",
+            "raw": "UPDATE {rupal_test_copy} SET \"title\"=:db_update_placeholder_0",
+            "sql": "UPDATE \"rupal_test_copy\" SET \"title\"=:db_update_placeholder_0",
+            "args_error": "TypeError: Unsupported operand types: null + array",
+            "result": "3",
+            "executed": [
+                {
+                    "sql": "UPDATE \"rupal_test_copy\" SET \"title\"=:db_update_placeholder_0",
+                    "args": [
+                        [
+                            ":db_update_placeholder_0",
+                            "all"
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "update_expression_subquery",
+            "raw": "UPDATE {rupal_test_node} SET \"uid\"= (SELECT MAX([u].[uid]) AS \"expression\"\nFROM\n{rupal_test_users} \"u\")\nWHERE \"nid\" = :db_condition_placeholder_0",
+            "sql": "UPDATE \"rupal_test_node\" SET \"uid\"= (SELECT MAX(\"u\".\"uid\") AS \"expression\"\nFROM\n\"rupal_test_users\" \"u\")\nWHERE \"nid\" = :db_condition_placeholder_0",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    5
+                ]
+            ],
+            "result": "1",
+            "executed": [
+                {
+                    "sql": "UPDATE \"rupal_test_node\" SET \"uid\"= (SELECT MAX(\"u\".\"uid\") AS \"expression\"\nFROM\n\"rupal_test_users\" \"u\")\nWHERE \"nid\" = :db_condition_placeholder_0",
+                    "args": [
+                        [
+                            ":db_condition_placeholder_0",
+                            5
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "merge_insert",
+            "raw_error": "BadMethodCallException: The merge query can not be converted to a string",
+            "args": null,
+            "result": "1",
+            "executed": [
+                {
+                    "sql": "SELECT 1 AS \"expression\"\nFROM\n\"rupal_test_kv\" \"rupal_test_kv\"\nWHERE (\"collection\" = :db_condition_placeholder_0) AND (\"name\" = :db_condition_placeholder_1)",
+                    "args": [
+                        [
+                            ":db_condition_placeholder_0",
+                            "state"
+                        ],
+                        [
+                            ":db_condition_placeholder_1",
+                            "merge.new"
+                        ]
+                    ]
+                },
+                {
+                    "sql": "INSERT INTO \"rupal_test_kv\" (\"collection\", \"name\", \"value\") VALUES (?, ?, ?)",
+                    "args": [
+                        [
+                            "0",
+                            "state"
+                        ],
+                        [
+                            "1",
+                            "merge.new"
+                        ],
+                        [
+                            "2",
+                            "s:3:\"new\";"
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "merge_update",
+            "raw_error": "BadMethodCallException: The merge query can not be converted to a string",
+            "args": null,
+            "result": "2",
+            "executed": [
+                {
+                    "sql": "SELECT 1 AS \"expression\"\nFROM\n\"rupal_test_kv\" \"rupal_test_kv\"\nWHERE (\"collection\" = :db_condition_placeholder_0) AND (\"name\" = :db_condition_placeholder_1)",
+                    "args": [
+                        [
+                            ":db_condition_placeholder_0",
+                            "state"
+                        ],
+                        [
+                            ":db_condition_placeholder_1",
+                            "merge.new"
+                        ]
+                    ]
+                },
+                {
+                    "sql": "UPDATE \"rupal_test_kv\" SET \"value\"=:db_update_placeholder_0\nWHERE (\"collection\" = :db_condition_placeholder_0) AND (\"name\" = :db_condition_placeholder_1)",
+                    "args": [
+                        [
+                            ":db_update_placeholder_0",
+                            "s:3:\"upd\";"
+                        ],
+                        [
+                            ":db_condition_placeholder_0",
+                            "state"
+                        ],
+                        [
+                            ":db_condition_placeholder_1",
+                            "merge.new"
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "merge_insert_update_fields",
+            "raw_error": "BadMethodCallException: The merge query can not be converted to a string",
+            "args": null,
+            "result": "1",
+            "executed": [
+                {
+                    "sql": "SELECT 1 AS \"expression\"\nFROM\n\"rupal_test_users\" \"rupal_test_users\"\nWHERE \"uid\" = :db_condition_placeholder_0",
+                    "args": [
+                        [
+                            ":db_condition_placeholder_0",
+                            20
+                        ]
+                    ]
+                },
+                {
+                    "sql": "INSERT INTO \"rupal_test_users\" (\"uid\", \"name\") VALUES (?, ?)",
+                    "args": [
+                        [
+                            "0",
+                            20
+                        ],
+                        [
+                            "1",
+                            "merged"
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "merge_expression",
+            "raw_error": "BadMethodCallException: The merge query can not be converted to a string",
+            "args": null,
+            "result": "2",
+            "executed": [
+                {
+                    "sql": "SELECT 1 AS \"expression\"\nFROM\n\"rupal_test_node\" \"rupal_test_node\"\nWHERE \"nid\" = :db_condition_placeholder_0",
+                    "args": [
+                        [
+                            ":db_condition_placeholder_0",
+                            1
+                        ]
+                    ]
+                },
+                {
+                    "sql": "UPDATE \"rupal_test_node\" SET \"created\"=\"created\" + :d, \"title\"=:db_update_placeholder_0\nWHERE \"nid\" = :db_condition_placeholder_0",
+                    "args": [
+                        [
+                            ":d",
+                            1
+                        ],
+                        [
+                            ":db_update_placeholder_0",
+                            "Merged"
+                        ],
+                        [
+                            ":db_condition_placeholder_0",
+                            1
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "upsert_multi",
+            "raw": "INSERT INTO {rupal_test_kv} (\"collection\", \"name\", \"value\") VALUES (:db_insert_placeholder_0, :db_insert_placeholder_1, :db_insert_placeholder_2), (:db_insert_placeholder_3, :db_insert_placeholder_4, :db_insert_placeholder_5) ON CONFLICT (\"name\") DO UPDATE SET \"collection\" = EXCLUDED.\"collection\", \"value\" = EXCLUDED.\"value\"",
+            "sql": "INSERT INTO \"rupal_test_kv\" (\"collection\", \"name\", \"value\") VALUES (:db_insert_placeholder_0, :db_insert_placeholder_1, :db_insert_placeholder_2), (:db_insert_placeholder_3, :db_insert_placeholder_4, :db_insert_placeholder_5) ON CONFLICT (\"name\") DO UPDATE SET \"collection\" = EXCLUDED.\"collection\", \"value\" = EXCLUDED.\"value\""
+        },
+        {
+            "name": "upsert_users",
+            "raw": "INSERT INTO {rupal_test_users} (\"uid\", \"name\") VALUES (:db_insert_placeholder_0, :db_insert_placeholder_1), (:db_insert_placeholder_2, :db_insert_placeholder_3) ON CONFLICT (\"uid\") DO UPDATE SET \"name\" = EXCLUDED.\"name\"",
+            "sql": "INSERT INTO \"rupal_test_users\" (\"uid\", \"name\") VALUES (:db_insert_placeholder_0, :db_insert_placeholder_1), (:db_insert_placeholder_2, :db_insert_placeholder_3) ON CONFLICT (\"uid\") DO UPDATE SET \"name\" = EXCLUDED.\"name\"",
+            "result": "2",
+            "executed": [
+                {
+                    "sql": "INSERT INTO \"rupal_test_users\" (\"uid\", \"name\") VALUES (:db_insert_placeholder_0, :db_insert_placeholder_1), (:db_insert_placeholder_2, :db_insert_placeholder_3) ON CONFLICT (\"uid\") DO UPDATE SET \"name\" = EXCLUDED.\"name\"",
+                    "args": [
+                        [
+                            ":db_insert_placeholder_0",
+                            30
+                        ],
+                        [
+                            ":db_insert_placeholder_1",
+                            "u30"
+                        ],
+                        [
+                            ":db_insert_placeholder_2",
+                            1
+                        ],
+                        [
+                            ":db_insert_placeholder_3",
+                            "admin2"
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "upsert_key_only",
+            "raw": "INSERT INTO {rupal_test_users} (\"uid\") VALUES (:db_insert_placeholder_0) ON CONFLICT (\"uid\") DO NOTHING",
+            "sql": "INSERT INTO \"rupal_test_users\" (\"uid\") VALUES (:db_insert_placeholder_0) ON CONFLICT (\"uid\") DO NOTHING",
+            "exec_error": "Drupal\\Core\\Database\\IntegrityConstraintViolationException: SQLSTATE[23000]: Integrity constraint violation: 19 UNIQUE constraint failed: rupal_test_users.name: INSERT INTO \"rupal_test_users\" (\"uid\") VALUES (:db_insert_placeholder_0) ON CONFLICT (\"uid\") DO NOTHING; Array\n(\n    [:db_insert_placeholder_0] => 31\n)\n",
+            "executed": []
+        },
+        {
+            "name": "delete_condition",
+            "raw": "DELETE FROM {rupal_test_node} \nWHERE \"nid\" = :db_condition_placeholder_0",
+            "sql": "DELETE FROM \"rupal_test_node\" \nWHERE \"nid\" = :db_condition_placeholder_0",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    6
+                ]
+            ],
+            "result": "1",
+            "executed": [
+                {
+                    "sql": "DELETE FROM \"rupal_test_node\" \nWHERE \"nid\" = :db_condition_placeholder_0",
+                    "args": [
+                        [
+                            ":db_condition_placeholder_0",
+                            6
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "delete_in",
+            "raw": "DELETE FROM {rupal_test_users} \nWHERE \"uid\" IN (:db_condition_placeholder_0, :db_condition_placeholder_1)",
+            "sql": "DELETE FROM \"rupal_test_users\" \nWHERE \"uid\" IN (:db_condition_placeholder_0, :db_condition_placeholder_1)",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    30
+                ],
+                [
+                    ":db_condition_placeholder_1",
+                    31
+                ]
+            ],
+            "result": "1",
+            "executed": [
+                {
+                    "sql": "DELETE FROM \"rupal_test_users\" \nWHERE \"uid\" IN (:db_condition_placeholder_0, :db_condition_placeholder_1)",
+                    "args": [
+                        [
+                            ":db_condition_placeholder_0",
+                            30
+                        ],
+                        [
+                            ":db_condition_placeholder_1",
+                            31
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "delete_all",
+            "raw": "DELETE FROM {rupal_test_kv} ",
+            "sql": "DELETE FROM \"rupal_test_kv\"",
+            "args": null,
+            "result": "2",
+            "executed": [
+                {
+                    "sql": "DELETE FROM \"rupal_test_kv\"",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "truncate",
+            "raw": "DELETE FROM {rupal_test_copy} ",
+            "sql": "DELETE FROM \"rupal_test_copy\"",
+            "result": null,
+            "executed": [
+                {
+                    "sql": "DELETE FROM \"rupal_test_copy\"",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "delete_prefixed",
+            "raw": "DELETE FROM {rupal_test_node} \nWHERE \"nid\" = :db_condition_placeholder_0",
+            "sql": "DELETE FROM \"pfx_\".\"rupal_test_node\" \nWHERE \"nid\" = :db_condition_placeholder_0",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    1
+                ]
+            ]
+        },
+        {
+            "name": "truncate_prefixed",
+            "raw": "DELETE FROM {rupal_test_node} ",
+            "sql": "DELETE FROM \"pfx_\".\"rupal_test_node\""
+        },
+        {
+            "name": "update_prefixed",
+            "raw": "UPDATE {rupal_test_node} SET \"status\"=:db_update_placeholder_0\nWHERE \"nid\" = :db_condition_placeholder_0",
+            "sql": "UPDATE \"pfx_\".\"rupal_test_node\" SET \"status\"=:db_update_placeholder_0\nWHERE \"nid\" = :db_condition_placeholder_0",
+            "args": [
+                [
+                    ":db_condition_placeholder_0",
+                    1
+                ],
+                [
+                    ":db_update_placeholder_0",
+                    1
+                ]
+            ]
+        },
+        {
+            "name": "insert_prefixed",
+            "raw": "INSERT INTO {rupal_test_node} (\"title\") VALUES (?)",
+            "sql": "INSERT INTO \"pfx_\".\"rupal_test_node\" (\"title\") VALUES (?)"
+        }
+    ],
+    "schema": [
+        {
+            "table": "rupal_test_schema_types",
+            "spec": {
+                "description": "Rupal schema type test; all types",
+                "fields": {
+                    "id": {
+                        "type": "serial",
+                        "not null": true,
+                        "unsigned": true,
+                        "description": "Primary ID"
+                    },
+                    "i_tiny": {
+                        "type": "int",
+                        "size": "tiny",
+                        "not null": true,
+                        "default": 0
+                    },
+                    "i_small": {
+                        "type": "int",
+                        "size": "small",
+                        "unsigned": true
+                    },
+                    "i_medium": {
+                        "type": "int",
+                        "size": "medium",
+                        "not null": false
+                    },
+                    "i_normal": {
+                        "type": "int",
+                        "not null": true,
+                        "default": 7,
+                        "unsigned": true
+                    },
+                    "i_big": {
+                        "type": "int",
+                        "size": "big",
+                        "not null": true,
+                        "default": 0
+                    },
+                    "v": {
+                        "type": "varchar",
+                        "not null": true,
+                        "default": "",
+                        "length": 255
+                    },
+                    "va": {
+                        "type": "varchar_ascii",
+                        "length": 64
+                    },
+                    "vb": {
+                        "type": "varchar",
+                        "length": 32,
+                        "binary": true
+                    },
+                    "c": {
+                        "type": "char",
+                        "not null": true,
+                        "default": "en",
+                        "length": 2
+                    },
+                    "t_tiny": {
+                        "type": "text",
+                        "size": "tiny"
+                    },
+                    "t_medium": {
+                        "type": "text",
+                        "size": "medium"
+                    },
+                    "t_big": {
+                        "type": "text",
+                        "size": "big",
+                        "not null": true
+                    },
+                    "t": {
+                        "type": "text",
+                        "description": "It's text"
+                    },
+                    "b": {
+                        "type": "blob"
+                    },
+                    "b_big": {
+                        "type": "blob",
+                        "size": "big",
+                        "not null": true
+                    },
+                    "n": {
+                        "type": "numeric",
+                        "not null": true,
+                        "default": 0.5,
+                        "precision": 10,
+                        "scale": 2
+                    },
+                    "f": {
+                        "type": "float"
+                    },
+                    "f_big": {
+                        "type": "float",
+                        "size": "big",
+                        "unsigned": true
+                    }
+                },
+                "primary key": [
+                    "id"
+                ]
+            },
+            "statements": [
+                "CREATE TABLE {rupal_test_schema_types} (\n\"id\" INTEGER PRIMARY KEY AUTOINCREMENT CHECK (\"id\">= 0), \n\"i_tiny\" INTEGER NOT NULL DEFAULT 0, \n\"i_small\" INTEGER CHECK (\"i_small\">= 0) DEFAULT NULL, \n\"i_medium\" INTEGER NULL DEFAULT NULL, \n\"i_normal\" INTEGER NOT NULL CHECK (\"i_normal\">= 0) DEFAULT 7, \n\"i_big\" INTEGER NOT NULL DEFAULT 0, \n\"v\" VARCHAR(255) NOT NULL DEFAULT '', \n\"va\" VARCHAR(64) DEFAULT NULL, \n\"vb\" VARCHAR(32) DEFAULT NULL, \n\"c\" CHAR NOT NULL DEFAULT 'en', \n\"t_tiny\" TEXT DEFAULT NULL, \n\"t_medium\" TEXT DEFAULT NULL, \n\"t_big\" TEXT NOT NULL, \n\"t\" TEXT DEFAULT NULL, \n\"b\" BLOB DEFAULT NULL, \n\"b_big\" BLOB NOT NULL, \n\"n\" FLOAT NOT NULL DEFAULT 0.5, \n\"f\" FLOAT DEFAULT NULL, \n\"f_big\" FLOAT CHECK (\"f_big\">= 0) DEFAULT NULL\n)\n"
+            ],
+            "statements_sql": [
+                "CREATE TABLE \"rupal_test_schema_types\" (\n\"id\" INTEGER PRIMARY KEY AUTOINCREMENT CHECK (\"id\">= 0), \n\"i_tiny\" INTEGER NOT NULL DEFAULT 0, \n\"i_small\" INTEGER CHECK (\"i_small\">= 0) DEFAULT NULL, \n\"i_medium\" INTEGER NULL DEFAULT NULL, \n\"i_normal\" INTEGER NOT NULL CHECK (\"i_normal\">= 0) DEFAULT 7, \n\"i_big\" INTEGER NOT NULL DEFAULT 0, \n\"v\" VARCHAR(255) NOT NULL DEFAULT '', \n\"va\" VARCHAR(64) DEFAULT NULL, \n\"vb\" VARCHAR(32) DEFAULT NULL, \n\"c\" CHAR NOT NULL DEFAULT 'en', \n\"t_tiny\" TEXT DEFAULT NULL, \n\"t_medium\" TEXT DEFAULT NULL, \n\"t_big\" TEXT NOT NULL, \n\"t\" TEXT DEFAULT NULL, \n\"b\" BLOB DEFAULT NULL, \n\"b_big\" BLOB NOT NULL, \n\"n\" FLOAT NOT NULL DEFAULT 0.5, \n\"f\" FLOAT DEFAULT NULL, \n\"f_big\" FLOAT CHECK (\"f_big\">= 0) DEFAULT NULL\n)"
+            ],
+            "statements_prefixed_sql": [
+                "CREATE TABLE \"pfx_\".\"rupal_test_schema_types\" (\n\"id\" INTEGER PRIMARY KEY AUTOINCREMENT CHECK (\"id\">= 0), \n\"i_tiny\" INTEGER NOT NULL DEFAULT 0, \n\"i_small\" INTEGER CHECK (\"i_small\">= 0) DEFAULT NULL, \n\"i_medium\" INTEGER NULL DEFAULT NULL, \n\"i_normal\" INTEGER NOT NULL CHECK (\"i_normal\">= 0) DEFAULT 7, \n\"i_big\" INTEGER NOT NULL DEFAULT 0, \n\"v\" VARCHAR(255) NOT NULL DEFAULT '', \n\"va\" VARCHAR(64) DEFAULT NULL, \n\"vb\" VARCHAR(32) DEFAULT NULL, \n\"c\" CHAR NOT NULL DEFAULT 'en', \n\"t_tiny\" TEXT DEFAULT NULL, \n\"t_medium\" TEXT DEFAULT NULL, \n\"t_big\" TEXT NOT NULL, \n\"t\" TEXT DEFAULT NULL, \n\"b\" BLOB DEFAULT NULL, \n\"b_big\" BLOB NOT NULL, \n\"n\" FLOAT NOT NULL DEFAULT 0.5, \n\"f\" FLOAT DEFAULT NULL, \n\"f_big\" FLOAT CHECK (\"f_big\">= 0) DEFAULT NULL\n)"
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT 1 FROM \"main\".sqlite_master WHERE type = :type AND name = :name",
+                    "args": [
+                        [
+                            ":type",
+                            "table"
+                        ],
+                        [
+                            ":name",
+                            "rupal_test_schema_types"
+                        ]
+                    ]
+                },
+                {
+                    "sql": "CREATE TABLE \"rupal_test_schema_types\" (\n\"id\" INTEGER PRIMARY KEY AUTOINCREMENT CHECK (\"id\">= 0), \n\"i_tiny\" INTEGER NOT NULL DEFAULT 0, \n\"i_small\" INTEGER CHECK (\"i_small\">= 0) DEFAULT NULL, \n\"i_medium\" INTEGER NULL DEFAULT NULL, \n\"i_normal\" INTEGER NOT NULL CHECK (\"i_normal\">= 0) DEFAULT 7, \n\"i_big\" INTEGER NOT NULL DEFAULT 0, \n\"v\" VARCHAR(255) NOT NULL DEFAULT '', \n\"va\" VARCHAR(64) DEFAULT NULL, \n\"vb\" VARCHAR(32) DEFAULT NULL, \n\"c\" CHAR NOT NULL DEFAULT 'en', \n\"t_tiny\" TEXT DEFAULT NULL, \n\"t_medium\" TEXT DEFAULT NULL, \n\"t_big\" TEXT NOT NULL, \n\"t\" TEXT DEFAULT NULL, \n\"b\" BLOB DEFAULT NULL, \n\"b_big\" BLOB NOT NULL, \n\"n\" FLOAT NOT NULL DEFAULT 0.5, \n\"f\" FLOAT DEFAULT NULL, \n\"f_big\" FLOAT CHECK (\"f_big\">= 0) DEFAULT NULL\n)",
+                    "args": []
+                }
+            ],
+            "introspection": {
+                "columns": [
+                    {
+                        "cid": "0",
+                        "name": "id",
+                        "type": "INTEGER",
+                        "notnull": "0",
+                        "dflt_value": null,
+                        "pk": "1"
+                    },
+                    {
+                        "cid": "1",
+                        "name": "i_tiny",
+                        "type": "INTEGER",
+                        "notnull": "1",
+                        "dflt_value": "0",
+                        "pk": "0"
+                    },
+                    {
+                        "cid": "2",
+                        "name": "i_small",
+                        "type": "INTEGER",
+                        "notnull": "0",
+                        "dflt_value": "NULL",
+                        "pk": "0"
+                    },
+                    {
+                        "cid": "3",
+                        "name": "i_medium",
+                        "type": "INTEGER",
+                        "notnull": "0",
+                        "dflt_value": "NULL",
+                        "pk": "0"
+                    },
+                    {
+                        "cid": "4",
+                        "name": "i_normal",
+                        "type": "INTEGER",
+                        "notnull": "1",
+                        "dflt_value": "7",
+                        "pk": "0"
+                    },
+                    {
+                        "cid": "5",
+                        "name": "i_big",
+                        "type": "INTEGER",
+                        "notnull": "1",
+                        "dflt_value": "0",
+                        "pk": "0"
+                    },
+                    {
+                        "cid": "6",
+                        "name": "v",
+                        "type": "VARCHAR(255)",
+                        "notnull": "1",
+                        "dflt_value": "''",
+                        "pk": "0"
+                    },
+                    {
+                        "cid": "7",
+                        "name": "va",
+                        "type": "VARCHAR(64)",
+                        "notnull": "0",
+                        "dflt_value": "NULL",
+                        "pk": "0"
+                    },
+                    {
+                        "cid": "8",
+                        "name": "vb",
+                        "type": "VARCHAR(32)",
+                        "notnull": "0",
+                        "dflt_value": "NULL",
+                        "pk": "0"
+                    },
+                    {
+                        "cid": "9",
+                        "name": "c",
+                        "type": "CHAR",
+                        "notnull": "1",
+                        "dflt_value": "'en'",
+                        "pk": "0"
+                    },
+                    {
+                        "cid": "10",
+                        "name": "t_tiny",
+                        "type": "TEXT",
+                        "notnull": "0",
+                        "dflt_value": "NULL",
+                        "pk": "0"
+                    },
+                    {
+                        "cid": "11",
+                        "name": "t_medium",
+                        "type": "TEXT",
+                        "notnull": "0",
+                        "dflt_value": "NULL",
+                        "pk": "0"
+                    },
+                    {
+                        "cid": "12",
+                        "name": "t_big",
+                        "type": "TEXT",
+                        "notnull": "1",
+                        "dflt_value": null,
+                        "pk": "0"
+                    },
+                    {
+                        "cid": "13",
+                        "name": "t",
+                        "type": "TEXT",
+                        "notnull": "0",
+                        "dflt_value": "NULL",
+                        "pk": "0"
+                    },
+                    {
+                        "cid": "14",
+                        "name": "b",
+                        "type": "BLOB",
+                        "notnull": "0",
+                        "dflt_value": "NULL",
+                        "pk": "0"
+                    },
+                    {
+                        "cid": "15",
+                        "name": "b_big",
+                        "type": "BLOB",
+                        "notnull": "1",
+                        "dflt_value": null,
+                        "pk": "0"
+                    },
+                    {
+                        "cid": "16",
+                        "name": "n",
+                        "type": "FLOAT",
+                        "notnull": "1",
+                        "dflt_value": "0.5",
+                        "pk": "0"
+                    },
+                    {
+                        "cid": "17",
+                        "name": "f",
+                        "type": "FLOAT",
+                        "notnull": "0",
+                        "dflt_value": "NULL",
+                        "pk": "0"
+                    },
+                    {
+                        "cid": "18",
+                        "name": "f_big",
+                        "type": "FLOAT",
+                        "notnull": "0",
+                        "dflt_value": "NULL",
+                        "pk": "0"
+                    }
+                ]
+            }
+        },
+        {
+            "table": "rupal_test_schema_keys",
+            "spec": {
+                "fields": {
+                    "a": {
+                        "type": "varchar",
+                        "not null": true,
+                        "default": "",
+                        "length": 255
+                    },
+                    "b": {
+                        "type": "varchar_ascii",
+                        "not null": true,
+                        "default": "",
+                        "length": 255
+                    },
+                    "c": {
+                        "type": "int",
+                        "not null": true,
+                        "default": 0
+                    },
+                    "d": {
+                        "type": "text"
+                    },
+                    "e": {
+                        "type": "varchar",
+                        "length": 100
+                    }
+                },
+                "primary key": [
+                    "a",
+                    "c"
+                ],
+                "unique keys": {
+                    "b_c": [
+                        "b",
+                        "c"
+                    ]
+                },
+                "indexes": {
+                    "a_idx": [
+                        "a"
+                    ],
+                    "d_prefix": [
+                        [
+                            "d",
+                            30
+                        ]
+                    ],
+                    "multi": [
+                        "c",
+                        [
+                            "a",
+                            100
+                        ],
+                        "e"
+                    ]
+                }
+            },
+            "statements": [
+                "CREATE TABLE {rupal_test_schema_keys} (\n\"a\" VARCHAR(255) NOT NULL DEFAULT '', \n\"b\" VARCHAR(255) NOT NULL DEFAULT '', \n\"c\" INTEGER NOT NULL DEFAULT 0, \n\"d\" TEXT DEFAULT NULL, \n\"e\" VARCHAR(100) DEFAULT NULL, \n PRIMARY KEY ([a], [c])\n)\n",
+                "CREATE UNIQUE INDEX [main].[rupal_test_schema_keys_b_c] ON [rupal_test_schema_keys] ([b], [c])\n",
+                "CREATE INDEX [main].[rupal_test_schema_keys_a_idx] ON [rupal_test_schema_keys] ([a])\n",
+                "CREATE INDEX [main].[rupal_test_schema_keys_d_prefix] ON [rupal_test_schema_keys] ([d])\n",
+                "CREATE INDEX [main].[rupal_test_schema_keys_multi] ON [rupal_test_schema_keys] ([c], [a], [e])\n"
+            ],
+            "statements_sql": [
+                "CREATE TABLE \"rupal_test_schema_keys\" (\n\"a\" VARCHAR(255) NOT NULL DEFAULT '', \n\"b\" VARCHAR(255) NOT NULL DEFAULT '', \n\"c\" INTEGER NOT NULL DEFAULT 0, \n\"d\" TEXT DEFAULT NULL, \n\"e\" VARCHAR(100) DEFAULT NULL, \n PRIMARY KEY (\"a\", \"c\")\n)",
+                "CREATE UNIQUE INDEX \"main\".\"rupal_test_schema_keys_b_c\" ON \"rupal_test_schema_keys\" (\"b\", \"c\")",
+                "CREATE INDEX \"main\".\"rupal_test_schema_keys_a_idx\" ON \"rupal_test_schema_keys\" (\"a\")",
+                "CREATE INDEX \"main\".\"rupal_test_schema_keys_d_prefix\" ON \"rupal_test_schema_keys\" (\"d\")",
+                "CREATE INDEX \"main\".\"rupal_test_schema_keys_multi\" ON \"rupal_test_schema_keys\" (\"c\", \"a\", \"e\")"
+            ],
+            "statements_prefixed_sql": [
+                "CREATE TABLE \"pfx_\".\"rupal_test_schema_keys\" (\n\"a\" VARCHAR(255) NOT NULL DEFAULT '', \n\"b\" VARCHAR(255) NOT NULL DEFAULT '', \n\"c\" INTEGER NOT NULL DEFAULT 0, \n\"d\" TEXT DEFAULT NULL, \n\"e\" VARCHAR(100) DEFAULT NULL, \n PRIMARY KEY (\"a\", \"c\")\n)",
+                "CREATE UNIQUE INDEX \"pfx_\".\"rupal_test_schema_keys_b_c\" ON \"rupal_test_schema_keys\" (\"b\", \"c\")",
+                "CREATE INDEX \"pfx_\".\"rupal_test_schema_keys_a_idx\" ON \"rupal_test_schema_keys\" (\"a\")",
+                "CREATE INDEX \"pfx_\".\"rupal_test_schema_keys_d_prefix\" ON \"rupal_test_schema_keys\" (\"d\")",
+                "CREATE INDEX \"pfx_\".\"rupal_test_schema_keys_multi\" ON \"rupal_test_schema_keys\" (\"c\", \"a\", \"e\")"
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT 1 FROM \"main\".sqlite_master WHERE type = :type AND name = :name",
+                    "args": [
+                        [
+                            ":type",
+                            "table"
+                        ],
+                        [
+                            ":name",
+                            "rupal_test_schema_keys"
+                        ]
+                    ]
+                },
+                {
+                    "sql": "CREATE TABLE \"rupal_test_schema_keys\" (\n\"a\" VARCHAR(255) NOT NULL DEFAULT '', \n\"b\" VARCHAR(255) NOT NULL DEFAULT '', \n\"c\" INTEGER NOT NULL DEFAULT 0, \n\"d\" TEXT DEFAULT NULL, \n\"e\" VARCHAR(100) DEFAULT NULL, \n PRIMARY KEY (\"a\", \"c\")\n)",
+                    "args": []
+                },
+                {
+                    "sql": "CREATE UNIQUE INDEX \"main\".\"rupal_test_schema_keys_b_c\" ON \"rupal_test_schema_keys\" (\"b\", \"c\")",
+                    "args": []
+                },
+                {
+                    "sql": "CREATE INDEX \"main\".\"rupal_test_schema_keys_a_idx\" ON \"rupal_test_schema_keys\" (\"a\")",
+                    "args": []
+                },
+                {
+                    "sql": "CREATE INDEX \"main\".\"rupal_test_schema_keys_d_prefix\" ON \"rupal_test_schema_keys\" (\"d\")",
+                    "args": []
+                },
+                {
+                    "sql": "CREATE INDEX \"main\".\"rupal_test_schema_keys_multi\" ON \"rupal_test_schema_keys\" (\"c\", \"a\", \"e\")",
+                    "args": []
+                }
+            ],
+            "introspection": {
+                "columns": [
+                    {
+                        "cid": "0",
+                        "name": "a",
+                        "type": "VARCHAR(255)",
+                        "notnull": "1",
+                        "dflt_value": "''",
+                        "pk": "1"
+                    },
+                    {
+                        "cid": "1",
+                        "name": "b",
+                        "type": "VARCHAR(255)",
+                        "notnull": "1",
+                        "dflt_value": "''",
+                        "pk": "0"
+                    },
+                    {
+                        "cid": "2",
+                        "name": "c",
+                        "type": "INTEGER",
+                        "notnull": "1",
+                        "dflt_value": "0",
+                        "pk": "2"
+                    },
+                    {
+                        "cid": "3",
+                        "name": "d",
+                        "type": "TEXT",
+                        "notnull": "0",
+                        "dflt_value": "NULL",
+                        "pk": "0"
+                    },
+                    {
+                        "cid": "4",
+                        "name": "e",
+                        "type": "VARCHAR(100)",
+                        "notnull": "0",
+                        "dflt_value": "NULL",
+                        "pk": "0"
+                    }
+                ],
+                "indexes": [
+                    {
+                        "name": "rupal_test_schema_keys_a_idx",
+                        "sql": "CREATE INDEX \"rupal_test_schema_keys_a_idx\" ON \"rupal_test_schema_keys\" (\"a\")"
+                    },
+                    {
+                        "name": "rupal_test_schema_keys_b_c",
+                        "sql": "CREATE UNIQUE INDEX \"rupal_test_schema_keys_b_c\" ON \"rupal_test_schema_keys\" (\"b\", \"c\")"
+                    },
+                    {
+                        "name": "rupal_test_schema_keys_d_prefix",
+                        "sql": "CREATE INDEX \"rupal_test_schema_keys_d_prefix\" ON \"rupal_test_schema_keys\" (\"d\")"
+                    },
+                    {
+                        "name": "rupal_test_schema_keys_multi",
+                        "sql": "CREATE INDEX \"rupal_test_schema_keys_multi\" ON \"rupal_test_schema_keys\" (\"c\", \"a\", \"e\")"
+                    },
+                    {
+                        "name": "sqlite_autoindex_rupal_test_schema_keys_1",
+                        "sql": null
+                    }
+                ]
+            }
+        },
+        {
+            "table": "rupal_test_schema_big",
+            "spec": {
+                "fields": {
+                    "id": {
+                        "type": "serial",
+                        "not null": true,
+                        "unsigned": true,
+                        "size": "big"
+                    },
+                    "name": {
+                        "type": "varchar",
+                        "not null": true,
+                        "default": "it's",
+                        "length": 32,
+                        "binary": false
+                    }
+                },
+                "primary key": [
+                    "id"
+                ],
+                "unique keys": {
+                    "name": [
+                        "name"
+                    ]
+                }
+            },
+            "statements": [
+                "CREATE TABLE {rupal_test_schema_big} (\n\"id\" INTEGER PRIMARY KEY AUTOINCREMENT CHECK (\"id\">= 0), \n\"name\" VARCHAR(32) COLLATE NOCASE_UTF8 NOT NULL DEFAULT 'it''s'\n)\n",
+                "CREATE UNIQUE INDEX [main].[rupal_test_schema_big_name] ON [rupal_test_schema_big] ([name])\n"
+            ],
+            "statements_sql": [
+                "CREATE TABLE \"rupal_test_schema_big\" (\n\"id\" INTEGER PRIMARY KEY AUTOINCREMENT CHECK (\"id\">= 0), \n\"name\" VARCHAR(32) COLLATE NOCASE_UTF8 NOT NULL DEFAULT 'it''s'\n)",
+                "CREATE UNIQUE INDEX \"main\".\"rupal_test_schema_big_name\" ON \"rupal_test_schema_big\" (\"name\")"
+            ],
+            "statements_prefixed_sql": [
+                "CREATE TABLE \"pfx_\".\"rupal_test_schema_big\" (\n\"id\" INTEGER PRIMARY KEY AUTOINCREMENT CHECK (\"id\">= 0), \n\"name\" VARCHAR(32) COLLATE NOCASE_UTF8 NOT NULL DEFAULT 'it''s'\n)",
+                "CREATE UNIQUE INDEX \"pfx_\".\"rupal_test_schema_big_name\" ON \"rupal_test_schema_big\" (\"name\")"
+            ],
+            "executed": [
+                {
+                    "sql": "SELECT 1 FROM \"main\".sqlite_master WHERE type = :type AND name = :name",
+                    "args": [
+                        [
+                            ":type",
+                            "table"
+                        ],
+                        [
+                            ":name",
+                            "rupal_test_schema_big"
+                        ]
+                    ]
+                },
+                {
+                    "sql": "CREATE TABLE \"rupal_test_schema_big\" (\n\"id\" INTEGER PRIMARY KEY AUTOINCREMENT CHECK (\"id\">= 0), \n\"name\" VARCHAR(32) COLLATE NOCASE_UTF8 NOT NULL DEFAULT 'it''s'\n)",
+                    "args": []
+                },
+                {
+                    "sql": "CREATE UNIQUE INDEX \"main\".\"rupal_test_schema_big_name\" ON \"rupal_test_schema_big\" (\"name\")",
+                    "args": []
+                }
+            ],
+            "introspection": {
+                "columns": [
+                    {
+                        "cid": "0",
+                        "name": "id",
+                        "type": "INTEGER",
+                        "notnull": "0",
+                        "dflt_value": null,
+                        "pk": "1"
+                    },
+                    {
+                        "cid": "1",
+                        "name": "name",
+                        "type": "VARCHAR(32)",
+                        "notnull": "1",
+                        "dflt_value": "'it''s'",
+                        "pk": "0"
+                    }
+                ],
+                "indexes": [
+                    {
+                        "name": "rupal_test_schema_big_name",
+                        "sql": "CREATE UNIQUE INDEX \"rupal_test_schema_big_name\" ON \"rupal_test_schema_big\" (\"name\")"
+                    }
+                ]
+            }
+        }
+    ],
+    "like": [
+        {
+            "input": "50%_off",
+            "escaped": "50\\%\\_off"
+        },
+        {
+            "input": "a\\b",
+            "escaped": "a\\\\b"
+        },
+        {
+            "input": "plain",
+            "escaped": "plain"
+        },
+        {
+            "input": "%%",
+            "escaped": "\\%\\%"
+        },
+        {
+            "input": "_x_",
+            "escaped": "\\_x\\_"
+        }
+    ],
+    "prefix_tables": {
+        "plain": "SELECT * FROM \"node\" n JOIN \"users\" u",
+        "prefixed": "SELECT * FROM \"pfx_\".\"node\" n JOIN \"pfx_\".\"users\" u",
+        "quote_identifiers": "SELECT \"a\".\"b\" FROM \"c\""
+    },
+    "final_rows": {
+        "rupal_test_node": [
+            {
+                "nid": "1",
+                "type": "article",
+                "title": "Merged",
+                "uid": "1",
+                "status": "0",
+                "created": "101"
+            },
+            {
+                "nid": "2",
+                "type": "page",
+                "title": "Renamed",
+                "uid": "2",
+                "status": "1",
+                "created": "205"
+            },
+            {
+                "nid": "3",
+                "type": "article",
+                "title": "Renamed",
+                "uid": "2",
+                "status": "0",
+                "created": "300"
+            },
+            {
+                "nid": "4",
+                "type": "article",
+                "title": "X",
+                "uid": "3",
+                "status": "1",
+                "created": "800"
+            },
+            {
+                "nid": "5",
+                "type": "page",
+                "title": "Contact",
+                "uid": "9",
+                "status": "1",
+                "created": "505"
+            }
+        ],
+        "rupal_test_users": [
+            {
+                "uid": "0",
+                "name": ""
+            },
+            {
+                "uid": "1",
+                "name": "admin2"
+            },
+            {
+                "uid": "2",
+                "name": "editor"
+            },
+            {
+                "uid": "3",
+                "name": "writer"
+            },
+            {
+                "uid": "4",
+                "name": "50%_off"
+            },
+            {
+                "uid": "9",
+                "name": "commented"
+            },
+            {
+                "uid": "20",
+                "name": "merged"
+            }
+        ],
+        "rupal_test_kv": [],
+        "rupal_test_copy": []
+    },
+    "schema_ops": [
+        {
+            "name": "table_exists_true",
+            "result": true,
+            "error": null,
+            "executed": [
+                {
+                    "sql": "SELECT 1 FROM \"main\".sqlite_master WHERE type = :type AND name = :name",
+                    "args": [
+                        [
+                            ":type",
+                            "table"
+                        ],
+                        [
+                            ":name",
+                            "rupal_test_schema_keys"
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "table_exists_false",
+            "result": false,
+            "error": null,
+            "executed": [
+                {
+                    "sql": "SELECT 1 FROM \"main\".sqlite_master WHERE type = :type AND name = :name",
+                    "args": [
+                        [
+                            ":type",
+                            "table"
+                        ],
+                        [
+                            ":name",
+                            "rupal_test_missing"
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "field_exists_true",
+            "result": true,
+            "error": null,
+            "executed": [
+                {
+                    "sql": "PRAGMA \"main\".table_xinfo(\"rupal_test_schema_keys\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_list(\"rupal_test_schema_keys\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_multi\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_d_prefix\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_a_idx\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_b_c\")",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "field_exists_false",
+            "result": false,
+            "error": null,
+            "executed": [
+                {
+                    "sql": "PRAGMA \"main\".table_xinfo(\"rupal_test_schema_keys\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_list(\"rupal_test_schema_keys\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_multi\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_d_prefix\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_a_idx\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_b_c\")",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "index_exists_true",
+            "result": true,
+            "error": null,
+            "executed": [
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_a_idx\")",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "index_exists_false",
+            "result": false,
+            "error": null,
+            "executed": [
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_nope\")",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "add_field",
+            "result": null,
+            "error": null,
+            "executed": [
+                {
+                    "sql": "SELECT 1 FROM \"main\".sqlite_master WHERE type = :type AND name = :name",
+                    "args": [
+                        [
+                            ":type",
+                            "table"
+                        ],
+                        [
+                            ":name",
+                            "rupal_test_schema_keys"
+                        ]
+                    ]
+                },
+                {
+                    "sql": "PRAGMA \"main\".table_xinfo(\"rupal_test_schema_keys\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_list(\"rupal_test_schema_keys\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_multi\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_d_prefix\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_a_idx\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_b_c\")",
+                    "args": []
+                },
+                {
+                    "sql": "ALTER TABLE \"rupal_test_schema_keys\" ADD \"f_new\" INTEGER NULL DEFAULT 5",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "add_field_varchar",
+            "result": null,
+            "error": null,
+            "executed": [
+                {
+                    "sql": "SELECT 1 FROM \"main\".sqlite_master WHERE type = :type AND name = :name",
+                    "args": [
+                        [
+                            ":type",
+                            "table"
+                        ],
+                        [
+                            ":name",
+                            "rupal_test_schema_keys"
+                        ]
+                    ]
+                },
+                {
+                    "sql": "PRAGMA \"main\".table_xinfo(\"rupal_test_schema_keys\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_list(\"rupal_test_schema_keys\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_multi\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_d_prefix\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_a_idx\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_b_c\")",
+                    "args": []
+                },
+                {
+                    "sql": "ALTER TABLE \"rupal_test_schema_keys\" ADD \"g_new\" VARCHAR(20) NOT NULL DEFAULT 'x'",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "add_index",
+            "result": null,
+            "error": null,
+            "executed": [
+                {
+                    "sql": "SELECT 1 FROM \"main\".sqlite_master WHERE type = :type AND name = :name",
+                    "args": [
+                        [
+                            ":type",
+                            "table"
+                        ],
+                        [
+                            ":name",
+                            "rupal_test_schema_keys"
+                        ]
+                    ]
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_f_new_idx\")",
+                    "args": []
+                },
+                {
+                    "sql": "CREATE INDEX \"main\".\"rupal_test_schema_keys_f_new_idx\" ON \"rupal_test_schema_keys\" (\"f_new\")",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "add_index_prefix",
+            "result": null,
+            "error": null,
+            "executed": [
+                {
+                    "sql": "SELECT 1 FROM \"main\".sqlite_master WHERE type = :type AND name = :name",
+                    "args": [
+                        [
+                            ":type",
+                            "table"
+                        ],
+                        [
+                            ":name",
+                            "rupal_test_schema_keys"
+                        ]
+                    ]
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_e_prefix\")",
+                    "args": []
+                },
+                {
+                    "sql": "CREATE INDEX \"main\".\"rupal_test_schema_keys_e_prefix\" ON \"rupal_test_schema_keys\" (\"e\")",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "drop_index",
+            "result": true,
+            "error": null,
+            "executed": [
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_f_new_idx\")",
+                    "args": []
+                },
+                {
+                    "sql": "DROP INDEX \"main\".\"rupal_test_schema_keys_f_new_idx\"",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "drop_index_missing",
+            "result": false,
+            "error": null,
+            "executed": [
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_f_new_idx\")",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "drop_field",
+            "result": true,
+            "error": null,
+            "executed": [
+                {
+                    "sql": "PRAGMA \"main\".table_xinfo(\"rupal_test_schema_keys\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_list(\"rupal_test_schema_keys\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_e_prefix\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_multi\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_d_prefix\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_a_idx\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_b_c\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".table_xinfo(\"rupal_test_schema_keys\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_list(\"rupal_test_schema_keys\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_e_prefix\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_multi\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_d_prefix\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_a_idx\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_b_c\")",
+                    "args": []
+                },
+                {
+                    "sql": "SELECT 1 FROM \"main\".sqlite_master WHERE type = :type AND name = :name",
+                    "args": [
+                        [
+                            ":type",
+                            "table"
+                        ],
+                        [
+                            ":name",
+                            "rupal_test_schema_keys_0"
+                        ]
+                    ]
+                },
+                {
+                    "sql": "SELECT 1 FROM \"main\".sqlite_master WHERE type = :type AND name = :name",
+                    "args": [
+                        [
+                            ":type",
+                            "table"
+                        ],
+                        [
+                            ":name",
+                            "rupal_test_schema_keys_0"
+                        ]
+                    ]
+                },
+                {
+                    "sql": "CREATE TABLE \"rupal_test_schema_keys_0\" (\n\"a\" VARCHAR(255) NOT NULL DEFAULT '', \n\"b\" VARCHAR(255) NOT NULL DEFAULT '', \n\"c\" INTEGER NOT NULL DEFAULT 0, \n\"d\" TEXT NULL DEFAULT NULL, \n\"e\" VARCHAR(100) NULL DEFAULT NULL, \n\"f_new\" INTEGER NULL DEFAULT 5, \n PRIMARY KEY (\"a\", \"c\")\n)",
+                    "args": []
+                },
+                {
+                    "sql": "CREATE UNIQUE INDEX \"main\".\"rupal_test_schema_keys_0_b_c\" ON \"rupal_test_schema_keys_0\" (\"b\", \"c\")",
+                    "args": []
+                },
+                {
+                    "sql": "CREATE INDEX \"main\".\"rupal_test_schema_keys_0_e_prefix\" ON \"rupal_test_schema_keys_0\" (\"e\")",
+                    "args": []
+                },
+                {
+                    "sql": "CREATE INDEX \"main\".\"rupal_test_schema_keys_0_multi\" ON \"rupal_test_schema_keys_0\" (\"c\", \"a\", \"e\")",
+                    "args": []
+                },
+                {
+                    "sql": "CREATE INDEX \"main\".\"rupal_test_schema_keys_0_d_prefix\" ON \"rupal_test_schema_keys_0\" (\"d\")",
+                    "args": []
+                },
+                {
+                    "sql": "CREATE INDEX \"main\".\"rupal_test_schema_keys_0_a_idx\" ON \"rupal_test_schema_keys_0\" (\"a\")",
+                    "args": []
+                },
+                {
+                    "sql": "INSERT INTO \"rupal_test_schema_keys_0\" (\"a\", \"b\", \"c\", \"d\", \"e\", \"f_new\") SELECT \"rupal_test_schema_keys\".\"a\" AS \"a\", \"rupal_test_schema_keys\".\"b\" AS \"b\", \"rupal_test_schema_keys\".\"c\" AS \"c\", \"rupal_test_schema_keys\".\"d\" AS \"d\", \"rupal_test_schema_keys\".\"e\" AS \"e\", \"rupal_test_schema_keys\".\"f_new\" AS \"f_new\"\nFROM\n\"rupal_test_schema_keys\" \"rupal_test_schema_keys\"",
+                    "args": []
+                },
+                {
+                    "sql": "SELECT COUNT(*) FROM \"rupal_test_schema_keys\"",
+                    "args": []
+                },
+                {
+                    "sql": "SELECT COUNT(*) FROM \"rupal_test_schema_keys_0\"",
+                    "args": []
+                },
+                {
+                    "sql": "SELECT 1 FROM \"main\".sqlite_master WHERE type = :type AND name = :name",
+                    "args": [
+                        [
+                            ":type",
+                            "table"
+                        ],
+                        [
+                            ":name",
+                            "rupal_test_schema_keys"
+                        ]
+                    ]
+                },
+                {
+                    "sql": "DROP TABLE \"rupal_test_schema_keys\"",
+                    "args": []
+                },
+                {
+                    "sql": "SELECT 1 FROM \"main\".sqlite_master WHERE type = :type AND name = :name",
+                    "args": [
+                        [
+                            ":type",
+                            "table"
+                        ],
+                        [
+                            ":name",
+                            "rupal_test_schema_keys_0"
+                        ]
+                    ]
+                },
+                {
+                    "sql": "SELECT 1 FROM \"main\".sqlite_master WHERE type = :type AND name = :name",
+                    "args": [
+                        [
+                            ":type",
+                            "table"
+                        ],
+                        [
+                            ":name",
+                            "rupal_test_schema_keys"
+                        ]
+                    ]
+                },
+                {
+                    "sql": "PRAGMA \"main\".table_xinfo(\"rupal_test_schema_keys_0\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_list(\"rupal_test_schema_keys_0\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_0_a_idx\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_0_d_prefix\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_0_multi\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_0_e_prefix\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_0_b_c\")",
+                    "args": []
+                },
+                {
+                    "sql": "ALTER TABLE \"rupal_test_schema_keys_0\" RENAME TO \"rupal_test_schema_keys\"",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_0_b_c\")",
+                    "args": []
+                },
+                {
+                    "sql": "DROP INDEX \"main\".\"rupal_test_schema_keys_0_b_c\"",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_0_a_idx\")",
+                    "args": []
+                },
+                {
+                    "sql": "DROP INDEX \"main\".\"rupal_test_schema_keys_0_a_idx\"",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_0_d_prefix\")",
+                    "args": []
+                },
+                {
+                    "sql": "DROP INDEX \"main\".\"rupal_test_schema_keys_0_d_prefix\"",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_0_multi\")",
+                    "args": []
+                },
+                {
+                    "sql": "DROP INDEX \"main\".\"rupal_test_schema_keys_0_multi\"",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_0_e_prefix\")",
+                    "args": []
+                },
+                {
+                    "sql": "DROP INDEX \"main\".\"rupal_test_schema_keys_0_e_prefix\"",
+                    "args": []
+                },
+                {
+                    "sql": "CREATE UNIQUE INDEX \"main\".\"rupal_test_schema_keys_b_c\" ON \"rupal_test_schema_keys\" (\"b\", \"c\")",
+                    "args": []
+                },
+                {
+                    "sql": "CREATE INDEX \"main\".\"rupal_test_schema_keys_a_idx\" ON \"rupal_test_schema_keys\" (\"a\")",
+                    "args": []
+                },
+                {
+                    "sql": "CREATE INDEX \"main\".\"rupal_test_schema_keys_d_prefix\" ON \"rupal_test_schema_keys\" (\"d\")",
+                    "args": []
+                },
+                {
+                    "sql": "CREATE INDEX \"main\".\"rupal_test_schema_keys_multi\" ON \"rupal_test_schema_keys\" (\"c\", \"a\", \"e\")",
+                    "args": []
+                },
+                {
+                    "sql": "CREATE INDEX \"main\".\"rupal_test_schema_keys_e_prefix\" ON \"rupal_test_schema_keys\" (\"e\")",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "drop_field_missing",
+            "result": false,
+            "error": null,
+            "executed": [
+                {
+                    "sql": "PRAGMA \"main\".table_xinfo(\"rupal_test_schema_keys\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_list(\"rupal_test_schema_keys\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_e_prefix\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_multi\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_d_prefix\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_a_idx\")",
+                    "args": []
+                },
+                {
+                    "sql": "PRAGMA \"main\".index_info(\"rupal_test_schema_keys_b_c\")",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "introspect_after",
+            "result": "{\"columns\":[{\"cid\":\"0\",\"name\":\"a\",\"type\":\"VARCHAR(255)\",\"notnull\":\"1\",\"dflt_value\":\"''\",\"pk\":\"1\"},{\"cid\":\"1\",\"name\":\"b\",\"type\":\"VARCHAR(255)\",\"notnull\":\"1\",\"dflt_value\":\"''\",\"pk\":\"0\"},{\"cid\":\"2\",\"name\":\"c\",\"type\":\"INTEGER\",\"notnull\":\"1\",\"dflt_value\":\"0\",\"pk\":\"2\"},{\"cid\":\"3\",\"name\":\"d\",\"type\":\"TEXT\",\"notnull\":\"0\",\"dflt_value\":\"NULL\",\"pk\":\"0\"},{\"cid\":\"4\",\"name\":\"e\",\"type\":\"VARCHAR(100)\",\"notnull\":\"0\",\"dflt_value\":\"NULL\",\"pk\":\"0\"},{\"cid\":\"5\",\"name\":\"f_new\",\"type\":\"INTEGER\",\"notnull\":\"0\",\"dflt_value\":\"5\",\"pk\":\"0\"}],\"indexes\":[{\"name\":\"rupal_test_schema_keys_a_idx\",\"sql\":\"CREATE INDEX \\\"rupal_test_schema_keys_a_idx\\\" ON \\\"rupal_test_schema_keys\\\" (\\\"a\\\")\"},{\"name\":\"rupal_test_schema_keys_b_c\",\"sql\":\"CREATE UNIQUE INDEX \\\"rupal_test_schema_keys_b_c\\\" ON \\\"rupal_test_schema_keys\\\" (\\\"b\\\", \\\"c\\\")\"},{\"name\":\"rupal_test_schema_keys_d_prefix\",\"sql\":\"CREATE INDEX \\\"rupal_test_schema_keys_d_prefix\\\" ON \\\"rupal_test_schema_keys\\\" (\\\"d\\\")\"},{\"name\":\"rupal_test_schema_keys_e_prefix\",\"sql\":\"CREATE INDEX \\\"rupal_test_schema_keys_e_prefix\\\" ON \\\"rupal_test_schema_keys\\\" (\\\"e\\\")\"},{\"name\":\"rupal_test_schema_keys_multi\",\"sql\":\"CREATE INDEX \\\"rupal_test_schema_keys_multi\\\" ON \\\"rupal_test_schema_keys\\\" (\\\"c\\\", \\\"a\\\", \\\"e\\\")\"},{\"name\":\"sqlite_autoindex_rupal_test_schema_keys_1\",\"sql\":null}]}",
+            "error": null,
+            "executed": [
+                {
+                    "sql": "PRAGMA table_info(\"rupal_test_schema_keys\")",
+                    "args": []
+                },
+                {
+                    "sql": "SELECT name, sql FROM sqlite_master WHERE tbl_name = :t AND type = 'index' ORDER BY name",
+                    "args": [
+                        [
+                            ":t",
+                            "rupal_test_schema_keys"
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "drop_table",
+            "result": true,
+            "error": null,
+            "executed": [
+                {
+                    "sql": "SELECT 1 FROM \"main\".sqlite_master WHERE type = :type AND name = :name",
+                    "args": [
+                        [
+                            ":type",
+                            "table"
+                        ],
+                        [
+                            ":name",
+                            "rupal_test_schema_keys"
+                        ]
+                    ]
+                },
+                {
+                    "sql": "DROP TABLE \"rupal_test_schema_keys\"",
+                    "args": []
+                }
+            ]
+        },
+        {
+            "name": "drop_table_missing",
+            "result": false,
+            "error": null,
+            "executed": [
+                {
+                    "sql": "SELECT 1 FROM \"main\".sqlite_master WHERE type = :type AND name = :name",
+                    "args": [
+                        [
+                            ":type",
+                            "table"
+                        ],
+                        [
+                            ":name",
+                            "rupal_test_schema_keys"
+                        ]
+                    ]
+                }
+            ]
+        }
+    ]
+}

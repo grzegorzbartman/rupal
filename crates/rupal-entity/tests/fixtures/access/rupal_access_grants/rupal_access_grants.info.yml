@@ -1,0 +1,7 @@
+name: 'Rupal access grants (test)'
+type: module
+description: 'Node access grants for the Rupal access parity test (scratch site only).'
+package: Testing
+core_version_requirement: ^12
+dependencies:
+  - drupal:node

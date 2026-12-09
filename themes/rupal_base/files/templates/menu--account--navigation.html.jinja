@@ -1,0 +1,26 @@
+{#- The account menu in the footer of the Navigation sidebar: one item with the user icon that opens a flyout with the links
+    ("My account", "Log out"). Behavior: js/sidebar.js. -#}
+{% if items %}
+  {% set ns = namespace(label=none) %}
+  {% for key, item in items|items %}
+    {% if key == 'user.page' %}{% set ns.label = item.title %}{% endif %}
+  {% endfor %}
+  {% set label = ns.label or 'Account'|t %}
+  <ul class="r-nav__list r-nav__list--account">
+    <li class="r-nav__item r-nav__item--parent">
+      <details class="r-nav__disclosure" data-r-nav-disclosure>
+        <summary class="r-nav__button">
+          <span class="r-nav__icon r-icon--user-page" aria-hidden="true"></span><span class="r-nav__label">{{ label }}</span><span class="r-nav__chevron" aria-hidden="true"></span>
+        </summary>
+        <div class="r-nav__flyout r-nav__flyout--account">
+          <p class="r-nav__flyout-title">{{ label }}</p>
+          <ul class="r-nav__sub r-nav__sub--level-2">
+            {% for key, item in items|items %}
+              <li class="r-nav__sub-item">{{ link(item.title, item.url, {'class': ['r-nav__sub-link', 'is-active' if item.in_active_trail else none], 'aria-current': 'page' if item.in_active_trail else none}) }}</li>
+            {% endfor %}
+          </ul>
+        </div>
+      </details>
+    </li>
+  </ul>
+{% endif %}

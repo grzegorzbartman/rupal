@@ -1,0 +1,171 @@
+# Default config of `default_admin` (Rupal): `install` is
+# installed with the extension, `optional` when its dependencies are met.
+# Config names and keys are Drupal's.
+install:
+  default_admin.settings:
+    preset_accent_color: blue
+    preset_focus_color: default
+    enable_dark_mode: auto
+    high_contrast_mode: false
+    accent_color: ''
+    focus_color: ''
+    layout_density: default
+    show_description_toggle: false
+    show_user_theme_settings: false
+optional:
+  block.block.default_admin_breadcrumbs:
+    langcode: en
+    status: true
+    dependencies:
+      module:
+        - system
+      theme:
+        - default_admin
+    id: default_admin_breadcrumbs
+    theme: default_admin
+    region: breadcrumb
+    weight: 0
+    provider: null
+    plugin: system_breadcrumb_block
+    settings:
+      id: system_breadcrumb_block
+      label: Breadcrumbs
+      label_display: '0'
+      provider: system
+    visibility: {}
+  block.block.default_admin_content:
+    langcode: en
+    status: true
+    dependencies:
+      module:
+        - system
+      theme:
+        - default_admin
+    id: default_admin_content
+    theme: default_admin
+    region: content
+    weight: 0
+    provider: null
+    plugin: system_main_block
+    settings:
+      id: system_main_block
+      label: 'Main page content'
+      label_display: '0'
+      provider: system
+    visibility: {}
+  block.block.default_admin_help:
+    langcode: en
+    status: true
+    dependencies:
+      module:
+        - help
+      theme:
+        - default_admin
+    id: default_admin_help
+    theme: default_admin
+    region: help
+    weight: 0
+    provider: null
+    plugin: help_block
+    settings:
+      id: help_block
+      label: Help
+      label_display: '0'
+      provider: help
+    visibility: {}
+  block.block.default_admin_local_actions:
+    langcode: en
+    status: true
+    dependencies:
+      theme:
+        - default_admin
+    id: default_admin_local_actions
+    theme: default_admin
+    region: content
+    weight: -10
+    provider: null
+    plugin: local_actions_block
+    settings:
+      id: local_actions_block
+      label: 'Primary admin actions'
+      label_display: '0'
+      provider: core
+    visibility: {}
+  block.block.default_admin_messages:
+    langcode: en
+    status: true
+    dependencies:
+      module:
+        - system
+      theme:
+        - default_admin
+    id: default_admin_messages
+    theme: default_admin
+    region: highlighted
+    weight: 0
+    provider: null
+    plugin: system_messages_block
+    settings:
+      id: system_messages_block
+      label: 'Status messages'
+      label_display: '0'
+      provider: system
+    visibility: {}
+  block.block.default_admin_page_title:
+    langcode: en
+    status: true
+    dependencies:
+      theme:
+        - default_admin
+    id: default_admin_page_title
+    theme: default_admin
+    region: header
+    weight: -30
+    provider: null
+    plugin: page_title_block
+    settings:
+      id: page_title_block
+      label: 'Page title'
+      label_display: '0'
+      provider: core
+    visibility: {}
+  block.block.default_admin_primary_local_tasks:
+    langcode: en
+    status: true
+    dependencies:
+      theme:
+        - default_admin
+    id: default_admin_primary_local_tasks
+    theme: default_admin
+    region: header
+    weight: 0
+    provider: null
+    plugin: local_tasks_block
+    settings:
+      id: local_tasks_block
+      label: 'Primary tabs'
+      label_display: '0'
+      provider: core
+      primary: true
+      secondary: false
+    visibility: {}
+  block.block.default_admin_secondary_local_tasks:
+    langcode: en
+    status: true
+    dependencies:
+      theme:
+        - default_admin
+    id: default_admin_secondary_local_tasks
+    theme: default_admin
+    region: pre_content
+    weight: 0
+    provider: null
+    plugin: local_tasks_block
+    settings:
+      id: local_tasks_block
+      label: 'Secondary tabs'
+      label_display: '0'
+      provider: core
+      primary: false
+      secondary: true
+    visibility: {}

@@ -1,0 +1,17 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "items": {
+                    "__php_object": "ItemsIteratorCountable"
+                }
+            },
+            "config": {},
+            "objects": [
+                "ItemsIteratorCountable"
+            ],
+            "skip": "php-object: ItemsIteratorCountable"
+        }
+    ]
+}

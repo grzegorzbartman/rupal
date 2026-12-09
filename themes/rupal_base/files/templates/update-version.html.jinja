@@ -1,0 +1,8 @@
+{# update_version: one release of a project (version: version, release_link, date; title; attributes; core_compatibility_details). #}
+<div{{ attributes.addClass('r-project-update__version') }}>
+  <span class="r-project-update__version-title">{{ title }}</span>
+  <a href="{{ version.release_link }}">{{ version.version }}</a>
+  {% if version.date %}<span class="r-project-update__version-date">({{ version.date|format_date('custom', 'Y-M-d') }})</span>{% endif %}
+  <a href="{{ version.release_link }}" class="r-project-update__notes">{{ 'Release notes'|t }}<span class="r-visually-hidden"> {{ title }} {{ version.version }}</span></a>
+  {% if core_compatibility_details %}{{ core_compatibility_details }}{% endif %}
+</div>

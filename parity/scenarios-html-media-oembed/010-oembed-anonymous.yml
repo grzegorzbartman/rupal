@@ -1,0 +1,11 @@
+# The oembed formatter: the article
+# "oEmbed parity node" (alias /oembed-node) references a remote_video media
+# item whose default display uses the oembed formatter (an iframe to
+# media.oembed_iframe with the IFrameUrlHelper hash). Set up with
+# parity/journeys/media/oembed_node.py up (the oEmbed fixture server must run),
+# remove with oembed_node.py down. Run with scripts/parity-html-admin.sh and the
+# scratch site variables, SCENARIOS=parity/scenarios-html-media-oembed.
+name: oembed-anonymous
+user: anonymous
+requests:
+  - GET /oembed-node

@@ -1,0 +1,46 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "array": [
+                    1,
+                    4
+                ],
+                "string": "foo",
+                "number": 1000,
+                "to_string_able": {
+                    "__php_object": "Twig\\Tests\\ToStringStub"
+                },
+                "countable": {
+                    "__php_object": "Twig\\Tests\\CountableStub"
+                },
+                "iterator_aggregate": {
+                    "__php_object": "Twig\\Tests\\IteratorAggregateStub"
+                },
+                "null": null,
+                "magic": {
+                    "__php_object": "Twig\\Tests\\MagicCallStub"
+                },
+                "non_countable": {},
+                "simple_xml_element": {
+                    "__php_object": "SimpleXMLElement"
+                },
+                "iterator": {
+                    "__php_object": "Twig\\Tests\\SimpleIteratorForTesting"
+                }
+            },
+            "config": {},
+            "objects": [
+                "Twig\\Tests\\ToStringStub",
+                "Twig\\Tests\\CountableStub",
+                "Twig\\Tests\\IteratorAggregateStub",
+                "Twig\\Tests\\MagicCallStub",
+                "stdClass",
+                "SimpleXMLElement",
+                "Twig\\Tests\\SimpleIteratorForTesting"
+            ],
+            "skip": "php-object: Twig\\Tests\\ToStringStub"
+        }
+    ]
+}

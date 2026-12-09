@@ -1,0 +1,64 @@
+[package]
+name = "rupal-http"
+description = "Rupal HTTP layer: axum app with Drupal's middleware order (trusted host, sessions, routing, access checks, exceptions) and the web server rules for static files."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[features]
+# The legacy Drupal-theme path: sites on a Drupal theme, the
+# `system.css_asset`/`system.js_asset` aggregates and every file of a Drupal docroot.
+drupal-themes = ["dep:rupal-asset", "rupal-asset/drupal-themes", "rupal-page/drupal-themes"]
+
+[dependencies]
+arc-swap = "1"
+axum = "0.8"
+fancy-regex = "0.20"
+rupal-access = { path = "../rupal-access" }
+rupal-asset = { path = "../rupal-asset", optional = true }
+rupal-component.workspace = true
+rupal-config = { path = "../rupal-config" }
+rupal-cron = { path = "../rupal-cron" }
+rupal-entity = { path = "../rupal-entity" }
+rupal-extension = { path = "../rupal-extension" }
+rupal-database = { path = "../rupal-database" }
+rupal-file = { path = "../rupal-file" }
+rupal-kernel = { path = "../rupal-kernel" }
+rupal-logger = { path = "../rupal-logger" }
+rupal-keyvalue = { path = "../rupal-keyvalue" }
+rupal-menu = { path = "../rupal-menu" }
+rupal-page = { path = "../rupal-page" }
+# Rupal themes: embedded assets, BigPipe off.
+rupal-template = { path = "../rupal-template" }
+rupal-page-cache = { path = "../rupal-page-cache" }
+rupal-cache = { path = "../rupal-cache" }
+rupal-password = { path = "../rupal-password" }
+rupal-php-compat = { path = "../rupal-php-compat" }
+inventory = "0.3"
+rupal-render = { path = "../rupal-render" }
+rupal-typed-data = { path = "../rupal-typed-data" }
+rupal-routing = { path = "../rupal-routing" }
+rupal-session = { path = "../rupal-session" }
+rupal-string-translation = { path = "../rupal-string-translation" }
+rupal-update = { path = "../rupal-update" }
+rupal-yaml = { path = "../rupal-yaml" }
+serde_json = { workspace = true, features = ["preserve_order"] }
+thiserror.workspace = true
+futures = "0.3"
+rand = "0.8"
+tokio = { version = "1", features = ["fs", "net", "rt", "sync", "time"] }
+tower = { version = "0.5", features = ["util"] }
+
+[dev-dependencies]
+rupal-test-support = { path = "../rupal-test-support" }
+http-body-util = "0.1"
+rupal-yaml = { path = "../rupal-yaml" }
+tempfile = "3"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "fs"] }
+tower = { version = "0.5", features = ["util"] }

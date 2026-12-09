@@ -1,0 +1,21 @@
+_meta:
+  version: '1.0'
+  entity_type: 'taxonomy_term'
+  uuid: 'b326cdad-6b5b-5676-832c-a17f0bb4d315'
+  bundle: 'tags'
+  default_langcode: 'en'
+default:
+  name:
+    -
+      value: 'Healthy'
+  weight:
+    -
+      value: 5
+  status:
+    -
+      value: true
+translations:
+  es:
+    name:
+      -
+        value: 'Saludable'

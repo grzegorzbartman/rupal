@@ -1,0 +1,29 @@
+[package]
+name = "rupal-menu"
+description = "Rupal menu system: menu link discovery and the menu_tree table (rebuild, load), MenuLinkTree (parameters, manipulators, build), local tasks, local actions, path-based breadcrumbs."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+rupal-component.workspace = true
+rupal-cache = { path = "../rupal-cache" }
+rupal-database = { path = "../rupal-database" }
+rupal-extension = { path = "../rupal-extension" }
+rupal-php-compat = { path = "../rupal-php-compat" }
+rupal-render = { path = "../rupal-render" }
+rupal-routing = { path = "../rupal-routing" }
+rupal-string-translation = { path = "../rupal-string-translation" }
+rupal-yaml = { path = "../rupal-yaml" }
+thiserror.workspace = true
+
+[dev-dependencies]
+rupal-test-support = { path = "../rupal-test-support" }
+serde_json = { workspace = true, features = ["preserve_order"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }

@@ -1,0 +1,14 @@
+# DDEV config for the PHP reference site (Drupal 12.0.0-rc1).
+# scripts/env-up.sh copies this file to /home/dev/rupal-ref/.ddev/config.yaml.
+name: rupal-ref
+type: drupal12
+docroot: web
+php_version: "8.5"
+webserver_type: nginx-fpm
+xdebug_enabled: false
+database:
+    type: mysql
+    version: "8.0"
+composer_version: "2"
+nodejs_version: "24"
+# The repository is mounted read-only so that the container can run reference/*.php.

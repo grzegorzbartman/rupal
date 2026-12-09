@@ -1,0 +1,64 @@
+_meta:
+  version: '1.0'
+  entity_type: 'node'
+  uuid: 'e4a2855f-adaa-5461-b5b4-10104a1b8bd4'
+  bundle: 'article'
+  default_langcode: 'en'
+  depends:
+    af482aef-c078-5ecc-be42-4b643808da86: 'media'
+    efb87211-e3c5-55da-8c24-0b742be41908: 'taxonomy_term'
+default:
+  title:
+    -
+      value: 'Warm drinks for cold evenings'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  created:
+    -
+      value: 1794643200
+  changed:
+    -
+      value: 1794643200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  moderation_state:
+    -
+      value: 'published'
+  path:
+    -
+      alias: '/articles/warm-drinks'
+      langcode: 'en'
+  field_body:
+    -
+      value: '<p>A warm cup at the end of the day is a small ritual worth keeping.</p><p>Try hot milk with cinnamon, cardamom and a little honey; fresh ginger and lemon steeped in hot water; or a strong black tea with orange peel.</p><p>Use the good cups. It makes a difference.</p>'
+      format: 'basic_html'
+  field_media_image:
+    -
+      entity: 'af482aef-c078-5ecc-be42-4b643808da86'
+  field_tags:
+    -
+      entity: 'efb87211-e3c5-55da-8c24-0b742be41908'
+translations:
+  es:
+    title:
+      -
+        value: 'Bebidas calientes para las noches frías'
+    moderation_state:
+      -
+        value: 'published'
+    path:
+      -
+        alias: '/articulos/bebidas-calientes'
+        langcode: 'es'
+    field_body:
+      -
+        value: '<p>Una taza caliente al final del día es un pequeño ritual que merece la pena.</p><p>Prueba leche caliente con canela, cardamomo y un poco de miel; jengibre fresco y limón en agua caliente; o un té negro fuerte con piel de naranja.</p><p>Usa las tazas bonitas. Se nota la diferencia.</p>'
+        format: 'basic_html'

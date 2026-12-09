@@ -1,0 +1,16 @@
+{
+ "source": "core/modules/system/templates/region.html.twig",
+ "vars": {
+  "content": {
+   "__markup": "<div>Block A</div><div>Block B</div>"
+  },
+  "attributes": {
+   "__attribute": {
+    "class": [
+     "region",
+     "region-content"
+    ]
+   }
+  }
+ }
+}

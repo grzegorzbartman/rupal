@@ -1,0 +1,21 @@
+_meta:
+  version: '1.0'
+  entity_type: 'taxonomy_term'
+  uuid: 'e7895602-8b55-5faf-86eb-d6128fca41ae'
+  bundle: 'tags'
+  default_langcode: 'en'
+default:
+  name:
+    -
+      value: 'Seasonal'
+  weight:
+    -
+      value: 4
+  status:
+    -
+      value: true
+translations:
+  es:
+    name:
+      -
+        value: 'De temporada'

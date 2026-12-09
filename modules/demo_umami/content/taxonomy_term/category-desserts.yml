@@ -1,0 +1,21 @@
+_meta:
+  version: '1.0'
+  entity_type: 'taxonomy_term'
+  uuid: 'f3c4dac7-3538-5109-9005-2f1db058b686'
+  bundle: 'recipe_category'
+  default_langcode: 'en'
+default:
+  name:
+    -
+      value: 'Desserts'
+  weight:
+    -
+      value: 2
+  status:
+    -
+      value: true
+translations:
+  es:
+    name:
+      -
+        value: 'Postres'

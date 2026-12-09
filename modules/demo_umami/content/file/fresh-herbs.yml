@@ -1,0 +1,21 @@
+_meta:
+  version: '1.0'
+  entity_type: 'file'
+  uuid: '6049cd9c-ba01-553c-ab58-09d0b7055ca6'
+  default_langcode: 'en'
+default:
+  filename:
+    -
+      value: 'fresh-herbs.jpg'
+  uri:
+    -
+      value: 'public://demo/fresh-herbs.jpg'
+  status:
+    -
+      value: true
+  filemime:
+    -
+      value: 'image/jpeg'
+  filesize:
+    -
+      value: 64218

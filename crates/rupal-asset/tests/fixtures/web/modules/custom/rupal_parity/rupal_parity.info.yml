@@ -1,0 +1,5 @@
+name: 'Rupal parity'
+type: module
+description: 'Test helper for the Rupal parity harness. Fixes the clock when $settings[rupal_parity_clock] is set.'
+package: Testing
+core_version_requirement: ^12

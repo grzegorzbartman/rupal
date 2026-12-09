@@ -1,0 +1,4230 @@
+{
+    "modules": [
+        "announcements_feed",
+        "automated_cron",
+        "big_pipe",
+        "block",
+        "block_content",
+        "breakpoint",
+        "ckeditor5",
+        "comment",
+        "config",
+        "contextual",
+        "datetime",
+        "dblog",
+        "dynamic_page_cache",
+        "editor",
+        "field",
+        "field_ui",
+        "file",
+        "filter",
+        "help",
+        "image",
+        "layout_builder",
+        "layout_discovery",
+        "link",
+        "menu_link_content",
+        "menu_ui",
+        "mysql",
+        "navigation",
+        "node",
+        "options",
+        "page_cache",
+        "path",
+        "path_alias",
+        "rupal_parity",
+        "system",
+        "taxonomy",
+        "text",
+        "user",
+        "views_ui",
+        "views",
+        "standard",
+        "datetime_range"
+    ],
+    "field_types": [
+        {
+            "id": "boolean",
+            "provider": "core",
+            "class": "Drupal\\Core\\Field\\Plugin\\Field\\FieldType\\BooleanItem",
+            "label": "Boolean",
+            "description": "True or false value",
+            "category": "general",
+            "weight": 0,
+            "default_widget": "boolean_checkbox",
+            "default_formatter": "boolean",
+            "no_ui": false,
+            "list_class": "\\Drupal\\Core\\Field\\FieldItemList",
+            "cardinality": null,
+            "constraints": [],
+            "column_groups": [],
+            "serialized_property_names": [],
+            "storage_settings": [],
+            "field_settings": {
+                "on_label": "On",
+                "off_label": "Off"
+            },
+            "main_property": "value",
+            "variants": [
+                {
+                    "settings": [],
+                    "merged_settings": [],
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "int",
+                                "size": "tiny"
+                            }
+                        },
+                        "unique keys": [],
+                        "indexes": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "boolean",
+                            "label": "Boolean value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": [
+                        {
+                            "id": "AllowedValues"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "changed",
+            "provider": "core",
+            "class": "Drupal\\Core\\Field\\Plugin\\Field\\FieldType\\ChangedItem",
+            "label": "Last changed",
+            "description": "An entity field containing a UNIX timestamp of when the entity has been last updated.",
+            "category": "general",
+            "weight": 0,
+            "default_widget": "datetime_timestamp",
+            "default_formatter": "timestamp",
+            "no_ui": true,
+            "list_class": "Drupal\\Core\\Field\\ChangedFieldItemList",
+            "cardinality": null,
+            "constraints": {
+                "ComplexData": {
+                    "properties": {
+                        "value": {
+                            "Range": {
+                                "min": "-2147483648",
+                                "max": "2147483648"
+                            }
+                        }
+                    }
+                }
+            },
+            "column_groups": [],
+            "serialized_property_names": [],
+            "storage_settings": [],
+            "field_settings": [],
+            "main_property": "value",
+            "variants": [
+                {
+                    "settings": [],
+                    "merged_settings": [],
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "int"
+                            }
+                        },
+                        "unique keys": [],
+                        "indexes": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "timestamp",
+                            "label": "Timestamp value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": [
+                        {
+                            "id": "ComplexData",
+                            "properties": {
+                                "value": {
+                                    "Range": {
+                                        "notInRangeMessage": "This value should be between %min and %max.",
+                                        "minMessage": "This value should be %limit or more.",
+                                        "maxMessage": "This value should be %limit or less.",
+                                        "invalidMessage": "This value should be a valid number.",
+                                        "invalidDateTimeMessage": "This value is not a valid datetime.",
+                                        "min": "-2147483648",
+                                        "minPropertyPath": null,
+                                        "max": "2147483648",
+                                        "maxPropertyPath": null
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "comment",
+            "provider": "comment",
+            "class": "Drupal\\comment\\Plugin\\Field\\FieldType\\CommentItem",
+            "label": "Comments",
+            "description": "Enable and configure how comments look and behave",
+            "category": "general",
+            "weight": 0,
+            "default_widget": "comment_default",
+            "default_formatter": "comment_default",
+            "no_ui": false,
+            "list_class": "Drupal\\comment\\CommentFieldItemList",
+            "cardinality": 1,
+            "constraints": [],
+            "column_groups": [],
+            "serialized_property_names": [],
+            "storage_settings": {
+                "comment_type": ""
+            },
+            "field_settings": {
+                "default_mode": 1,
+                "per_page": 50,
+                "form_location": 1,
+                "anonymous": 0,
+                "preview": 1
+            },
+            "main_property": "status",
+            "variants": [
+                {
+                    "settings": [],
+                    "merged_settings": {
+                        "comment_type": ""
+                    },
+                    "schema": {
+                        "columns": {
+                            "status": {
+                                "description": "Whether comments are allowed on this entity: 0 = no, 1 = closed (read only), 2 = open (read/write).",
+                                "type": "int",
+                                "default": 0
+                            }
+                        },
+                        "indexes": [],
+                        "foreign keys": [],
+                        "unique keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "status",
+                            "type": "integer",
+                            "label": "Comment status",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "cid",
+                            "type": "integer",
+                            "label": "Last comment ID",
+                            "required": false,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "last_comment_timestamp",
+                            "type": "integer",
+                            "label": "Last comment timestamp",
+                            "required": false,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "last_comment_name",
+                            "type": "string",
+                            "label": "Last comment name",
+                            "required": false,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "last_comment_uid",
+                            "type": "integer",
+                            "label": "Last comment user ID",
+                            "required": false,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "comment_count",
+                            "type": "integer",
+                            "label": "Number of comments",
+                            "required": false,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "status",
+                    "item_constraints": []
+                }
+            ]
+        },
+        {
+            "id": "created",
+            "provider": "core",
+            "class": "Drupal\\Core\\Field\\Plugin\\Field\\FieldType\\CreatedItem",
+            "label": "Created",
+            "description": "An entity field containing a UNIX timestamp of when the entity has been created.",
+            "category": "general",
+            "weight": 0,
+            "default_widget": "datetime_timestamp",
+            "default_formatter": "timestamp",
+            "no_ui": true,
+            "list_class": "\\Drupal\\Core\\Field\\FieldItemList",
+            "cardinality": null,
+            "constraints": {
+                "ComplexData": {
+                    "properties": {
+                        "value": {
+                            "Range": {
+                                "min": "-2147483648",
+                                "max": "2147483648"
+                            }
+                        }
+                    }
+                }
+            },
+            "column_groups": [],
+            "serialized_property_names": [],
+            "storage_settings": [],
+            "field_settings": [],
+            "main_property": "value",
+            "variants": [
+                {
+                    "settings": [],
+                    "merged_settings": [],
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "int"
+                            }
+                        },
+                        "unique keys": [],
+                        "indexes": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "timestamp",
+                            "label": "Timestamp value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": [
+                        {
+                            "id": "ComplexData",
+                            "properties": {
+                                "value": {
+                                    "Range": {
+                                        "notInRangeMessage": "This value should be between %min and %max.",
+                                        "minMessage": "This value should be %limit or more.",
+                                        "maxMessage": "This value should be %limit or less.",
+                                        "invalidMessage": "This value should be a valid number.",
+                                        "invalidDateTimeMessage": "This value is not a valid datetime.",
+                                        "min": "-2147483648",
+                                        "minPropertyPath": null,
+                                        "max": "2147483648",
+                                        "maxPropertyPath": null
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "daterange",
+            "provider": "datetime_range",
+            "class": "Drupal\\datetime_range\\Plugin\\Field\\FieldType\\DateRangeItem",
+            "label": "Datetime range",
+            "description": [
+                "A start and end, each using the Datetime format",
+                "Choose either date and time, date only, or all day",
+                "Example: 2001-01-15T07:28:08 to 2001-03-15T11:24:15"
+            ],
+            "category": "date_time",
+            "weight": 0,
+            "default_widget": "daterange_default",
+            "default_formatter": "daterange_default",
+            "no_ui": false,
+            "list_class": "Drupal\\datetime_range\\Plugin\\Field\\FieldType\\DateRangeFieldItemList",
+            "cardinality": null,
+            "constraints": [],
+            "column_groups": [],
+            "serialized_property_names": [],
+            "storage_settings": {
+                "datetime_type": "datetime"
+            },
+            "field_settings": [],
+            "main_property": "value",
+            "variants": [
+                {
+                    "settings": [],
+                    "merged_settings": {
+                        "datetime_type": "datetime"
+                    },
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "description": "The start date value.",
+                                "type": "varchar",
+                                "length": 20
+                            },
+                            "end_value": {
+                                "description": "The end date value.",
+                                "type": "varchar",
+                                "length": 20
+                            }
+                        },
+                        "indexes": {
+                            "value": [
+                                "value"
+                            ],
+                            "end_value": [
+                                "end_value"
+                            ]
+                        },
+                        "unique keys": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "datetime_iso8601",
+                            "label": "Start date value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "start_date",
+                            "type": "any",
+                            "label": "Computed start date",
+                            "required": false,
+                            "computed": true,
+                            "read_only": true,
+                            "internal": true,
+                            "constraints": [],
+                            "settings": {
+                                "date source": "value"
+                            }
+                        },
+                        {
+                            "name": "end_value",
+                            "type": "datetime_iso8601",
+                            "label": "End date value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "end_date",
+                            "type": "any",
+                            "label": "Computed end date",
+                            "required": false,
+                            "computed": true,
+                            "read_only": true,
+                            "internal": true,
+                            "constraints": [],
+                            "settings": {
+                                "date source": "end_value"
+                            }
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": []
+                },
+                {
+                    "settings": {
+                        "datetime_type": "date"
+                    },
+                    "merged_settings": {
+                        "datetime_type": "date"
+                    },
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "description": "The start date value.",
+                                "type": "varchar",
+                                "length": 20
+                            },
+                            "end_value": {
+                                "description": "The end date value.",
+                                "type": "varchar",
+                                "length": 20
+                            }
+                        },
+                        "indexes": {
+                            "value": [
+                                "value"
+                            ],
+                            "end_value": [
+                                "end_value"
+                            ]
+                        },
+                        "unique keys": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "datetime_iso8601",
+                            "label": "Start date value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "start_date",
+                            "type": "any",
+                            "label": "Computed start date",
+                            "required": false,
+                            "computed": true,
+                            "read_only": true,
+                            "internal": true,
+                            "constraints": [],
+                            "settings": {
+                                "date source": "value"
+                            }
+                        },
+                        {
+                            "name": "end_value",
+                            "type": "datetime_iso8601",
+                            "label": "End date value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "end_date",
+                            "type": "any",
+                            "label": "Computed end date",
+                            "required": false,
+                            "computed": true,
+                            "read_only": true,
+                            "internal": true,
+                            "constraints": [],
+                            "settings": {
+                                "date source": "end_value"
+                            }
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": []
+                },
+                {
+                    "settings": {
+                        "datetime_type": "allday"
+                    },
+                    "merged_settings": {
+                        "datetime_type": "allday"
+                    },
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "description": "The start date value.",
+                                "type": "varchar",
+                                "length": 20
+                            },
+                            "end_value": {
+                                "description": "The end date value.",
+                                "type": "varchar",
+                                "length": 20
+                            }
+                        },
+                        "indexes": {
+                            "value": [
+                                "value"
+                            ],
+                            "end_value": [
+                                "end_value"
+                            ]
+                        },
+                        "unique keys": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "datetime_iso8601",
+                            "label": "Start date value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "start_date",
+                            "type": "any",
+                            "label": "Computed start date",
+                            "required": false,
+                            "computed": true,
+                            "read_only": true,
+                            "internal": true,
+                            "constraints": [],
+                            "settings": {
+                                "date source": "value"
+                            }
+                        },
+                        {
+                            "name": "end_value",
+                            "type": "datetime_iso8601",
+                            "label": "End date value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "end_date",
+                            "type": "any",
+                            "label": "Computed end date",
+                            "required": false,
+                            "computed": true,
+                            "read_only": true,
+                            "internal": true,
+                            "constraints": [],
+                            "settings": {
+                                "date source": "end_value"
+                            }
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": []
+                }
+            ]
+        },
+        {
+            "id": "datetime",
+            "provider": "datetime",
+            "class": "Drupal\\datetime\\Plugin\\Field\\FieldType\\DateTimeItem",
+            "label": "Datetime",
+            "description": [
+                "Human-readable string format",
+                "Choose either date or date and time",
+                "Examples: 2001-01-15, 2001-01-15T05:28:07"
+            ],
+            "category": "date_time",
+            "weight": 0,
+            "default_widget": "datetime_default",
+            "default_formatter": "datetime_default",
+            "no_ui": false,
+            "list_class": "Drupal\\datetime\\Plugin\\Field\\FieldType\\DateTimeFieldItemList",
+            "cardinality": null,
+            "constraints": {
+                "DateTimeFormat": []
+            },
+            "column_groups": [],
+            "serialized_property_names": [],
+            "storage_settings": {
+                "datetime_type": "datetime"
+            },
+            "field_settings": [],
+            "main_property": "value",
+            "variants": [
+                {
+                    "settings": [],
+                    "merged_settings": {
+                        "datetime_type": "datetime"
+                    },
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "description": "The date value.",
+                                "type": "varchar",
+                                "length": 20
+                            }
+                        },
+                        "indexes": {
+                            "value": [
+                                "value"
+                            ]
+                        },
+                        "unique keys": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "datetime_iso8601",
+                            "label": "Date value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "date",
+                            "type": "any",
+                            "label": "Computed date",
+                            "required": false,
+                            "computed": true,
+                            "read_only": true,
+                            "internal": true,
+                            "constraints": [],
+                            "settings": {
+                                "date source": "value"
+                            }
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": [
+                        {
+                            "id": "DateTimeFormat"
+                        }
+                    ]
+                },
+                {
+                    "settings": {
+                        "datetime_type": "date"
+                    },
+                    "merged_settings": {
+                        "datetime_type": "date"
+                    },
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "description": "The date value.",
+                                "type": "varchar",
+                                "length": 20
+                            }
+                        },
+                        "indexes": {
+                            "value": [
+                                "value"
+                            ]
+                        },
+                        "unique keys": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "datetime_iso8601",
+                            "label": "Date value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "date",
+                            "type": "any",
+                            "label": "Computed date",
+                            "required": false,
+                            "computed": true,
+                            "read_only": true,
+                            "internal": true,
+                            "constraints": [],
+                            "settings": {
+                                "date source": "value"
+                            }
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": [
+                        {
+                            "id": "DateTimeFormat"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "decimal",
+            "provider": "core",
+            "class": "Drupal\\Core\\Field\\Plugin\\Field\\FieldType\\DecimalItem",
+            "label": "Decimal",
+            "description": [
+                "Number with a decimal part",
+                "Limit of 32 digits (precision) with 10 decimal places (scale)",
+                "Examples: 1.23, -1.23, 0.00, 3.1415926542653 (pi)"
+            ],
+            "category": "number",
+            "weight": -30,
+            "default_widget": "number",
+            "default_formatter": "number_decimal",
+            "no_ui": false,
+            "list_class": "\\Drupal\\Core\\Field\\FieldItemList",
+            "cardinality": null,
+            "constraints": [],
+            "column_groups": [],
+            "serialized_property_names": [],
+            "storage_settings": {
+                "precision": 10,
+                "scale": 2
+            },
+            "field_settings": {
+                "min": "",
+                "max": "",
+                "prefix": "",
+                "suffix": ""
+            },
+            "main_property": "value",
+            "variants": [
+                {
+                    "settings": [],
+                    "merged_settings": {
+                        "precision": 10,
+                        "scale": 2
+                    },
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "numeric",
+                                "precision": 10,
+                                "scale": 2
+                            }
+                        },
+                        "unique keys": [],
+                        "indexes": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "decimal",
+                            "label": "Decimal value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": []
+                },
+                {
+                    "settings": {
+                        "precision": 12,
+                        "scale": 4
+                    },
+                    "merged_settings": {
+                        "precision": 12,
+                        "scale": 4
+                    },
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "numeric",
+                                "precision": 12,
+                                "scale": 4
+                            }
+                        },
+                        "unique keys": [],
+                        "indexes": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "decimal",
+                            "label": "Decimal value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": []
+                }
+            ]
+        },
+        {
+            "id": "email",
+            "provider": "core",
+            "class": "Drupal\\Core\\Field\\Plugin\\Field\\FieldType\\EmailItem",
+            "label": "Email",
+            "description": "An email address, optionally displayed as an email link",
+            "category": "general",
+            "weight": 0,
+            "default_widget": "email_default",
+            "default_formatter": "basic_string",
+            "no_ui": false,
+            "list_class": "\\Drupal\\Core\\Field\\FieldItemList",
+            "cardinality": null,
+            "constraints": [],
+            "column_groups": [],
+            "serialized_property_names": [],
+            "storage_settings": [],
+            "field_settings": [],
+            "main_property": "value",
+            "variants": [
+                {
+                    "settings": [],
+                    "merged_settings": [],
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "varchar",
+                                "length": 254
+                            }
+                        },
+                        "unique keys": [],
+                        "indexes": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "email",
+                            "label": "Email",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "Email": [],
+                                "NotNull": []
+                            },
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": [
+                        {
+                            "id": "ComplexData",
+                            "properties": {
+                                "value": {
+                                    "Length": {
+                                        "maxMessage": "<em class=\"placeholder\">Rupal 0</em>: the email address can not be longer than 254 characters.",
+                                        "minMessage": "This value is too short. It should have %limit character or more.|This value is too short. It should have %limit characters or more.",
+                                        "exactMessage": "This value should have exactly %limit character.|This value should have exactly %limit characters.",
+                                        "charsetMessage": "This value does not match the expected {{ charset }} charset.",
+                                        "max": 254,
+                                        "min": null,
+                                        "charset": "UTF-8",
+                                        "normalizer": null,
+                                        "countUnit": "codepoints"
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "entity_reference",
+            "provider": "core",
+            "class": "Drupal\\Core\\Field\\Plugin\\Field\\FieldType\\EntityReferenceItem",
+            "label": "Entity reference",
+            "description": [
+                "Choose any content or configuration type to reference on the next screen"
+            ],
+            "category": "reference",
+            "weight": 0,
+            "default_widget": "entity_reference_autocomplete",
+            "default_formatter": "entity_reference_label",
+            "no_ui": false,
+            "list_class": "Drupal\\Core\\Field\\EntityReferenceFieldItemList",
+            "cardinality": null,
+            "constraints": [],
+            "column_groups": [],
+            "serialized_property_names": [],
+            "storage_settings": {
+                "target_type": "node"
+            },
+            "field_settings": {
+                "handler": "default",
+                "handler_settings": []
+            },
+            "main_property": "target_id",
+            "variants": [
+                {
+                    "settings": [],
+                    "merged_settings": {
+                        "target_type": "node"
+                    },
+                    "schema": {
+                        "columns": {
+                            "target_id": {
+                                "description": "The ID of the target entity.",
+                                "type": "int",
+                                "unsigned": true
+                            }
+                        },
+                        "indexes": {
+                            "target_id": [
+                                "target_id"
+                            ]
+                        },
+                        "unique keys": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "target_id",
+                            "type": "integer",
+                            "label": "Content ID",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": {
+                                "unsigned": true
+                            }
+                        },
+                        {
+                            "name": "entity",
+                            "type": "entity_reference",
+                            "label": "Content",
+                            "required": false,
+                            "computed": true,
+                            "read_only": false,
+                            "internal": true,
+                            "constraints": {
+                                "EntityType": {
+                                    "type": "node"
+                                }
+                            },
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "target_id",
+                    "item_constraints": []
+                },
+                {
+                    "settings": {
+                        "target_type": "taxonomy_term"
+                    },
+                    "merged_settings": {
+                        "target_type": "taxonomy_term"
+                    },
+                    "schema": {
+                        "columns": {
+                            "target_id": {
+                                "description": "The ID of the target entity.",
+                                "type": "int",
+                                "unsigned": true
+                            }
+                        },
+                        "indexes": {
+                            "target_id": [
+                                "target_id"
+                            ]
+                        },
+                        "unique keys": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "target_id",
+                            "type": "integer",
+                            "label": "Taxonomy term ID",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": {
+                                "unsigned": true
+                            }
+                        },
+                        {
+                            "name": "entity",
+                            "type": "entity_reference",
+                            "label": "Taxonomy term",
+                            "required": false,
+                            "computed": true,
+                            "read_only": false,
+                            "internal": true,
+                            "constraints": {
+                                "EntityType": {
+                                    "type": "taxonomy_term"
+                                }
+                            },
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "target_id",
+                    "item_constraints": []
+                },
+                {
+                    "settings": {
+                        "target_type": "user"
+                    },
+                    "merged_settings": {
+                        "target_type": "user"
+                    },
+                    "schema": {
+                        "columns": {
+                            "target_id": {
+                                "description": "The ID of the target entity.",
+                                "type": "int",
+                                "unsigned": true
+                            }
+                        },
+                        "indexes": {
+                            "target_id": [
+                                "target_id"
+                            ]
+                        },
+                        "unique keys": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "target_id",
+                            "type": "integer",
+                            "label": "User ID",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": {
+                                "unsigned": true
+                            }
+                        },
+                        {
+                            "name": "entity",
+                            "type": "entity_reference",
+                            "label": "User",
+                            "required": false,
+                            "computed": true,
+                            "read_only": false,
+                            "internal": true,
+                            "constraints": {
+                                "EntityType": {
+                                    "type": "user"
+                                }
+                            },
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "target_id",
+                    "item_constraints": []
+                },
+                {
+                    "settings": {
+                        "target_type": "node_type"
+                    },
+                    "merged_settings": {
+                        "target_type": "node_type"
+                    },
+                    "schema": {
+                        "columns": {
+                            "target_id": {
+                                "description": "The ID of the target entity.",
+                                "type": "varchar_ascii",
+                                "length": 32
+                            }
+                        },
+                        "indexes": {
+                            "target_id": [
+                                "target_id"
+                            ]
+                        },
+                        "unique keys": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "target_id",
+                            "type": "string",
+                            "label": "Content type ID",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "entity",
+                            "type": "entity_reference",
+                            "label": "Content type",
+                            "required": false,
+                            "computed": true,
+                            "read_only": false,
+                            "internal": true,
+                            "constraints": {
+                                "EntityType": {
+                                    "type": "node_type"
+                                }
+                            },
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "target_id",
+                    "item_constraints": []
+                },
+                {
+                    "settings": {
+                        "target_type": "file"
+                    },
+                    "merged_settings": {
+                        "target_type": "file"
+                    },
+                    "schema": {
+                        "columns": {
+                            "target_id": {
+                                "description": "The ID of the target entity.",
+                                "type": "int",
+                                "unsigned": true
+                            }
+                        },
+                        "indexes": {
+                            "target_id": [
+                                "target_id"
+                            ]
+                        },
+                        "unique keys": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "target_id",
+                            "type": "integer",
+                            "label": "File ID",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": {
+                                "unsigned": true
+                            }
+                        },
+                        {
+                            "name": "entity",
+                            "type": "entity_reference",
+                            "label": "File",
+                            "required": false,
+                            "computed": true,
+                            "read_only": false,
+                            "internal": true,
+                            "constraints": {
+                                "EntityType": {
+                                    "type": "file"
+                                }
+                            },
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "target_id",
+                    "item_constraints": []
+                }
+            ]
+        },
+        {
+            "id": "file",
+            "provider": "file",
+            "class": "Drupal\\file\\Plugin\\Field\\FieldType\\FileItem",
+            "label": "File",
+            "description": [
+                "Downloadable files",
+                "Configure allowed file extensions, maximum upload size, and storage location",
+                "Examples: document (pdf, txt), audio (mp3), video (avi, mov), downloadable image (jpeg, png, webp, gif), etc."
+            ],
+            "category": "file_upload",
+            "weight": 0,
+            "default_widget": "file_generic",
+            "default_formatter": "file_default",
+            "no_ui": false,
+            "list_class": "Drupal\\file\\Plugin\\Field\\FieldType\\FileFieldItemList",
+            "cardinality": null,
+            "constraints": {
+                "ReferenceAccess": [],
+                "FileValidation": []
+            },
+            "column_groups": {
+                "target_id": {
+                    "label": "File",
+                    "translatable": true
+                },
+                "display": {
+                    "label": "Display",
+                    "translatable": true
+                },
+                "description": {
+                    "label": "Description",
+                    "translatable": true
+                }
+            },
+            "serialized_property_names": [],
+            "storage_settings": {
+                "target_type": "file",
+                "display_field": false,
+                "display_default": false,
+                "uri_scheme": "public"
+            },
+            "field_settings": {
+                "file_extensions": "txt",
+                "file_directory": "[date:custom:Y]-[date:custom:m]",
+                "max_filesize": "",
+                "description_field": 0,
+                "handler": "default",
+                "handler_settings": []
+            },
+            "main_property": "target_id",
+            "variants": [
+                {
+                    "settings": [],
+                    "merged_settings": {
+                        "target_type": "file",
+                        "display_field": false,
+                        "display_default": false,
+                        "uri_scheme": "public"
+                    },
+                    "schema": {
+                        "columns": {
+                            "target_id": {
+                                "description": "The ID of the file entity.",
+                                "type": "int",
+                                "unsigned": true
+                            },
+                            "display": {
+                                "description": "Flag to control whether this file should be displayed when viewing content.",
+                                "type": "int",
+                                "size": "tiny",
+                                "unsigned": true,
+                                "default": 1
+                            },
+                            "description": {
+                                "description": "A description of the file.",
+                                "type": "text"
+                            }
+                        },
+                        "indexes": {
+                            "target_id": [
+                                "target_id"
+                            ]
+                        },
+                        "foreign keys": {
+                            "target_id": {
+                                "table": "file_managed",
+                                "columns": {
+                                    "target_id": "fid"
+                                }
+                            }
+                        },
+                        "unique keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "target_id",
+                            "type": "integer",
+                            "label": "File ID",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": {
+                                "unsigned": true
+                            }
+                        },
+                        {
+                            "name": "entity",
+                            "type": "entity_reference",
+                            "label": "File",
+                            "required": false,
+                            "computed": true,
+                            "read_only": false,
+                            "internal": true,
+                            "constraints": {
+                                "EntityType": {
+                                    "type": "file"
+                                }
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "display",
+                            "type": "boolean",
+                            "label": "Display",
+                            "required": false,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "description",
+                            "type": "string",
+                            "label": "Description",
+                            "required": false,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "target_id",
+                    "item_constraints": [
+                        {
+                            "id": "ReferenceAccess"
+                        },
+                        {
+                            "id": "FileValidation"
+                        }
+                    ]
+                },
+                {
+                    "settings": {
+                        "target_type": "file",
+                        "uri_scheme": "private"
+                    },
+                    "merged_settings": {
+                        "target_type": "file",
+                        "uri_scheme": "private",
+                        "display_field": false,
+                        "display_default": false
+                    },
+                    "schema": {
+                        "columns": {
+                            "target_id": {
+                                "description": "The ID of the file entity.",
+                                "type": "int",
+                                "unsigned": true
+                            },
+                            "display": {
+                                "description": "Flag to control whether this file should be displayed when viewing content.",
+                                "type": "int",
+                                "size": "tiny",
+                                "unsigned": true,
+                                "default": 1
+                            },
+                            "description": {
+                                "description": "A description of the file.",
+                                "type": "text"
+                            }
+                        },
+                        "indexes": {
+                            "target_id": [
+                                "target_id"
+                            ]
+                        },
+                        "foreign keys": {
+                            "target_id": {
+                                "table": "file_managed",
+                                "columns": {
+                                    "target_id": "fid"
+                                }
+                            }
+                        },
+                        "unique keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "target_id",
+                            "type": "integer",
+                            "label": "File ID",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": {
+                                "unsigned": true
+                            }
+                        },
+                        {
+                            "name": "entity",
+                            "type": "entity_reference",
+                            "label": "File",
+                            "required": false,
+                            "computed": true,
+                            "read_only": false,
+                            "internal": true,
+                            "constraints": {
+                                "EntityType": {
+                                    "type": "file"
+                                }
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "display",
+                            "type": "boolean",
+                            "label": "Display",
+                            "required": false,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "description",
+                            "type": "string",
+                            "label": "Description",
+                            "required": false,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "target_id",
+                    "item_constraints": [
+                        {
+                            "id": "ReferenceAccess"
+                        },
+                        {
+                            "id": "FileValidation"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "file_uri",
+            "provider": "file",
+            "class": "Drupal\\file\\Plugin\\Field\\FieldType\\FileUriItem",
+            "label": "File URI",
+            "description": "An entity field containing a file URI, and a computed root-relative file URL.",
+            "category": "general",
+            "weight": 0,
+            "default_widget": "uri",
+            "default_formatter": "file_uri",
+            "no_ui": true,
+            "list_class": "\\Drupal\\Core\\Field\\FieldItemList",
+            "cardinality": null,
+            "constraints": [],
+            "column_groups": [],
+            "serialized_property_names": [],
+            "storage_settings": {
+                "max_length": 2048,
+                "case_sensitive": false
+            },
+            "field_settings": [],
+            "main_property": "value",
+            "variants": [
+                {
+                    "settings": [],
+                    "merged_settings": {
+                        "max_length": 2048,
+                        "case_sensitive": false
+                    },
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "varchar",
+                                "length": 2048,
+                                "binary": false
+                            }
+                        },
+                        "unique keys": [],
+                        "indexes": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "uri",
+                            "label": "URI value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": {
+                                "case_sensitive": false
+                            }
+                        },
+                        {
+                            "name": "url",
+                            "type": "string",
+                            "label": "Root-relative file URL",
+                            "required": false,
+                            "computed": true,
+                            "read_only": true,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": [
+                        {
+                            "id": "ComplexData",
+                            "properties": {
+                                "value": {
+                                    "Length": {
+                                        "maxMessage": "<em class=\"placeholder\">Rupal 0</em>: may not be longer than 2048 characters.",
+                                        "minMessage": "This value is too short. It should have %limit character or more.|This value is too short. It should have %limit characters or more.",
+                                        "exactMessage": "This value should have exactly %limit character.|This value should have exactly %limit characters.",
+                                        "charsetMessage": "This value does not match the expected {{ charset }} charset.",
+                                        "max": 2048,
+                                        "min": null,
+                                        "charset": "UTF-8",
+                                        "normalizer": null,
+                                        "countUnit": "codepoints"
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "float",
+            "provider": "core",
+            "class": "Drupal\\Core\\Field\\Plugin\\Field\\FieldType\\FloatItem",
+            "label": "Float",
+            "description": [
+                "Numbers with decimal parts and exponents",
+                "Accuracy depends on limits from database and/or PHP",
+                "Examples: 1.23, -1.23, 0.00e1, 1e100, 6.02214076e23"
+            ],
+            "category": "number",
+            "weight": -10,
+            "default_widget": "number",
+            "default_formatter": "number_decimal",
+            "no_ui": true,
+            "list_class": "\\Drupal\\Core\\Field\\FieldItemList",
+            "cardinality": null,
+            "constraints": [],
+            "column_groups": [],
+            "serialized_property_names": [],
+            "storage_settings": [],
+            "field_settings": {
+                "min": "",
+                "max": "",
+                "prefix": "",
+                "suffix": ""
+            },
+            "main_property": "value",
+            "variants": [
+                {
+                    "settings": [],
+                    "merged_settings": [],
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "float"
+                            }
+                        },
+                        "unique keys": [],
+                        "indexes": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "float",
+                            "label": "Float",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": []
+                }
+            ]
+        },
+        {
+            "id": "image",
+            "provider": "image",
+            "class": "Drupal\\image\\Plugin\\Field\\FieldType\\ImageItem",
+            "label": "Image",
+            "description": [
+                "Displayed images",
+                "Additional configuration: max/min image dimensions; default image, alt text, and title",
+                "Examples: displayed image (jpeg, png, webp, gif)"
+            ],
+            "category": "file_upload",
+            "weight": 0,
+            "default_widget": "image_image",
+            "default_formatter": "image",
+            "no_ui": false,
+            "list_class": "Drupal\\file\\Plugin\\Field\\FieldType\\FileFieldItemList",
+            "cardinality": null,
+            "constraints": {
+                "ReferenceAccess": [],
+                "FileValidation": []
+            },
+            "column_groups": {
+                "file": {
+                    "label": "File",
+                    "columns": [
+                        "target_id",
+                        "width",
+                        "height"
+                    ],
+                    "require_all_groups_for_translation": true
+                },
+                "alt": {
+                    "label": "Alt",
+                    "translatable": true
+                },
+                "title": {
+                    "label": "Title",
+                    "translatable": true
+                }
+            },
+            "serialized_property_names": [],
+            "storage_settings": {
+                "default_image": {
+                    "uuid": null,
+                    "alt": "",
+                    "title": "",
+                    "width": null,
+                    "height": null
+                },
+                "display_default": true,
+                "target_type": "file",
+                "display_field": false,
+                "uri_scheme": "public"
+            },
+            "field_settings": {
+                "file_extensions": "png gif jpg jpeg webp",
+                "alt_field": 1,
+                "alt_field_required": 1,
+                "title_field": 0,
+                "title_field_required": 0,
+                "max_resolution": "",
+                "min_resolution": "",
+                "default_image": {
+                    "uuid": null,
+                    "alt": "",
+                    "title": "",
+                    "width": null,
+                    "height": null
+                },
+                "file_directory": "[date:custom:Y]-[date:custom:m]",
+                "max_filesize": "",
+                "handler": "default",
+                "handler_settings": []
+            },
+            "main_property": "target_id",
+            "variants": [
+                {
+                    "settings": [],
+                    "merged_settings": {
+                        "default_image": {
+                            "uuid": null,
+                            "alt": "",
+                            "title": "",
+                            "width": null,
+                            "height": null
+                        },
+                        "display_default": true,
+                        "target_type": "file",
+                        "display_field": false,
+                        "uri_scheme": "public"
+                    },
+                    "schema": {
+                        "columns": {
+                            "target_id": {
+                                "description": "The ID of the file entity.",
+                                "type": "int",
+                                "unsigned": true
+                            },
+                            "alt": {
+                                "description": "Alternative image text, for the image's 'alt' attribute.",
+                                "type": "varchar",
+                                "length": 512
+                            },
+                            "title": {
+                                "description": "Image title text, for the image's 'title' attribute.",
+                                "type": "varchar",
+                                "length": 1024
+                            },
+                            "width": {
+                                "description": "The width of the image in pixels.",
+                                "type": "int",
+                                "unsigned": true
+                            },
+                            "height": {
+                                "description": "The height of the image in pixels.",
+                                "type": "int",
+                                "unsigned": true
+                            }
+                        },
+                        "indexes": {
+                            "target_id": [
+                                "target_id"
+                            ]
+                        },
+                        "foreign keys": {
+                            "target_id": {
+                                "table": "file_managed",
+                                "columns": {
+                                    "target_id": "fid"
+                                }
+                            }
+                        },
+                        "unique keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "target_id",
+                            "type": "integer",
+                            "label": "File ID",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": {
+                                "unsigned": true
+                            }
+                        },
+                        {
+                            "name": "entity",
+                            "type": "entity_reference",
+                            "label": "File",
+                            "required": false,
+                            "computed": true,
+                            "read_only": false,
+                            "internal": true,
+                            "constraints": {
+                                "EntityType": {
+                                    "type": "file"
+                                }
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "alt",
+                            "type": "string",
+                            "label": "Alternative text",
+                            "required": false,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "title",
+                            "type": "string",
+                            "label": "Title",
+                            "required": false,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "width",
+                            "type": "integer",
+                            "label": "Width",
+                            "required": false,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "height",
+                            "type": "integer",
+                            "label": "Height",
+                            "required": false,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "target_id",
+                    "item_constraints": [
+                        {
+                            "id": "ReferenceAccess"
+                        },
+                        {
+                            "id": "FileValidation"
+                        }
+                    ]
+                },
+                {
+                    "settings": {
+                        "uri_scheme": "private"
+                    },
+                    "merged_settings": {
+                        "uri_scheme": "private",
+                        "default_image": {
+                            "uuid": null,
+                            "alt": "",
+                            "title": "",
+                            "width": null,
+                            "height": null
+                        },
+                        "display_default": true,
+                        "target_type": "file",
+                        "display_field": false
+                    },
+                    "schema": {
+                        "columns": {
+                            "target_id": {
+                                "description": "The ID of the file entity.",
+                                "type": "int",
+                                "unsigned": true
+                            },
+                            "alt": {
+                                "description": "Alternative image text, for the image's 'alt' attribute.",
+                                "type": "varchar",
+                                "length": 512
+                            },
+                            "title": {
+                                "description": "Image title text, for the image's 'title' attribute.",
+                                "type": "varchar",
+                                "length": 1024
+                            },
+                            "width": {
+                                "description": "The width of the image in pixels.",
+                                "type": "int",
+                                "unsigned": true
+                            },
+                            "height": {
+                                "description": "The height of the image in pixels.",
+                                "type": "int",
+                                "unsigned": true
+                            }
+                        },
+                        "indexes": {
+                            "target_id": [
+                                "target_id"
+                            ]
+                        },
+                        "foreign keys": {
+                            "target_id": {
+                                "table": "file_managed",
+                                "columns": {
+                                    "target_id": "fid"
+                                }
+                            }
+                        },
+                        "unique keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "target_id",
+                            "type": "integer",
+                            "label": "File ID",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": {
+                                "unsigned": true
+                            }
+                        },
+                        {
+                            "name": "entity",
+                            "type": "entity_reference",
+                            "label": "File",
+                            "required": false,
+                            "computed": true,
+                            "read_only": false,
+                            "internal": true,
+                            "constraints": {
+                                "EntityType": {
+                                    "type": "file"
+                                }
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "alt",
+                            "type": "string",
+                            "label": "Alternative text",
+                            "required": false,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "title",
+                            "type": "string",
+                            "label": "Title",
+                            "required": false,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "width",
+                            "type": "integer",
+                            "label": "Width",
+                            "required": false,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "height",
+                            "type": "integer",
+                            "label": "Height",
+                            "required": false,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "target_id",
+                    "item_constraints": [
+                        {
+                            "id": "ReferenceAccess"
+                        },
+                        {
+                            "id": "FileValidation"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "integer",
+            "provider": "core",
+            "class": "Drupal\\Core\\Field\\Plugin\\Field\\FieldType\\IntegerItem",
+            "label": "Integer",
+            "description": [
+                "Number without decimal part or fraction",
+                "Values are positive, negative, or zero",
+                "Maximum values depend on the system",
+                "Examples: 123, -123, 0, 3 (pi)"
+            ],
+            "category": "number",
+            "weight": -50,
+            "default_widget": "number",
+            "default_formatter": "number_integer",
+            "no_ui": false,
+            "list_class": "\\Drupal\\Core\\Field\\FieldItemList",
+            "cardinality": null,
+            "constraints": [],
+            "column_groups": [],
+            "serialized_property_names": [],
+            "storage_settings": {
+                "unsigned": false,
+                "size": "normal"
+            },
+            "field_settings": {
+                "min": "",
+                "max": "",
+                "prefix": "",
+                "suffix": ""
+            },
+            "main_property": "value",
+            "variants": [
+                {
+                    "settings": [],
+                    "merged_settings": {
+                        "unsigned": false,
+                        "size": "normal"
+                    },
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "int",
+                                "unsigned": false,
+                                "size": "normal"
+                            }
+                        },
+                        "unique keys": [],
+                        "indexes": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "integer",
+                            "label": "Integer value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": []
+                },
+                {
+                    "settings": {
+                        "unsigned": true,
+                        "size": "big"
+                    },
+                    "merged_settings": {
+                        "unsigned": true,
+                        "size": "big"
+                    },
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "int",
+                                "unsigned": true,
+                                "size": "big"
+                            }
+                        },
+                        "unique keys": [],
+                        "indexes": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "integer",
+                            "label": "Integer value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": [
+                        {
+                            "id": "ComplexData",
+                            "properties": {
+                                "value": {
+                                    "Range": {
+                                        "notInRangeMessage": "This value should be between %min and %max.",
+                                        "minMessage": "<em class=\"placeholder\">Rupal 1</em>: The integer must be larger or equal to <em class=\"placeholder\">0</em>.",
+                                        "maxMessage": "This value should be %limit or less.",
+                                        "invalidMessage": "This value should be a valid number.",
+                                        "invalidDateTimeMessage": "This value is not a valid datetime.",
+                                        "min": 0,
+                                        "minPropertyPath": null,
+                                        "max": null,
+                                        "maxPropertyPath": null
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "settings": {
+                        "size": "tiny"
+                    },
+                    "merged_settings": {
+                        "size": "tiny",
+                        "unsigned": false
+                    },
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "int",
+                                "unsigned": false,
+                                "size": "tiny"
+                            }
+                        },
+                        "unique keys": [],
+                        "indexes": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "integer",
+                            "label": "Integer value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": []
+                }
+            ]
+        },
+        {
+            "id": "language",
+            "provider": "core",
+            "class": "Drupal\\Core\\Field\\Plugin\\Field\\FieldType\\LanguageItem",
+            "label": "Language",
+            "description": "An entity field referencing a language.",
+            "category": "general",
+            "weight": 0,
+            "default_widget": "language_select",
+            "default_formatter": "language",
+            "no_ui": true,
+            "list_class": "\\Drupal\\Core\\Field\\FieldItemList",
+            "cardinality": null,
+            "constraints": {
+                "ComplexData": {
+                    "properties": {
+                        "value": {
+                            "Length": {
+                                "max": 12
+                            }
+                        }
+                    }
+                }
+            },
+            "column_groups": [],
+            "serialized_property_names": [],
+            "storage_settings": [],
+            "field_settings": [],
+            "main_property": "value",
+            "variants": [
+                {
+                    "settings": [],
+                    "merged_settings": [],
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "varchar_ascii",
+                                "length": 12
+                            }
+                        },
+                        "unique keys": [],
+                        "indexes": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "string",
+                            "label": "Language code",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "language",
+                            "type": "language_reference",
+                            "label": "Language object",
+                            "required": false,
+                            "computed": true,
+                            "read_only": false,
+                            "internal": true,
+                            "constraints": [],
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": [
+                        {
+                            "id": "ComplexData",
+                            "properties": {
+                                "value": {
+                                    "Length": {
+                                        "maxMessage": "This value is too long. It should have %limit character or less.|This value is too long. It should have %limit characters or less.",
+                                        "minMessage": "This value is too short. It should have %limit character or more.|This value is too short. It should have %limit characters or more.",
+                                        "exactMessage": "This value should have exactly %limit character.|This value should have exactly %limit characters.",
+                                        "charsetMessage": "This value does not match the expected {{ charset }} charset.",
+                                        "max": 12,
+                                        "min": null,
+                                        "charset": "UTF-8",
+                                        "normalizer": null,
+                                        "countUnit": "codepoints"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "id": "AllowedValues"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "layout_section",
+            "provider": "layout_builder",
+            "class": "Drupal\\layout_builder\\Plugin\\Field\\FieldType\\LayoutSectionItem",
+            "label": "Layout Section",
+            "description": "Layout Section",
+            "category": "general",
+            "weight": 0,
+            "default_widget": null,
+            "default_formatter": null,
+            "no_ui": true,
+            "list_class": "Drupal\\layout_builder\\Field\\LayoutSectionItemList",
+            "cardinality": -1,
+            "constraints": [],
+            "column_groups": [],
+            "serialized_property_names": [],
+            "storage_settings": [],
+            "field_settings": [],
+            "main_property": "section",
+            "variants": [
+                {
+                    "settings": [],
+                    "merged_settings": [],
+                    "schema": {
+                        "columns": {
+                            "section": {
+                                "type": "blob",
+                                "size": "normal",
+                                "serialize": true
+                            }
+                        },
+                        "unique keys": [],
+                        "indexes": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "section",
+                            "type": "layout_section",
+                            "label": "Layout Section",
+                            "required": false,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": [],
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "section",
+                    "item_constraints": []
+                }
+            ]
+        },
+        {
+            "id": "link",
+            "provider": "link",
+            "class": "Drupal\\link\\Plugin\\Field\\FieldType\\LinkItem",
+            "label": "Link",
+            "description": "A URL or internal path, with optional link text",
+            "category": "general",
+            "weight": 0,
+            "default_widget": "link_default",
+            "default_formatter": "link",
+            "no_ui": false,
+            "list_class": "\\Drupal\\Core\\Field\\FieldItemList",
+            "cardinality": null,
+            "constraints": {
+                "LinkType": [],
+                "LinkAccess": [],
+                "LinkExternalProtocols": [],
+                "LinkNotExistingInternal": [],
+                "LinkTitleRequired": []
+            },
+            "column_groups": [],
+            "serialized_property_names": [],
+            "storage_settings": [],
+            "field_settings": {
+                "title": 1,
+                "link_type": 17
+            },
+            "main_property": "uri",
+            "variants": [
+                {
+                    "settings": [],
+                    "merged_settings": [],
+                    "schema": {
+                        "columns": {
+                            "uri": {
+                                "description": "The URI of the link.",
+                                "type": "varchar",
+                                "length": 2048
+                            },
+                            "title": {
+                                "description": "The link text.",
+                                "type": "varchar",
+                                "length": 255
+                            },
+                            "options": {
+                                "description": "Serialized array of options for the link.",
+                                "type": "blob",
+                                "size": "big",
+                                "serialize": true
+                            }
+                        },
+                        "indexes": {
+                            "uri": [
+                                [
+                                    "uri",
+                                    30
+                                ]
+                            ]
+                        },
+                        "unique keys": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "uri",
+                            "type": "uri",
+                            "label": "URI",
+                            "required": false,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "resolvable_uri",
+                            "type": "resolvable_uri",
+                            "label": "Resolvable URI",
+                            "required": false,
+                            "computed": true,
+                            "read_only": true,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "title",
+                            "type": "string",
+                            "label": "Link text",
+                            "required": false,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "options",
+                            "type": "map",
+                            "label": "Options",
+                            "required": false,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": [],
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "uri",
+                    "item_constraints": [
+                        {
+                            "id": "LinkType"
+                        },
+                        {
+                            "id": "LinkAccess"
+                        },
+                        {
+                            "id": "LinkExternalProtocols"
+                        },
+                        {
+                            "id": "LinkNotExistingInternal"
+                        },
+                        {
+                            "id": "LinkTitleRequired"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "list_float",
+            "provider": "options",
+            "class": "Drupal\\options\\Plugin\\Field\\FieldType\\ListFloatItem",
+            "label": "List (float)",
+            "description": [
+                "Values stored are floating-point numbers",
+                "For example, 'Fraction': 0 => 0, .25 => 1/4, .75 => 3/4, 1 => 1"
+            ],
+            "category": "selection_list",
+            "weight": -10,
+            "default_widget": "options_select",
+            "default_formatter": "list_default",
+            "no_ui": true,
+            "list_class": "\\Drupal\\Core\\Field\\FieldItemList",
+            "cardinality": null,
+            "constraints": [],
+            "column_groups": [],
+            "serialized_property_names": [],
+            "storage_settings": {
+                "allowed_values": [],
+                "allowed_values_function": ""
+            },
+            "field_settings": [],
+            "main_property": "value",
+            "variants": [
+                {
+                    "settings": [],
+                    "merged_settings": {
+                        "allowed_values": [],
+                        "allowed_values_function": ""
+                    },
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "float"
+                            }
+                        },
+                        "indexes": {
+                            "value": [
+                                "value"
+                            ]
+                        },
+                        "unique keys": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "float",
+                            "label": "Float value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": [
+                        {
+                            "id": "AllowedValues"
+                        }
+                    ]
+                },
+                {
+                    "settings": {
+                        "allowed_values": [
+                            {
+                                "value": 1.5,
+                                "label": "x"
+                            }
+                        ]
+                    },
+                    "merged_settings": {
+                        "allowed_values": [
+                            {
+                                "value": 1.5,
+                                "label": "x"
+                            }
+                        ],
+                        "allowed_values_function": ""
+                    },
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "float"
+                            }
+                        },
+                        "indexes": {
+                            "value": [
+                                "value"
+                            ]
+                        },
+                        "unique keys": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "float",
+                            "label": "Float value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": [
+                        {
+                            "id": "AllowedValues"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "list_integer",
+            "provider": "options",
+            "class": "Drupal\\options\\Plugin\\Field\\FieldType\\ListIntegerItem",
+            "label": "Integer",
+            "description": [
+                "Values are whole numbers",
+                "Example: Disagree (-1), Neutral (0), Agree (1)"
+            ],
+            "category": "selection_list",
+            "weight": -30,
+            "default_widget": "options_select",
+            "default_formatter": "list_default",
+            "no_ui": false,
+            "list_class": "\\Drupal\\Core\\Field\\FieldItemList",
+            "cardinality": null,
+            "constraints": [],
+            "column_groups": [],
+            "serialized_property_names": [],
+            "storage_settings": {
+                "allowed_values": [],
+                "allowed_values_function": ""
+            },
+            "field_settings": [],
+            "main_property": "value",
+            "variants": [
+                {
+                    "settings": [],
+                    "merged_settings": {
+                        "allowed_values": [],
+                        "allowed_values_function": ""
+                    },
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "int"
+                            }
+                        },
+                        "indexes": {
+                            "value": [
+                                "value"
+                            ]
+                        },
+                        "unique keys": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "integer",
+                            "label": "Integer value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": [
+                        {
+                            "id": "AllowedValues"
+                        }
+                    ]
+                },
+                {
+                    "settings": {
+                        "allowed_values": {
+                            "1": "One",
+                            "2": "Two"
+                        }
+                    },
+                    "merged_settings": {
+                        "allowed_values": {
+                            "1": "One",
+                            "2": "Two"
+                        },
+                        "allowed_values_function": ""
+                    },
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "int"
+                            }
+                        },
+                        "indexes": {
+                            "value": [
+                                "value"
+                            ]
+                        },
+                        "unique keys": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "integer",
+                            "label": "Integer value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": [
+                        {
+                            "id": "AllowedValues"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "list_string",
+            "provider": "options",
+            "class": "Drupal\\options\\Plugin\\Field\\FieldType\\ListStringItem",
+            "label": "Text",
+            "description": [
+                "Values are text strings",
+                "Example: Apple ('apple'), Mango ('mango'), Black Cherry ('black_cherry')",
+                "Example: Portrait ('1:2'), Square ('1:1'), Landscape ('4:3')",
+                "Example: Most ('0.9'), Half ('0.5'), Some ('0.3')"
+            ],
+            "category": "selection_list",
+            "weight": -50,
+            "default_widget": "options_select",
+            "default_formatter": "list_default",
+            "no_ui": false,
+            "list_class": "\\Drupal\\Core\\Field\\FieldItemList",
+            "cardinality": null,
+            "constraints": [],
+            "column_groups": [],
+            "serialized_property_names": [],
+            "storage_settings": {
+                "allowed_values": [],
+                "allowed_values_function": ""
+            },
+            "field_settings": [],
+            "main_property": "value",
+            "variants": [
+                {
+                    "settings": [],
+                    "merged_settings": {
+                        "allowed_values": [],
+                        "allowed_values_function": ""
+                    },
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "varchar",
+                                "length": 255
+                            }
+                        },
+                        "indexes": {
+                            "value": [
+                                "value"
+                            ]
+                        },
+                        "unique keys": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "string",
+                            "label": "Text value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "Length": {
+                                    "max": 255
+                                },
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": [
+                        {
+                            "id": "AllowedValues"
+                        }
+                    ]
+                },
+                {
+                    "settings": {
+                        "allowed_values": {
+                            "a": "A",
+                            "b": "B"
+                        }
+                    },
+                    "merged_settings": {
+                        "allowed_values": {
+                            "a": "A",
+                            "b": "B"
+                        },
+                        "allowed_values_function": ""
+                    },
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "varchar",
+                                "length": 255
+                            }
+                        },
+                        "indexes": {
+                            "value": [
+                                "value"
+                            ]
+                        },
+                        "unique keys": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "string",
+                            "label": "Text value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "Length": {
+                                    "max": 255
+                                },
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": [
+                        {
+                            "id": "AllowedValues"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "map",
+            "provider": "core",
+            "class": "Drupal\\Core\\Field\\Plugin\\Field\\FieldType\\MapItem",
+            "label": "Map",
+            "description": "An entity field for storing a serialized array of values.",
+            "category": "general",
+            "weight": 0,
+            "default_widget": null,
+            "default_formatter": null,
+            "no_ui": true,
+            "list_class": "Drupal\\Core\\Field\\MapFieldItemList",
+            "cardinality": null,
+            "constraints": [],
+            "column_groups": [],
+            "serialized_property_names": [],
+            "storage_settings": [],
+            "field_settings": [],
+            "main_property": null,
+            "variants": [
+                {
+                    "settings": [],
+                    "merged_settings": [],
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "blob",
+                                "size": "big",
+                                "serialize": true
+                            }
+                        },
+                        "unique keys": [],
+                        "indexes": [],
+                        "foreign keys": []
+                    },
+                    "properties": [],
+                    "main_property": null,
+                    "item_constraints": []
+                }
+            ]
+        },
+        {
+            "id": "password",
+            "provider": "core",
+            "class": "Drupal\\Core\\Field\\Plugin\\Field\\FieldType\\PasswordItem",
+            "label": "Password",
+            "description": "An entity field containing a password value.",
+            "category": "general",
+            "weight": 0,
+            "default_widget": null,
+            "default_formatter": null,
+            "no_ui": true,
+            "list_class": "\\Drupal\\Core\\Field\\FieldItemList",
+            "cardinality": null,
+            "constraints": [],
+            "column_groups": [],
+            "serialized_property_names": [],
+            "storage_settings": {
+                "max_length": 255,
+                "is_ascii": false,
+                "case_sensitive": false
+            },
+            "field_settings": [],
+            "main_property": "value",
+            "variants": [
+                {
+                    "settings": [],
+                    "merged_settings": {
+                        "max_length": 255,
+                        "is_ascii": false,
+                        "case_sensitive": false
+                    },
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "varchar",
+                                "length": 255,
+                                "binary": false
+                            }
+                        },
+                        "unique keys": [],
+                        "indexes": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "string",
+                            "label": "The hashed password",
+                            "required": false,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": {
+                                "case_sensitive": true
+                            }
+                        },
+                        {
+                            "name": "existing",
+                            "type": "string",
+                            "label": "Existing password",
+                            "required": false,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "pre_hashed",
+                            "type": "boolean",
+                            "label": "Determines if a password needs hashing",
+                            "required": false,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": [
+                        {
+                            "id": "ComplexData",
+                            "properties": {
+                                "value": {
+                                    "Length": {
+                                        "maxMessage": "<em class=\"placeholder\">Rupal 0</em>: may not be longer than 255 characters.",
+                                        "minMessage": "This value is too short. It should have %limit character or more.|This value is too short. It should have %limit characters or more.",
+                                        "exactMessage": "This value should have exactly %limit character.|This value should have exactly %limit characters.",
+                                        "charsetMessage": "This value does not match the expected {{ charset }} charset.",
+                                        "max": 255,
+                                        "min": null,
+                                        "charset": "UTF-8",
+                                        "normalizer": null,
+                                        "countUnit": "codepoints"
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "path",
+            "provider": "path",
+            "class": "Drupal\\path\\Plugin\\Field\\FieldType\\PathItem",
+            "label": "Path",
+            "description": "An entity field containing a path alias and related data.",
+            "category": "general",
+            "weight": 0,
+            "default_widget": "path",
+            "default_formatter": null,
+            "no_ui": true,
+            "list_class": "Drupal\\path\\Plugin\\Field\\FieldType\\PathFieldItemList",
+            "cardinality": null,
+            "constraints": {
+                "PathAlias": []
+            },
+            "column_groups": [],
+            "serialized_property_names": [],
+            "storage_settings": [],
+            "field_settings": [],
+            "main_property": "alias",
+            "variants": [
+                {
+                    "settings": [],
+                    "merged_settings": [],
+                    "schema": {
+                        "columns": [],
+                        "unique keys": [],
+                        "indexes": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "alias",
+                            "type": "string",
+                            "label": "Path alias",
+                            "required": false,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "pid",
+                            "type": "integer",
+                            "label": "Path id",
+                            "required": false,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "langcode",
+                            "type": "string",
+                            "label": "Language Code",
+                            "required": false,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "alias",
+                    "item_constraints": [
+                        {
+                            "id": "PathAlias"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "string",
+            "provider": "core",
+            "class": "Drupal\\Core\\Field\\Plugin\\Field\\FieldType\\StringItem",
+            "label": "Short text",
+            "description": [
+                "Uses a one-line text field for input",
+                "Efficient storage",
+                "Fixed maximum length (up to 16383 characters)",
+                "May be faster for searching and sorting",
+                "Recommended for titles and names"
+            ],
+            "category": "plain_text",
+            "weight": -10,
+            "default_widget": "string_textfield",
+            "default_formatter": "string",
+            "no_ui": false,
+            "list_class": "\\Drupal\\Core\\Field\\FieldItemList",
+            "cardinality": null,
+            "constraints": [],
+            "column_groups": [],
+            "serialized_property_names": [],
+            "storage_settings": {
+                "max_length": 255,
+                "is_ascii": false,
+                "case_sensitive": false
+            },
+            "field_settings": [],
+            "main_property": "value",
+            "variants": [
+                {
+                    "settings": [],
+                    "merged_settings": {
+                        "max_length": 255,
+                        "is_ascii": false,
+                        "case_sensitive": false
+                    },
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "varchar",
+                                "length": 255,
+                                "binary": false
+                            }
+                        },
+                        "unique keys": [],
+                        "indexes": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "string",
+                            "label": "Text value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": {
+                                "case_sensitive": false
+                            }
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": [
+                        {
+                            "id": "ComplexData",
+                            "properties": {
+                                "value": {
+                                    "Length": {
+                                        "maxMessage": "<em class=\"placeholder\">Rupal 0</em>: may not be longer than 255 characters.",
+                                        "minMessage": "This value is too short. It should have %limit character or more.|This value is too short. It should have %limit characters or more.",
+                                        "exactMessage": "This value should have exactly %limit character.|This value should have exactly %limit characters.",
+                                        "charsetMessage": "This value does not match the expected {{ charset }} charset.",
+                                        "max": 255,
+                                        "min": null,
+                                        "charset": "UTF-8",
+                                        "normalizer": null,
+                                        "countUnit": "codepoints"
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "settings": {
+                        "max_length": 64,
+                        "is_ascii": true
+                    },
+                    "merged_settings": {
+                        "max_length": 64,
+                        "is_ascii": true,
+                        "case_sensitive": false
+                    },
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "varchar_ascii",
+                                "length": 64,
+                                "binary": false
+                            }
+                        },
+                        "unique keys": [],
+                        "indexes": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "string",
+                            "label": "Text value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": {
+                                "case_sensitive": false
+                            }
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": [
+                        {
+                            "id": "ComplexData",
+                            "properties": {
+                                "value": {
+                                    "Length": {
+                                        "maxMessage": "<em class=\"placeholder\">Rupal 1</em>: may not be longer than 64 characters.",
+                                        "minMessage": "This value is too short. It should have %limit character or more.|This value is too short. It should have %limit characters or more.",
+                                        "exactMessage": "This value should have exactly %limit character.|This value should have exactly %limit characters.",
+                                        "charsetMessage": "This value does not match the expected {{ charset }} charset.",
+                                        "max": 64,
+                                        "min": null,
+                                        "charset": "UTF-8",
+                                        "normalizer": null,
+                                        "countUnit": "codepoints"
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "settings": {
+                        "case_sensitive": true
+                    },
+                    "merged_settings": {
+                        "case_sensitive": true,
+                        "max_length": 255,
+                        "is_ascii": false
+                    },
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "varchar",
+                                "length": 255,
+                                "binary": true
+                            }
+                        },
+                        "unique keys": [],
+                        "indexes": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "string",
+                            "label": "Text value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": {
+                                "case_sensitive": true
+                            }
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": [
+                        {
+                            "id": "ComplexData",
+                            "properties": {
+                                "value": {
+                                    "Length": {
+                                        "maxMessage": "<em class=\"placeholder\">Rupal 2</em>: may not be longer than 255 characters.",
+                                        "minMessage": "This value is too short. It should have %limit character or more.|This value is too short. It should have %limit characters or more.",
+                                        "exactMessage": "This value should have exactly %limit character.|This value should have exactly %limit characters.",
+                                        "charsetMessage": "This value does not match the expected {{ charset }} charset.",
+                                        "max": 255,
+                                        "min": null,
+                                        "charset": "UTF-8",
+                                        "normalizer": null,
+                                        "countUnit": "codepoints"
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "string_long",
+            "provider": "core",
+            "class": "Drupal\\Core\\Field\\Plugin\\Field\\FieldType\\StringLongItem",
+            "label": "Long text",
+            "description": [
+                "Uses a text area (multiple rows) for input",
+                "No fixed maximum length",
+                "May use more storage and be slower searching and sorting",
+                "Use for longer text without formatting"
+            ],
+            "category": "plain_text",
+            "weight": -5,
+            "default_widget": "string_textarea",
+            "default_formatter": "basic_string",
+            "no_ui": false,
+            "list_class": "\\Drupal\\Core\\Field\\FieldItemList",
+            "cardinality": null,
+            "constraints": [],
+            "column_groups": [],
+            "serialized_property_names": [],
+            "storage_settings": {
+                "case_sensitive": false
+            },
+            "field_settings": [],
+            "main_property": "value",
+            "variants": [
+                {
+                    "settings": [],
+                    "merged_settings": {
+                        "case_sensitive": false
+                    },
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "text",
+                                "size": "big"
+                            }
+                        },
+                        "unique keys": [],
+                        "indexes": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "string",
+                            "label": "Text value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": {
+                                "case_sensitive": false
+                            }
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": []
+                },
+                {
+                    "settings": {
+                        "case_sensitive": true
+                    },
+                    "merged_settings": {
+                        "case_sensitive": true
+                    },
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "blob",
+                                "size": "big"
+                            }
+                        },
+                        "unique keys": [],
+                        "indexes": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "string",
+                            "label": "Text value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": {
+                                "case_sensitive": true
+                            }
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": []
+                }
+            ]
+        },
+        {
+            "id": "text",
+            "provider": "text",
+            "class": "Drupal\\text\\Plugin\\Field\\FieldType\\TextItem",
+            "label": "Short text",
+            "description": [
+                "Uses a one-line text field for input",
+                "Efficient storage",
+                "Fixed maximum length (up to 16383 characters)",
+                "May be faster for searching and sorting",
+                "Recommended for titles and names that need markup for bold, italic or links"
+            ],
+            "category": "formatted_text",
+            "weight": 0,
+            "default_widget": "text_textfield",
+            "default_formatter": "text_default",
+            "no_ui": false,
+            "list_class": "Drupal\\text\\Plugin\\Field\\FieldType\\TextFieldItemList",
+            "cardinality": null,
+            "constraints": [],
+            "column_groups": [],
+            "serialized_property_names": [],
+            "storage_settings": {
+                "max_length": 255
+            },
+            "field_settings": {
+                "allowed_formats": []
+            },
+            "main_property": "value",
+            "variants": [
+                {
+                    "settings": [],
+                    "merged_settings": {
+                        "max_length": 255
+                    },
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "varchar",
+                                "length": 255
+                            },
+                            "format": {
+                                "type": "varchar",
+                                "length": 255
+                            }
+                        },
+                        "indexes": {
+                            "format": [
+                                "format"
+                            ]
+                        },
+                        "unique keys": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "string",
+                            "label": "Text",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "format",
+                            "type": "filter_format",
+                            "label": "Text format",
+                            "required": false,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "AllowedValues": []
+                            },
+                            "settings": {
+                                "allowed_formats": null
+                            }
+                        },
+                        {
+                            "name": "processed",
+                            "type": "string",
+                            "label": "Processed text",
+                            "required": false,
+                            "computed": true,
+                            "read_only": true,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": {
+                                "text source": "value"
+                            }
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": [
+                        {
+                            "id": "ComplexData",
+                            "properties": {
+                                "value": {
+                                    "Length": {
+                                        "maxMessage": "<em class=\"placeholder\">Rupal 0</em>: the text may not be longer than 255 characters.",
+                                        "minMessage": "This value is too short. It should have %limit character or more.|This value is too short. It should have %limit characters or more.",
+                                        "exactMessage": "This value should have exactly %limit character.|This value should have exactly %limit characters.",
+                                        "charsetMessage": "This value does not match the expected {{ charset }} charset.",
+                                        "max": 255,
+                                        "min": null,
+                                        "charset": "UTF-8",
+                                        "normalizer": null,
+                                        "countUnit": "codepoints"
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "settings": {
+                        "max_length": 100
+                    },
+                    "merged_settings": {
+                        "max_length": 100
+                    },
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "varchar",
+                                "length": 100
+                            },
+                            "format": {
+                                "type": "varchar",
+                                "length": 255
+                            }
+                        },
+                        "indexes": {
+                            "format": [
+                                "format"
+                            ]
+                        },
+                        "unique keys": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "string",
+                            "label": "Text",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "format",
+                            "type": "filter_format",
+                            "label": "Text format",
+                            "required": false,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "AllowedValues": []
+                            },
+                            "settings": {
+                                "allowed_formats": null
+                            }
+                        },
+                        {
+                            "name": "processed",
+                            "type": "string",
+                            "label": "Processed text",
+                            "required": false,
+                            "computed": true,
+                            "read_only": true,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": {
+                                "text source": "value"
+                            }
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": [
+                        {
+                            "id": "ComplexData",
+                            "properties": {
+                                "value": {
+                                    "Length": {
+                                        "maxMessage": "<em class=\"placeholder\">Rupal 1</em>: the text may not be longer than 100 characters.",
+                                        "minMessage": "This value is too short. It should have %limit character or more.|This value is too short. It should have %limit characters or more.",
+                                        "exactMessage": "This value should have exactly %limit character.|This value should have exactly %limit characters.",
+                                        "charsetMessage": "This value does not match the expected {{ charset }} charset.",
+                                        "max": 100,
+                                        "min": null,
+                                        "charset": "UTF-8",
+                                        "normalizer": null,
+                                        "countUnit": "codepoints"
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "text_long",
+            "provider": "text",
+            "class": "Drupal\\text\\Plugin\\Field\\FieldType\\TextLongItem",
+            "label": "Long text",
+            "description": [
+                "Uses a text area (multiple rows) for input",
+                "No fixed maximum length",
+                "Recommended for styled longer texts, like body without summary"
+            ],
+            "category": "formatted_text",
+            "weight": 0,
+            "default_widget": "text_textarea",
+            "default_formatter": "text_default",
+            "no_ui": false,
+            "list_class": "Drupal\\text\\Plugin\\Field\\FieldType\\TextFieldItemList",
+            "cardinality": null,
+            "constraints": [],
+            "column_groups": [],
+            "serialized_property_names": [],
+            "storage_settings": [],
+            "field_settings": {
+                "allowed_formats": []
+            },
+            "main_property": "value",
+            "variants": [
+                {
+                    "settings": [],
+                    "merged_settings": [],
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "text",
+                                "size": "big"
+                            },
+                            "format": {
+                                "type": "varchar_ascii",
+                                "length": 255
+                            }
+                        },
+                        "indexes": {
+                            "format": [
+                                "format"
+                            ]
+                        },
+                        "unique keys": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "string",
+                            "label": "Text",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": []
+                        },
+                        {
+                            "name": "format",
+                            "type": "filter_format",
+                            "label": "Text format",
+                            "required": false,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "AllowedValues": []
+                            },
+                            "settings": {
+                                "allowed_formats": null
+                            }
+                        },
+                        {
+                            "name": "processed",
+                            "type": "string",
+                            "label": "Processed text",
+                            "required": false,
+                            "computed": true,
+                            "read_only": true,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": []
+                            },
+                            "settings": {
+                                "text source": "value"
+                            }
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": []
+                }
+            ]
+        },
+        {
+            "id": "timestamp",
+            "provider": "core",
+            "class": "Drupal\\Core\\Field\\Plugin\\Field\\FieldType\\TimestampItem",
+            "label": "Timestamp",
+            "description": [
+                "Date and time stored in seconds since January 1, 1970 (UTC)",
+                "Allowed values: 1901-12-13 to 2038-01-19 03:14:07 UTC",
+                "Compact and efficient for storage, sorting and calculations",
+                "Example: 979536485"
+            ],
+            "category": "date_time",
+            "weight": 0,
+            "default_widget": "datetime_timestamp",
+            "default_formatter": "timestamp",
+            "no_ui": false,
+            "list_class": "\\Drupal\\Core\\Field\\FieldItemList",
+            "cardinality": null,
+            "constraints": {
+                "ComplexData": {
+                    "properties": {
+                        "value": {
+                            "Range": {
+                                "min": "-2147483648",
+                                "max": "2147483648"
+                            }
+                        }
+                    }
+                }
+            },
+            "column_groups": [],
+            "serialized_property_names": [],
+            "storage_settings": [],
+            "field_settings": [],
+            "main_property": "value",
+            "variants": [
+                {
+                    "settings": [],
+                    "merged_settings": [],
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "int"
+                            }
+                        },
+                        "unique keys": [],
+                        "indexes": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "timestamp",
+                            "label": "Timestamp value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": []
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": [
+                        {
+                            "id": "ComplexData",
+                            "properties": {
+                                "value": {
+                                    "Range": {
+                                        "notInRangeMessage": "This value should be between %min and %max.",
+                                        "minMessage": "This value should be %limit or more.",
+                                        "maxMessage": "This value should be %limit or less.",
+                                        "invalidMessage": "This value should be a valid number.",
+                                        "invalidDateTimeMessage": "This value is not a valid datetime.",
+                                        "min": "-2147483648",
+                                        "minPropertyPath": null,
+                                        "max": "2147483648",
+                                        "maxPropertyPath": null
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "uri",
+            "provider": "core",
+            "class": "Drupal\\Core\\Field\\Plugin\\Field\\FieldType\\UriItem",
+            "label": "URI",
+            "description": "An entity field containing a URI.",
+            "category": "general",
+            "weight": 0,
+            "default_widget": "uri",
+            "default_formatter": "uri_link",
+            "no_ui": true,
+            "list_class": "\\Drupal\\Core\\Field\\FieldItemList",
+            "cardinality": null,
+            "constraints": [],
+            "column_groups": [],
+            "serialized_property_names": [],
+            "storage_settings": {
+                "max_length": 2048,
+                "case_sensitive": false
+            },
+            "field_settings": [],
+            "main_property": "value",
+            "variants": [
+                {
+                    "settings": [],
+                    "merged_settings": {
+                        "max_length": 2048,
+                        "case_sensitive": false
+                    },
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "varchar",
+                                "length": 2048,
+                                "binary": false
+                            }
+                        },
+                        "unique keys": [],
+                        "indexes": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "uri",
+                            "label": "URI value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": {
+                                "case_sensitive": false
+                            }
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": [
+                        {
+                            "id": "ComplexData",
+                            "properties": {
+                                "value": {
+                                    "Length": {
+                                        "maxMessage": "<em class=\"placeholder\">Rupal 0</em>: may not be longer than 2048 characters.",
+                                        "minMessage": "This value is too short. It should have %limit character or more.|This value is too short. It should have %limit characters or more.",
+                                        "exactMessage": "This value should have exactly %limit character.|This value should have exactly %limit characters.",
+                                        "charsetMessage": "This value does not match the expected {{ charset }} charset.",
+                                        "max": 2048,
+                                        "min": null,
+                                        "charset": "UTF-8",
+                                        "normalizer": null,
+                                        "countUnit": "codepoints"
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "settings": {
+                        "max_length": 512,
+                        "case_sensitive": true
+                    },
+                    "merged_settings": {
+                        "max_length": 512,
+                        "case_sensitive": true
+                    },
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "varchar",
+                                "length": 512,
+                                "binary": true
+                            }
+                        },
+                        "unique keys": [],
+                        "indexes": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "uri",
+                            "label": "URI value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": {
+                                "case_sensitive": true
+                            }
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": [
+                        {
+                            "id": "ComplexData",
+                            "properties": {
+                                "value": {
+                                    "Length": {
+                                        "maxMessage": "<em class=\"placeholder\">Rupal 1</em>: may not be longer than 512 characters.",
+                                        "minMessage": "This value is too short. It should have %limit character or more.|This value is too short. It should have %limit characters or more.",
+                                        "exactMessage": "This value should have exactly %limit character.|This value should have exactly %limit characters.",
+                                        "charsetMessage": "This value does not match the expected {{ charset }} charset.",
+                                        "max": 512,
+                                        "min": null,
+                                        "charset": "UTF-8",
+                                        "normalizer": null,
+                                        "countUnit": "codepoints"
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "uuid",
+            "provider": "core",
+            "class": "Drupal\\Core\\Field\\Plugin\\Field\\FieldType\\UuidItem",
+            "label": "UUID",
+            "description": "An entity field containing a UUID.",
+            "category": "general",
+            "weight": 0,
+            "default_widget": null,
+            "default_formatter": "string",
+            "no_ui": true,
+            "list_class": "\\Drupal\\Core\\Field\\FieldItemList",
+            "cardinality": null,
+            "constraints": {
+                "ComplexData": {
+                    "properties": {
+                        "value": {
+                            "Uuid": []
+                        }
+                    }
+                }
+            },
+            "column_groups": [],
+            "serialized_property_names": [],
+            "storage_settings": {
+                "max_length": 128,
+                "is_ascii": true,
+                "case_sensitive": false
+            },
+            "field_settings": [],
+            "main_property": "value",
+            "variants": [
+                {
+                    "settings": [],
+                    "merged_settings": {
+                        "max_length": 128,
+                        "is_ascii": true,
+                        "case_sensitive": false
+                    },
+                    "schema": {
+                        "columns": {
+                            "value": {
+                                "type": "varchar_ascii",
+                                "length": 128,
+                                "binary": false
+                            }
+                        },
+                        "unique keys": {
+                            "value": [
+                                "value"
+                            ]
+                        },
+                        "indexes": [],
+                        "foreign keys": []
+                    },
+                    "properties": [
+                        {
+                            "name": "value",
+                            "type": "string",
+                            "label": "Text value",
+                            "required": true,
+                            "computed": false,
+                            "read_only": false,
+                            "internal": false,
+                            "constraints": {
+                                "PrimitiveType": [],
+                                "NotNull": []
+                            },
+                            "settings": {
+                                "case_sensitive": false
+                            }
+                        }
+                    ],
+                    "main_property": "value",
+                    "item_constraints": [
+                        {
+                            "id": "ComplexData",
+                            "properties": {
+                                "value": {
+                                    "Uuid": {
+                                        "message": "This is not a valid UUID.",
+                                        "strict": true,
+                                        "versions": [
+                                            1,
+                                            2,
+                                            3,
+                                            4,
+                                            5,
+                                            6,
+                                            7,
+                                            8
+                                        ],
+                                        "normalizer": null
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "id": "ComplexData",
+                            "properties": {
+                                "value": {
+                                    "Length": {
+                                        "maxMessage": "<em class=\"placeholder\">Rupal 0</em>: may not be longer than 128 characters.",
+                                        "minMessage": "This value is too short. It should have %limit character or more.|This value is too short. It should have %limit characters or more.",
+                                        "exactMessage": "This value should have exactly %limit character.|This value should have exactly %limit characters.",
+                                        "charsetMessage": "This value does not match the expected {{ charset }} charset.",
+                                        "max": 128,
+                                        "min": null,
+                                        "charset": "UTF-8",
+                                        "normalizer": null,
+                                        "countUnit": "codepoints"
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,26 @@
+[package]
+name = "rupal-extension"
+description = "Extension definitions as Rust declarations: extension info, routes, permissions, menu links, local tasks and actions, contextual links, breakpoints, editor plugins, icon packs, components, cache bins; the core extensions of Drupal 12.0.0-rc1 and the registry of contrib declarations."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[features]
+# The legacy Drupal-theme path: the `libraries-override` and
+# `libraries-extend` of the Drupal themes (they name core asset libraries).
+drupal-themes = []
+
+[dependencies]
+inventory = "0.3"
+rupal-php-compat = { path = "../rupal-php-compat" }
+
+[dev-dependencies]
+rupal-test-support = { path = "../rupal-test-support" }
+rupal-yaml = { path = "../rupal-yaml" }
+serde_json = { workspace = true, features = ["preserve_order"] }

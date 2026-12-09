@@ -1,0 +1,21 @@
+_meta:
+  version: '1.0'
+  entity_type: 'file'
+  uuid: '536e1e14-8a63-5695-a2c8-a0269f9b20d5'
+  default_langcode: 'en'
+default:
+  filename:
+    -
+      value: 'pantry-staples.jpg'
+  uri:
+    -
+      value: 'public://demo/pantry-staples.jpg'
+  status:
+    -
+      value: true
+  filemime:
+    -
+      value: 'image/jpeg'
+  filesize:
+    -
+      value: 49292

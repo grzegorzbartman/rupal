@@ -1,0 +1,19 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "it": [
+                    1,
+                    -1,
+                    4
+                ]
+            },
+            "config": {},
+            "objects": [
+                "ArrayIterator (as array)"
+            ],
+            "skip": null
+        }
+    ]
+}

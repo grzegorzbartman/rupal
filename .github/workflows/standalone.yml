@@ -1,0 +1,33 @@
+name: Standalone
+
+# build, test and run Rupal where no Drupal file exists.
+# Manual only (workflow_dispatch).
+# Until phase 13 is done the install and serve steps fail without Drupal files; the job
+# prints the step table (docs/guides/independence.md section 10). The runner never has a
+# Drupal checkout: this workflow does not clone one, so the fallback install is not used.
+on:
+  workflow_dispatch:
+
+env:
+  CARGO_TERM_COLOR: always
+  # Disk.
+  CARGO_PROFILE_DEV_DEBUG: "0"
+  CARGO_PROFILE_TEST_DEBUG: "0"
+
+jobs:
+  standalone:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: "1.97.0"
+      - uses: Swatinem/rust-cache@v2
+      # scripts/without-drupal.sh needs unprivileged user namespaces (Ubuntu 24.04 restricts them).
+      - run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+      - run: test ! -e tmp/drupal
+      - run: scripts/standalone-check.sh --in-place --strict
+        env:
+          CARGO_TARGET_DIR: target
+      - if: failure()
+        run: df -h / && du -sh target 2>/dev/null || true

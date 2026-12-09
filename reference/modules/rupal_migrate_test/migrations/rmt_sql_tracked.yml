@@ -1,0 +1,15 @@
+id: rmt_sql_tracked
+label: 'RMT pages from SQL (track changes)'
+migration_tags:
+  - rmt
+source:
+  plugin: rmt_sql
+  key: default
+  kind: tracked
+  track_changes: true
+process:
+  title: title
+  body/value: body
+destination:
+  plugin: 'entity:node'
+  default_bundle: page

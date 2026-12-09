@@ -1,0 +1,10 @@
+# Content translation, admin full pages:
+# the node page with its "Translate" tab, the translations overview, the
+# add translation form and the node edit form of the source language.
+name: content-translation-admin
+user: admin
+requests:
+  - GET /node/1
+  - GET /node/1/translations
+  - GET /de/node/1/translations/add/en/de
+  - GET /node/1/edit

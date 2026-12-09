@@ -1,0 +1,74 @@
+[
+  {
+    "file": "39-editor-empty.png",
+    "name": "editor-empty",
+    "url": "/node/add/article",
+    "axe": 0,
+    "js": 0,
+    "core": 0,
+    "notes": "Node form of rupal_admin: the body field (basic_html) with Rupal's editor; the toolbar comes from editor.editor.basic_html."
+  },
+  {
+    "file": "40-editor-link.png",
+    "name": "editor-link",
+    "url": "/node/add/article",
+    "axe": 0,
+    "js": 0,
+    "core": 0,
+    "notes": "The link panel (Link button or Ctrl+K): a labelled URL field, Apply, Cancel."
+  },
+  {
+    "file": "41-editor-filled.png",
+    "name": "editor-filled",
+    "url": "/node/add/article",
+    "axe": 0,
+    "js": 0,
+    "core": 0,
+    "notes": "A heading, bold text, a link and a bulleted list written with the toolbar and the keyboard."
+  },
+  {
+    "file": "42-editor-saved.png",
+    "name": "editor-saved",
+    "url": "/node/1",
+    "axe": 0,
+    "js": 0,
+    "core": 0,
+    "notes": "The saved article in rupal_front: basic_html's filters print the editor's HTML unchanged."
+  },
+  {
+    "file": "43-editor-edit.png",
+    "name": "editor-edit",
+    "url": "/node/1/edit",
+    "axe": 0,
+    "js": 0,
+    "core": 0,
+    "notes": "The edit form: the saved text in the editor; the cursor in bold text presses Bold."
+  },
+  {
+    "file": "44-editor-source.png",
+    "name": "editor-source",
+    "url": "/node/1/edit",
+    "axe": 0,
+    "js": 0,
+    "core": 0,
+    "notes": "Source editing: the HTML in the textarea, the other buttons disabled."
+  },
+  {
+    "file": "45-editor-format-off.png",
+    "name": "editor-format-off",
+    "url": "/node/1/edit",
+    "axe": 0,
+    "js": 0,
+    "core": 0,
+    "notes": "Text format \"restricted_html\" (no editor): the plain textarea with the HTML."
+  },
+  {
+    "file": "46-editor-format-confirm.png",
+    "name": "editor-format-confirm",
+    "url": "/node/1/edit",
+    "axe": 0,
+    "js": 0,
+    "core": 0,
+    "notes": "Back to Basic HTML: the confirmation of Drupal's editor.js (\"Change text format?\")."
+  }
+]

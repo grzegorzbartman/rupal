@@ -1,0 +1,17 @@
+{
+ "source": "core/modules/system/templates/container.html.twig",
+ "vars": {
+  "has_parent": true,
+  "attributes": {
+   "__attribute": {
+    "id": "edit-actions",
+    "class": [
+     "form-actions"
+    ]
+   }
+  },
+  "children": {
+   "__markup": "<input type=\"submit\" value=\"Save\">"
+  }
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "config": {
+  "node.type.rmt_recipe": "a:11:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:0:{}s:4:\"name\";s:10:\"Old recipe\";s:4:\"type\";s:10:\"rmt_recipe\";s:11:\"description\";s:23:\"A recipe with servings.\";s:4:\"help\";N;s:12:\"new_revision\";b:0;s:12:\"preview_mode\";i:2;s:17:\"display_submitted\";b:0;}"
+ },
+ "key_value": {},
+ "rows": {},
+ "tables": {}
+}

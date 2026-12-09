@@ -1,0 +1,6 @@
+# The `comments_recent` block as admin (see 030-comments-recent.yml).
+name: views-default-comments-recent-admin
+user: admin
+requests:
+  - GET /node/1
+  - GET /node/3

@@ -1,0 +1,21 @@
+_meta:
+  version: '1.0'
+  entity_type: 'file'
+  uuid: '9193bf2e-8573-5098-92b3-541711f615a2'
+  default_langcode: 'en'
+default:
+  filename:
+    -
+      value: 'berry-smoothie.jpg'
+  uri:
+    -
+      value: 'public://demo/berry-smoothie.jpg'
+  status:
+    -
+      value: true
+  filemime:
+    -
+      value: 'image/jpeg'
+  filesize:
+    -
+      value: 51320

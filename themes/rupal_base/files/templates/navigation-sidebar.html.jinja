@@ -1,0 +1,42 @@
+{#- The Navigation sidebar of Rupal's themes: included by the page templates of rupal_admin (always) and
+    rupal_front (for users with "access navigation"). The caller sets
+    `sidebar_menus` (the region with the content and administration menus)
+    and `sidebar_footer` (the region with the account menu) and wraps the
+    page in `r-sidebar-frame` with the page itself in `r-sidebar-page`.
+
+    The narrow screens' top bar with the drawer button, the sidebar
+    (`r-sidebar`): the logo, the menus, the footer with the account menu and
+    the collapse button, then the drawer's overlay. Wide screens (64rem and
+    up): fixed on the left, expanded or collapsed to icons (stored in
+    localStorage; the script below applies it before the first paint).
+    Narrow screens: a drawer. Behavior: js/sidebar.js; look: css/sidebar.css.
+    The menus render with `menu--<menu>--navigation` templates: the block
+    module adds the suffix for the theme's navigation regions. -#}
+<script>try{if(localStorage.getItem('rupal.admin.sidebar')==='collapsed'){document.documentElement.setAttribute('data-r-sidebar','collapsed')}}catch(e){}</script>
+<div class="r-sidebar-bar">
+  <button type="button" class="r-sidebar-bar__toggle" aria-controls="r-admin-sidebar" aria-expanded="false" data-r-sidebar-open>
+    <span class="r-sidebar__icon r-icon--menu" aria-hidden="true"></span>
+    <span class="r-sidebar-bar__label">{{ 'Expand sidebar'|t }}</span>
+  </button>
+</div>
+<aside class="r-sidebar" id="r-admin-sidebar" aria-label="{{ 'Administrative sidebar'|t }}" data-r-sidebar>
+  <div class="r-sidebar__header">
+    <a class="r-sidebar__logo" href="{{ path('<front>') }}">
+      <svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="8" fill="currentColor"/><path d="M13.75 29V11h8.1c3.83 0 6.3 2.25 6.3 5.63 0 2.58-1.46 4.5-3.83 5.17L28.33 29h-4.16l-4.05-6.86h-3.15V29zm3.71-10.13h4.17c1.8 0 2.81-.9 2.81-2.36s-1.01-2.36-2.81-2.36h-4.17z" fill="#fff"/></svg>
+      <span class="r-visually-hidden">{{ 'Home page'|t }}</span>
+    </a>
+    <button type="button" class="r-sidebar__close" aria-controls="r-admin-sidebar" data-r-sidebar-close>
+      <span class="r-sidebar__icon r-icon--close" aria-hidden="true"></span>
+      <span class="r-visually-hidden">{{ 'Close sidebar'|t }}</span>
+    </button>
+  </div>
+  {{ sidebar_menus }}
+  <div class="r-sidebar__footer">
+    {{ sidebar_footer }}
+    <button type="button" class="r-sidebar__collapse" aria-controls="r-admin-sidebar" aria-expanded="true" data-r-sidebar-collapse data-label-collapse="{{ 'Collapse sidebar'|t }}" data-label-expand="{{ 'Expand sidebar'|t }}">
+      <span class="r-sidebar__icon r-icon--chevron-left" aria-hidden="true"></span>
+      <span class="r-visually-hidden" data-r-sidebar-collapse-label>{{ 'Collapse sidebar'|t }}</span>
+    </button>
+  </div>
+</aside>
+<div class="r-sidebar-overlay" data-r-sidebar-overlay hidden></div>

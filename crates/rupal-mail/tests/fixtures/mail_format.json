@@ -1,0 +1,1083 @@
+{
+    "base_url": "http://rupal-ref.ddev.site",
+    "base_path": "/",
+    "html": [
+        {
+            "in": "",
+            "out": ""
+        },
+        {
+            "in": "Plain text only.",
+            "out": "Plain text only.\n"
+        },
+        {
+            "in": "<p>One paragraph.</p>",
+            "out": "One paragraph.\n\n"
+        },
+        {
+            "in": "<p>First.</p><p>Second.</p>",
+            "out": "First.\n\nSecond.\n\n"
+        },
+        {
+            "in": "<p>Line one<br>Line two<br />Line three</p>",
+            "out": "Line one\nLine two\nLine three\n\n"
+        },
+        {
+            "in": "<em>emphasis</em> and <strong>strong</strong> and <i>i</i> <b>b</b>",
+            "out": "/emphasis/ and *strong* and /i/ *b*\n"
+        },
+        {
+            "in": "<em class=\"x\">styled</em> <strong id=\"y\">bold</strong>",
+            "out": "/styled/ *bold*\n"
+        },
+        {
+            "in": "<a href=\"https://www.drupal.org\">the Drupal site</a>",
+            "out": "the Drupal site [1]\n\n[1] https://www.drupal.org\n"
+        },
+        {
+            "in": "See <a href=\"https://example.com/a\">A</a> and <a href=\"/node/1\">node one</a> and <a href=\"node/2\">rel</a>.",
+            "out": "See A [1] and node one [2] and rel [3].\n\n[1] https://example.com/a\n[2] http://rupal-ref.ddev.site/node/1\n[3] node/2\n"
+        },
+        {
+            "in": "<a href=\"mailto:x@example.com\">mail</a> <a href=\"#frag\">frag</a>",
+            "out": "mail [1] frag [2]\n\n[1] mailto:x@example.com\n[2] #frag\n"
+        },
+        {
+            "in": "<a href=\"https://example.com\">multi\nline\r\nlabel</a>",
+            "out": "multilinelabel [1]\n\n[1] https://example.com\n"
+        },
+        {
+            "in": "<a href=\"https://example.com\" title=\"t\">titled</a> <a title=\"t\" href=\"https://example.org/x?y=1&amp;z=2\">q</a>",
+            "out": "titled [1] q [2]\n\n[1] https://example.com\n[2] https://example.org/x?y=1&amp;z=2\n"
+        },
+        {
+            "in": "<a name=\"anchor\">no href</a>",
+            "out": "no href\n"
+        },
+        {
+            "in": "<ul><li>One</li><li>Two</li><li>Three</li></ul>",
+            "out": " * One\n * Two\n * Three\n\n"
+        },
+        {
+            "in": "<ol><li>First</li><li>Second</li><li>Third</li></ol>",
+            "out": " 1) First\n 2) Second\n 3) Third\n\n"
+        },
+        {
+            "in": "<ul><li>Outer<ul><li>Inner A</li><li>Inner B</li></ul></li><li>Outer 2</li></ul>",
+            "out": " * Outer\n    * Inner A\n    * Inner B\n   \n * Outer 2\n\n"
+        },
+        {
+            "in": "<ol><li>A<ol><li>A1</li><li>A2</li></ol></li><li>B</li></ol>",
+            "out": " 1) A\n     1) A1\n     2) A2\n    \n 2) B\n\n"
+        },
+        {
+            "in": "<ul><li><p>Para in item</p></li></ul>",
+            "out": " * Para in item\n   \n\n"
+        },
+        {
+            "in": "<dl><dt>Term</dt><dd>Definition text.</dd><dt>Term 2</dt><dd>Def 2</dd></dl>",
+            "out": "Term\n    Definition text.\nTerm 2\n    Def 2\n\n"
+        },
+        {
+            "in": "<h1>Heading one</h1><p>Text</p>",
+            "out": "======== Heading one =========================================================\n\nText\n\n"
+        },
+        {
+            "in": "<h2>Heading two</h2><p>Text</p>",
+            "out": "-------- Heading two ---------------------------------------------------------\n\nText\n\n"
+        },
+        {
+            "in": "<h3>Heading three</h3><p>Text</p>",
+            "out": ".... Heading three\n\nText\n\n"
+        },
+        {
+            "in": "<h4>Heading four</h4><p>Text</p>",
+            "out": ".. Heading four\n\nText\n\n"
+        },
+        {
+            "in": "<h5>Heading five</h5><p>Text</p>",
+            "out": "Heading five\n\nText\n\n"
+        },
+        {
+            "in": "<h6>Heading six</h6><p>Text</p>",
+            "out": "Heading six\n\nText\n\n"
+        },
+        {
+            "in": "<h1>A very long heading that goes on and on and on and on and on and on and on</h1>",
+            "out": "======== A very long heading that goes on and on and on and on and on and on\n         and on ==============================================================\n\n"
+        },
+        {
+            "in": "<blockquote>Quoted text.</blockquote>",
+            "out": ">Quoted text.\n"
+        },
+        {
+            "in": "<blockquote><p>Quoted para.</p><blockquote>Nested quote.</blockquote></blockquote>",
+            "out": ">Quoted para.\n>\n>>Nested quote.\n"
+        },
+        {
+            "in": "<ul><li>Item with <blockquote>inline quote</blockquote> after</li></ul>",
+            "out": " * Item with\n    \"inline quote\"\n   \n   after\n\n"
+        },
+        {
+            "in": "<p>Before</p><hr><p>After</p>",
+            "out": "Before\n\n------------------------------------------------------------------------------\nAfter\n\n"
+        },
+        {
+            "in": "<hr />",
+            "out": "------------------------------------------------------------------------------\n"
+        },
+        {
+            "in": "<ul><li>x<hr>y</li></ul>",
+            "out": " * x\n   ---------------------------------------------------------------------------\n   y\n\n"
+        },
+        {
+            "in": "<table><tr><td>Cell 1</td><td>Cell 2</td></tr><tr><td>Cell 3</td></tr></table>",
+            "out": "Cell 1Cell 2Cell 3\n"
+        },
+        {
+            "in": "<div>Div text</div><span>Span text</span>",
+            "out": "Div textSpan text\n"
+        },
+        {
+            "in": "<script>alert(1)</script><p>After script</p>",
+            "out": "alert(1)\nAfter script\n\n"
+        },
+        {
+            "in": "<style>p{color:red}</style>Visible",
+            "out": "p{color:red}Visible\n"
+        },
+        {
+            "in": "<p>word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word </p>",
+            "out": "word word word word word word word word word word word word word word word  \nword word word word word word word word word word word word word word word  \nword word word word word word word word word word\n\n"
+        },
+        {
+            "in": "<p>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx</p>",
+            "out": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx \nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\n"
+        },
+        {
+            "in": "<ul><li>word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word </li></ul>",
+            "out": " * word word word word word word word word word word word word word word word\n   word word word word word word word word word word word word word word word\n   word word word word word word word word word word\n\n"
+        },
+        {
+            "in": "<blockquote>word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word </blockquote>",
+            "out": ">word word word word word word word word word word word word word word word  \n>word word word word word word word word word word word word word word word  \n>word word word word word word word word word word\n"
+        },
+        {
+            "in": "<p>Ünïcödé text: ñ, 日本語, emoji 😀, ß.</p>",
+            "out": "Ünïcödé text: ñ, 日本語, emoji 😀, ß.\n\n"
+        },
+        {
+            "in": "<p>日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト</p>",
+            "out": "日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト日本語テキスト\n\n"
+        },
+        {
+            "in": "&amp; &lt;tag&gt; &quot;quoted&quot; &#039;apos&#039; &nbsp;nbsp &copy;",
+            "out": "& <tag> \"quoted\" 'apos'  nbsp ©\n"
+        },
+        {
+            "in": "<p>Text with   multiple   spaces</p>",
+            "out": "Text with   multiple   spaces\n\n"
+        },
+        {
+            "in": "<p>Text with\nnewline inside</p>",
+            "out": "Text with\nnewline inside\n\n"
+        },
+        {
+            "in": "Line with trailing spaces   \nNext line",
+            "out": "Line with trailing spaces\nNext line\n"
+        },
+        {
+            "in": "-- \nSignature",
+            "out": "-- \nSignature\n"
+        },
+        {
+            "in": "<p>From the start</p><p>&gt; quoted looking</p><p> leading space</p>",
+            "out": " From the start\n\n > quoted looking\n\nleading space\n\n"
+        },
+        {
+            "in": "From me to you",
+            "out": " From me to you\n"
+        },
+        {
+            "in": "<p>Unclosed paragraph<p>Another",
+            "out": "Unclosed paragraph\n\nAnother\n\n"
+        },
+        {
+            "in": "<b>Unclosed bold",
+            "out": "*Unclosed bold*\n"
+        },
+        {
+            "in": "<ul><li>No closing li<li>Second</ul>",
+            "out": " * No closing li\n * Second\n\n"
+        },
+        {
+            "in": "<P>Upper case tags</P><BR><EM>em</EM>",
+            "out": "Upper case tags\n\n/em/\n"
+        },
+        {
+            "in": "<p onclick=\"evil()\">attr</p>",
+            "out": "attr\n\n"
+        },
+        {
+            "in": "<img src=\"x.png\" alt=\"alt text\">Image",
+            "out": "Image\n"
+        },
+        {
+            "in": "<p><a href=\"https://example.com/very/long/url/that/is/really/long/and/longer/than/seventy/seven/characters/index.html\">long link</a></p>",
+            "out": "long link [1]\n\n\n[1] https://example.com/very/long/url/that/is/really/long/and/longer/than/seventy/seven/characters/index.html\n"
+        },
+        {
+            "in": "Content-Type: text/plain; charset=utf-8; format=flowed; delsp=yes and more text to make this longer than seventy seven",
+            "out": "Content-Type: text/plain; charset=utf-8; format=flowed; delsp=yes and more text to make this longer than seventy seven\n"
+        },
+        {
+            "in": "<h2>Title</h2><ul><li>a</li></ul><h3>Sub</h3><ol><li>b</li></ol><blockquote>c</blockquote><hr><p>d</p>",
+            "out": "-------- Title ---------------------------------------------------------------\n\n * a\n\n.... Sub\n\n 1) b\n\n>c\n------------------------------------------------------------------------------\nd\n\n"
+        },
+        {
+            "in": "<p>Password reset: <a href=\"https://example.com/user/reset/1/123/abc\">https://example.com/user/reset/1/123/abc</a></p>",
+            "out": "Password reset: https://example.com/user/reset/1/123/abc [1]\n\n\n[1] https://example.com/user/reset/1/123/abc\n"
+        },
+        {
+            "in": "admin,\n\nA request to reset the password for your account has been made at RupalRef.\n\nYou may now log in by clicking this link or copying and pasting it into your browser:\n\nhttp://rupal-ref.ddev.site/user/reset/1/1767225600/abc\n\nThis link can only be used once to log in and will lead you to a page where you can set your password. It expires after one day and nothing will happen if it's not used.\n\n--  RupalRef team",
+            "out": "admin,\n\nA request to reset the password for your account has been made at RupalRef.\n\nYou may now log in by clicking this link or copying and pasting it into your  \nbrowser:\n\nhttp://rupal-ref.ddev.site/user/reset/1/1767225600/abc\n\nThis link can only be used once to log in and will lead you to a page where  \nyou can set your password. It expires after one day and nothing will happen  \nif it's not used.\n\n--  RupalRef team\n"
+        },
+        {
+            "in": "<dl><dd>word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word </dd></dl>",
+            "out": "    word word word word word word word word word word word word word word\n    word word word word word word word word word word word word word word\n    word word word word word word word word word word word word\n\n"
+        },
+        {
+            "in": "<h3>word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word </h3>",
+            "out": ".... word word word word word word word word word word word word word word\n     word word word word word word word word word word word word word word\n     word word word word word word word word word word word word\n\n"
+        }
+    ],
+    "html_allowed": [
+        {
+            "in": "",
+            "allowed": [
+                "a",
+                "p"
+            ],
+            "out": ""
+        },
+        {
+            "in": "Plain text only.",
+            "allowed": [
+                "a",
+                "p"
+            ],
+            "out": "Plain text only.\n"
+        },
+        {
+            "in": "<p>One paragraph.</p>",
+            "allowed": [
+                "a",
+                "p"
+            ],
+            "out": "One paragraph.\n\n"
+        },
+        {
+            "in": "<p>First.</p><p>Second.</p>",
+            "allowed": [
+                "a",
+                "p"
+            ],
+            "out": "First.\n\nSecond.\n\n"
+        },
+        {
+            "in": "<p>Line one<br>Line two<br />Line three</p>",
+            "allowed": [
+                "a",
+                "p"
+            ],
+            "out": "Line oneLine twoLine three\n\n"
+        },
+        {
+            "in": "<em>emphasis</em> and <strong>strong</strong> and <i>i</i> <b>b</b>",
+            "allowed": [
+                "a",
+                "p"
+            ],
+            "out": "emphasis and strong and i b\n"
+        },
+        {
+            "in": "<em class=\"x\">styled</em> <strong id=\"y\">bold</strong>",
+            "allowed": [
+                "a",
+                "p"
+            ],
+            "out": "styled bold\n"
+        },
+        {
+            "in": "<a href=\"https://www.drupal.org\">the Drupal site</a>",
+            "allowed": [
+                "a",
+                "p"
+            ],
+            "out": "the Drupal site [1]\n\n[1] https://www.drupal.org\n"
+        },
+        {
+            "in": "See <a href=\"https://example.com/a\">A</a> and <a href=\"/node/1\">node one</a> and <a href=\"node/2\">rel</a>.",
+            "allowed": [
+                "a",
+                "p"
+            ],
+            "out": "See A [1] and node one [2] and rel [3].\n\n[1] https://example.com/a\n[2] http://rupal-ref.ddev.site/node/1\n[3] node/2\n"
+        },
+        {
+            "in": "<a href=\"mailto:x@example.com\">mail</a> <a href=\"#frag\">frag</a>",
+            "allowed": [
+                "a",
+                "p"
+            ],
+            "out": "mail [1] frag [2]\n\n[1] mailto:x@example.com\n[2] #frag\n"
+        },
+        {
+            "in": "<a href=\"https://example.com\">multi\nline\r\nlabel</a>",
+            "allowed": [
+                "a",
+                "p"
+            ],
+            "out": "multilinelabel [1]\n\n[1] https://example.com\n"
+        },
+        {
+            "in": "<a href=\"https://example.com\" title=\"t\">titled</a> <a title=\"t\" href=\"https://example.org/x?y=1&amp;z=2\">q</a>",
+            "allowed": [
+                "a",
+                "p"
+            ],
+            "out": "titled [1] q [2]\n\n[1] https://example.com\n[2] https://example.org/x?y=1&amp;z=2\n"
+        },
+        {
+            "in": "<a name=\"anchor\">no href</a>",
+            "allowed": [
+                "a",
+                "p"
+            ],
+            "out": "no href\n"
+        },
+        {
+            "in": "<ul><li>One</li><li>Two</li><li>Three</li></ul>",
+            "allowed": [
+                "a",
+                "p"
+            ],
+            "out": "OneTwoThree\n"
+        },
+        {
+            "in": "<ol><li>First</li><li>Second</li><li>Third</li></ol>",
+            "allowed": [
+                "a",
+                "p"
+            ],
+            "out": "FirstSecondThird\n"
+        },
+        {
+            "in": "<ul><li>Outer<ul><li>Inner A</li><li>Inner B</li></ul></li><li>Outer 2</li></ul>",
+            "allowed": [
+                "a",
+                "p"
+            ],
+            "out": "OuterInner AInner BOuter 2\n"
+        },
+        {
+            "in": "<ol><li>A<ol><li>A1</li><li>A2</li></ol></li><li>B</li></ol>",
+            "allowed": [
+                "a",
+                "p"
+            ],
+            "out": "AA1A2B\n"
+        },
+        {
+            "in": "<ul><li><p>Para in item</p></li></ul>",
+            "allowed": [
+                "a",
+                "p"
+            ],
+            "out": "Para in item\n\n"
+        },
+        {
+            "in": "<dl><dt>Term</dt><dd>Definition text.</dd><dt>Term 2</dt><dd>Def 2</dd></dl>",
+            "allowed": [
+                "a",
+                "p"
+            ],
+            "out": "TermDefinition text.Term 2Def 2\n"
+        },
+        {
+            "in": "<h1>Heading one</h1><p>Text</p>",
+            "allowed": [
+                "a",
+                "p"
+            ],
+            "out": "Heading one\nText\n\n"
+        },
+        {
+            "in": "<h2>Heading two</h2><p>Text</p>",
+            "allowed": [
+                "a",
+                "p"
+            ],
+            "out": "Heading two\nText\n\n"
+        },
+        {
+            "in": "<h3>Heading three</h3><p>Text</p>",
+            "allowed": [
+                "a",
+                "p"
+            ],
+            "out": "Heading three\nText\n\n"
+        },
+        {
+            "in": "<h4>Heading four</h4><p>Text</p>",
+            "allowed": [
+                "a",
+                "p"
+            ],
+            "out": "Heading four\nText\n\n"
+        },
+        {
+            "in": "<h5>Heading five</h5><p>Text</p>",
+            "allowed": [
+                "a",
+                "p"
+            ],
+            "out": "Heading five\nText\n\n"
+        },
+        {
+            "in": "<h6>Heading six</h6><p>Text</p>",
+            "allowed": [
+                "a",
+                "p"
+            ],
+            "out": "Heading six\nText\n\n"
+        },
+        {
+            "in": "<h1>A very long heading that goes on and on and on and on and on and on and on</h1>",
+            "allowed": [
+                "a",
+                "p"
+            ],
+            "out": "A very long heading that goes on and on and on and on and on and on and on\n"
+        },
+        {
+            "in": "<blockquote>Quoted text.</blockquote>",
+            "allowed": [
+                "a",
+                "p"
+            ],
+            "out": "Quoted text.\n"
+        },
+        {
+            "in": "<blockquote><p>Quoted para.</p><blockquote>Nested quote.</blockquote></blockquote>",
+            "allowed": [
+                "a",
+                "p"
+            ],
+            "out": "Quoted para.\n\nNested quote.\n"
+        },
+        {
+            "in": "<ul><li>Item with <blockquote>inline quote</blockquote> after</li></ul>",
+            "allowed": [
+                "a",
+                "p"
+            ],
+            "out": "Item with inline quote after\n"
+        },
+        {
+            "in": "<p>Before</p><hr><p>After</p>",
+            "allowed": [
+                "a",
+                "p"
+            ],
+            "out": "Before\n\nAfter\n\n"
+        },
+        {
+            "in": "",
+            "allowed": [
+                "ul",
+                "li"
+            ],
+            "out": ""
+        },
+        {
+            "in": "Plain text only.",
+            "allowed": [
+                "ul",
+                "li"
+            ],
+            "out": "Plain text only.\n"
+        },
+        {
+            "in": "<p>One paragraph.</p>",
+            "allowed": [
+                "ul",
+                "li"
+            ],
+            "out": "One paragraph.\n"
+        },
+        {
+            "in": "<p>First.</p><p>Second.</p>",
+            "allowed": [
+                "ul",
+                "li"
+            ],
+            "out": "First.Second.\n"
+        },
+        {
+            "in": "<p>Line one<br>Line two<br />Line three</p>",
+            "allowed": [
+                "ul",
+                "li"
+            ],
+            "out": "Line oneLine twoLine three\n"
+        },
+        {
+            "in": "<em>emphasis</em> and <strong>strong</strong> and <i>i</i> <b>b</b>",
+            "allowed": [
+                "ul",
+                "li"
+            ],
+            "out": "emphasis and strong and i b\n"
+        },
+        {
+            "in": "<em class=\"x\">styled</em> <strong id=\"y\">bold</strong>",
+            "allowed": [
+                "ul",
+                "li"
+            ],
+            "out": "styled bold\n"
+        },
+        {
+            "in": "<a href=\"https://www.drupal.org\">the Drupal site</a>",
+            "allowed": [
+                "ul",
+                "li"
+            ],
+            "out": "the Drupal site\n"
+        },
+        {
+            "in": "See <a href=\"https://example.com/a\">A</a> and <a href=\"/node/1\">node one</a> and <a href=\"node/2\">rel</a>.",
+            "allowed": [
+                "ul",
+                "li"
+            ],
+            "out": "See A and node one and rel.\n"
+        },
+        {
+            "in": "<a href=\"mailto:x@example.com\">mail</a> <a href=\"#frag\">frag</a>",
+            "allowed": [
+                "ul",
+                "li"
+            ],
+            "out": "mail frag\n"
+        },
+        {
+            "in": "<a href=\"https://example.com\">multi\nline\r\nlabel</a>",
+            "allowed": [
+                "ul",
+                "li"
+            ],
+            "out": "multi\nline\nlabel\n"
+        },
+        {
+            "in": "<a href=\"https://example.com\" title=\"t\">titled</a> <a title=\"t\" href=\"https://example.org/x?y=1&amp;z=2\">q</a>",
+            "allowed": [
+                "ul",
+                "li"
+            ],
+            "out": "titled q\n"
+        },
+        {
+            "in": "<a name=\"anchor\">no href</a>",
+            "allowed": [
+                "ul",
+                "li"
+            ],
+            "out": "no href\n"
+        },
+        {
+            "in": "<ul><li>One</li><li>Two</li><li>Three</li></ul>",
+            "allowed": [
+                "ul",
+                "li"
+            ],
+            "out": " * One\n * Two\n * Three\n\n"
+        },
+        {
+            "in": "<ol><li>First</li><li>Second</li><li>Third</li></ol>",
+            "allowed": [
+                "ul",
+                "li"
+            ],
+            "out": " * First\n * Second\n * Third\n"
+        },
+        {
+            "in": "<ul><li>Outer<ul><li>Inner A</li><li>Inner B</li></ul></li><li>Outer 2</li></ul>",
+            "allowed": [
+                "ul",
+                "li"
+            ],
+            "out": " * Outer\n    * Inner A\n    * Inner B\n   \n * Outer 2\n\n"
+        },
+        {
+            "in": "<ol><li>A<ol><li>A1</li><li>A2</li></ol></li><li>B</li></ol>",
+            "allowed": [
+                "ul",
+                "li"
+            ],
+            "out": " * A\n * A1\n * A2\n * B\n"
+        },
+        {
+            "in": "<ul><li><p>Para in item</p></li></ul>",
+            "allowed": [
+                "ul",
+                "li"
+            ],
+            "out": " * Para in item\n\n"
+        },
+        {
+            "in": "<dl><dt>Term</dt><dd>Definition text.</dd><dt>Term 2</dt><dd>Def 2</dd></dl>",
+            "allowed": [
+                "ul",
+                "li"
+            ],
+            "out": "TermDefinition text.Term 2Def 2\n"
+        },
+        {
+            "in": "<h1>Heading one</h1><p>Text</p>",
+            "allowed": [
+                "ul",
+                "li"
+            ],
+            "out": "Heading oneText\n"
+        },
+        {
+            "in": "<h2>Heading two</h2><p>Text</p>",
+            "allowed": [
+                "ul",
+                "li"
+            ],
+            "out": "Heading twoText\n"
+        },
+        {
+            "in": "<h3>Heading three</h3><p>Text</p>",
+            "allowed": [
+                "ul",
+                "li"
+            ],
+            "out": "Heading threeText\n"
+        },
+        {
+            "in": "<h4>Heading four</h4><p>Text</p>",
+            "allowed": [
+                "ul",
+                "li"
+            ],
+            "out": "Heading fourText\n"
+        },
+        {
+            "in": "<h5>Heading five</h5><p>Text</p>",
+            "allowed": [
+                "ul",
+                "li"
+            ],
+            "out": "Heading fiveText\n"
+        },
+        {
+            "in": "<h6>Heading six</h6><p>Text</p>",
+            "allowed": [
+                "ul",
+                "li"
+            ],
+            "out": "Heading sixText\n"
+        },
+        {
+            "in": "<h1>A very long heading that goes on and on and on and on and on and on and on</h1>",
+            "allowed": [
+                "ul",
+                "li"
+            ],
+            "out": "A very long heading that goes on and on and on and on and on and on and on\n"
+        },
+        {
+            "in": "<blockquote>Quoted text.</blockquote>",
+            "allowed": [
+                "ul",
+                "li"
+            ],
+            "out": "Quoted text.\n"
+        },
+        {
+            "in": "<blockquote><p>Quoted para.</p><blockquote>Nested quote.</blockquote></blockquote>",
+            "allowed": [
+                "ul",
+                "li"
+            ],
+            "out": "Quoted para.Nested quote.\n"
+        },
+        {
+            "in": "<ul><li>Item with <blockquote>inline quote</blockquote> after</li></ul>",
+            "allowed": [
+                "ul",
+                "li"
+            ],
+            "out": " * Item with inline quote after\n\n"
+        },
+        {
+            "in": "<p>Before</p><hr><p>After</p>",
+            "allowed": [
+                "ul",
+                "li"
+            ],
+            "out": "BeforeAfter\n"
+        },
+        {
+            "in": "",
+            "allowed": [
+                "h1",
+                "em",
+                "script"
+            ],
+            "out": ""
+        },
+        {
+            "in": "Plain text only.",
+            "allowed": [
+                "h1",
+                "em",
+                "script"
+            ],
+            "out": "Plain text only.\n"
+        },
+        {
+            "in": "<p>One paragraph.</p>",
+            "allowed": [
+                "h1",
+                "em",
+                "script"
+            ],
+            "out": "One paragraph.\n"
+        },
+        {
+            "in": "<p>First.</p><p>Second.</p>",
+            "allowed": [
+                "h1",
+                "em",
+                "script"
+            ],
+            "out": "First.Second.\n"
+        },
+        {
+            "in": "<p>Line one<br>Line two<br />Line three</p>",
+            "allowed": [
+                "h1",
+                "em",
+                "script"
+            ],
+            "out": "Line oneLine twoLine three\n"
+        },
+        {
+            "in": "<em>emphasis</em> and <strong>strong</strong> and <i>i</i> <b>b</b>",
+            "allowed": [
+                "h1",
+                "em",
+                "script"
+            ],
+            "out": "/emphasis/ and strong and i b\n"
+        },
+        {
+            "in": "<em class=\"x\">styled</em> <strong id=\"y\">bold</strong>",
+            "allowed": [
+                "h1",
+                "em",
+                "script"
+            ],
+            "out": "/styled/ bold\n"
+        },
+        {
+            "in": "<a href=\"https://www.drupal.org\">the Drupal site</a>",
+            "allowed": [
+                "h1",
+                "em",
+                "script"
+            ],
+            "out": "the Drupal site\n"
+        },
+        {
+            "in": "See <a href=\"https://example.com/a\">A</a> and <a href=\"/node/1\">node one</a> and <a href=\"node/2\">rel</a>.",
+            "allowed": [
+                "h1",
+                "em",
+                "script"
+            ],
+            "out": "See A and node one and rel.\n"
+        },
+        {
+            "in": "<a href=\"mailto:x@example.com\">mail</a> <a href=\"#frag\">frag</a>",
+            "allowed": [
+                "h1",
+                "em",
+                "script"
+            ],
+            "out": "mail frag\n"
+        },
+        {
+            "in": "<a href=\"https://example.com\">multi\nline\r\nlabel</a>",
+            "allowed": [
+                "h1",
+                "em",
+                "script"
+            ],
+            "out": "multi\nline\nlabel\n"
+        },
+        {
+            "in": "<a href=\"https://example.com\" title=\"t\">titled</a> <a title=\"t\" href=\"https://example.org/x?y=1&amp;z=2\">q</a>",
+            "allowed": [
+                "h1",
+                "em",
+                "script"
+            ],
+            "out": "titled q\n"
+        },
+        {
+            "in": "<a name=\"anchor\">no href</a>",
+            "allowed": [
+                "h1",
+                "em",
+                "script"
+            ],
+            "out": "no href\n"
+        },
+        {
+            "in": "<ul><li>One</li><li>Two</li><li>Three</li></ul>",
+            "allowed": [
+                "h1",
+                "em",
+                "script"
+            ],
+            "out": "OneTwoThree\n"
+        },
+        {
+            "in": "<ol><li>First</li><li>Second</li><li>Third</li></ol>",
+            "allowed": [
+                "h1",
+                "em",
+                "script"
+            ],
+            "out": "FirstSecondThird\n"
+        },
+        {
+            "in": "<ul><li>Outer<ul><li>Inner A</li><li>Inner B</li></ul></li><li>Outer 2</li></ul>",
+            "allowed": [
+                "h1",
+                "em",
+                "script"
+            ],
+            "out": "OuterInner AInner BOuter 2\n"
+        },
+        {
+            "in": "<ol><li>A<ol><li>A1</li><li>A2</li></ol></li><li>B</li></ol>",
+            "allowed": [
+                "h1",
+                "em",
+                "script"
+            ],
+            "out": "AA1A2B\n"
+        },
+        {
+            "in": "<ul><li><p>Para in item</p></li></ul>",
+            "allowed": [
+                "h1",
+                "em",
+                "script"
+            ],
+            "out": "Para in item\n"
+        },
+        {
+            "in": "<dl><dt>Term</dt><dd>Definition text.</dd><dt>Term 2</dt><dd>Def 2</dd></dl>",
+            "allowed": [
+                "h1",
+                "em",
+                "script"
+            ],
+            "out": "TermDefinition text.Term 2Def 2\n"
+        },
+        {
+            "in": "<h1>Heading one</h1><p>Text</p>",
+            "allowed": [
+                "h1",
+                "em",
+                "script"
+            ],
+            "out": "======== Heading one =========================================================\n\nText\n"
+        },
+        {
+            "in": "<h2>Heading two</h2><p>Text</p>",
+            "allowed": [
+                "h1",
+                "em",
+                "script"
+            ],
+            "out": "Heading twoText\n"
+        },
+        {
+            "in": "<h3>Heading three</h3><p>Text</p>",
+            "allowed": [
+                "h1",
+                "em",
+                "script"
+            ],
+            "out": "Heading threeText\n"
+        },
+        {
+            "in": "<h4>Heading four</h4><p>Text</p>",
+            "allowed": [
+                "h1",
+                "em",
+                "script"
+            ],
+            "out": "Heading fourText\n"
+        },
+        {
+            "in": "<h5>Heading five</h5><p>Text</p>",
+            "allowed": [
+                "h1",
+                "em",
+                "script"
+            ],
+            "out": "Heading fiveText\n"
+        },
+        {
+            "in": "<h6>Heading six</h6><p>Text</p>",
+            "allowed": [
+                "h1",
+                "em",
+                "script"
+            ],
+            "out": "Heading sixText\n"
+        },
+        {
+            "in": "<h1>A very long heading that goes on and on and on and on and on and on and on</h1>",
+            "allowed": [
+                "h1",
+                "em",
+                "script"
+            ],
+            "out": "======== A very long heading that goes on and on and on and on and on and on\n         and on ==============================================================\n\n"
+        },
+        {
+            "in": "<blockquote>Quoted text.</blockquote>",
+            "allowed": [
+                "h1",
+                "em",
+                "script"
+            ],
+            "out": "Quoted text.\n"
+        },
+        {
+            "in": "<blockquote><p>Quoted para.</p><blockquote>Nested quote.</blockquote></blockquote>",
+            "allowed": [
+                "h1",
+                "em",
+                "script"
+            ],
+            "out": "Quoted para.Nested quote.\n"
+        },
+        {
+            "in": "<ul><li>Item with <blockquote>inline quote</blockquote> after</li></ul>",
+            "allowed": [
+                "h1",
+                "em",
+                "script"
+            ],
+            "out": "Item with inline quote after\n"
+        },
+        {
+            "in": "<p>Before</p><hr><p>After</p>",
+            "allowed": [
+                "h1",
+                "em",
+                "script"
+            ],
+            "out": "BeforeAfter\n"
+        }
+    ],
+    "wrap": [
+        {
+            "in": "",
+            "indent": "",
+            "out": ""
+        },
+        {
+            "in": "short line",
+            "indent": "",
+            "out": "short line"
+        },
+        {
+            "in": "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word ",
+            "indent": "",
+            "out": "word word word word word word word word word word word word word word word  \nword word word word word word word word word word word word word word word  \nword word word word word word word word word word "
+        },
+        {
+            "in": "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word ",
+            "indent": "> ",
+            "out": "> word word word word word word word word word word word word word word word\n> word word word word word word word word word word word word word word word\n> word word word word word word word word word word "
+        },
+        {
+            "in": "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word ",
+            "indent": "    ",
+            "out": "    word word word word word word word word word word word word word word\n    word word word word word word word word word word word word word word\n    word word word word word word word word word word word word "
+        },
+        {
+            "in": "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word ",
+            "indent": " * ",
+            "out": " * word word word word word word word word word word word word word word word\n   word word word word word word word word word word word word word word word\n   word word word word word word word word word word "
+        },
+        {
+            "in": "a\nb\n\nc",
+            "indent": "",
+            "out": "a\nb\n\nc"
+        },
+        {
+            "in": "trailing   \nspaces",
+            "indent": "",
+            "out": "trailing\nspaces"
+        },
+        {
+            "in": "-- \nsig",
+            "indent": "",
+            "out": "-- \nsig"
+        },
+        {
+            "in": "> quoted\nFrom here\n leading",
+            "indent": "",
+            "out": " > quoted\n From here\n  leading"
+        },
+        {
+            "in": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+            "indent": "",
+            "out": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx \nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+        },
+        {
+            "in": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+            "indent": "> ",
+            "out": "> xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n> xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+        },
+        {
+            "in": "Content-Type: word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word ",
+            "indent": "",
+            "out": "Content-Type: word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+        },
+        {
+            "in": "\r\nwin\r\nlines",
+            "indent": "",
+            "out": "\nwin\nlines"
+        },
+        {
+            "in": "word xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx end",
+            "indent": "",
+            "out": "word  \nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx \nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx  \nend"
+        }
+    ]
+}

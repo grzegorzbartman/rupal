@@ -1,0 +1,11 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {},
+            "config": {},
+            "objects": [],
+            "skip": "data-eval-error: Error: Call to a member function load() on null"
+        }
+    ]
+}

@@ -1,0 +1,24 @@
+{#- The requirements of the status report, grouped by severity (errors,
+    warnings, checked); each group is a disclosure. -#}
+<section class="r-status-panel r-status-report" aria-labelledby="r-status-report-title">
+  <h2 class="r-status-panel__header" id="r-status-report-title">{{ 'Status Details'|t }}</h2>
+  {%- for group in grouped_requirements|values %}
+  <details class="r-status-group r-status-group--{{ group.type }}" open>
+    <summary id="{{ group.type }}" class="r-status-group__summary">{{ group.title }}</summary>
+    <div class="r-status-group__rows">
+      {%- for requirement in group['items']|values %}
+      <div class="r-status-row">
+        <div class="r-status-row__title">
+          <span class="r-status-icon r-status-icon--{{ group.type }} r-status-row__icon" aria-hidden="true"></span>
+          <span class="visually-hidden">{{ requirement.severity_title }}: </span>{{ requirement.title }}
+        </div>
+        <div class="r-status-row__value">
+          {{ requirement.value }}
+          {%- if requirement.description %}<div class="r-status-row__description">{{ requirement.description }}</div>{% endif %}
+        </div>
+      </div>
+      {%- endfor %}
+    </div>
+  </details>
+  {%- endfor %}
+</section>

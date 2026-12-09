@@ -1,0 +1,5 @@
+{# update_last_check: when the available updates were checked (`time`), and `link` (Check manually). #}
+<p class="r-update-last-check">
+  {% if last %}{{ 'Last checked: @time ago'|t({'@time': time}) }}{% else %}{{ 'Last checked: never'|t }}{% endif %}
+  <span class="r-update-last-check__link">({{ link }})</span>
+</p>

@@ -1,0 +1,6 @@
+<div{{ attributes.addClass('r-block', 'r-block--' ~ plugin_id|clean_class) }}>
+  {{ title_prefix }}
+  {% if label %}<h2{{ title_attributes.addClass('r-block__title') }}>{{ label }}</h2>{% endif %}
+  {{ title_suffix }}
+  {{ content }}
+</div>

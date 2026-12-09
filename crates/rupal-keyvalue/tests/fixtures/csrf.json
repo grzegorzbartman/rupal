@@ -1,0 +1,52 @@
+{
+    "csrf": {
+        "private_key": "rupal-fixed-private-key-0123456789abcdefghijklmnopqrstuvwxyzABCDEFG",
+        "seed": "rupal-fixed-seed-AbCdEf0123456789-_",
+        "hash_salt": "45c3d7eefbfae0a49e19fb1c7ea7f423041cb3a79b4f4d4669bd66e4afe28d1f",
+        "tokens": [
+            {
+                "value": "",
+                "token": "qwuVj9HUp6GuQeLeX74hsSaXbun7jJQKFIKTGHu4bpg",
+                "valid": true,
+                "valid_other": false
+            },
+            {
+                "value": "rest",
+                "token": "sYp5DoU1G7pO25z6ro00AL0vceWqZqS0qqaVttw5xdo",
+                "valid": true,
+                "valid_other": false
+            },
+            {
+                "value": "node/1/edit",
+                "token": "c6zczV7iCCP3zdIg6_rxzsYT-R3afru06cKyowoyXqg",
+                "valid": true,
+                "valid_other": false
+            },
+            {
+                "value": "contextual/render",
+                "token": "b6O1Ywq0mzT52rrdD057mWKdOQL1Dc6P3NbSsWXb5q4",
+                "valid": true,
+                "valid_other": false
+            },
+            {
+                "value": "ünï",
+                "token": "cgoGa0xYzbRXNE_lalPyvJvDLiKDmbMVv4RzLn6xrks",
+                "valid": true,
+                "valid_other": false
+            },
+            {
+                "value": "0",
+                "token": "E9CJFIpB37eJD2j_3OEQI8gj2S_WEgMuZPXjjH2_Y3o",
+                "valid": true,
+                "valid_other": false
+            },
+            {
+                "value": "a b&c=d",
+                "token": "OcH9gPf9Mtk28DhjH4ndbQjDTrwmZzfopObfjWDzAVE",
+                "valid": true,
+                "valid_other": false
+            }
+        ]
+    },
+    "private_key_length": 74
+}

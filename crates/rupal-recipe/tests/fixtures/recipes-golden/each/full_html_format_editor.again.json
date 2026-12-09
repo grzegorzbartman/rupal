@@ -1,0 +1,84 @@
+{
+ "config_added": {},
+ "config_changed": {},
+ "config_removed": [],
+ "content_rows": {},
+ "key_value": {
+  "state": {
+   "config.checkpoints": {
+    "#0": {
+     "__class": "Drupal\\Core\\Config\\Checkpoint\\Checkpoint",
+     "id": "#0",
+     "label": "Backup before the 'Full HTML editor' recipe.",
+     "parent": null,
+     "timestamp": "<time>"
+    },
+    "#1": {
+     "__class": "Drupal\\Core\\Config\\Checkpoint\\Checkpoint",
+     "id": "#1",
+     "label": "Backup before the 'Full HTML editor' recipe.",
+     "parent": "#0",
+     "timestamp": "<time>"
+    }
+   },
+   "system.theme.files": "<removed>"
+  }
+ },
+ "menu_tree_added": [],
+ "menu_tree_removed": [],
+ "menu_tree_rows": {},
+ "runtime_counts": {
+  "cache_bootstrap": [
+   7,
+   7
+  ],
+  "cache_config": [
+   12,
+   12
+  ],
+  "cache_container": [
+   1,
+   1
+  ],
+  "cache_default": [
+   2,
+   3
+  ],
+  "cache_discovery": [
+   40,
+   40
+  ],
+  "cache_file_parsing": [
+   3,
+   3
+  ],
+  "cache_menu": [
+   0,
+   0
+  ],
+  "cachetags": [
+   17,
+   17
+  ],
+  "menu_tree": [
+   41,
+   41
+  ],
+  "router": [
+   182,
+   182
+  ],
+  "semaphore": [
+   0,
+   0
+  ],
+  "watchdog": [
+   18,
+   18
+  ]
+ },
+ "runtime_key_value": {},
+ "tables_added": {},
+ "tables_changed": {},
+ "tables_removed": []
+}

@@ -1,0 +1,516 @@
+{
+    "live": {
+        "entity_queries": [
+            {
+                "name": "live-node/all",
+                "sql": "SELECT \"base_table\".\"vid\" AS \"vid\", \"base_table\".\"nid\" AS \"nid\"\nFROM\n{node} \"base_table\"\nORDER BY \"base_table\".\"nid\" ASC",
+                "args": {},
+                "ids": [
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            },
+            {
+                "name": "live-node/title_contains",
+                "sql": "SELECT \"base_table\".\"vid\" AS \"vid\", \"base_table\".\"nid\" AS \"nid\"\nFROM\n{node} \"base_table\"\nINNER JOIN {node_field_data} \"node_field_data\" ON [node_field_data].[nid] = [base_table].[nid]\nWHERE \"node_field_data\".\"title\" LIKE :db_condition_placeholder_0 ESCAPE '\\\\'\nORDER BY \"base_table\".\"nid\" ASC",
+                "args": {
+                    ":db_condition_placeholder_0": "%stage%"
+                },
+                "ids": [
+                    4
+                ]
+            },
+            {
+                "name": "live-node/status_changed_range",
+                "sql": "SELECT \"base_table\".\"vid\" AS \"vid\", \"base_table\".\"nid\" AS \"nid\", max(node_field_data.changed) AS \"expression\"\nFROM\n{node} \"base_table\"\nINNER JOIN {node_field_data} \"node_field_data\" ON [node_field_data].[nid] = [base_table].[nid]\nWHERE \"node_field_data\".\"status\" = :db_condition_placeholder_0\nGROUP BY \"base_table\".\"vid\", \"base_table\".\"nid\"\nORDER BY \"expression\" DESC\nLIMIT 10 OFFSET 0",
+                "args": {
+                    ":db_condition_placeholder_0": "1"
+                },
+                "ids": [
+                    3,
+                    2,
+                    1
+                ]
+            },
+            {
+                "name": "live-node/count_type",
+                "sql": "SELECT \"base_table\".\"vid\" AS \"vid\", \"base_table\".\"nid\" AS \"nid\"\nFROM\n{node} \"base_table\"\nINNER JOIN {node_field_data} \"node_field_data\" ON [node_field_data].[nid] = [base_table].[nid]\nWHERE \"node_field_data\".\"type\" = :db_condition_placeholder_0\nGROUP BY \"base_table\".\"vid\", \"base_table\".\"nid\"",
+                "args": {
+                    ":db_condition_placeholder_0": "article"
+                },
+                "count": 4
+            },
+            {
+                "name": "live-node/count_promote",
+                "sql": "SELECT \"base_table\".\"vid\" AS \"vid\", \"base_table\".\"nid\" AS \"nid\"\nFROM\n{node} \"base_table\"\nINNER JOIN {node_field_data} \"node_field_data\" ON [node_field_data].[nid] = [base_table].[nid]\nWHERE \"node_field_data\".\"promote\" = :db_condition_placeholder_0\nGROUP BY \"base_table\".\"vid\", \"base_table\".\"nid\"",
+                "args": {
+                    ":db_condition_placeholder_0": "1"
+                },
+                "count": 3
+            },
+            {
+                "name": "live-node/body_contains",
+                "sql": "SELECT \"base_table\".\"vid\" AS \"vid\", \"base_table\".\"nid\" AS \"nid\"\nFROM\n{node} \"base_table\"\nINNER JOIN {node__body} \"node__body\" ON [node__body].[entity_id] = [base_table].[nid]\nWHERE \"node__body\".\"body_value\" LIKE :db_condition_placeholder_0 ESCAPE '\\\\'\nORDER BY \"base_table\".\"nid\" ASC",
+                "args": {
+                    ":db_condition_placeholder_0": "%from PHP%"
+                },
+                "ids": [
+                    1,
+                    4
+                ]
+            },
+            {
+                "name": "live-node/uid_name",
+                "sql": "SELECT \"base_table\".\"vid\" AS \"vid\", \"base_table\".\"nid\" AS \"nid\", \"node_field_data\".\"title\" AS \"title\"\nFROM\n{node} \"base_table\"\nINNER JOIN {node_field_data} \"node_field_data\" ON [node_field_data].[nid] = [base_table].[nid]\nLEFT OUTER JOIN {users} \"users\" ON [users].[uid] = [node_field_data].[uid]\nINNER JOIN {users_field_data} \"users_field_data\" ON [users_field_data].[uid] = [users].[uid]\nWHERE \"users_field_data\".\"name\" LIKE :db_condition_placeholder_0 ESCAPE '\\\\'\nORDER BY \"node_field_data\".\"title\" ASC",
+                "args": {
+                    ":db_condition_placeholder_0": "admin"
+                },
+                "ids": [
+                    1,
+                    2,
+                    4,
+                    3
+                ]
+            },
+            {
+                "name": "live-node/or_title",
+                "sql": "SELECT \"base_table\".\"vid\" AS \"vid\", \"base_table\".\"nid\" AS \"nid\"\nFROM\n{node} \"base_table\"\nLEFT JOIN {node_field_data} \"node_field_data\" ON [node_field_data].[nid] = [base_table].[nid]\nWHERE (\"node_field_data\".\"title\" LIKE :db_condition_placeholder_0 ESCAPE '\\\\') or (\"node_field_data\".\"sticky\" = :db_condition_placeholder_1)\nORDER BY \"base_table\".\"nid\" ASC",
+                "args": {
+                    ":db_condition_placeholder_0": "WSV Alpha",
+                    ":db_condition_placeholder_1": "1"
+                },
+                "ids": [
+                    1
+                ]
+            },
+            {
+                "name": "live-node/sort_title_range",
+                "sql": "SELECT \"base_table\".\"vid\" AS \"vid\", \"base_table\".\"nid\" AS \"nid\", min(node_field_data.title) AS \"expression\"\nFROM\n{node} \"base_table\"\nLEFT JOIN {node_field_data} \"node_field_data\" ON [node_field_data].[nid] = [base_table].[nid]\nGROUP BY \"base_table\".\"vid\", \"base_table\".\"nid\"\nORDER BY \"expression\" ASC\nLIMIT 2 OFFSET 0",
+                "args": {},
+                "ids": [
+                    1,
+                    2
+                ]
+            },
+            {
+                "name": "live-node/no_sort",
+                "sql": "SELECT \"base_table\".\"vid\" AS \"vid\", \"base_table\".\"nid\" AS \"nid\"\nFROM\n{node} \"base_table\"\nINNER JOIN {node_field_data} \"node_field_data\" ON [node_field_data].[nid] = [base_table].[nid]\nWHERE \"node_field_data\".\"type\" = :db_condition_placeholder_0",
+                "args": {
+                    ":db_condition_placeholder_0": "article"
+                },
+                "ids": [
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            },
+            {
+                "name": "live-path_alias/path",
+                "sql": "SELECT \"base_table\".\"revision_id\" AS \"revision_id\", \"base_table\".\"id\" AS \"id\"\nFROM\n{path_alias} \"base_table\"\nWHERE \"base_table\".\"path\" LIKE :db_condition_placeholder_0 ESCAPE '\\\\'",
+                "args": {
+                    ":db_condition_placeholder_0": "/node/1"
+                },
+                "ids": [
+                    1
+                ]
+            },
+            {
+                "name": "live-path_alias/alias",
+                "sql": "SELECT \"base_table\".\"revision_id\" AS \"revision_id\", \"base_table\".\"id\" AS \"id\"\nFROM\n{path_alias} \"base_table\"\nWHERE \"base_table\".\"alias\" LIKE :db_condition_placeholder_0 ESCAPE '\\\\'",
+                "args": {
+                    ":db_condition_placeholder_0": "/wsq-delta"
+                },
+                "ids": [
+                    3
+                ]
+            },
+            {
+                "name": "live-path_alias/all",
+                "sql": "SELECT \"base_table\".\"revision_id\" AS \"revision_id\", \"base_table\".\"id\" AS \"id\"\nFROM\n{path_alias} \"base_table\"\nORDER BY \"base_table\".\"id\" ASC",
+                "args": {},
+                "ids": [
+                    1,
+                    2,
+                    3
+                ]
+            },
+            {
+                "name": "live-path_alias/status_count",
+                "sql": "SELECT \"base_table\".\"revision_id\" AS \"revision_id\", \"base_table\".\"id\" AS \"id\"\nFROM\n{path_alias} \"base_table\"\nWHERE \"base_table\".\"status\" = :db_condition_placeholder_0",
+                "args": {
+                    ":db_condition_placeholder_0": "1"
+                },
+                "count": 2
+            },
+            {
+                "name": "live-menu_link_content/main",
+                "sql": "SELECT \"base_table\".\"revision_id\" AS \"revision_id\", \"base_table\".\"id\" AS \"id\"\nFROM\n{menu_link_content} \"base_table\"\nINNER JOIN {menu_link_content_data} \"menu_link_content_data\" ON [menu_link_content_data].[id] = [base_table].[id]\nWHERE \"menu_link_content_data\".\"menu_name\" LIKE :db_condition_placeholder_0 ESCAPE '\\\\'\nORDER BY \"base_table\".\"id\" ASC",
+                "args": {
+                    ":db_condition_placeholder_0": "main"
+                },
+                "ids": [
+                    1,
+                    2,
+                    3
+                ]
+            },
+            {
+                "name": "live-menu_link_content/enabled_title",
+                "sql": "SELECT \"base_table\".\"revision_id\" AS \"revision_id\", \"base_table\".\"id\" AS \"id\", \"menu_link_content_data\".\"title\" AS \"title\"\nFROM\n{menu_link_content} \"base_table\"\nINNER JOIN {menu_link_content_data} \"menu_link_content_data\" ON [menu_link_content_data].[id] = [base_table].[id]\nWHERE \"menu_link_content_data\".\"enabled\" = :db_condition_placeholder_0\nORDER BY \"menu_link_content_data\".\"title\" ASC",
+                "args": {
+                    ":db_condition_placeholder_0": "1"
+                },
+                "ids": [
+                    2,
+                    1
+                ]
+            }
+        ],
+        "alias": {
+            "base_sql": "SELECT \"base_table\".\"id\" AS \"id\", \"base_table\".\"path\" AS \"path\", \"base_table\".\"alias\" AS \"alias\", \"base_table\".\"langcode\" AS \"langcode\"\nFROM\n{path_alias} \"base_table\"\nWHERE \"base_table\".\"status\" = :db_condition_placeholder_0",
+            "base_args": {
+                ":db_condition_placeholder_0": "1"
+            },
+            "by_path": {
+                "/node/1": "/wsq-alpha",
+                "/node/2": null,
+                "/node/3": "/wsq-gamma",
+                "/node/4": null
+            },
+            "by_alias": {
+                "/wsq-alpha": "/node/1",
+                "/wsq-alpha-stage": null,
+                "/wsq-gamma": "/node/3",
+                "/wsq-delta": null
+            }
+        },
+        "menu": {
+            "all": [
+                {
+                    "id": "standard.front_page",
+                    "title": "Home",
+                    "enabled": true,
+                    "route_name": "<front>",
+                    "route_parameters": {}
+                },
+                {
+                    "id": "menu_link_content:f02d0ffb-d49f-472d-bcf7-4ade13506aae",
+                    "title": "WSQ Live link",
+                    "enabled": true,
+                    "route_name": "entity.node.canonical",
+                    "route_parameters": {
+                        "node": "1"
+                    }
+                },
+                {
+                    "id": "menu_link_content:5c6d3761-cd1f-4d09-93f3-67417c7def30",
+                    "title": "WSQ Gamma link",
+                    "enabled": true,
+                    "route_name": "entity.node.canonical",
+                    "route_parameters": {
+                        "node": "3"
+                    }
+                },
+                {
+                    "id": "menu_link_content:da7533b0-ed23-4d41-a84f-8e395d92162b",
+                    "title": "WSQ Stage link",
+                    "enabled": false,
+                    "route_name": "entity.node.canonical",
+                    "route_parameters": {
+                        "node": "4"
+                    }
+                }
+            ],
+            "enabled": [
+                {
+                    "id": "standard.front_page",
+                    "title": "Home",
+                    "enabled": true,
+                    "route_name": "<front>",
+                    "route_parameters": {}
+                },
+                {
+                    "id": "menu_link_content:f02d0ffb-d49f-472d-bcf7-4ade13506aae",
+                    "title": "WSQ Live link",
+                    "enabled": true,
+                    "route_name": "entity.node.canonical",
+                    "route_parameters": {
+                        "node": "1"
+                    }
+                },
+                {
+                    "id": "menu_link_content:5c6d3761-cd1f-4d09-93f3-67417c7def30",
+                    "title": "WSQ Gamma link",
+                    "enabled": true,
+                    "route_name": "entity.node.canonical",
+                    "route_parameters": {
+                        "node": "3"
+                    }
+                }
+            ]
+        }
+    },
+    "stage": {
+        "entity_queries": [
+            {
+                "name": "stage-node/all",
+                "sql": "SELECT COALESCE([workspace_association].[target_entity_revision_id], [base_table].[vid]) AS \"vid\", [base_table].[nid] AS \"nid\", min(node_field_data.nid) AS \"expression\"\nFROM\n{node} \"base_table\"\nLEFT OUTER JOIN {workspace_association} \"workspace_association\" ON [workspace_association].[target_entity_type_id] = 'node' AND [workspace_association].[target_entity_id] = [base_table].[nid] AND [workspace_association].[workspace] = 'stage'\nLEFT JOIN {node_field_data} \"node_field_data\" ON [node_field_data].[nid] = [base_table].[nid]\nGROUP BY \"workspace_association\".\"target_entity_revision_id\", \"base_table\".\"nid\", \"base_table\".\"vid\"\nORDER BY \"expression\" ASC",
+                "args": {},
+                "ids": [
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            },
+            {
+                "name": "stage-node/title_contains",
+                "sql": "SELECT COALESCE([workspace_association].[target_entity_revision_id], [base_table].[vid]) AS \"vid\", [base_table].[nid] AS \"nid\", min(node_field_data.nid) AS \"expression\"\nFROM\n{node} \"base_table\"\nLEFT OUTER JOIN {workspace_association} \"workspace_association\" ON [workspace_association].[target_entity_type_id] = 'node' AND [workspace_association].[target_entity_id] = [base_table].[nid] AND [workspace_association].[workspace] = 'stage'\nINNER JOIN {node_field_revision} \"node_field_revision\" ON [node_field_revision].[vid] = COALESCE(workspace_association.target_entity_revision_id, [base_table].[vid])\nLEFT JOIN {node_field_data} \"node_field_data\" ON [node_field_data].[nid] = [base_table].[nid]\nWHERE \"node_field_revision\".\"title\" LIKE :db_condition_placeholder_0 ESCAPE '\\\\'\nGROUP BY \"workspace_association\".\"target_entity_revision_id\", \"base_table\".\"nid\", \"base_table\".\"vid\"\nORDER BY \"expression\" ASC",
+                "args": {
+                    ":db_condition_placeholder_0": "%stage%"
+                },
+                "ids": [
+                    2,
+                    4
+                ]
+            },
+            {
+                "name": "stage-node/status_changed_range",
+                "sql": "SELECT COALESCE([workspace_association].[target_entity_revision_id], [base_table].[vid]) AS \"vid\", [base_table].[nid] AS \"nid\", max(node_field_revision.changed) AS \"expression\"\nFROM\n{node} \"base_table\"\nLEFT OUTER JOIN {workspace_association} \"workspace_association\" ON [workspace_association].[target_entity_type_id] = 'node' AND [workspace_association].[target_entity_id] = [base_table].[nid] AND [workspace_association].[workspace] = 'stage'\nINNER JOIN {node_field_revision} \"node_field_revision\" ON [node_field_revision].[vid] = COALESCE(workspace_association.target_entity_revision_id, [base_table].[vid])\nWHERE \"node_field_revision\".\"status\" = :db_condition_placeholder_0\nGROUP BY \"workspace_association\".\"target_entity_revision_id\", \"base_table\".\"nid\", \"base_table\".\"vid\"\nORDER BY \"expression\" DESC\nLIMIT 10 OFFSET 0",
+                "args": {
+                    ":db_condition_placeholder_0": "1"
+                },
+                "ids": [
+                    4,
+                    3,
+                    2,
+                    1
+                ]
+            },
+            {
+                "name": "stage-node/count_type",
+                "sql": "SELECT COALESCE([workspace_association].[target_entity_revision_id], [base_table].[vid]) AS \"vid\", [base_table].[nid] AS \"nid\"\nFROM\n{node} \"base_table\"\nLEFT OUTER JOIN {workspace_association} \"workspace_association\" ON [workspace_association].[target_entity_type_id] = 'node' AND [workspace_association].[target_entity_id] = [base_table].[nid] AND [workspace_association].[workspace] = 'stage'\nINNER JOIN {node_field_data} \"node_field_data\" ON [node_field_data].[nid] = [base_table].[nid]\nWHERE \"node_field_data\".\"type\" = :db_condition_placeholder_0\nGROUP BY \"workspace_association\".\"target_entity_revision_id\", \"base_table\".\"nid\", \"base_table\".\"vid\"",
+                "args": {
+                    ":db_condition_placeholder_0": "article"
+                },
+                "count": 4
+            },
+            {
+                "name": "stage-node/count_promote",
+                "sql": "SELECT COALESCE([workspace_association].[target_entity_revision_id], [base_table].[vid]) AS \"vid\", [base_table].[nid] AS \"nid\"\nFROM\n{node} \"base_table\"\nLEFT OUTER JOIN {workspace_association} \"workspace_association\" ON [workspace_association].[target_entity_type_id] = 'node' AND [workspace_association].[target_entity_id] = [base_table].[nid] AND [workspace_association].[workspace] = 'stage'\nINNER JOIN {node_field_revision} \"node_field_revision\" ON [node_field_revision].[vid] = COALESCE(workspace_association.target_entity_revision_id, [base_table].[vid])\nWHERE \"node_field_revision\".\"promote\" = :db_condition_placeholder_0\nGROUP BY \"workspace_association\".\"target_entity_revision_id\", \"base_table\".\"nid\", \"base_table\".\"vid\"",
+                "args": {
+                    ":db_condition_placeholder_0": "1"
+                },
+                "count": 4
+            },
+            {
+                "name": "stage-node/body_contains",
+                "sql": "SELECT COALESCE([workspace_association].[target_entity_revision_id], [base_table].[vid]) AS \"vid\", [base_table].[nid] AS \"nid\", min(node_field_data.nid) AS \"expression\"\nFROM\n{node} \"base_table\"\nLEFT OUTER JOIN {workspace_association} \"workspace_association\" ON [workspace_association].[target_entity_type_id] = 'node' AND [workspace_association].[target_entity_id] = [base_table].[nid] AND [workspace_association].[workspace] = 'stage'\nINNER JOIN {node_revision__body} \"node_revision__body\" ON [node_revision__body].[revision_id] = COALESCE(workspace_association.target_entity_revision_id, [base_table].[vid])\nLEFT JOIN {node_field_data} \"node_field_data\" ON [node_field_data].[nid] = [base_table].[nid]\nWHERE \"node_revision__body\".\"body_value\" LIKE :db_condition_placeholder_0 ESCAPE '\\\\'\nGROUP BY \"workspace_association\".\"target_entity_revision_id\", \"base_table\".\"nid\", \"base_table\".\"vid\"\nORDER BY \"expression\" ASC",
+                "args": {
+                    ":db_condition_placeholder_0": "%from PHP%"
+                },
+                "ids": [
+                    1,
+                    2,
+                    4
+                ]
+            },
+            {
+                "name": "stage-node/uid_name",
+                "sql": "SELECT COALESCE([workspace_association].[target_entity_revision_id], [base_table].[vid]) AS \"vid\", [base_table].[nid] AS \"nid\", min(node_field_revision.title) AS \"expression\"\nFROM\n{node} \"base_table\"\nLEFT OUTER JOIN {workspace_association} \"workspace_association\" ON [workspace_association].[target_entity_type_id] = 'node' AND [workspace_association].[target_entity_id] = [base_table].[nid] AND [workspace_association].[workspace] = 'stage'\nINNER JOIN {node_field_revision} \"node_field_revision\" ON [node_field_revision].[vid] = COALESCE(workspace_association.target_entity_revision_id, [base_table].[vid])\nLEFT OUTER JOIN {users} \"users\" ON [users].[uid] = [node_field_revision].[uid]\nINNER JOIN {users_field_data} \"users_field_data\" ON [users_field_data].[uid] = [users].[uid]\nWHERE \"users_field_data\".\"name\" LIKE :db_condition_placeholder_0 ESCAPE '\\\\'\nGROUP BY \"workspace_association\".\"target_entity_revision_id\", \"base_table\".\"nid\", \"base_table\".\"vid\"\nORDER BY \"expression\" ASC",
+                "args": {
+                    ":db_condition_placeholder_0": "admin"
+                },
+                "ids": [
+                    1,
+                    2,
+                    4,
+                    3
+                ]
+            },
+            {
+                "name": "stage-node/or_title",
+                "sql": "SELECT COALESCE([workspace_association].[target_entity_revision_id], [base_table].[vid]) AS \"vid\", [base_table].[nid] AS \"nid\", min(node_field_data.nid) AS \"expression\"\nFROM\n{node} \"base_table\"\nLEFT OUTER JOIN {workspace_association} \"workspace_association\" ON [workspace_association].[target_entity_type_id] = 'node' AND [workspace_association].[target_entity_id] = [base_table].[nid] AND [workspace_association].[workspace] = 'stage'\nLEFT JOIN {node_field_revision} \"node_field_revision\" ON [node_field_revision].[vid] = COALESCE(workspace_association.target_entity_revision_id, [base_table].[vid])\nLEFT JOIN {node_field_data} \"node_field_data\" ON [node_field_data].[nid] = [base_table].[nid]\nWHERE (\"node_field_revision\".\"title\" LIKE :db_condition_placeholder_0 ESCAPE '\\\\') or (\"node_field_revision\".\"sticky\" = :db_condition_placeholder_1)\nGROUP BY \"workspace_association\".\"target_entity_revision_id\", \"base_table\".\"nid\", \"base_table\".\"vid\"\nORDER BY \"expression\" ASC",
+                "args": {
+                    ":db_condition_placeholder_0": "WSV Alpha",
+                    ":db_condition_placeholder_1": "1"
+                },
+                "ids": [
+                    1,
+                    2
+                ]
+            },
+            {
+                "name": "stage-node/sort_title_range",
+                "sql": "SELECT COALESCE([workspace_association].[target_entity_revision_id], [base_table].[vid]) AS \"vid\", [base_table].[nid] AS \"nid\", min(node_field_revision.title) AS \"expression\"\nFROM\n{node} \"base_table\"\nLEFT OUTER JOIN {workspace_association} \"workspace_association\" ON [workspace_association].[target_entity_type_id] = 'node' AND [workspace_association].[target_entity_id] = [base_table].[nid] AND [workspace_association].[workspace] = 'stage'\nLEFT JOIN {node_field_revision} \"node_field_revision\" ON [node_field_revision].[vid] = COALESCE(workspace_association.target_entity_revision_id, [base_table].[vid])\nGROUP BY \"workspace_association\".\"target_entity_revision_id\", \"base_table\".\"nid\", \"base_table\".\"vid\"\nORDER BY \"expression\" ASC\nLIMIT 2 OFFSET 0",
+                "args": {},
+                "ids": [
+                    1,
+                    2
+                ]
+            },
+            {
+                "name": "stage-node/no_sort",
+                "sql": "SELECT COALESCE([workspace_association].[target_entity_revision_id], [base_table].[vid]) AS \"vid\", [base_table].[nid] AS \"nid\"\nFROM\n{node} \"base_table\"\nLEFT OUTER JOIN {workspace_association} \"workspace_association\" ON [workspace_association].[target_entity_type_id] = 'node' AND [workspace_association].[target_entity_id] = [base_table].[nid] AND [workspace_association].[workspace] = 'stage'\nINNER JOIN {node_field_data} \"node_field_data\" ON [node_field_data].[nid] = [base_table].[nid]\nWHERE \"node_field_data\".\"type\" = :db_condition_placeholder_0\nGROUP BY \"workspace_association\".\"target_entity_revision_id\", \"base_table\".\"nid\", \"base_table\".\"vid\"",
+                "args": {
+                    ":db_condition_placeholder_0": "article"
+                },
+                "ids": [
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            },
+            {
+                "name": "stage-path_alias/path",
+                "sql": "SELECT COALESCE([workspace_association].[target_entity_revision_id], [base_table].[revision_id]) AS \"revision_id\", [base_table].[id] AS \"id\"\nFROM\n{path_alias} \"base_table\"\nLEFT OUTER JOIN {workspace_association} \"workspace_association\" ON [workspace_association].[target_entity_type_id] = 'path_alias' AND [workspace_association].[target_entity_id] = [base_table].[id] AND [workspace_association].[workspace] = 'stage'\nINNER JOIN {path_alias_revision} \"path_alias_revision\" ON [path_alias_revision].[revision_id] = COALESCE(workspace_association.target_entity_revision_id, [base_table].[revision_id])\nWHERE \"path_alias_revision\".\"path\" LIKE :db_condition_placeholder_0 ESCAPE '\\\\'\nGROUP BY \"workspace_association\".\"target_entity_revision_id\", \"base_table\".\"id\", \"base_table\".\"revision_id\"",
+                "args": {
+                    ":db_condition_placeholder_0": "/node/1"
+                },
+                "ids": [
+                    1
+                ]
+            },
+            {
+                "name": "stage-path_alias/alias",
+                "sql": "SELECT COALESCE([workspace_association].[target_entity_revision_id], [base_table].[revision_id]) AS \"revision_id\", [base_table].[id] AS \"id\"\nFROM\n{path_alias} \"base_table\"\nLEFT OUTER JOIN {workspace_association} \"workspace_association\" ON [workspace_association].[target_entity_type_id] = 'path_alias' AND [workspace_association].[target_entity_id] = [base_table].[id] AND [workspace_association].[workspace] = 'stage'\nINNER JOIN {path_alias_revision} \"path_alias_revision\" ON [path_alias_revision].[revision_id] = COALESCE(workspace_association.target_entity_revision_id, [base_table].[revision_id])\nWHERE \"path_alias_revision\".\"alias\" LIKE :db_condition_placeholder_0 ESCAPE '\\\\'\nGROUP BY \"workspace_association\".\"target_entity_revision_id\", \"base_table\".\"id\", \"base_table\".\"revision_id\"",
+                "args": {
+                    ":db_condition_placeholder_0": "/wsq-delta"
+                },
+                "ids": [
+                    3
+                ]
+            },
+            {
+                "name": "stage-path_alias/all",
+                "sql": "SELECT \"base_table\".\"id\" AS \"id\", COALESCE([workspace_association].[target_entity_revision_id], [base_table].[revision_id]) AS \"revision_id\", [base_table].[id] AS \"id\"\nFROM\n{path_alias} \"base_table\"\nLEFT OUTER JOIN {workspace_association} \"workspace_association\" ON [workspace_association].[target_entity_type_id] = 'path_alias' AND [workspace_association].[target_entity_id] = [base_table].[id] AND [workspace_association].[workspace] = 'stage'\nGROUP BY \"workspace_association\".\"target_entity_revision_id\", \"base_table\".\"id\", \"base_table\".\"revision_id\"\nORDER BY \"base_table\".\"id\" ASC",
+                "args": {},
+                "ids": [
+                    3,
+                    2,
+                    5
+                ]
+            },
+            {
+                "name": "stage-path_alias/status_count",
+                "sql": "SELECT COALESCE([workspace_association].[target_entity_revision_id], [base_table].[revision_id]) AS \"revision_id\", [base_table].[id] AS \"id\"\nFROM\n{path_alias} \"base_table\"\nLEFT OUTER JOIN {workspace_association} \"workspace_association\" ON [workspace_association].[target_entity_type_id] = 'path_alias' AND [workspace_association].[target_entity_id] = [base_table].[id] AND [workspace_association].[workspace] = 'stage'\nINNER JOIN {path_alias_revision} \"path_alias_revision\" ON [path_alias_revision].[revision_id] = COALESCE(workspace_association.target_entity_revision_id, [base_table].[revision_id])\nWHERE \"path_alias_revision\".\"status\" = :db_condition_placeholder_0\nGROUP BY \"workspace_association\".\"target_entity_revision_id\", \"base_table\".\"id\", \"base_table\".\"revision_id\"",
+                "args": {
+                    ":db_condition_placeholder_0": "1"
+                },
+                "count": 3
+            },
+            {
+                "name": "stage-menu_link_content/main",
+                "sql": "SELECT COALESCE([workspace_association].[target_entity_revision_id], [base_table].[revision_id]) AS \"revision_id\", [base_table].[id] AS \"id\", min(menu_link_content_data.id) AS \"expression\"\nFROM\n{menu_link_content} \"base_table\"\nLEFT OUTER JOIN {workspace_association} \"workspace_association\" ON [workspace_association].[target_entity_type_id] = 'menu_link_content' AND [workspace_association].[target_entity_id] = [base_table].[id] AND [workspace_association].[workspace] = 'stage'\nINNER JOIN {menu_link_content_data} \"menu_link_content_data\" ON [menu_link_content_data].[id] = [base_table].[id]\nWHERE \"menu_link_content_data\".\"menu_name\" LIKE :db_condition_placeholder_0 ESCAPE '\\\\'\nGROUP BY \"workspace_association\".\"target_entity_revision_id\", \"base_table\".\"id\", \"base_table\".\"revision_id\"\nORDER BY \"expression\" ASC",
+                "args": {
+                    ":db_condition_placeholder_0": "main"
+                },
+                "ids": [
+                    1,
+                    2,
+                    3
+                ]
+            },
+            {
+                "name": "stage-menu_link_content/enabled_title",
+                "sql": "SELECT COALESCE([workspace_association].[target_entity_revision_id], [base_table].[revision_id]) AS \"revision_id\", [base_table].[id] AS \"id\", min(menu_link_content_field_revision.title) AS \"expression\"\nFROM\n{menu_link_content} \"base_table\"\nLEFT OUTER JOIN {workspace_association} \"workspace_association\" ON [workspace_association].[target_entity_type_id] = 'menu_link_content' AND [workspace_association].[target_entity_id] = [base_table].[id] AND [workspace_association].[workspace] = 'stage'\nINNER JOIN {menu_link_content_field_revision} \"menu_link_content_field_revision\" ON [menu_link_content_field_revision].[revision_id] = COALESCE(workspace_association.target_entity_revision_id, [base_table].[revision_id])\nWHERE \"menu_link_content_field_revision\".\"enabled\" = :db_condition_placeholder_0\nGROUP BY \"workspace_association\".\"target_entity_revision_id\", \"base_table\".\"id\", \"base_table\".\"revision_id\"\nORDER BY \"expression\" ASC",
+                "args": {
+                    ":db_condition_placeholder_0": "1"
+                },
+                "ids": [
+                    2,
+                    1,
+                    3
+                ]
+            }
+        ],
+        "alias": {
+            "base_sql": "SELECT \"base_table\".\"id\" AS \"id\", \"base_table\".\"path\" AS \"path\", \"base_table\".\"alias\" AS \"alias\", \"base_table\".\"langcode\" AS \"langcode\"\nFROM\n{path_alias} \"original_base_table\"\nLEFT OUTER JOIN {workspace_association} \"workspace_association\" ON [workspace_association].[target_entity_type_id] = 'path_alias' AND [workspace_association].[target_entity_id] = [original_base_table].[id] AND [workspace_association].[workspace] = :active_workspace_id\nINNER JOIN {path_alias_revision} \"base_table\" ON [base_table].[revision_id] = COALESCE([workspace_association].[target_entity_revision_id], [original_base_table].[revision_id])\nWHERE \"base_table\".\"status\" = :db_condition_placeholder_0",
+            "base_args": {
+                ":db_condition_placeholder_0": "1",
+                ":active_workspace_id": "stage"
+            },
+            "by_path": {
+                "/node/1": "/wsq-alpha-stage",
+                "/node/2": null,
+                "/node/3": "/wsq-gamma",
+                "/node/4": "/wsq-delta"
+            },
+            "by_alias": {
+                "/wsq-alpha": null,
+                "/wsq-alpha-stage": "/node/1",
+                "/wsq-gamma": "/node/3",
+                "/wsq-delta": "/node/4"
+            }
+        },
+        "menu": {
+            "all": [
+                {
+                    "id": "standard.front_page",
+                    "title": "Home",
+                    "enabled": true,
+                    "route_name": "<front>",
+                    "route_parameters": {}
+                },
+                {
+                    "id": "menu_link_content:f02d0ffb-d49f-472d-bcf7-4ade13506aae",
+                    "title": "WSQ Live link in stage",
+                    "enabled": true,
+                    "route_name": "entity.node.canonical",
+                    "route_parameters": {
+                        "node": "1"
+                    }
+                },
+                {
+                    "id": "menu_link_content:5c6d3761-cd1f-4d09-93f3-67417c7def30",
+                    "title": "WSQ Gamma link",
+                    "enabled": true,
+                    "route_name": "entity.node.canonical",
+                    "route_parameters": {
+                        "node": "3"
+                    }
+                },
+                {
+                    "id": "menu_link_content:da7533b0-ed23-4d41-a84f-8e395d92162b",
+                    "title": "WSQ Stage link",
+                    "enabled": true,
+                    "route_name": "entity.node.canonical",
+                    "route_parameters": {
+                        "node": "4"
+                    }
+                }
+            ],
+            "enabled": [
+                {
+                    "id": "standard.front_page",
+                    "title": "Home",
+                    "enabled": true,
+                    "route_name": "<front>",
+                    "route_parameters": {}
+                },
+                {
+                    "id": "menu_link_content:f02d0ffb-d49f-472d-bcf7-4ade13506aae",
+                    "title": "WSQ Live link in stage",
+                    "enabled": true,
+                    "route_name": "entity.node.canonical",
+                    "route_parameters": {
+                        "node": "1"
+                    }
+                },
+                {
+                    "id": "menu_link_content:5c6d3761-cd1f-4d09-93f3-67417c7def30",
+                    "title": "WSQ Gamma link",
+                    "enabled": true,
+                    "route_name": "entity.node.canonical",
+                    "route_parameters": {
+                        "node": "3"
+                    }
+                }
+            ]
+        }
+    }
+}

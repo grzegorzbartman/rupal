@@ -1,0 +1,30 @@
+# Imported demo_umami site (multilingual en/es) on Rupal's themes:
+# <anon|admin> <path> <expected status> [axe]
+anon /                        200 axe
+anon /en/recipes              200 axe
+anon /en/recipes/deep-mediterranean-quiche 200 axe
+anon /en/recipes/vegan-chocolate-and-nut-brownies 200
+anon /en/articles             200
+anon /en/articles/give-it-a-go-and-grow-your-own-herbs 200 axe
+anon /es                      200
+anon /es/recipes/pastel-victoria 200 axe
+anon /node/1                  200
+anon /taxonomy/term/1         200
+anon /en/user/login           200 axe
+anon /es/user/login           200
+anon /no-such-page            404
+admin /en/admin               200 axe
+admin /en/admin/content       200 axe
+admin /es/admin/content       200
+admin /en/admin/structure     200
+admin /en/admin/structure/block 200
+admin /en/admin/structure/types 200
+admin /en/admin/people        200
+admin /en/admin/config        200
+admin /en/admin/config/workflow/workflows 200
+admin /en/admin/config/workflow/workflows/manage/editorial 200
+admin /en/admin/structure/media 200
+admin /en/node/1              200
+admin /en/node/1/edit         200
+editor /en/node/1/edit           200
+editor /en/user/10/edit          200

@@ -1,0 +1,16 @@
+a: 1
+b: [1, 2.5, 'x', "y\n", ~, true, .inf, -.NaN, 0x1F, 0o17, 1_000]
+c: { d: e, 'f g': h }
+h: >-
+  folded
+  text
+l: |
+  literal
+  text
+i:
+  - !php/const PHP_INT_MAX
+  - &anchor { k: v }
+  - *anchor
+  - 2026-12-02
+  - '0123'
+  - !!binary SGVsbG8=

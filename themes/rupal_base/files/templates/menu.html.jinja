@@ -1,0 +1,13 @@
+{% macro menu_links(items, level) %}
+  {% if items %}
+    <ul class="r-menu r-menu--level-{{ level }}">
+      {% for key, item in items|items %}
+        <li class="r-menu__item{% if item.in_active_trail %} r-menu__item--active-trail{% endif %}{% if item.below %} r-menu__item--parent{% endif %}">
+          {{ link(item.title, item.url, {'class': ['r-menu__link']}) }}
+          {% if item.below %}{{ menu_links(item.below, level + 1) }}{% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+{% endmacro %}
+{{ menu_links(items, 0) }}

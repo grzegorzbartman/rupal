@@ -1,0 +1,97 @@
+# Fuzz targets for the Rupal parsers.
+#
+# This crate is its own workspace (the `[workspace]` table below) and the root
+# workspace excludes `fuzz/`: stable builds, `cargo test --workspace` and
+# `cargo deny` do not see it or its lockfile. Build and run it with
+# cargo-fuzz on the pinned toolchain: see `docs/guides/fuzzing.md`.
+[package]
+name = "rupal-fuzz"
+version = "0.0.0"
+edition = "2024"
+publish = false
+license = "AGPL-3.0-or-later"
+
+[package.metadata]
+cargo-fuzz = true
+
+[workspace]
+members = ["."]
+
+[dependencies]
+libfuzzer-sys = "0.4"
+rupal-asset = { path = "../crates/rupal-asset" }
+rupal-component = { path = "../crates/rupal-component" }
+rupal-http = { path = "../crates/rupal-http" }
+rupal-kernel = { path = "../crates/rupal-kernel" }
+rupal-php-compat = { path = "../crates/rupal-php-compat" }
+rupal-twig = { path = "../crates/rupal-twig" }
+rupal-yaml = { path = "../crates/rupal-yaml" }
+
+[lib]
+path = "src/lib.rs"
+
+[profile.release]
+debug = 1
+
+[[bin]]
+name = "yaml_decode"
+path = "fuzz_targets/yaml_decode.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "php_unserialize"
+path = "fuzz_targets/php_unserialize.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "settings_php"
+path = "fuzz_targets/settings_php.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "twig_render"
+path = "fuzz_targets/twig_render.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "request_params"
+path = "fuzz_targets/request_params.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "multipart"
+path = "fuzz_targets/multipart.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "xss_filter"
+path = "fuzz_targets/xss_filter.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "css_optimizer"
+path = "fuzz_targets/css_optimizer.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "js_minify"
+path = "fuzz_targets/js_minify.rs"
+test = false
+doc = false
+bench = false

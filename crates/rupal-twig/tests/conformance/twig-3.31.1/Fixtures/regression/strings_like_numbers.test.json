@@ -1,0 +1,15 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "mapping": {
+                    "2e2": "works"
+                }
+            },
+            "config": {},
+            "objects": [],
+            "skip": null
+        }
+    ]
+}

@@ -1,0 +1,1952 @@
+[
+    {
+        "password_b64": "",
+        "hash": "$argon2id$v=19$m=65536,t=4,p=1$3kugDe8n66ilCAnexCfMcA$2bTIy6y5ixtjewoFg4DLuv+U1caAuWJeCYGideJ4mGA",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": false,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 65536,
+                "time_cost": 4,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "",
+        "hash": "$argon2id$v=19$m=2048,t=2,p=2$DcdoaMMwGIUcH/JPTeEI4Q$Xz0Z386foeefEUI6GZOtwnu4qhnFvpLpmO/23AZR32c",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 2048,
+                "time_cost": 2,
+                "threads": 2
+            }
+        }
+    },
+    {
+        "password_b64": "",
+        "hash": "$argon2i$v=19$m=1024,t=2,p=1$nEHhPdLNta7LvMZharsPZA$+xRws+7i5Rub9XJVr1Eo5ZUw5wrA7hDakCO806J71/I",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2i",
+            "algoName": "argon2i",
+            "options": {
+                "memory_cost": 1024,
+                "time_cost": 2,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "",
+        "hash": "$2y$05$L.ekQOC7aLkHzqKG1iYAuuQ.XuyZqETVfwnJ09Op5cxl7AIv6IObW",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "2y",
+            "algoName": "bcrypt",
+            "options": {
+                "cost": 5
+            }
+        }
+    },
+    {
+        "password_b64": "YWRtaW4=",
+        "hash": "$argon2id$v=19$m=65536,t=4,p=1$YmjFX6qtfb6xcxLB5PEhOw$d7D1FuQvV/Wv6Ll/fK2GJ/297DkAtGPYPRwC1Nf2WGM",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": false,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 65536,
+                "time_cost": 4,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "YWRtaW4=",
+        "hash": "$argon2id$v=19$m=2048,t=2,p=2$YUXVHTo3w+5VP0BbDw+bLg$ARsEl1iqQFXXIqDHM9O0tPkwPhXJO0aOrBHFoc0mrGU",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 2048,
+                "time_cost": 2,
+                "threads": 2
+            }
+        }
+    },
+    {
+        "password_b64": "YWRtaW4=",
+        "hash": "$argon2i$v=19$m=1024,t=2,p=1$5X50QBHbyPTNNS91c8s0UA$nU26b5VVez0c6oPsyAXtVUd3tvEmbqnXYlY2TP7H+Ac",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2i",
+            "algoName": "argon2i",
+            "options": {
+                "memory_cost": 1024,
+                "time_cost": 2,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "YWRtaW4=",
+        "hash": "$2y$05$SC8P6v8dHhg.lbZgOp5LSO6aTzvWynA.yVKjsvuhvEY0rx5/jdhoK",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "2y",
+            "algoName": "bcrypt",
+            "options": {
+                "cost": 5
+            }
+        }
+    },
+    {
+        "password_b64": "YQ==",
+        "hash": "$argon2id$v=19$m=65536,t=4,p=1$vjUHqLnlNKiOMEL0OnXNhg$N+3uiDBdJrVQHoo7ADAK+kwp3FLX8dMxScgVhcbfmRY",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": false,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 65536,
+                "time_cost": 4,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "YQ==",
+        "hash": "$argon2id$v=19$m=2048,t=2,p=2$DBMx0+LL7KGk1+7ofGt9GQ$HwFu0ecx/XSXD5OJaHM472Vfy//VF+l3HJW2zawCv3c",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 2048,
+                "time_cost": 2,
+                "threads": 2
+            }
+        }
+    },
+    {
+        "password_b64": "YQ==",
+        "hash": "$argon2i$v=19$m=1024,t=2,p=1$7bedi1JIzhzURJiEcYRV5g$yWrEOQ5PEpo0t6A76RSMg1Z9ok+h/+bNJSwbxfGLPUA",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2i",
+            "algoName": "argon2i",
+            "options": {
+                "memory_cost": 1024,
+                "time_cost": 2,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "YQ==",
+        "hash": "$2y$05$uIaMSzPxe0wXfjobIsPbQ.Vfjyozrh9b6qWUgnPIWWiUFs90NlNsO",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "2y",
+            "algoName": "bcrypt",
+            "options": {
+                "cost": 5
+            }
+        }
+    },
+    {
+        "password_b64": "cGFzc3dvcmQ=",
+        "hash": "$argon2id$v=19$m=65536,t=4,p=1$y8BpQ0UIY+IdguBnTYt71A$+6Nx20GIY0VA/k5No2MxQT5I+M42wnRAdifKngejBHI",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": false,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 65536,
+                "time_cost": 4,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "cGFzc3dvcmQ=",
+        "hash": "$argon2id$v=19$m=2048,t=2,p=2$u1DYMR8cudpBnh9EvHqM9w$VNwLHln6N415YQjz9Gv8ibJGs0/qqN3D5jPl+SLaMro",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 2048,
+                "time_cost": 2,
+                "threads": 2
+            }
+        }
+    },
+    {
+        "password_b64": "cGFzc3dvcmQ=",
+        "hash": "$argon2i$v=19$m=1024,t=2,p=1$o9sGUI+BEat6dxW6Y/M8/g$F+XGnANXMZaTU9xcqC2gUmIQLXLKj+mIe5MxMoVKLbU",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2i",
+            "algoName": "argon2i",
+            "options": {
+                "memory_cost": 1024,
+                "time_cost": 2,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "cGFzc3dvcmQ=",
+        "hash": "$2y$05$IoVzIfSMOpDcuwjGhPzFquVJjhC1Eh9phU/ep7kIieA3tAKZWdKHi",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "2y",
+            "algoName": "bcrypt",
+            "options": {
+                "cost": 5
+            }
+        }
+    },
+    {
+        "password_b64": "MA==",
+        "hash": "$argon2id$v=19$m=65536,t=4,p=1$Ws2aHZ3E1+/D7jAeIRYJkg$LXMD9V8kjBStJ07xiMzm7mOOeL4OzQ5Sp0FhReJay0I",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": false,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 65536,
+                "time_cost": 4,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "MA==",
+        "hash": "$argon2id$v=19$m=2048,t=2,p=2$dMGzauHP3swsHqwO6EfFig$1Zj/FAwZeFJx3iszhFnuG6FLOuGfVlLBc6GvmbJsnn8",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 2048,
+                "time_cost": 2,
+                "threads": 2
+            }
+        }
+    },
+    {
+        "password_b64": "MA==",
+        "hash": "$argon2i$v=19$m=1024,t=2,p=1$Puzox2tKI+Z77+kUMW5nvA$YZK5faCT5/umLYI1rXvlM3YG1DJDiGVgTbUdzTJFA1s",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2i",
+            "algoName": "argon2i",
+            "options": {
+                "memory_cost": 1024,
+                "time_cost": 2,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "MA==",
+        "hash": "$2y$05$VRGC9nNjFuchLCde8w3WfeI3DAV1wL3tXHgE1G2ygKNRUOo40muuW",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "2y",
+            "algoName": "bcrypt",
+            "options": {
+                "cost": 5
+            }
+        }
+    },
+    {
+        "password_b64": "IA==",
+        "hash": "$argon2id$v=19$m=65536,t=4,p=1$YuTi5iHUQi1h2iwkMQZvIQ$VEIKiBnPJTyYAIsDg4rqDx8eAmxjAtjo6HX6+TElu/k",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": false,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 65536,
+                "time_cost": 4,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "IA==",
+        "hash": "$argon2id$v=19$m=2048,t=2,p=2$WXpuRAMZMW2O28556D2BKA$uwcIqU40WgDL6eSrULFYOHk7jhC+rmiox8GJADHooAY",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 2048,
+                "time_cost": 2,
+                "threads": 2
+            }
+        }
+    },
+    {
+        "password_b64": "IA==",
+        "hash": "$argon2i$v=19$m=1024,t=2,p=1$WSeWgVKoJmVeRhuJge0JVA$JZqnfeeeWSvbcU5tMtZ9pZkJA8UXRBLQAp0jwsRcM/I",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2i",
+            "algoName": "argon2i",
+            "options": {
+                "memory_cost": 1024,
+                "time_cost": 2,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "IA==",
+        "hash": "$2y$05$rLdiMp1TQqvEIgurppqGn.8aeWQOV1QG7m8rTqEj1Evr0x8unLj5K",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "2y",
+            "algoName": "bcrypt",
+            "options": {
+                "cost": 5
+            }
+        }
+    },
+    {
+        "password_b64": "Y29ycmVjdCBob3JzZSBiYXR0ZXJ5IHN0YXBsZQ==",
+        "hash": "$argon2id$v=19$m=65536,t=4,p=1$LB28got+GC1bNfhnMobaYw$iIschexQOMpz0TIC63dbm5yPfQ6qmgAc9pqUz1TULhM",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": false,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 65536,
+                "time_cost": 4,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "Y29ycmVjdCBob3JzZSBiYXR0ZXJ5IHN0YXBsZQ==",
+        "hash": "$argon2id$v=19$m=2048,t=2,p=2$HheHXPI50LeZLxeP7VZ26A$DCka4i1IH0GtjXF5OAgEjYDE8QI5/oG/ApH8IPgOzwk",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 2048,
+                "time_cost": 2,
+                "threads": 2
+            }
+        }
+    },
+    {
+        "password_b64": "Y29ycmVjdCBob3JzZSBiYXR0ZXJ5IHN0YXBsZQ==",
+        "hash": "$argon2i$v=19$m=1024,t=2,p=1$sWnYMNxVrEL1iH9u4rgzng$5fhVseQnqNl7UemqtMfnTOppnTZ2fPM/rIrVLyJUs64",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2i",
+            "algoName": "argon2i",
+            "options": {
+                "memory_cost": 1024,
+                "time_cost": 2,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "Y29ycmVjdCBob3JzZSBiYXR0ZXJ5IHN0YXBsZQ==",
+        "hash": "$2y$05$uU.iAumFJ67mhu5wY2KYE.ipGz6JaqcD4SYQV9XtxqxyY0zV3Rf8.",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "2y",
+            "algoName": "bcrypt",
+            "options": {
+                "cost": 5
+            }
+        }
+    },
+    {
+        "password_b64": "IGxlYWRpbmcgc3BhY2U=",
+        "hash": "$argon2id$v=19$m=65536,t=4,p=1$plaDmHc1HNWrZnBlG84gbQ$kY2U+EuH0dYdx8JrH+1kc7oE1AutQND4HjhWG1J4AzA",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": false,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 65536,
+                "time_cost": 4,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "IGxlYWRpbmcgc3BhY2U=",
+        "hash": "$argon2id$v=19$m=2048,t=2,p=2$ZlImBI4a1SXe6iL6NWxxYQ$OHnllTPYAG36f7Nz1laX+FR1YcmsyT20NFAZsi+5BZ4",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 2048,
+                "time_cost": 2,
+                "threads": 2
+            }
+        }
+    },
+    {
+        "password_b64": "IGxlYWRpbmcgc3BhY2U=",
+        "hash": "$argon2i$v=19$m=1024,t=2,p=1$bihUOy1ZA0wY0K7qr76jrg$d3HdwEjDgZ4ZNiUSfpATRhehYt1FbHNcjw6FfdlMoS4",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2i",
+            "algoName": "argon2i",
+            "options": {
+                "memory_cost": 1024,
+                "time_cost": 2,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "IGxlYWRpbmcgc3BhY2U=",
+        "hash": "$2y$05$dINmFSl8J750pQEsKp3kvu/jXS27EW.DFAiLLuqk4rRc7PTPfJ7XK",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "2y",
+            "algoName": "bcrypt",
+            "options": {
+                "cost": 5
+            }
+        }
+    },
+    {
+        "password_b64": "dHJhaWxpbmcgc3BhY2Ug",
+        "hash": "$argon2id$v=19$m=65536,t=4,p=1$QLd/I8xnoKV08W3nAQFw4A$Ko++EmNXjLpaWzlnWP/GGqttgAKV9nOIwAlltxOZsbI",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": false,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 65536,
+                "time_cost": 4,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "dHJhaWxpbmcgc3BhY2Ug",
+        "hash": "$argon2id$v=19$m=2048,t=2,p=2$25J4HFBAptff7soPj+6WDQ$N7ui6NLwISc0+aJWK/MPDRFj1sbETtjGXOrWKAb5vBs",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 2048,
+                "time_cost": 2,
+                "threads": 2
+            }
+        }
+    },
+    {
+        "password_b64": "dHJhaWxpbmcgc3BhY2Ug",
+        "hash": "$argon2i$v=19$m=1024,t=2,p=1$K5M+Urt8wYuuFRvr0CyPhg$zMGvsKtcxPjnKN431jYbZXn3ORTnJx4qmuLI8pIzFag",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2i",
+            "algoName": "argon2i",
+            "options": {
+                "memory_cost": 1024,
+                "time_cost": 2,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "dHJhaWxpbmcgc3BhY2Ug",
+        "hash": "$2y$05$wfNXZuHYT5Fu9Hf2jZKoJ.hKHycz9SonTyvRgLvd/ljnjzVgy.3nu",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "2y",
+            "algoName": "bcrypt",
+            "options": {
+                "cost": 5
+            }
+        }
+    },
+    {
+        "password_b64": "dGFiCWFuZApuZXdsaW5l",
+        "hash": "$argon2id$v=19$m=65536,t=4,p=1$U6VTumG8gCqt5N7h1v9z6g$dU2hrpcfNnDJh0sjj2jpFrcbNnbPDfiOu5Ve5pWyloU",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": false,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 65536,
+                "time_cost": 4,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "dGFiCWFuZApuZXdsaW5l",
+        "hash": "$argon2id$v=19$m=2048,t=2,p=2$IOLzOETumj/EZ1OG4j3jQw$Zbg8ad2HL6fpnAjY8PTdrhIT+AGqtDdWoQSRO1zDZxA",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 2048,
+                "time_cost": 2,
+                "threads": 2
+            }
+        }
+    },
+    {
+        "password_b64": "dGFiCWFuZApuZXdsaW5l",
+        "hash": "$argon2i$v=19$m=1024,t=2,p=1$Zkg3+Xe9rIbyGBcwqCZWww$fW6J6y99lSk3ir8GZ6EtEFVUaWuWlYWSpbE8pg9g/D0",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2i",
+            "algoName": "argon2i",
+            "options": {
+                "memory_cost": 1024,
+                "time_cost": 2,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "dGFiCWFuZApuZXdsaW5l",
+        "hash": "$2y$05$9WRApeHAmM0/DK425wnoO.8gsfPdj.17340WeaHxMToEOS9DVenuy",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "2y",
+            "algoName": "bcrypt",
+            "options": {
+                "cost": 5
+            }
+        }
+    },
+    {
+        "password_b64": "cMOkc3N3w7ZyZA==",
+        "hash": "$argon2id$v=19$m=65536,t=4,p=1$9PaBMAZJOOxcfs/vqz6bFQ$mmXqE4Ft9iDCNCFHRXScQvYSP6VNC+ZOGPpZfKjL0E4",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": false,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 65536,
+                "time_cost": 4,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "cMOkc3N3w7ZyZA==",
+        "hash": "$argon2id$v=19$m=2048,t=2,p=2$PeJCOIokh8j0baA8H1uRNw$DmmVsHqHYJCYgwNvKJLq1hyyJYusWQprpwF8IWMx4dA",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 2048,
+                "time_cost": 2,
+                "threads": 2
+            }
+        }
+    },
+    {
+        "password_b64": "cMOkc3N3w7ZyZA==",
+        "hash": "$argon2i$v=19$m=1024,t=2,p=1$GK1rs8y4vKA5OA19sapJ5g$XakjXTlptxw5B9bM4irOW/PSTrz2S0wFJPyozoZKN0o",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2i",
+            "algoName": "argon2i",
+            "options": {
+                "memory_cost": 1024,
+                "time_cost": 2,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "cMOkc3N3w7ZyZA==",
+        "hash": "$2y$05$cNnzRN598R.wR02LilCGt.FsxGjc3Up2HWDswLVY3KWiOvy34NAmW",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "2y",
+            "algoName": "bcrypt",
+            "options": {
+                "cost": 5
+            }
+        }
+    },
+    {
+        "password_b64": "w5xuw69jw7Zkw6kg4pyT",
+        "hash": "$argon2id$v=19$m=65536,t=4,p=1$xsBX6eYFF4PoVnCcRjdRvw$cfEVj4W+Lxy5np5AuJt6+YYCqX1uZRc6i3hBQ7z8YKI",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": false,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 65536,
+                "time_cost": 4,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "w5xuw69jw7Zkw6kg4pyT",
+        "hash": "$argon2id$v=19$m=2048,t=2,p=2$vj56t6yOVYznBQe2Mnz89Q$3pcnmzkQcNztqlYxbThvhUf84OCXBtnUZQGpFpELWgs",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 2048,
+                "time_cost": 2,
+                "threads": 2
+            }
+        }
+    },
+    {
+        "password_b64": "w5xuw69jw7Zkw6kg4pyT",
+        "hash": "$argon2i$v=19$m=1024,t=2,p=1$SwKb8lWpLLIXsa1WXFgO8g$G7NzEdLjiE7qUtIm85BPm3h8zb3lmv4WUFR7ovPENmY",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2i",
+            "algoName": "argon2i",
+            "options": {
+                "memory_cost": 1024,
+                "time_cost": 2,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "w5xuw69jw7Zkw6kg4pyT",
+        "hash": "$2y$05$7DlZTjrAX3mYduzAK8PuXuZbfhksSRF1Wbej2APG/VkkManVgWCe6",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "2y",
+            "algoName": "bcrypt",
+            "options": {
+                "cost": 5
+            }
+        }
+    },
+    {
+        "password_b64": "5a+G56CB",
+        "hash": "$argon2id$v=19$m=65536,t=4,p=1$3qpzCEGVkVbdKFtJxK3A3A$Qk9RfycHnsfNe3ChcaTwU1l2luuON0PTM9iR/zX0eS0",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": false,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 65536,
+                "time_cost": 4,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "5a+G56CB",
+        "hash": "$argon2id$v=19$m=2048,t=2,p=2$C/7/PNmbsadsxm/o6xERzQ$vIoTtWr2kbYdqwFU8MrRlitgNiQ3NSoEsj8z7BwGVq0",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 2048,
+                "time_cost": 2,
+                "threads": 2
+            }
+        }
+    },
+    {
+        "password_b64": "5a+G56CB",
+        "hash": "$argon2i$v=19$m=1024,t=2,p=1$mktCPPQju6y3f3K3CTf2CQ$8YIAcKFbk1/vbqpT2Uuhry7LI4IO4YiBEXN/f0lYyto",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2i",
+            "algoName": "argon2i",
+            "options": {
+                "memory_cost": 1024,
+                "time_cost": 2,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "5a+G56CB",
+        "hash": "$2y$05$VXoFZM3hDTqal5x2ihlgsuXu06bGkGoO1ztSn7N1oHX9c5jV1MQW6",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "2y",
+            "algoName": "bcrypt",
+            "options": {
+                "cost": 5
+            }
+        }
+    },
+    {
+        "password_b64": "0L/QsNGA0L7Qu9GM",
+        "hash": "$argon2id$v=19$m=65536,t=4,p=1$d9woAlPZ4cb1dnh95lBQTw$7JXYsD5FkmqhF683Enl+YSEBGXx1JlxiRr9xnLGK+6Q",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": false,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 65536,
+                "time_cost": 4,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "0L/QsNGA0L7Qu9GM",
+        "hash": "$argon2id$v=19$m=2048,t=2,p=2$SXCsUbdkjNSHgsmp/UdveA$3jP0PRdfSzXUjvuo091F5RPnLk6mS2LL8fWolN1Hhgg",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 2048,
+                "time_cost": 2,
+                "threads": 2
+            }
+        }
+    },
+    {
+        "password_b64": "0L/QsNGA0L7Qu9GM",
+        "hash": "$argon2i$v=19$m=1024,t=2,p=1$S6KwNWacWvztt2C+U4GMRg$1lENvNfdK1Xrcgle3Belj+T9ZIZeNP/Eqo/PHm2faps",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2i",
+            "algoName": "argon2i",
+            "options": {
+                "memory_cost": 1024,
+                "time_cost": 2,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "0L/QsNGA0L7Qu9GM",
+        "hash": "$2y$05$SqpfHrS6LmdEBOQSr2FZnOgbmAj2JwDCaU7G4mwFs.vIBEY/tLDhO",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "2y",
+            "algoName": "bcrypt",
+            "options": {
+                "cost": 5
+            }
+        }
+    },
+    {
+        "password_b64": "8J+UkfCflJAgZW1vamk=",
+        "hash": "$argon2id$v=19$m=65536,t=4,p=1$UXs/DZV78SokFYonfm/HjA$ycPoZoGhoTDi+NGzg7omV/A7UWUg2F4U3AKinUFgaNY",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": false,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 65536,
+                "time_cost": 4,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "8J+UkfCflJAgZW1vamk=",
+        "hash": "$argon2id$v=19$m=2048,t=2,p=2$tvOGbwfDotGVI4QX9JfVKg$BRwEht+JxbQzypL8lG2sGZR2jymFAJTVvY8frtmfpWY",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 2048,
+                "time_cost": 2,
+                "threads": 2
+            }
+        }
+    },
+    {
+        "password_b64": "8J+UkfCflJAgZW1vamk=",
+        "hash": "$argon2i$v=19$m=1024,t=2,p=1$yoVYPAXEYU5UHoe8ANpu6g$DJ1HLkS1Y9gBi6f+hWfMoiDycqub26mfYRqf7eZjsYQ",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2i",
+            "algoName": "argon2i",
+            "options": {
+                "memory_cost": 1024,
+                "time_cost": 2,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "8J+UkfCflJAgZW1vamk=",
+        "hash": "$2y$05$IsbtzT72g69UwnSSQ3Lf.ejq.T61I718e/8Ae8i6mL5rujO/CoP2S",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "2y",
+            "algoName": "bcrypt",
+            "options": {
+                "cost": 5
+            }
+        }
+    },
+    {
+        "password_b64": "ZcyBIGNvbWJpbmluZw==",
+        "hash": "$argon2id$v=19$m=65536,t=4,p=1$wUmLbsnEcpikCy09PBdEzw$KDaGdv827jBETDOB+BeyWYaHwr9Eo5K6Wy1LGKm8Q8w",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": false,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 65536,
+                "time_cost": 4,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "ZcyBIGNvbWJpbmluZw==",
+        "hash": "$argon2id$v=19$m=2048,t=2,p=2$Gk6TUQwovYaLtXs+jfkDjQ$aZ1j1QbC764QT3co+mTnzTJdQuyjUcYSpZNQ7vfAD2g",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 2048,
+                "time_cost": 2,
+                "threads": 2
+            }
+        }
+    },
+    {
+        "password_b64": "ZcyBIGNvbWJpbmluZw==",
+        "hash": "$argon2i$v=19$m=1024,t=2,p=1$tNXjYp+0D4REpjt6UG1xIg$kQC1nBbIsPsLOl6XtIRrog/wYuFfTLTvdQveVBpw62g",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2i",
+            "algoName": "argon2i",
+            "options": {
+                "memory_cost": 1024,
+                "time_cost": 2,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "ZcyBIGNvbWJpbmluZw==",
+        "hash": "$2y$05$g07dmQrjy9f6k9fuePKIa.LlLS/3tu79RtPjIA069F0RK0VPddenq",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "2y",
+            "algoName": "bcrypt",
+            "options": {
+                "cost": 5
+            }
+        }
+    },
+    {
+        "password_b64": "JCVeJiooKSciXC88Pj8=",
+        "hash": "$argon2id$v=19$m=65536,t=4,p=1$oyXiRNIfsD2kdzdAbts/gQ$731c/3tx8QARIdjNqG5LUxkEAHSkAC3DSBrAc/l/7tc",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": false,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 65536,
+                "time_cost": 4,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "JCVeJiooKSciXC88Pj8=",
+        "hash": "$argon2id$v=19$m=2048,t=2,p=2$t6Qk2VXzcJvu7EYYjH02mA$mwwnaAkdunLhgitZdctmYJAZ71QB5CSNrBaFTnUNzJ4",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 2048,
+                "time_cost": 2,
+                "threads": 2
+            }
+        }
+    },
+    {
+        "password_b64": "JCVeJiooKSciXC88Pj8=",
+        "hash": "$argon2i$v=19$m=1024,t=2,p=1$VnXxODxPfIyCQECqaDgraw$6tN7HMOcMCTOouPBmlNms7zb7G0GUpMWOxUfQn7h7zM",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2i",
+            "algoName": "argon2i",
+            "options": {
+                "memory_cost": 1024,
+                "time_cost": 2,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "JCVeJiooKSciXC88Pj8=",
+        "hash": "$2y$05$wUa.XRhOugD8qeB/zxpNwORcWVQPmJFEYvcJYbpc65mdQrvlcOGn.",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "2y",
+            "algoName": "bcrypt",
+            "options": {
+                "cost": 5
+            }
+        }
+    },
+    {
+        "password_b64": "UEBzc3cwcmQh",
+        "hash": "$argon2id$v=19$m=65536,t=4,p=1$UXMl+wL8bU4c1IPxIT0XxA$jQ/NgtoUdFa3hY3JiaeRijyRzJECp2OLRFKGZzzi13c",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": false,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 65536,
+                "time_cost": 4,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "UEBzc3cwcmQh",
+        "hash": "$argon2id$v=19$m=2048,t=2,p=2$sGr+DQ1rIuKEKCrLZgKuhQ$+Q6IJCKe7D9PKim1cuSnKmuy2rxGJjJVEAxNSSta/f8",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 2048,
+                "time_cost": 2,
+                "threads": 2
+            }
+        }
+    },
+    {
+        "password_b64": "UEBzc3cwcmQh",
+        "hash": "$argon2i$v=19$m=1024,t=2,p=1$pxsnj14IjNrGRIO6tnmoEg$/XgQSEjmak8OnMrYri+2rRTBvI5jTAeh5iKCPHeokmU",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2i",
+            "algoName": "argon2i",
+            "options": {
+                "memory_cost": 1024,
+                "time_cost": 2,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "UEBzc3cwcmQh",
+        "hash": "$2y$05$TchOudR79AhsTbS8fgcpxOJC6guZbaB2BOjlw9emLWiBry9obbJty",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "2y",
+            "algoName": "bcrypt",
+            "options": {
+                "cost": 5
+            }
+        }
+    },
+    {
+        "password_b64": "YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWE=",
+        "hash": "$argon2id$v=19$m=65536,t=4,p=1$9MEl/jUJl2GTlcEXVvHEfQ$Vo8M1cq1E2A/SvQZ8uU4cjKgkXwa7G8GkVZRbqO3ybw",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": false,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 65536,
+                "time_cost": 4,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWE=",
+        "hash": "$argon2id$v=19$m=2048,t=2,p=2$6hXUMQfCdn3tgQ++eTPl5Q$zwteb4c2x5qeOk9K7MoXeN0EohIWU/41g/jJ0FZOG/c",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 2048,
+                "time_cost": 2,
+                "threads": 2
+            }
+        }
+    },
+    {
+        "password_b64": "YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWE=",
+        "hash": "$argon2i$v=19$m=1024,t=2,p=1$zGx+EpScJ23ArBZd1eqO/A$9Us8GgCrKQ+nYDLqTaoZSze59hPgrUDm981LEEg2nsk",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2i",
+            "algoName": "argon2i",
+            "options": {
+                "memory_cost": 1024,
+                "time_cost": 2,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWE=",
+        "hash": "$2y$05$CdUvc7sQlqEOv9srNuWpVesJq1R6zC4x1N8WqmWwsCYcFgxikBr8O",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "2y",
+            "algoName": "bcrypt",
+            "options": {
+                "cost": 5
+            }
+        }
+    },
+    {
+        "password_b64": "YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFh",
+        "hash": "$argon2id$v=19$m=65536,t=4,p=1$2ceGk9APxhTwXVPmyweJCg$uKmA8j/X+ojWpuxN0KwtoA2pxoszcWgBe04BuI3j2Z8",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": false,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 65536,
+                "time_cost": 4,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFh",
+        "hash": "$argon2id$v=19$m=2048,t=2,p=2$49OZexK+jAHCRT7rgPv1ug$dAhy82EUn3QlpmXgw2PaWCsoSp+DxI4ENWC4T+QZlVY",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 2048,
+                "time_cost": 2,
+                "threads": 2
+            }
+        }
+    },
+    {
+        "password_b64": "YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFh",
+        "hash": "$argon2i$v=19$m=1024,t=2,p=1$Tc+7qc2TPzvz/dhWDCHX6Q$i0vEv2bcJO4ArSqnHxt5+xK+kfDn5LiOqRCdEP5CE74",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2i",
+            "algoName": "argon2i",
+            "options": {
+                "memory_cost": 1024,
+                "time_cost": 2,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFh",
+        "hash": "$2y$05$wH4ryYt50VqrSX3YlRN91O0cqdS95EOR8MRfdSuNIaEATS.2uDIGm",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": true,
+        "needs_rehash": true,
+        "info": {
+            "algo": "2y",
+            "algoName": "bcrypt",
+            "options": {
+                "cost": 5
+            }
+        }
+    },
+    {
+        "password_b64": "YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYQ==",
+        "hash": "$argon2id$v=19$m=65536,t=4,p=1$Z/RH34VaxYP/wE3ROdHYLA$nhe1K9C5BOMupB9Y9Y908ayEd/v2zh2fPdmWCz6YxUY",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": false,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 65536,
+                "time_cost": 4,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYQ==",
+        "hash": "$argon2id$v=19$m=2048,t=2,p=2$/DP11dQrQLMBhQdgHB6uRg$MmSX+DPwUymkEu87G5A0I7tvqyEyuPsdk/4846pvb8w",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 2048,
+                "time_cost": 2,
+                "threads": 2
+            }
+        }
+    },
+    {
+        "password_b64": "YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYQ==",
+        "hash": "$argon2i$v=19$m=1024,t=2,p=1$vxHUo4mf73uIExzcphctEQ$clk5eCkOofSh2eWYbrH0dwpepG34dgsMksUKWPjMMcQ",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2i",
+            "algoName": "argon2i",
+            "options": {
+                "memory_cost": 1024,
+                "time_cost": 2,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYQ==",
+        "hash": "$2y$05$P6Ykhp1i0oHoHxGP2gGUyOyvi2gLnGEB/3m1qRANatgvqbtRDOiI.",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": true,
+        "needs_rehash": true,
+        "info": {
+            "algo": "2y",
+            "algoName": "bcrypt",
+            "options": {
+                "cost": 5
+            }
+        }
+    },
+    {
+        "password_b64": "YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhZGlmZmVyZW50IHRhaWw=",
+        "hash": "$argon2id$v=19$m=65536,t=4,p=1$vvHEv833zb2xNFhTwqMn7g$0HKh3QxsDxTN/rIqVLPMALWvRmajuT8Yhp5ghrKAnVc",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": false,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 65536,
+                "time_cost": 4,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhZGlmZmVyZW50IHRhaWw=",
+        "hash": "$argon2id$v=19$m=2048,t=2,p=2$/0TeZiwRbYe+whF90rw0Zw$WDzWCSkYQSGLgafycrBUHBQAFtYNFckRXVoqzy4ZIEo",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 2048,
+                "time_cost": 2,
+                "threads": 2
+            }
+        }
+    },
+    {
+        "password_b64": "YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhZGlmZmVyZW50IHRhaWw=",
+        "hash": "$argon2i$v=19$m=1024,t=2,p=1$F2iXPkAKklU2icly0KBcbA$LFxzqCPLnGP227Y93Z8tQKE2P1L/xe3wHm564wC7e9Q",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2i",
+            "algoName": "argon2i",
+            "options": {
+                "memory_cost": 1024,
+                "time_cost": 2,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhZGlmZmVyZW50IHRhaWw=",
+        "hash": "$2y$05$M.MS2Vyos08.aX01WIPfNuuEfRnWiCCLkUYgj/EeV4RF50G./QP/2",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": true,
+        "needs_rehash": true,
+        "info": {
+            "algo": "2y",
+            "algoName": "bcrypt",
+            "options": {
+                "cost": 5
+            }
+        }
+    },
+    {
+        "password_b64": "YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWHDqQ==",
+        "hash": "$argon2id$v=19$m=65536,t=4,p=1$NAuveW+hdh21qfw4q2cBLA$5xkxDvG5trnrmz1Ekll+8ei00bchy1qm0oCKx2PSp9E",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": false,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 65536,
+                "time_cost": 4,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWHDqQ==",
+        "hash": "$argon2id$v=19$m=2048,t=2,p=2$W1bno7XS2ymVbbOUtO5nzA$lKAInVwwjpzjnq80zAOvxTmJLLtIDE6JlSJDSlRslh4",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 2048,
+                "time_cost": 2,
+                "threads": 2
+            }
+        }
+    },
+    {
+        "password_b64": "YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWHDqQ==",
+        "hash": "$argon2i$v=19$m=1024,t=2,p=1$1j77N6lUoD/ViJgFgaXLbA$wZhRBP9XrhoUymBbk/xbtvozwcPe+0lwghPliB8/N3o",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2i",
+            "algoName": "argon2i",
+            "options": {
+                "memory_cost": 1024,
+                "time_cost": 2,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWHDqQ==",
+        "hash": "$2y$05$fAjEEayJXFqq3dx/67oQ5.Q/LL2kRD/BIeUgLVU/YArtODh3bWOo6",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": true,
+        "needs_rehash": true,
+        "info": {
+            "algo": "2y",
+            "algoName": "bcrypt",
+            "options": {
+                "cost": 5
+            }
+        }
+    },
+    {
+        "password_b64": "YmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYg==",
+        "hash": "$argon2id$v=19$m=65536,t=4,p=1$OlVg2wDVKRUWlyMh79kP6Q$EJY5E5PLNKhaVfupoWb+Pqid3XSvaa+ph1b3igsvdsA",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": false,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 65536,
+                "time_cost": 4,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "YmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYg==",
+        "hash": "$argon2id$v=19$m=2048,t=2,p=2$BG/DvCXFJBJhkIWNBFQXdA$LLV91lcnK5yoHSuaerVRDG7TIDd3QgScKQMn5Us2yxw",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 2048,
+                "time_cost": 2,
+                "threads": 2
+            }
+        }
+    },
+    {
+        "password_b64": "YmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYg==",
+        "hash": "$argon2i$v=19$m=1024,t=2,p=1$+y65GM4gmxkl+34IChd0EA$XE9qrYS9FiP+f/cv2byg/ZXEcm394uSkWuCJQkCfHlI",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2i",
+            "algoName": "argon2i",
+            "options": {
+                "memory_cost": 1024,
+                "time_cost": 2,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "YmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYg==",
+        "hash": "$2y$05$.NcBm/IyBMO1xbBsk90ij.2u7WM7jv7gXBNZ2Mehb19g.JHmFyNF2",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": true,
+        "needs_rehash": true,
+        "info": {
+            "algo": "2y",
+            "algoName": "bcrypt",
+            "options": {
+                "cost": 5
+            }
+        }
+    },
+    {
+        "password_b64": "Y2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjYw==",
+        "hash": "$argon2id$v=19$m=65536,t=4,p=1$IHOVdop44mMp8StDpD23oA$/1J4ltFK/dWSXNyAXB+xdnRLI3B6Lr4q9v5bCy7TfRI",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": false,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 65536,
+                "time_cost": 4,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "Y2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjYw==",
+        "hash": "$argon2id$v=19$m=2048,t=2,p=2$8BoiLK4F3Q5A3Vwq/Detdg$kFuIvDbpRukCzSbXHT8a1GaPoXjVqIckwuWSmg+mMqE",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 2048,
+                "time_cost": 2,
+                "threads": 2
+            }
+        }
+    },
+    {
+        "password_b64": "Y2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjYw==",
+        "hash": "$argon2i$v=19$m=1024,t=2,p=1$C9VJp1CoGkMTdRa6nmMbtQ$4EsWS/YG0JKtqtwkgEEUIFP2vcCqEvYS0L1Xb9OgJX0",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2i",
+            "algoName": "argon2i",
+            "options": {
+                "memory_cost": 1024,
+                "time_cost": 2,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "Y2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjYw==",
+        "hash": "$2y$05$mRx.7Tzyde4C5qNx70Ej8..F8qYolltPwqhdOz2S08eJIc.acm6Fa",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": true,
+        "needs_rehash": true,
+        "info": {
+            "algo": "2y",
+            "algoName": "bcrypt",
+            "options": {
+                "cost": 5
+            }
+        }
+    },
+    {
+        "password_b64": "Y2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2M=",
+        "hash": "$argon2id$v=19$m=65536,t=4,p=1$3FCpOws8PJwO9jBvS9ZjFg$ITqRKVtSul5Fvg33zOY7Ab2LBJV5qtZeKlusnNmHgs0",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": false,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 65536,
+                "time_cost": 4,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "Y2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2M=",
+        "hash": "$argon2id$v=19$m=2048,t=2,p=2$O/k6QYksZHc3+ozH3MGXNg$X5KFPHxebsV6z41ALtIIslCz1/PBw6ebxT0FLs3D+Hk",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 2048,
+                "time_cost": 2,
+                "threads": 2
+            }
+        }
+    },
+    {
+        "password_b64": "Y2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2M=",
+        "hash": "$argon2i$v=19$m=1024,t=2,p=1$+aTTVfpEkyFr8Edw068FNA$/rICWgtoCBCugr5fuXWYCcHpZ7kEkk8Fs+3KsNU4jg4",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2i",
+            "algoName": "argon2i",
+            "options": {
+                "memory_cost": 1024,
+                "time_cost": 2,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "Y2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2M=",
+        "hash": "$2y$05$zSwBJATw/l7hgGyDFHLrZOAT4/5QDZMnPrQ7UNaNygoz/ZQ0tMUJK",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "2y",
+            "algoName": "bcrypt",
+            "options": {
+                "cost": 5
+            }
+        }
+    },
+    {
+        "password_b64": "w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7w=",
+        "hash": "$argon2id$v=19$m=65536,t=4,p=1$27xw68newS/xyUQOe8pQVA$l7P+rXrY+ay0gC3JTuP2snRT+tYLDQILStAybEwD0X0",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": false,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 65536,
+                "time_cost": 4,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7w=",
+        "hash": "$argon2id$v=19$m=2048,t=2,p=2$XA/cUTEnff8FeGD3fbZCpA$l10AmzQIL/3BOK2vF7MeZ2s3rIzBxz5Gjiospm9gwbw",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 2048,
+                "time_cost": 2,
+                "threads": 2
+            }
+        }
+    },
+    {
+        "password_b64": "w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7w=",
+        "hash": "$argon2i$v=19$m=1024,t=2,p=1$iqA9qZE628yNdoqtYU3A6g$rOiZHoec72c/M6TG1wVAp7DX9+FMW/qBYQ3c4H30/f4",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2i",
+            "algoName": "argon2i",
+            "options": {
+                "memory_cost": 1024,
+                "time_cost": 2,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7zDvMO8w7w=",
+        "hash": "$2y$05$wi7gS/8pbDmZTifo2ZqBHOVIPyjWDCd1gOtRffLUAWjEg.Aaran6m",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "2y",
+            "algoName": "bcrypt",
+            "options": {
+                "cost": 5
+            }
+        }
+    },
+    {
+        "password_b64": "bnVsAGJ5dGU=",
+        "hash": "$argon2id$v=19$m=65536,t=4,p=1$nTIxszn5MPq10xBfbYdnqA$g79Yk6MY3n4r2RTZLfKA7NMswlvq0KXVHOX6yvHdyFs",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": false,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 65536,
+                "time_cost": 4,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "bnVsAGJ5dGU=",
+        "hash": "$argon2id$v=19$m=2048,t=2,p=2$XvGzSeti7wdSnkuaVcSXBA$ObsVPKykD/2Qgy+7yhd3vv/7sfeMp6+0m7PrKdHF70I",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 2048,
+                "time_cost": 2,
+                "threads": 2
+            }
+        }
+    },
+    {
+        "password_b64": "bnVsAGJ5dGU=",
+        "hash": "$argon2i$v=19$m=1024,t=2,p=1$HFL2HrpN5REev0d6sSO0Dg$TNJ+ucF6EjQ8JmXEcS601YoGR086UeX38RHN1Q62dkw",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2i",
+            "algoName": "argon2i",
+            "options": {
+                "memory_cost": 1024,
+                "time_cost": 2,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "//4gbm90IHV0Zi04",
+        "hash": "$argon2id$v=19$m=65536,t=4,p=1$+x/P71vipMa/Ox6zvGawkA$CVSt+pxQ6Ffa4jfvRt4psVTLA9rax2ds79AtgT8Abg8",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": false,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 65536,
+                "time_cost": 4,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "//4gbm90IHV0Zi04",
+        "hash": "$argon2id$v=19$m=2048,t=2,p=2$yFdMwFyRSPwtkf11Q9wATA$QFHkP9t6c+cumefo8F4+WnfPDuklBkNDHxZLSni+aRo",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 2048,
+                "time_cost": 2,
+                "threads": 2
+            }
+        }
+    },
+    {
+        "password_b64": "//4gbm90IHV0Zi04",
+        "hash": "$argon2i$v=19$m=1024,t=2,p=1$jcPiQe0i4yMbvhNwpT8dTQ$exPr5kcUwsH/1BJlEpPQ2vwYvUZCPU+GudvQ2UhU6W4",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2i",
+            "algoName": "argon2i",
+            "options": {
+                "memory_cost": 1024,
+                "time_cost": 2,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "//4gbm90IHV0Zi04",
+        "hash": "$2y$05$0CRevXE8W87q7RTBENS16eTpYAwwkLBymFCIcHnZ7AX0sY.UO8i6G",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "2y",
+            "algoName": "bcrypt",
+            "options": {
+                "cost": 5
+            }
+        }
+    },
+    {
+        "password_b64": "AA==",
+        "hash": "$argon2id$v=19$m=65536,t=4,p=1$9iuD0qN1O9SLmkeEcIQ80w$E55GyP9g8Yrya22x5pCfCJguWKO9VRE1lBN+fNCKOo8",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": false,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 65536,
+                "time_cost": 4,
+                "threads": 1
+            }
+        }
+    },
+    {
+        "password_b64": "AA==",
+        "hash": "$argon2id$v=19$m=2048,t=2,p=2$3Ji4ehKmgGrXsCburSEokQ$i1ORXz66WebhKexI3ODkEpGgNbT677PmO3c2ucvfSto",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2id",
+            "algoName": "argon2id",
+            "options": {
+                "memory_cost": 2048,
+                "time_cost": 2,
+                "threads": 2
+            }
+        }
+    },
+    {
+        "password_b64": "AA==",
+        "hash": "$argon2i$v=19$m=1024,t=2,p=1$myRuJtTBTl4pKnwFMPPQrQ$vyl96vMlUtLKrG8f2/fpxdCII7zWxHVPqvxwWeUmZyI",
+        "password_verify": true,
+        "check": true,
+        "check_wrong": false,
+        "needs_rehash": true,
+        "info": {
+            "algo": "argon2i",
+            "algoName": "argon2i",
+            "options": {
+                "memory_cost": 1024,
+                "time_cost": 2,
+                "threads": 1
+            }
+        }
+    }
+]

@@ -1,0 +1,4 @@
+<section{{ attributes.addClass('r-panel') }}>
+  {% if block.title %}<h2 class="r-panel__title">{{ block.title }}</h2>{% endif %}
+  {% if block.content %}<div class="r-panel__content">{{ block.content }}</div>{% elif block.description %}<p class="r-description">{{ block.description }}</p>{% endif %}
+</section>

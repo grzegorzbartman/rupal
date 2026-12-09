@@ -1,0 +1,2058 @@
+{
+ "entity_types": [
+  {
+   "id": "media",
+   "provider": "media",
+   "label": "Media",
+   "entity_keys": {
+    "id": "mid",
+    "revision": "vid",
+    "bundle": "bundle",
+    "label": "name",
+    "langcode": "langcode",
+    "uuid": "uuid",
+    "published": "status",
+    "owner": "uid",
+    "default_langcode": "default_langcode",
+    "revision_translation_affected": "revision_translation_affected"
+   },
+   "revision_metadata_keys": {
+    "revision_user": "revision_user",
+    "revision_created": "revision_created",
+    "revision_log_message": "revision_log_message",
+    "revision_default": "revision_default"
+   },
+   "base_table": "media",
+   "data_table": "media_field_data",
+   "revision_table": "media_revision",
+   "revision_data_table": "media_field_revision",
+   "translatable": true,
+   "revisionable": true,
+   "bundle_entity_type": "media_type",
+   "admin_permission": "administer media",
+   "constraints": {
+    "EntityChanged": null,
+    "EntityUntranslatableFields": null
+   },
+   "base_fields": [
+    {
+     "name": "mid",
+     "type": "integer",
+     "label": "ID",
+     "description": null,
+     "provider": "media",
+     "cardinality": 1,
+     "required": false,
+     "translatable": false,
+     "revisionable": false,
+     "read_only": true,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "unsigned": true,
+      "size": "normal",
+      "min": "",
+      "max": "",
+      "prefix": "",
+      "suffix": ""
+     },
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": [],
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "integer",
+       "label": "Integer value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "int",
+       "unsigned": true,
+       "size": "normal"
+      }
+     }
+    },
+    {
+     "name": "uuid",
+     "type": "uuid",
+     "label": "UUID",
+     "description": null,
+     "provider": "media",
+     "cardinality": 1,
+     "required": false,
+     "translatable": false,
+     "revisionable": false,
+     "read_only": true,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "max_length": 128,
+      "is_ascii": true,
+      "case_sensitive": false
+     },
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": {
+      "ComplexData": {
+       "properties": {
+        "value": {
+         "Uuid": []
+        }
+       }
+      }
+     },
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "string",
+       "label": "Text value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": {
+        "case_sensitive": false
+       }
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "varchar_ascii",
+       "length": 128,
+       "binary": false
+      }
+     }
+    },
+    {
+     "name": "vid",
+     "type": "integer",
+     "label": "Revision ID",
+     "description": null,
+     "provider": "media",
+     "cardinality": 1,
+     "required": false,
+     "translatable": false,
+     "revisionable": false,
+     "read_only": true,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "unsigned": true,
+      "size": "normal",
+      "min": "",
+      "max": "",
+      "prefix": "",
+      "suffix": ""
+     },
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": [],
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "integer",
+       "label": "Integer value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "int",
+       "unsigned": true,
+       "size": "normal"
+      }
+     }
+    },
+    {
+     "name": "langcode",
+     "type": "language",
+     "label": "Language",
+     "description": null,
+     "provider": "media",
+     "cardinality": 1,
+     "required": false,
+     "translatable": true,
+     "revisionable": true,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": [],
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": {
+      "ComplexData": {
+       "properties": {
+        "value": {
+         "Length": {
+          "max": 12
+         }
+        }
+       }
+      },
+      "AllowedValues": []
+     },
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "string",
+       "label": "Language code",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": []
+      },
+      {
+       "name": "language",
+       "type": "language_reference",
+       "label": "Language object",
+       "required": false,
+       "computed": true,
+       "read_only": false,
+       "internal": true,
+       "constraints": [],
+       "settings": []
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "varchar_ascii",
+       "length": 12
+      }
+     }
+    },
+    {
+     "name": "bundle",
+     "type": "entity_reference",
+     "label": "Media type",
+     "description": null,
+     "provider": "media",
+     "cardinality": 1,
+     "required": true,
+     "translatable": false,
+     "revisionable": false,
+     "read_only": true,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "target_type": "media_type",
+      "handler": "default",
+      "handler_settings": []
+     },
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": {
+      "NotNull": []
+     },
+     "item_constraints": {
+      "AllowedValues": []
+     },
+     "main_property": "target_id",
+     "properties": [
+      {
+       "name": "target_id",
+       "type": "string",
+       "label": "Media type ID",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": []
+      },
+      {
+       "name": "entity",
+       "type": "entity_reference",
+       "label": "Media type",
+       "required": false,
+       "computed": true,
+       "read_only": false,
+       "internal": true,
+       "constraints": {
+        "EntityType": {
+         "type": "media_type"
+        }
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "target_id": {
+       "description": "The ID of the target entity.",
+       "type": "varchar_ascii",
+       "length": 32
+      }
+     }
+    },
+    {
+     "name": "revision_created",
+     "type": "created",
+     "label": "Revision create time",
+     "description": "The time that the current revision was created.",
+     "provider": "media",
+     "cardinality": 1,
+     "required": false,
+     "translatable": false,
+     "revisionable": true,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": [],
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": {
+      "ComplexData": {
+       "properties": {
+        "value": {
+         "Range": {
+          "min": "-2147483648",
+          "max": "2147483648"
+         }
+        }
+       }
+      }
+     },
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "timestamp",
+       "label": "Timestamp value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "int"
+      }
+     }
+    },
+    {
+     "name": "revision_user",
+     "type": "entity_reference",
+     "label": "Revision user",
+     "description": "The user ID of the author of the current revision.",
+     "provider": "media",
+     "cardinality": 1,
+     "required": false,
+     "translatable": false,
+     "revisionable": true,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "target_type": "user",
+      "handler": "default",
+      "handler_settings": []
+     },
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": {
+      "AllowedValues": []
+     },
+     "main_property": "target_id",
+     "properties": [
+      {
+       "name": "target_id",
+       "type": "integer",
+       "label": "User ID",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": {
+        "unsigned": true
+       }
+      },
+      {
+       "name": "entity",
+       "type": "entity_reference",
+       "label": "User",
+       "required": false,
+       "computed": true,
+       "read_only": false,
+       "internal": true,
+       "constraints": {
+        "EntityType": {
+         "type": "user"
+        }
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "target_id": {
+       "description": "The ID of the target entity.",
+       "type": "int",
+       "unsigned": true
+      }
+     }
+    },
+    {
+     "name": "revision_log_message",
+     "type": "string_long",
+     "label": "Revision log message",
+     "description": "Briefly describe the changes you have made.",
+     "provider": "media",
+     "cardinality": 1,
+     "required": false,
+     "translatable": false,
+     "revisionable": true,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "case_sensitive": false
+     },
+     "default_value": [
+      {
+       "value": ""
+      }
+     ],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": [],
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "string",
+       "label": "Text value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": {
+        "case_sensitive": false
+       }
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "text",
+       "size": "big"
+      }
+     }
+    },
+    {
+     "name": "status",
+     "type": "boolean",
+     "label": "Published",
+     "description": null,
+     "provider": "media",
+     "cardinality": 1,
+     "required": false,
+     "translatable": true,
+     "revisionable": true,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "on_label": "On",
+      "off_label": "Off"
+     },
+     "default_value": [
+      {
+       "value": true
+      }
+     ],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": {
+      "AllowedValues": []
+     },
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "boolean",
+       "label": "Boolean value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "int",
+       "size": "tiny"
+      }
+     }
+    },
+    {
+     "name": "uid",
+     "type": "entity_reference",
+     "label": "Authored by",
+     "description": "The user ID of the author.",
+     "provider": "media",
+     "cardinality": 1,
+     "required": false,
+     "translatable": true,
+     "revisionable": true,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "target_type": "user",
+      "handler": "default",
+      "handler_settings": []
+     },
+     "default_value": [],
+     "default_value_callback": "Drupal\\media\\Entity\\Media::getDefaultEntityOwner",
+     "constraints": [],
+     "item_constraints": {
+      "AllowedValues": []
+     },
+     "main_property": "target_id",
+     "properties": [
+      {
+       "name": "target_id",
+       "type": "integer",
+       "label": "User ID",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": {
+        "unsigned": true
+       }
+      },
+      {
+       "name": "entity",
+       "type": "entity_reference",
+       "label": "User",
+       "required": false,
+       "computed": true,
+       "read_only": false,
+       "internal": true,
+       "constraints": {
+        "EntityType": {
+         "type": "user"
+        }
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "target_id": {
+       "description": "The ID of the target entity.",
+       "type": "int",
+       "unsigned": true
+      }
+     }
+    },
+    {
+     "name": "name",
+     "type": "string",
+     "label": "Name",
+     "description": null,
+     "provider": "media",
+     "cardinality": 1,
+     "required": true,
+     "translatable": true,
+     "revisionable": true,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "max_length": 255,
+      "is_ascii": false,
+      "case_sensitive": false
+     },
+     "default_value": [
+      {
+       "value": ""
+      }
+     ],
+     "default_value_callback": null,
+     "constraints": {
+      "NotNull": []
+     },
+     "item_constraints": [],
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "string",
+       "label": "Text value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": {
+        "case_sensitive": false
+       }
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "varchar",
+       "length": 255,
+       "binary": false
+      }
+     }
+    },
+    {
+     "name": "thumbnail",
+     "type": "image",
+     "label": "Thumbnail",
+     "description": "The thumbnail of the media item.",
+     "provider": "media",
+     "cardinality": 1,
+     "required": false,
+     "translatable": true,
+     "revisionable": true,
+     "read_only": true,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "default_image": {
+       "uuid": null,
+       "alt": "",
+       "title": "",
+       "width": null,
+       "height": null
+      },
+      "display_default": true,
+      "target_type": "file",
+      "display_field": false,
+      "uri_scheme": "public",
+      "file_extensions": "png gif jpg jpeg webp",
+      "alt_field": 1,
+      "alt_field_required": 1,
+      "title_field": 0,
+      "title_field_required": 0,
+      "max_resolution": "",
+      "min_resolution": "",
+      "file_directory": "[date:custom:Y]-[date:custom:m]",
+      "max_filesize": "",
+      "handler": "default",
+      "handler_settings": []
+     },
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": {
+      "ReferenceAccess": [],
+      "FileValidation": [],
+      "AllowedValues": []
+     },
+     "main_property": "target_id",
+     "properties": [
+      {
+       "name": "target_id",
+       "type": "integer",
+       "label": "File ID",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": {
+        "unsigned": true
+       }
+      },
+      {
+       "name": "entity",
+       "type": "entity_reference",
+       "label": "File",
+       "required": false,
+       "computed": true,
+       "read_only": false,
+       "internal": true,
+       "constraints": {
+        "EntityType": {
+         "type": "file"
+        }
+       },
+       "settings": []
+      },
+      {
+       "name": "alt",
+       "type": "string",
+       "label": "Alternative text",
+       "required": false,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": []
+      },
+      {
+       "name": "title",
+       "type": "string",
+       "label": "Title",
+       "required": false,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": []
+      },
+      {
+       "name": "width",
+       "type": "integer",
+       "label": "Width",
+       "required": false,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": []
+      },
+      {
+       "name": "height",
+       "type": "integer",
+       "label": "Height",
+       "required": false,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "target_id": {
+       "description": "The ID of the file entity.",
+       "type": "int",
+       "unsigned": true
+      },
+      "alt": {
+       "description": "Alternative image text, for the image's 'alt' attribute.",
+       "type": "varchar",
+       "length": 512
+      },
+      "title": {
+       "description": "Image title text, for the image's 'title' attribute.",
+       "type": "varchar",
+       "length": 1024
+      },
+      "width": {
+       "description": "The width of the image in pixels.",
+       "type": "int",
+       "unsigned": true
+      },
+      "height": {
+       "description": "The height of the image in pixels.",
+       "type": "int",
+       "unsigned": true
+      }
+     }
+    },
+    {
+     "name": "created",
+     "type": "created",
+     "label": "Authored on",
+     "description": "The time the media item was created.",
+     "provider": "media",
+     "cardinality": 1,
+     "required": false,
+     "translatable": true,
+     "revisionable": true,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": [],
+     "default_value": [],
+     "default_value_callback": "Drupal\\media\\Entity\\Media::getRequestTime",
+     "constraints": [],
+     "item_constraints": {
+      "ComplexData": {
+       "properties": {
+        "value": {
+         "Range": {
+          "min": "-2147483648",
+          "max": "2147483648"
+         }
+        }
+       }
+      }
+     },
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "timestamp",
+       "label": "Timestamp value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "int"
+      }
+     }
+    },
+    {
+     "name": "changed",
+     "type": "changed",
+     "label": "Changed",
+     "description": "The time the media item was last edited.",
+     "provider": "media",
+     "cardinality": 1,
+     "required": false,
+     "translatable": true,
+     "revisionable": true,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": [],
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": {
+      "ComplexData": {
+       "properties": {
+        "value": {
+         "Range": {
+          "min": "-2147483648",
+          "max": "2147483648"
+         }
+        }
+       }
+      }
+     },
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "timestamp",
+       "label": "Timestamp value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "int"
+      }
+     }
+    },
+    {
+     "name": "default_langcode",
+     "type": "boolean",
+     "label": "Default translation",
+     "description": "A flag indicating whether this is the default translation.",
+     "provider": "media",
+     "cardinality": 1,
+     "required": false,
+     "translatable": true,
+     "revisionable": true,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "on_label": "On",
+      "off_label": "Off"
+     },
+     "default_value": [
+      {
+       "value": true
+      }
+     ],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": {
+      "AllowedValues": []
+     },
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "boolean",
+       "label": "Boolean value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "int",
+       "size": "tiny"
+      }
+     }
+    },
+    {
+     "name": "revision_default",
+     "type": "boolean",
+     "label": "Default revision",
+     "description": "A flag indicating whether this was a default revision when it was saved.",
+     "provider": "media",
+     "cardinality": 1,
+     "required": false,
+     "translatable": false,
+     "revisionable": true,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "on_label": "On",
+      "off_label": "Off"
+     },
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": {
+      "AllowedValues": []
+     },
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "boolean",
+       "label": "Boolean value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "int",
+       "size": "tiny"
+      }
+     }
+    },
+    {
+     "name": "revision_translation_affected",
+     "type": "boolean",
+     "label": "Revision translation affected",
+     "description": "Indicates if the last edit of a translation belongs to current revision.",
+     "provider": "media",
+     "cardinality": 1,
+     "required": false,
+     "translatable": true,
+     "revisionable": true,
+     "read_only": true,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "on_label": "On",
+      "off_label": "Off"
+     },
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": {
+      "AllowedValues": []
+     },
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "boolean",
+       "label": "Boolean value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "int",
+       "size": "tiny"
+      }
+     }
+    },
+    {
+     "name": "path",
+     "type": "path",
+     "label": "URL alias",
+     "description": null,
+     "provider": "path",
+     "cardinality": 1,
+     "required": false,
+     "translatable": true,
+     "revisionable": false,
+     "read_only": true,
+     "computed": true,
+     "has_custom_storage": true,
+     "settings": [],
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": {
+      "PathAlias": []
+     },
+     "main_property": "alias",
+     "properties": [
+      {
+       "name": "alias",
+       "type": "string",
+       "label": "Path alias",
+       "required": false,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": []
+      },
+      {
+       "name": "pid",
+       "type": "integer",
+       "label": "Path id",
+       "required": false,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": []
+      },
+      {
+       "name": "langcode",
+       "type": "string",
+       "label": "Language Code",
+       "required": false,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": []
+      }
+     ],
+     "columns": null
+    }
+   ],
+   "configurable_fields": [
+    {
+     "name": "field_media_audio_file",
+     "type": "file",
+     "cardinality": 1,
+     "translatable": true,
+     "revisionable": true,
+     "settings": {
+      "target_type": "file",
+      "display_field": false,
+      "display_default": false,
+      "uri_scheme": "public"
+     },
+     "unique_storage_id": "dc4130cc-59f4-4426-ac91-98a617a0dd39",
+     "properties": [
+      {
+       "name": "target_id",
+       "type": "integer",
+       "label": "File ID",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": {
+        "unsigned": true
+       }
+      },
+      {
+       "name": "entity",
+       "type": "entity_reference",
+       "label": "File",
+       "required": false,
+       "computed": true,
+       "read_only": false,
+       "internal": true,
+       "constraints": {
+        "EntityType": {
+         "type": "file"
+        }
+       },
+       "settings": []
+      },
+      {
+       "name": "display",
+       "type": "boolean",
+       "label": "Display",
+       "required": false,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": []
+      },
+      {
+       "name": "description",
+       "type": "string",
+       "label": "Description",
+       "required": false,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "target_id": {
+       "description": "The ID of the file entity.",
+       "type": "int",
+       "unsigned": true
+      },
+      "display": {
+       "description": "Flag to control whether this file should be displayed when viewing content.",
+       "type": "int",
+       "size": "tiny",
+       "unsigned": true,
+       "default": 1
+      },
+      "description": {
+       "description": "A description of the file.",
+       "type": "text"
+      }
+     }
+    },
+    {
+     "name": "field_media_document",
+     "type": "file",
+     "cardinality": 1,
+     "translatable": true,
+     "revisionable": true,
+     "settings": {
+      "target_type": "file",
+      "display_field": false,
+      "display_default": false,
+      "uri_scheme": "public"
+     },
+     "unique_storage_id": "7d6b1d4c-9b34-41c6-b90e-310bc8568318",
+     "properties": [
+      {
+       "name": "target_id",
+       "type": "integer",
+       "label": "File ID",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": {
+        "unsigned": true
+       }
+      },
+      {
+       "name": "entity",
+       "type": "entity_reference",
+       "label": "File",
+       "required": false,
+       "computed": true,
+       "read_only": false,
+       "internal": true,
+       "constraints": {
+        "EntityType": {
+         "type": "file"
+        }
+       },
+       "settings": []
+      },
+      {
+       "name": "display",
+       "type": "boolean",
+       "label": "Display",
+       "required": false,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": []
+      },
+      {
+       "name": "description",
+       "type": "string",
+       "label": "Description",
+       "required": false,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "target_id": {
+       "description": "The ID of the file entity.",
+       "type": "int",
+       "unsigned": true
+      },
+      "display": {
+       "description": "Flag to control whether this file should be displayed when viewing content.",
+       "type": "int",
+       "size": "tiny",
+       "unsigned": true,
+       "default": 1
+      },
+      "description": {
+       "description": "A description of the file.",
+       "type": "text"
+      }
+     }
+    },
+    {
+     "name": "field_media_image",
+     "type": "image",
+     "cardinality": 1,
+     "translatable": true,
+     "revisionable": true,
+     "settings": {
+      "target_type": "file",
+      "display_field": false,
+      "display_default": false,
+      "uri_scheme": "public",
+      "default_image": {
+       "uuid": null,
+       "alt": "",
+       "title": "",
+       "width": null,
+       "height": null
+      }
+     },
+     "unique_storage_id": "e1aab757-5054-4984-8fc5-0fb9c19787a0",
+     "properties": [
+      {
+       "name": "target_id",
+       "type": "integer",
+       "label": "File ID",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": {
+        "unsigned": true
+       }
+      },
+      {
+       "name": "entity",
+       "type": "entity_reference",
+       "label": "File",
+       "required": false,
+       "computed": true,
+       "read_only": false,
+       "internal": true,
+       "constraints": {
+        "EntityType": {
+         "type": "file"
+        }
+       },
+       "settings": []
+      },
+      {
+       "name": "alt",
+       "type": "string",
+       "label": "Alternative text",
+       "required": false,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": []
+      },
+      {
+       "name": "title",
+       "type": "string",
+       "label": "Title",
+       "required": false,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": []
+      },
+      {
+       "name": "width",
+       "type": "integer",
+       "label": "Width",
+       "required": false,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": []
+      },
+      {
+       "name": "height",
+       "type": "integer",
+       "label": "Height",
+       "required": false,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "target_id": {
+       "description": "The ID of the file entity.",
+       "type": "int",
+       "unsigned": true
+      },
+      "alt": {
+       "description": "Alternative image text, for the image's 'alt' attribute.",
+       "type": "varchar",
+       "length": 512
+      },
+      "title": {
+       "description": "Image title text, for the image's 'title' attribute.",
+       "type": "varchar",
+       "length": 1024
+      },
+      "width": {
+       "description": "The width of the image in pixels.",
+       "type": "int",
+       "unsigned": true
+      },
+      "height": {
+       "description": "The height of the image in pixels.",
+       "type": "int",
+       "unsigned": true
+      }
+     }
+    },
+    {
+     "name": "field_media_oembed_video",
+     "type": "string",
+     "cardinality": 1,
+     "translatable": true,
+     "revisionable": true,
+     "settings": {
+      "max_length": 255,
+      "case_sensitive": false,
+      "is_ascii": false
+     },
+     "unique_storage_id": "d215a228-346f-4490-8ff3-9ccd271cd88b",
+     "properties": [
+      {
+       "name": "value",
+       "type": "string",
+       "label": "Text value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": {
+        "case_sensitive": false
+       }
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "varchar",
+       "length": 255,
+       "binary": false
+      }
+     }
+    },
+    {
+     "name": "field_media_video_file",
+     "type": "file",
+     "cardinality": 1,
+     "translatable": true,
+     "revisionable": true,
+     "settings": {
+      "target_type": "file",
+      "display_field": false,
+      "display_default": false,
+      "uri_scheme": "public"
+     },
+     "unique_storage_id": "994c407b-d878-49a8-9196-0f27b1a5a848",
+     "properties": [
+      {
+       "name": "target_id",
+       "type": "integer",
+       "label": "File ID",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": {
+        "unsigned": true
+       }
+      },
+      {
+       "name": "entity",
+       "type": "entity_reference",
+       "label": "File",
+       "required": false,
+       "computed": true,
+       "read_only": false,
+       "internal": true,
+       "constraints": {
+        "EntityType": {
+         "type": "file"
+        }
+       },
+       "settings": []
+      },
+      {
+       "name": "display",
+       "type": "boolean",
+       "label": "Display",
+       "required": false,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": []
+      },
+      {
+       "name": "description",
+       "type": "string",
+       "label": "Description",
+       "required": false,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "target_id": {
+       "description": "The ID of the file entity.",
+       "type": "int",
+       "unsigned": true
+      },
+      "display": {
+       "description": "Flag to control whether this file should be displayed when viewing content.",
+       "type": "int",
+       "size": "tiny",
+       "unsigned": true,
+       "default": 1
+      },
+      "description": {
+       "description": "A description of the file.",
+       "type": "text"
+      }
+     }
+    }
+   ],
+   "tables": [
+    {
+     "name": "media",
+     "columns": [
+      "mid",
+      "vid",
+      "bundle",
+      "uuid",
+      "langcode"
+     ],
+     "fields": {
+      "mid": {
+       "value": "mid"
+      },
+      "vid": {
+       "value": "vid"
+      },
+      "bundle": {
+       "target_id": "bundle"
+      },
+      "uuid": {
+       "value": "uuid"
+      },
+      "langcode": {
+       "value": "langcode"
+      }
+     },
+     "extra_columns": []
+    },
+    {
+     "name": "media_field_data",
+     "columns": [
+      "mid",
+      "vid",
+      "bundle",
+      "langcode",
+      "status",
+      "uid",
+      "name",
+      "thumbnail__target_id",
+      "thumbnail__alt",
+      "thumbnail__title",
+      "thumbnail__width",
+      "thumbnail__height",
+      "created",
+      "changed",
+      "default_langcode",
+      "revision_translation_affected"
+     ],
+     "fields": {
+      "mid": {
+       "value": "mid"
+      },
+      "vid": {
+       "value": "vid"
+      },
+      "bundle": {
+       "target_id": "bundle"
+      },
+      "langcode": {
+       "value": "langcode"
+      },
+      "status": {
+       "value": "status"
+      },
+      "uid": {
+       "target_id": "uid"
+      },
+      "name": {
+       "value": "name"
+      },
+      "thumbnail": {
+       "target_id": "thumbnail__target_id",
+       "alt": "thumbnail__alt",
+       "title": "thumbnail__title",
+       "width": "thumbnail__width",
+       "height": "thumbnail__height"
+      },
+      "created": {
+       "value": "created"
+      },
+      "changed": {
+       "value": "changed"
+      },
+      "default_langcode": {
+       "value": "default_langcode"
+      },
+      "revision_translation_affected": {
+       "value": "revision_translation_affected"
+      }
+     },
+     "extra_columns": []
+    },
+    {
+     "name": "media_revision",
+     "columns": [
+      "mid",
+      "vid",
+      "langcode",
+      "revision_user",
+      "revision_created",
+      "revision_log_message",
+      "revision_default"
+     ],
+     "fields": {
+      "mid": {
+       "value": "mid"
+      },
+      "vid": {
+       "value": "vid"
+      },
+      "langcode": {
+       "value": "langcode"
+      },
+      "revision_user": {
+       "target_id": "revision_user"
+      },
+      "revision_created": {
+       "value": "revision_created"
+      },
+      "revision_log_message": {
+       "value": "revision_log_message"
+      },
+      "revision_default": {
+       "value": "revision_default"
+      }
+     },
+     "extra_columns": []
+    },
+    {
+     "name": "media_field_revision",
+     "columns": [
+      "mid",
+      "vid",
+      "langcode",
+      "status",
+      "uid",
+      "name",
+      "thumbnail__target_id",
+      "thumbnail__alt",
+      "thumbnail__title",
+      "thumbnail__width",
+      "thumbnail__height",
+      "created",
+      "changed",
+      "default_langcode",
+      "revision_translation_affected"
+     ],
+     "fields": {
+      "mid": {
+       "value": "mid"
+      },
+      "vid": {
+       "value": "vid"
+      },
+      "langcode": {
+       "value": "langcode"
+      },
+      "status": {
+       "value": "status"
+      },
+      "uid": {
+       "target_id": "uid"
+      },
+      "name": {
+       "value": "name"
+      },
+      "thumbnail": {
+       "target_id": "thumbnail__target_id",
+       "alt": "thumbnail__alt",
+       "title": "thumbnail__title",
+       "width": "thumbnail__width",
+       "height": "thumbnail__height"
+      },
+      "created": {
+       "value": "created"
+      },
+      "changed": {
+       "value": "changed"
+      },
+      "default_langcode": {
+       "value": "default_langcode"
+      },
+      "revision_translation_affected": {
+       "value": "revision_translation_affected"
+      }
+     },
+     "extra_columns": []
+    },
+    {
+     "name": "media__field_media_audio_file",
+     "columns": [
+      "bundle",
+      "deleted",
+      "entity_id",
+      "revision_id",
+      "langcode",
+      "delta",
+      "field_media_audio_file_target_id",
+      "field_media_audio_file_display",
+      "field_media_audio_file_description"
+     ],
+     "fields": {
+      "field_media_audio_file": {
+       "target_id": "field_media_audio_file_target_id",
+       "display": "field_media_audio_file_display",
+       "description": "field_media_audio_file_description"
+      }
+     },
+     "extra_columns": [
+      "bundle",
+      "deleted",
+      "entity_id",
+      "revision_id",
+      "langcode",
+      "delta"
+     ]
+    },
+    {
+     "name": "media_revision__field_media_audio_file",
+     "columns": [
+      "bundle",
+      "deleted",
+      "entity_id",
+      "revision_id",
+      "langcode",
+      "delta",
+      "field_media_audio_file_target_id",
+      "field_media_audio_file_display",
+      "field_media_audio_file_description"
+     ],
+     "fields": {
+      "field_media_audio_file": {
+       "target_id": "field_media_audio_file_target_id",
+       "display": "field_media_audio_file_display",
+       "description": "field_media_audio_file_description"
+      }
+     },
+     "extra_columns": [
+      "bundle",
+      "deleted",
+      "entity_id",
+      "revision_id",
+      "langcode",
+      "delta"
+     ]
+    },
+    {
+     "name": "media__field_media_document",
+     "columns": [
+      "bundle",
+      "deleted",
+      "entity_id",
+      "revision_id",
+      "langcode",
+      "delta",
+      "field_media_document_target_id",
+      "field_media_document_display",
+      "field_media_document_description"
+     ],
+     "fields": {
+      "field_media_document": {
+       "target_id": "field_media_document_target_id",
+       "display": "field_media_document_display",
+       "description": "field_media_document_description"
+      }
+     },
+     "extra_columns": [
+      "bundle",
+      "deleted",
+      "entity_id",
+      "revision_id",
+      "langcode",
+      "delta"
+     ]
+    },
+    {
+     "name": "media_revision__field_media_document",
+     "columns": [
+      "bundle",
+      "deleted",
+      "entity_id",
+      "revision_id",
+      "langcode",
+      "delta",
+      "field_media_document_target_id",
+      "field_media_document_display",
+      "field_media_document_description"
+     ],
+     "fields": {
+      "field_media_document": {
+       "target_id": "field_media_document_target_id",
+       "display": "field_media_document_display",
+       "description": "field_media_document_description"
+      }
+     },
+     "extra_columns": [
+      "bundle",
+      "deleted",
+      "entity_id",
+      "revision_id",
+      "langcode",
+      "delta"
+     ]
+    },
+    {
+     "name": "media__field_media_image",
+     "columns": [
+      "bundle",
+      "deleted",
+      "entity_id",
+      "revision_id",
+      "langcode",
+      "delta",
+      "field_media_image_target_id",
+      "field_media_image_alt",
+      "field_media_image_title",
+      "field_media_image_width",
+      "field_media_image_height"
+     ],
+     "fields": {
+      "field_media_image": {
+       "target_id": "field_media_image_target_id",
+       "alt": "field_media_image_alt",
+       "title": "field_media_image_title",
+       "width": "field_media_image_width",
+       "height": "field_media_image_height"
+      }
+     },
+     "extra_columns": [
+      "bundle",
+      "deleted",
+      "entity_id",
+      "revision_id",
+      "langcode",
+      "delta"
+     ]
+    },
+    {
+     "name": "media_revision__field_media_image",
+     "columns": [
+      "bundle",
+      "deleted",
+      "entity_id",
+      "revision_id",
+      "langcode",
+      "delta",
+      "field_media_image_target_id",
+      "field_media_image_alt",
+      "field_media_image_title",
+      "field_media_image_width",
+      "field_media_image_height"
+     ],
+     "fields": {
+      "field_media_image": {
+       "target_id": "field_media_image_target_id",
+       "alt": "field_media_image_alt",
+       "title": "field_media_image_title",
+       "width": "field_media_image_width",
+       "height": "field_media_image_height"
+      }
+     },
+     "extra_columns": [
+      "bundle",
+      "deleted",
+      "entity_id",
+      "revision_id",
+      "langcode",
+      "delta"
+     ]
+    },
+    {
+     "name": "media__field_media_oembed_video",
+     "columns": [
+      "bundle",
+      "deleted",
+      "entity_id",
+      "revision_id",
+      "langcode",
+      "delta",
+      "field_media_oembed_video_value"
+     ],
+     "fields": {
+      "field_media_oembed_video": {
+       "value": "field_media_oembed_video_value"
+      }
+     },
+     "extra_columns": [
+      "bundle",
+      "deleted",
+      "entity_id",
+      "revision_id",
+      "langcode",
+      "delta"
+     ]
+    },
+    {
+     "name": "media_revision__field_media_oembed_video",
+     "columns": [
+      "bundle",
+      "deleted",
+      "entity_id",
+      "revision_id",
+      "langcode",
+      "delta",
+      "field_media_oembed_video_value"
+     ],
+     "fields": {
+      "field_media_oembed_video": {
+       "value": "field_media_oembed_video_value"
+      }
+     },
+     "extra_columns": [
+      "bundle",
+      "deleted",
+      "entity_id",
+      "revision_id",
+      "langcode",
+      "delta"
+     ]
+    },
+    {
+     "name": "media__field_media_video_file",
+     "columns": [
+      "bundle",
+      "deleted",
+      "entity_id",
+      "revision_id",
+      "langcode",
+      "delta",
+      "field_media_video_file_target_id",
+      "field_media_video_file_display",
+      "field_media_video_file_description"
+     ],
+     "fields": {
+      "field_media_video_file": {
+       "target_id": "field_media_video_file_target_id",
+       "display": "field_media_video_file_display",
+       "description": "field_media_video_file_description"
+      }
+     },
+     "extra_columns": [
+      "bundle",
+      "deleted",
+      "entity_id",
+      "revision_id",
+      "langcode",
+      "delta"
+     ]
+    },
+    {
+     "name": "media_revision__field_media_video_file",
+     "columns": [
+      "bundle",
+      "deleted",
+      "entity_id",
+      "revision_id",
+      "langcode",
+      "delta",
+      "field_media_video_file_target_id",
+      "field_media_video_file_display",
+      "field_media_video_file_description"
+     ],
+     "fields": {
+      "field_media_video_file": {
+       "target_id": "field_media_video_file_target_id",
+       "display": "field_media_video_file_display",
+       "description": "field_media_video_file_description"
+      }
+     },
+     "extra_columns": [
+      "bundle",
+      "deleted",
+      "entity_id",
+      "revision_id",
+      "langcode",
+      "delta"
+     ]
+    }
+   ]
+  }
+ ]
+}

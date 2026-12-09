@@ -1,0 +1,1 @@
+{% if output_image_tag %}{{ img_element }}{% else %}<picture>{% for key, source in sources|items %}<source{{ source }} />{% endfor %}{{ img_element }}</picture>{% endif %}

@@ -1,0 +1,8 @@
+[
+    {
+        "level": "1",
+        "source_ids": "3",
+        "destination_ids": "",
+        "message": "rmt_files:uri:file_copy: File 'modules/custom/rupal_migrate_test/fixtures/missing.txt' does not exist"
+    }
+]

@@ -1,0 +1,34 @@
+_meta:
+  version: '1.0'
+  entity_type: 'block_content'
+  uuid: 'cdbe12fc-37e4-57e9-8932-5499b2c4743c'
+  bundle: 'disclaimer_block'
+  default_langcode: 'en'
+default:
+  info:
+    -
+      value: 'Disclaimer'
+  reusable:
+    -
+      value: true
+  field_disclaimer:
+    -
+      value: '<p><strong>Rupal Kitchen</strong> is a demo site. Its recipes and articles were written for the demo.</p>'
+      format: 'basic_html'
+  field_copyright:
+    -
+      value: '<p>Text and pictures of this demo: Rupal contributors.</p>'
+      format: 'basic_html'
+translations:
+  es:
+    info:
+      -
+        value: 'Aviso'
+    field_disclaimer:
+      -
+        value: '<p><strong>Rupal Kitchen</strong> es un sitio de demostración. Sus recetas y artículos se escribieron para la demostración.</p>'
+        format: 'basic_html'
+    field_copyright:
+      -
+        value: '<p>Textos e imágenes de esta demostración: colaboradores de Rupal.</p>'
+        format: 'basic_html'

@@ -1,0 +1,42 @@
+[package]
+name = "rupal-entity-form"
+description = "Rupal entity forms: the shared parts of `EntityForm`, `ContentEntityForm` and `ContentEntityDeleteForm` (form display widgets with field access, entity builders, revision fields, actions, copy of form values, entity validation, save, path alias save, entity delete) used by the node, user, taxonomy and comment forms."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+# Rupal's library map: the names of the attached core libraries.
+rupal-template = { path = "../rupal-template" }
+async-trait = "0.1"
+rupal-access = { path = "../rupal-access" }
+rupal-cache = { path = "../rupal-cache" }
+rupal-component.workspace = true
+rupal-config = { path = "../rupal-config" }
+rupal-database = { path = "../rupal-database" }
+rupal-entity = { path = "../rupal-entity" }
+rupal-field = { path = "../rupal-field" }
+rupal-file = { path = "../rupal-file" }
+rupal-form = { path = "../rupal-form" }
+rupal-module-file = { path = "../../modules/file" }
+rupal-module-image = { path = "../../modules/image" }
+rupal-page = { path = "../rupal-page" }
+rupal-php-compat = { path = "../rupal-php-compat" }
+rupal-render = { path = "../rupal-render" }
+rupal-string-translation = { path = "../rupal-string-translation" }
+rupal-routing = { path = "../rupal-routing" }
+rupal-logger = { path = "../rupal-logger" }
+rupal-kernel = { path = "../rupal-kernel" }
+rupal-menu = { path = "../rupal-menu" }
+rupal-session = { path = "../rupal-session" }
+rupal-theme = { path = "../rupal-theme" }
+rupal-typed-data = { path = "../rupal-typed-data" }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }

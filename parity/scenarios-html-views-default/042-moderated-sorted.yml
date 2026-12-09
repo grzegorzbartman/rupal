@@ -1,0 +1,8 @@
+# Click sorts of `moderated_content` (see 040-moderated.yml).
+name: views-default-moderated-sorted
+user: admin
+requests:
+  - GET /admin/content/moderated?order=title&sort=asc
+  - GET /admin/content/moderated?order=moderation_state&sort=desc
+  - GET /admin/content/moderated?order=type&sort=asc
+  - GET /admin/content/moderated?moderation_state=All&order=changed&sort=asc

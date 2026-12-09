@@ -1,0 +1,40 @@
+{#
+  system_modules_details: one package of the module list (/admin/modules).
+  `modules`: rows of the preprocess (checkbox, name, description, machine_name,
+  version, requires, required_by, links, id, enable_id, attributes).
+#}
+<table class="r-table r-modules" data-r-filter-group>
+  <thead class="r-visually-hidden">
+    <tr>
+      <th scope="col">{{ 'Installed'|t }}</th>
+      <th scope="col">{{ 'Name'|t }}</th>
+      <th scope="col">{{ 'Description'|t }}</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for module in modules %}
+      <tr{{ module.attributes.addClass('r-modules__row') }} data-r-filter-row>
+        <td class="r-modules__checkbox">{{ module.checkbox }}</td>
+        <td class="r-modules__name">
+          <label id="{{ module.id }}" for="{{ module.enable_id }}" class="r-modules__label table-filter-text-source">{{ module.name }}</label>
+        </td>
+        <td class="r-modules__description">
+          <details class="r-modules__details" id="{{ module.enable_id }}-description">
+            <summary aria-controls="{{ module.enable_id }}-description-text" class="r-modules__summary">
+              <span class="r-modules__text table-filter-text-source">{{ module.description }}</span>
+            </summary>
+            <div class="r-modules__more" id="{{ module.enable_id }}-description-text">
+              <dl class="r-modules__facts">
+                <div><dt>{{ 'Machine name:'|t }}</dt><dd>{{ module.machine_name }}</dd></div>
+                {% if module.version %}<div><dt>{{ 'Version:'|t }}</dt><dd>{{ module.version }}</dd></div>{% endif %}
+                {% if module.requires %}<div><dt>{{ 'Requires:'|t }}</dt><dd>{{ module.requires }}</dd></div>{% endif %}
+                {% if module.required_by %}<div><dt>{{ 'Required by:'|t }}</dt><dd>{{ module.required_by }}</dd></div>{% endif %}
+              </dl>
+              {% if module.links %}<div class="r-modules__links">{{ module.links }}</div>{% endif %}
+            </div>
+          </details>
+        </td>
+      </tr>
+    {% endfor %}
+  </tbody>
+</table>

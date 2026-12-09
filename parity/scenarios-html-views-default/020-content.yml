@@ -1,0 +1,16 @@
+# Default views of Phase 6.4 on the scratch site of
+# parity/default-views/scratch.sh: `content` with moderated articles and
+# pending drafts, `user_admin_people`, `promoted_content` (enabled by
+# setup.php: the front page and its feed). See 010-files.yml for the
+# command.
+name: views-default-content
+user: admin
+requests:
+  - GET /admin/content
+  - GET /admin/content?status=2&type=All&title=&langcode=All
+  - GET /admin/content?title=article&type=article&status=1&order=title&sort=asc
+  - GET /admin/content?order=changed&sort=asc
+  - GET /admin/people
+  - GET /node
+  - GET /node?page=1
+  - GET /rss.xml

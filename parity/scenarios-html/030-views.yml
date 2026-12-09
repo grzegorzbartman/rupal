@@ -1,0 +1,15 @@
+# Views pages for anonymous users (docs/guides/modules/views.md).
+# The reference site's front page is /admin/welcome; the `promoted_content`
+# view (Drupal 12's frontpage view: page_1 at /node, feed_1 at /rss.xml) is
+# disabled (`status: false`), so both paths are 404 pages on PHP and Rupal.
+name: views
+user: anonymous
+requests:
+  - GET /node
+  - GET /rss.xml
+# The `taxonomy_term` view (enabled on the reference site; page_1 takes over
+# entity.taxonomy_term.canonical): term 1 has no content (header term, feed
+# icon), term 2 lists six article teasers (entity:node row, default style).
+# The feed display (/taxonomy/term/N/feed) is XML: parity/feeds/check.sh.
+  - GET /taxonomy/term/1
+  - GET /taxonomy/term/2

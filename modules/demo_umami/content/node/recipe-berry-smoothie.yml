@@ -1,0 +1,120 @@
+_meta:
+  version: '1.0'
+  entity_type: 'node'
+  uuid: '45aec5fe-b703-590c-b846-a25f6573dcb1'
+  bundle: 'recipe'
+  default_langcode: 'en'
+  depends:
+    674225b4-47b1-5297-89f9-75b129fa3b5d: 'media'
+    4a2ddab0-05be-511b-a932-d179fe1c5996: 'taxonomy_term'
+    2580be8e-b400-5f80-ae43-bdfeb50c23ea: 'taxonomy_term'
+    b326cdad-6b5b-5676-832c-a17f0bb4d315: 'taxonomy_term'
+    c7d7a402-b4bf-55d1-9489-c699afa9d74e: 'taxonomy_term'
+default:
+  title:
+    -
+      value: 'Berry and yogurt smoothie'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  created:
+    -
+      value: 1794124800
+  changed:
+    -
+      value: 1794124800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  moderation_state:
+    -
+      value: 'published'
+  path:
+    -
+      alias: '/recipes/berry-yogurt-smoothie'
+      langcode: 'en'
+  field_summary:
+    -
+      value: '<p>Frozen berries make it thick and cold without ice. A good start to a busy day.</p>'
+      format: 'basic_html'
+  field_ingredients:
+    -
+      value: '200 g frozen mixed berries'
+    -
+      value: '1 banana'
+    -
+      value: '200 g natural yogurt'
+    -
+      value: '150 ml milk or oat drink'
+    -
+      value: '1 tsp honey'
+    -
+      value: 'A few mint leaves'
+  field_recipe_instruction:
+    -
+      value: '<ol><li>Put everything except the mint in a blender.</li><li>Blend until smooth; add a little more milk if it is too thick.</li><li>Pour into glasses and top with mint.</li></ol>'
+      format: 'basic_html'
+  field_media_image:
+    -
+      entity: '674225b4-47b1-5297-89f9-75b129fa3b5d'
+  field_recipe_category:
+    -
+      entity: '4a2ddab0-05be-511b-a932-d179fe1c5996'
+  field_tags:
+    -
+      entity: '2580be8e-b400-5f80-ae43-bdfeb50c23ea'
+    -
+      entity: 'b326cdad-6b5b-5676-832c-a17f0bb4d315'
+    -
+      entity: 'c7d7a402-b4bf-55d1-9489-c699afa9d74e'
+  field_difficulty:
+    -
+      value: 'easy'
+  field_preparation_time:
+    -
+      value: 5
+  field_cooking_time:
+    -
+      value: 0
+  field_number_of_servings:
+    -
+      value: 2
+translations:
+  es:
+    title:
+      -
+        value: 'Batido de frutos rojos y yogur'
+    moderation_state:
+      -
+        value: 'published'
+    path:
+      -
+        alias: '/recetas/batido-de-frutos-rojos'
+        langcode: 'es'
+    field_summary:
+      -
+        value: '<p>Los frutos rojos congelados lo hacen espeso y frío sin hielo. Un buen comienzo para un día ajetreado.</p>'
+        format: 'basic_html'
+    field_ingredients:
+      -
+        value: '200 g de frutos rojos congelados'
+      -
+        value: '1 plátano'
+      -
+        value: '200 g de yogur natural'
+      -
+        value: '150 ml de leche o bebida de avena'
+      -
+        value: '1 cucharadita de miel'
+      -
+        value: 'Unas hojas de menta'
+    field_recipe_instruction:
+      -
+        value: '<ol><li>Pon todo menos la menta en la batidora.</li><li>Tritura hasta que quede fino; añade un poco más de leche si está muy espeso.</li><li>Sírvelo en vasos y decóralo con menta.</li></ol>'
+        format: 'basic_html'

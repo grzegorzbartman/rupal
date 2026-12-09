@@ -1,0 +1,4938 @@
+{
+ "facts": {
+  "view": {
+   "uuid": "894cfd4a-b8d8-4214-8116-2e2dcb45cdef",
+   "langcode": "en",
+   "status": true,
+   "dependencies": {
+    "module": [
+     "node",
+     "user"
+    ]
+   },
+   "_core": {
+    "default_config_hash": "VhgEYFEzezna1qjycmr6NgssQgyiLfUvOv-iB_a_I6o"
+   },
+   "id": "content",
+   "label": "Content",
+   "module": "node",
+   "description": "Find and manage content.",
+   "tag": "default",
+   "base_table": "node_field_data",
+   "base_field": "nid",
+   "display": {
+    "default": {
+     "id": "default",
+     "display_title": "Default",
+     "display_plugin": "default",
+     "position": 0,
+     "display_options": {
+      "title": "Content",
+      "fields": {
+       "node_bulk_form": {
+        "id": "node_bulk_form",
+        "table": "node",
+        "field": "node_bulk_form",
+        "entity_type": "node",
+        "plugin_id": "node_bulk_form",
+        "label": "",
+        "exclude": false,
+        "alter": {
+         "alter_text": false
+        },
+        "element_class": "",
+        "element_default_classes": true,
+        "empty": "",
+        "hide_empty": false,
+        "empty_zero": false,
+        "hide_alter_empty": true
+       },
+       "title": {
+        "id": "title",
+        "table": "node_field_data",
+        "field": "title",
+        "entity_type": "node",
+        "entity_field": "title",
+        "plugin_id": "field",
+        "label": "Title",
+        "exclude": false,
+        "alter": {
+         "alter_text": false
+        },
+        "element_class": "",
+        "element_default_classes": true,
+        "empty": "",
+        "hide_empty": false,
+        "empty_zero": false,
+        "hide_alter_empty": true,
+        "type": "string",
+        "settings": {
+         "link_to_entity": true
+        }
+       },
+       "type": {
+        "id": "type",
+        "table": "node_field_data",
+        "field": "type",
+        "relationship": "none",
+        "group_type": "group",
+        "admin_label": "",
+        "entity_type": "node",
+        "entity_field": "type",
+        "plugin_id": "field",
+        "label": "Content type",
+        "exclude": false,
+        "alter": {
+         "alter_text": false,
+         "text": "",
+         "make_link": false,
+         "path": "",
+         "absolute": false,
+         "external": false,
+         "replace_spaces": false,
+         "path_case": "none",
+         "trim_whitespace": false,
+         "alt": "",
+         "rel": "",
+         "link_class": "",
+         "prefix": "",
+         "suffix": "",
+         "target": "",
+         "nl2br": false,
+         "max_length": 0,
+         "word_boundary": true,
+         "ellipsis": true,
+         "more_link": false,
+         "more_link_text": "",
+         "more_link_path": "",
+         "strip_tags": false,
+         "trim": false,
+         "preserve_tags": "",
+         "html": false
+        },
+        "element_type": "",
+        "element_class": "",
+        "element_label_type": "",
+        "element_label_class": "",
+        "element_label_colon": true,
+        "element_wrapper_type": "",
+        "element_wrapper_class": "",
+        "element_default_classes": true,
+        "empty": "",
+        "hide_empty": false,
+        "empty_zero": false,
+        "hide_alter_empty": true,
+        "click_sort_column": "target_id",
+        "type": "entity_reference_label",
+        "settings": {
+         "link": false
+        },
+        "group_column": "target_id",
+        "group_columns": [],
+        "group_rows": true,
+        "delta_limit": 0,
+        "delta_offset": 0,
+        "delta_reversed": false,
+        "delta_first_last": false,
+        "multi_type": "separator",
+        "separator": ", ",
+        "field_api_classes": false
+       },
+       "name": {
+        "id": "name",
+        "table": "users_field_data",
+        "field": "name",
+        "relationship": "uid",
+        "entity_type": "user",
+        "entity_field": "name",
+        "plugin_id": "field",
+        "label": "Author",
+        "exclude": false,
+        "alter": {
+         "alter_text": false
+        },
+        "element_class": "",
+        "element_default_classes": true,
+        "empty": "",
+        "hide_empty": false,
+        "empty_zero": false,
+        "hide_alter_empty": true,
+        "type": "user_name"
+       },
+       "status": {
+        "id": "status",
+        "table": "node_field_data",
+        "field": "status",
+        "entity_type": "node",
+        "entity_field": "status",
+        "plugin_id": "field",
+        "label": "Status",
+        "exclude": false,
+        "alter": {
+         "alter_text": false
+        },
+        "element_class": "",
+        "element_default_classes": true,
+        "empty": "",
+        "hide_empty": false,
+        "empty_zero": false,
+        "hide_alter_empty": true,
+        "type": "boolean",
+        "settings": {
+         "format": "custom",
+         "format_custom_false": "Unpublished",
+         "format_custom_true": "Published"
+        }
+       },
+       "changed": {
+        "id": "changed",
+        "table": "node_field_data",
+        "field": "changed",
+        "entity_type": "node",
+        "entity_field": "changed",
+        "plugin_id": "field",
+        "label": "Updated",
+        "exclude": false,
+        "alter": {
+         "alter_text": false
+        },
+        "element_class": "",
+        "element_default_classes": true,
+        "empty": "",
+        "hide_empty": false,
+        "empty_zero": false,
+        "hide_alter_empty": true,
+        "type": "timestamp",
+        "settings": {
+         "date_format": "short",
+         "custom_date_format": "",
+         "timezone": "",
+         "tooltip": {
+          "date_format": "long",
+          "custom_date_format": ""
+         },
+         "time_diff": {
+          "enabled": false,
+          "future_format": "@interval hence",
+          "past_format": "@interval ago",
+          "granularity": 2,
+          "refresh": 60
+         }
+        }
+       },
+       "langcode": {
+        "id": "langcode",
+        "table": "node_field_data",
+        "field": "langcode",
+        "relationship": "none",
+        "group_type": "group",
+        "admin_label": "",
+        "entity_type": "node",
+        "entity_field": "langcode",
+        "plugin_id": "field_language",
+        "label": "Language",
+        "exclude": false,
+        "alter": {
+         "alter_text": false,
+         "text": "",
+         "make_link": false,
+         "path": "",
+         "absolute": false,
+         "external": false,
+         "replace_spaces": false,
+         "path_case": "none",
+         "trim_whitespace": false,
+         "alt": "",
+         "rel": "",
+         "link_class": "",
+         "prefix": "",
+         "suffix": "",
+         "target": "",
+         "nl2br": false,
+         "max_length": 0,
+         "word_boundary": true,
+         "ellipsis": true,
+         "more_link": false,
+         "more_link_text": "",
+         "more_link_path": "",
+         "strip_tags": false,
+         "trim": false,
+         "preserve_tags": "",
+         "html": false
+        },
+        "element_type": "",
+        "element_class": "",
+        "element_label_type": "",
+        "element_label_class": "",
+        "element_label_colon": true,
+        "element_wrapper_type": "",
+        "element_wrapper_class": "",
+        "element_default_classes": true,
+        "empty": "",
+        "hide_empty": false,
+        "empty_zero": false,
+        "hide_alter_empty": true,
+        "click_sort_column": "value",
+        "type": "language",
+        "settings": {
+         "link_to_entity": false,
+         "native_language": false
+        },
+        "group_column": "value",
+        "group_columns": [],
+        "group_rows": true,
+        "delta_limit": 0,
+        "delta_offset": 0,
+        "delta_reversed": false,
+        "delta_first_last": false,
+        "multi_type": "separator",
+        "separator": ", ",
+        "field_api_classes": false
+       },
+       "operations": {
+        "id": "operations",
+        "table": "node",
+        "field": "operations",
+        "relationship": "none",
+        "group_type": "group",
+        "admin_label": "",
+        "plugin_id": "entity_operations",
+        "label": "Operations",
+        "exclude": false,
+        "alter": {
+         "alter_text": false,
+         "text": "",
+         "make_link": false,
+         "path": "",
+         "absolute": false,
+         "external": false,
+         "replace_spaces": false,
+         "path_case": "none",
+         "trim_whitespace": false,
+         "alt": "",
+         "rel": "",
+         "link_class": "",
+         "prefix": "",
+         "suffix": "",
+         "target": "",
+         "nl2br": false,
+         "max_length": 0,
+         "word_boundary": true,
+         "ellipsis": true,
+         "more_link": false,
+         "more_link_text": "",
+         "more_link_path": "",
+         "strip_tags": false,
+         "trim": false,
+         "preserve_tags": "",
+         "html": false
+        },
+        "element_type": "",
+        "element_class": "",
+        "element_label_type": "",
+        "element_label_class": "",
+        "element_label_colon": true,
+        "element_wrapper_type": "",
+        "element_wrapper_class": "",
+        "element_default_classes": true,
+        "empty": "",
+        "hide_empty": false,
+        "empty_zero": false,
+        "hide_alter_empty": true,
+        "destination": true
+       }
+      },
+      "pager": {
+       "type": "full",
+       "options": {
+        "pagination_heading_level": "h4",
+        "items_per_page": 50,
+        "tags": {
+         "next": "Next ›",
+         "previous": "‹ Previous",
+         "first": "« First",
+         "last": "Last »"
+        }
+       }
+      },
+      "exposed_form": {
+       "type": "basic",
+       "options": {
+        "submit_button": "Filter",
+        "reset_button": true,
+        "reset_button_label": "Reset",
+        "exposed_sorts_label": "Sort by",
+        "expose_sort_order": true,
+        "sort_asc_label": "Asc",
+        "sort_desc_label": "Desc"
+       }
+      },
+      "access": {
+       "type": "perm",
+       "options": {
+        "perm": "access content overview"
+       }
+      },
+      "cache": {
+       "type": "tag"
+      },
+      "empty": {
+       "area_text_custom": {
+        "id": "area_text_custom",
+        "table": "views",
+        "field": "area_text_custom",
+        "plugin_id": "text_custom",
+        "empty": true,
+        "content": "No content available."
+       }
+      },
+      "sorts": [],
+      "arguments": [],
+      "filters": {
+       "title": {
+        "id": "title",
+        "table": "node_field_data",
+        "field": "title",
+        "relationship": "none",
+        "group_type": "group",
+        "admin_label": "",
+        "entity_type": "node",
+        "entity_field": "title",
+        "plugin_id": "string",
+        "operator": "contains",
+        "value": "",
+        "group": 1,
+        "exposed": true,
+        "expose": {
+         "operator_id": "title_op",
+         "label": "Title",
+         "description": "",
+         "use_operator": false,
+         "operator": "title_op",
+         "operator_limit_selection": false,
+         "operator_list": [],
+         "identifier": "title",
+         "required": false,
+         "remember": false,
+         "multiple": false,
+         "remember_roles": {
+          "authenticated": "authenticated"
+         }
+        },
+        "is_grouped": false,
+        "group_info": {
+         "label": "",
+         "description": "",
+         "identifier": "",
+         "optional": true,
+         "widget": "select",
+         "multiple": false,
+         "remember": false,
+         "default_group": "All",
+         "default_group_multiple": [],
+         "group_items": []
+        }
+       },
+       "type": {
+        "id": "type",
+        "table": "node_field_data",
+        "field": "type",
+        "relationship": "none",
+        "group_type": "group",
+        "admin_label": "",
+        "entity_type": "node",
+        "entity_field": "type",
+        "plugin_id": "bundle",
+        "operator": "in",
+        "value": [],
+        "group": 1,
+        "exposed": true,
+        "expose": {
+         "operator_id": "type_op",
+         "label": "Content type",
+         "description": "",
+         "use_operator": false,
+         "operator": "type_op",
+         "operator_limit_selection": false,
+         "operator_list": [],
+         "identifier": "type",
+         "required": false,
+         "remember": false,
+         "multiple": false,
+         "remember_roles": {
+          "authenticated": "authenticated"
+         },
+         "reduce": false
+        },
+        "is_grouped": false,
+        "group_info": {
+         "label": "",
+         "description": "",
+         "identifier": "",
+         "optional": true,
+         "widget": "select",
+         "multiple": false,
+         "remember": false,
+         "default_group": "All",
+         "default_group_multiple": [],
+         "group_items": []
+        }
+       },
+       "status": {
+        "id": "status",
+        "table": "node_field_data",
+        "field": "status",
+        "relationship": "none",
+        "group_type": "group",
+        "admin_label": "",
+        "entity_type": "node",
+        "entity_field": "status",
+        "plugin_id": "boolean",
+        "operator": "=",
+        "value": "1",
+        "group": 1,
+        "exposed": true,
+        "expose": {
+         "operator_id": "",
+         "label": "Status",
+         "description": "",
+         "use_operator": false,
+         "operator": "status_op",
+         "operator_limit_selection": false,
+         "operator_list": [],
+         "identifier": "status",
+         "required": false,
+         "remember": false,
+         "multiple": false,
+         "remember_roles": {
+          "authenticated": "authenticated"
+         }
+        },
+        "is_grouped": true,
+        "group_info": {
+         "label": "Published status",
+         "description": "",
+         "identifier": "status",
+         "optional": true,
+         "widget": "select",
+         "multiple": false,
+         "remember": false,
+         "default_group": "All",
+         "default_group_multiple": [],
+         "group_items": {
+          "1": {
+           "title": "Published",
+           "operator": "=",
+           "value": "1"
+          },
+          "2": {
+           "title": "Unpublished",
+           "operator": "=",
+           "value": "0"
+          }
+         }
+        }
+       },
+       "langcode": {
+        "id": "langcode",
+        "table": "node_field_data",
+        "field": "langcode",
+        "relationship": "none",
+        "group_type": "group",
+        "admin_label": "",
+        "entity_type": "node",
+        "entity_field": "langcode",
+        "plugin_id": "language",
+        "operator": "in",
+        "value": [],
+        "group": 1,
+        "exposed": true,
+        "expose": {
+         "operator_id": "langcode_op",
+         "label": "Language",
+         "description": "",
+         "use_operator": false,
+         "operator": "langcode_op",
+         "operator_limit_selection": false,
+         "operator_list": [],
+         "identifier": "langcode",
+         "required": false,
+         "remember": false,
+         "multiple": false,
+         "remember_roles": {
+          "authenticated": "authenticated"
+         },
+         "reduce": false
+        },
+        "is_grouped": false,
+        "group_info": {
+         "label": "",
+         "description": "",
+         "identifier": "",
+         "optional": true,
+         "widget": "select",
+         "multiple": false,
+         "remember": false,
+         "default_group": "All",
+         "default_group_multiple": [],
+         "group_items": []
+        }
+       },
+       "status_extra": {
+        "id": "status_extra",
+        "table": "node_field_data",
+        "field": "status_extra",
+        "entity_type": "node",
+        "plugin_id": "node_status",
+        "operator": "=",
+        "value": false,
+        "group": 1,
+        "expose": {
+         "operator_limit_selection": false,
+         "operator_list": []
+        }
+       }
+      },
+      "filter_groups": {
+       "operator": "AND",
+       "groups": {
+        "1": "AND"
+       }
+      },
+      "style": {
+       "type": "table",
+       "options": {
+        "grouping": [],
+        "row_class": "",
+        "default_row_class": true,
+        "columns": {
+         "node_bulk_form": "node_bulk_form",
+         "title": "title",
+         "type": "type",
+         "name": "name",
+         "status": "status",
+         "changed": "changed",
+         "edit_node": "edit_node",
+         "delete_node": "delete_node",
+         "dropbutton": "dropbutton",
+         "timestamp": "title"
+        },
+        "default": "changed",
+        "info": {
+         "node_bulk_form": {
+          "align": "",
+          "separator": "",
+          "empty_column": false,
+          "responsive": ""
+         },
+         "title": {
+          "sortable": true,
+          "default_sort_order": "asc",
+          "align": "",
+          "separator": "",
+          "empty_column": false,
+          "responsive": ""
+         },
+         "type": {
+          "sortable": true,
+          "default_sort_order": "asc",
+          "align": "",
+          "separator": "",
+          "empty_column": false,
+          "responsive": ""
+         },
+         "name": {
+          "sortable": false,
+          "default_sort_order": "asc",
+          "align": "",
+          "separator": "",
+          "empty_column": false,
+          "responsive": "priority-low"
+         },
+         "status": {
+          "sortable": true,
+          "default_sort_order": "asc",
+          "align": "",
+          "separator": "",
+          "empty_column": false,
+          "responsive": ""
+         },
+         "changed": {
+          "sortable": true,
+          "default_sort_order": "desc",
+          "align": "",
+          "separator": "",
+          "empty_column": false,
+          "responsive": "priority-low"
+         },
+         "edit_node": {
+          "sortable": false,
+          "default_sort_order": "asc",
+          "align": "",
+          "separator": "",
+          "empty_column": false,
+          "responsive": ""
+         },
+         "delete_node": {
+          "sortable": false,
+          "default_sort_order": "asc",
+          "align": "",
+          "separator": "",
+          "empty_column": false,
+          "responsive": ""
+         },
+         "dropbutton": {
+          "sortable": false,
+          "default_sort_order": "asc",
+          "align": "",
+          "separator": "",
+          "empty_column": false,
+          "responsive": ""
+         },
+         "timestamp": {
+          "sortable": false,
+          "default_sort_order": "asc",
+          "align": "",
+          "separator": "",
+          "empty_column": false,
+          "responsive": ""
+         }
+        },
+        "override": true,
+        "sticky": true,
+        "summary": "",
+        "empty_table": true,
+        "caption": "",
+        "description": "",
+        "class": ""
+       }
+      },
+      "row": {
+       "type": "fields"
+      },
+      "query": {
+       "type": "views_query"
+      },
+      "relationships": {
+       "uid": {
+        "id": "uid",
+        "table": "node_field_data",
+        "field": "uid",
+        "admin_label": "author",
+        "plugin_id": "standard",
+        "required": true
+       }
+      },
+      "show_admin_links": false,
+      "display_extenders": []
+     },
+     "cache_metadata": {
+      "max-age": 0,
+      "contexts": [
+       "languages:language_content",
+       "languages:language_interface",
+       "url",
+       "url.query_args",
+       "user",
+       "user.node_grants:view",
+       "user.permissions"
+      ],
+      "tags": []
+     }
+    },
+    "page_1": {
+     "id": "page_1",
+     "display_title": "Page",
+     "display_plugin": "page",
+     "position": 1,
+     "display_options": {
+      "display_extenders": [],
+      "path": "admin/content/node",
+      "menu": {
+       "type": "default tab",
+       "title": "Content",
+       "description": "",
+       "weight": -10,
+       "menu_name": "admin",
+       "context": ""
+      },
+      "tab_options": {
+       "type": "normal",
+       "title": "Content",
+       "description": "Find and manage content",
+       "weight": -10,
+       "menu_name": "admin"
+      }
+     },
+     "cache_metadata": {
+      "max-age": 0,
+      "contexts": [
+       "languages:language_content",
+       "languages:language_interface",
+       "url",
+       "url.query_args",
+       "user",
+       "user.node_grants:view",
+       "user.permissions"
+      ],
+      "tags": []
+     }
+    }
+   }
+  },
+  "rewrite_elements": {
+   "div": "DIV",
+   "span": "SPAN",
+   "h1": "H1",
+   "h2": "H2",
+   "h3": "H3",
+   "h4": "H4",
+   "h5": "H5",
+   "h6": "H6",
+   "p": "P",
+   "header": "HEADER",
+   "footer": "FOOTER",
+   "article": "ARTICLE",
+   "section": "SECTION",
+   "aside": "ASIDE",
+   "details": "DETAILS",
+   "blockquote": "BLOCKQUOTE",
+   "figure": "FIGURE",
+   "address": "ADDRESS",
+   "code": "CODE",
+   "pre": "PRE",
+   "var": "VAR",
+   "samp": "SAMP",
+   "kbd": "KBD",
+   "strong": "STRONG",
+   "em": "EM",
+   "del": "DEL",
+   "ins": "INS",
+   "q": "Q",
+   "s": "S"
+  },
+  "request_time": 1796200000,
+  "timezone": "Etc/UTC",
+  "date_formats": [
+   [
+    "fallback",
+    "Fallback date format",
+    "D, j M Y - H:i"
+   ],
+   [
+    "html_date",
+    "HTML Date",
+    "Y-m-d"
+   ],
+   [
+    "html_datetime",
+    "HTML Datetime",
+    "Y-m-d\\TH:i:sO"
+   ],
+   [
+    "html_month",
+    "HTML Month",
+    "Y-m"
+   ],
+   [
+    "html_time",
+    "HTML Time",
+    "H:i:s"
+   ],
+   [
+    "html_week",
+    "HTML Week",
+    "Y-\\WW"
+   ],
+   [
+    "html_year",
+    "HTML Year",
+    "Y"
+   ],
+   [
+    "html_yearless_date",
+    "HTML Yearless date",
+    "m-d"
+   ],
+   [
+    "long",
+    "Default long date",
+    "l, j F Y - H:i"
+   ],
+   [
+    "medium",
+    "Default medium date",
+    "D, j M Y - H:i"
+   ],
+   [
+    "short",
+    "Default short date",
+    "j M Y - H:i"
+   ]
+  ]
+ },
+ "timezones": {
+  "": {
+   "$markup": "- Default site/user timezone -"
+  },
+  "Africa": {
+   "Africa/Abidjan": "Abidjan",
+   "Africa/Accra": "Accra",
+   "Africa/Addis_Ababa": "Addis Ababa",
+   "Africa/Algiers": "Algiers",
+   "Africa/Asmara": "Asmara",
+   "Africa/Bamako": "Bamako",
+   "Africa/Bangui": "Bangui",
+   "Africa/Banjul": "Banjul",
+   "Africa/Bissau": "Bissau",
+   "Africa/Blantyre": "Blantyre",
+   "Africa/Brazzaville": "Brazzaville",
+   "Africa/Bujumbura": "Bujumbura",
+   "Africa/Cairo": "Cairo",
+   "Africa/Casablanca": "Casablanca",
+   "Africa/Ceuta": "Ceuta",
+   "Africa/Conakry": "Conakry",
+   "Africa/Dakar": "Dakar",
+   "Africa/Dar_es_Salaam": "Dar es Salaam",
+   "Africa/Djibouti": "Djibouti",
+   "Africa/Douala": "Douala",
+   "Africa/El_Aaiun": "El Aaiun",
+   "Africa/Freetown": "Freetown",
+   "Africa/Gaborone": "Gaborone",
+   "Africa/Harare": "Harare",
+   "Africa/Johannesburg": "Johannesburg",
+   "Africa/Juba": "Juba",
+   "Africa/Kampala": "Kampala",
+   "Africa/Khartoum": "Khartoum",
+   "Africa/Kigali": "Kigali",
+   "Africa/Kinshasa": "Kinshasa",
+   "Africa/Lagos": "Lagos",
+   "Africa/Libreville": "Libreville",
+   "Africa/Lome": "Lome",
+   "Africa/Luanda": "Luanda",
+   "Africa/Lubumbashi": "Lubumbashi",
+   "Africa/Lusaka": "Lusaka",
+   "Africa/Malabo": "Malabo",
+   "Africa/Maputo": "Maputo",
+   "Africa/Maseru": "Maseru",
+   "Africa/Mbabane": "Mbabane",
+   "Africa/Mogadishu": "Mogadishu",
+   "Africa/Monrovia": "Monrovia",
+   "Africa/Nairobi": "Nairobi",
+   "Africa/Ndjamena": "Ndjamena",
+   "Africa/Niamey": "Niamey",
+   "Africa/Nouakchott": "Nouakchott",
+   "Africa/Ouagadougou": "Ouagadougou",
+   "Africa/Porto-Novo": "Porto-Novo",
+   "Africa/Sao_Tome": "Sao Tome",
+   "Africa/Tripoli": "Tripoli",
+   "Africa/Tunis": "Tunis",
+   "Africa/Windhoek": "Windhoek"
+  },
+  "America": {
+   "America/Adak": "Adak",
+   "America/Anchorage": "Anchorage",
+   "America/Anguilla": "Anguilla",
+   "America/Antigua": "Antigua",
+   "America/Araguaina": "Araguaina",
+   "America/Aruba": "Aruba",
+   "America/Asuncion": "Asuncion",
+   "America/Atikokan": "Atikokan",
+   "America/Bahia": "Bahia",
+   "America/Bahia_Banderas": "Bahia Banderas",
+   "America/Barbados": "Barbados",
+   "America/Belem": "Belem",
+   "America/Belize": "Belize",
+   "America/North_Dakota/Beulah": "Beulah (North Dakota)",
+   "America/Blanc-Sablon": "Blanc-Sablon",
+   "America/Boa_Vista": "Boa Vista",
+   "America/Bogota": "Bogota",
+   "America/Boise": "Boise",
+   "America/Argentina/Buenos_Aires": "Buenos Aires (Argentina)",
+   "America/Cambridge_Bay": "Cambridge Bay",
+   "America/Campo_Grande": "Campo Grande",
+   "America/Cancun": "Cancun",
+   "America/Caracas": "Caracas",
+   "America/Argentina/Catamarca": "Catamarca (Argentina)",
+   "America/Cayenne": "Cayenne",
+   "America/Cayman": "Cayman",
+   "America/North_Dakota/Center": "Center (North Dakota)",
+   "America/Chicago": "Chicago",
+   "America/Chihuahua": "Chihuahua",
+   "America/Ciudad_Juarez": "Ciudad Juarez",
+   "America/Argentina/Cordoba": "Cordoba (Argentina)",
+   "America/Costa_Rica": "Costa Rica",
+   "America/Coyhaique": "Coyhaique",
+   "America/Creston": "Creston",
+   "America/Cuiaba": "Cuiaba",
+   "America/Curacao": "Curacao",
+   "America/Danmarkshavn": "Danmarkshavn",
+   "America/Dawson": "Dawson",
+   "America/Dawson_Creek": "Dawson Creek",
+   "America/Denver": "Denver",
+   "America/Detroit": "Detroit",
+   "America/Dominica": "Dominica",
+   "America/Edmonton": "Edmonton",
+   "America/Eirunepe": "Eirunepe",
+   "America/El_Salvador": "El Salvador",
+   "America/Fort_Nelson": "Fort Nelson",
+   "America/Fortaleza": "Fortaleza",
+   "America/Glace_Bay": "Glace Bay",
+   "America/Goose_Bay": "Goose Bay",
+   "America/Grand_Turk": "Grand Turk",
+   "America/Grenada": "Grenada",
+   "America/Guadeloupe": "Guadeloupe",
+   "America/Guatemala": "Guatemala",
+   "America/Guayaquil": "Guayaquil",
+   "America/Guyana": "Guyana",
+   "America/Halifax": "Halifax",
+   "America/Havana": "Havana",
+   "America/Hermosillo": "Hermosillo",
+   "America/Indiana/Indianapolis": "Indianapolis (Indiana)",
+   "America/Inuvik": "Inuvik",
+   "America/Iqaluit": "Iqaluit",
+   "America/Jamaica": "Jamaica",
+   "America/Argentina/Jujuy": "Jujuy (Argentina)",
+   "America/Juneau": "Juneau",
+   "America/Indiana/Knox": "Knox (Indiana)",
+   "America/Kralendijk": "Kralendijk",
+   "America/La_Paz": "La Paz",
+   "America/Argentina/La_Rioja": "La Rioja (Argentina)",
+   "America/Lima": "Lima",
+   "America/Los_Angeles": "Los Angeles",
+   "America/Kentucky/Louisville": "Louisville (Kentucky)",
+   "America/Lower_Princes": "Lower Princes",
+   "America/Maceio": "Maceio",
+   "America/Managua": "Managua",
+   "America/Manaus": "Manaus",
+   "America/Indiana/Marengo": "Marengo (Indiana)",
+   "America/Marigot": "Marigot",
+   "America/Martinique": "Martinique",
+   "America/Matamoros": "Matamoros",
+   "America/Mazatlan": "Mazatlan",
+   "America/Argentina/Mendoza": "Mendoza (Argentina)",
+   "America/Menominee": "Menominee",
+   "America/Merida": "Merida",
+   "America/Metlakatla": "Metlakatla",
+   "America/Mexico_City": "Mexico City",
+   "America/Miquelon": "Miquelon",
+   "America/Moncton": "Moncton",
+   "America/Monterrey": "Monterrey",
+   "America/Montevideo": "Montevideo",
+   "America/Kentucky/Monticello": "Monticello (Kentucky)",
+   "America/Montserrat": "Montserrat",
+   "America/Nassau": "Nassau",
+   "America/North_Dakota/New_Salem": "New Salem (North Dakota)",
+   "America/New_York": "New York",
+   "America/Nome": "Nome",
+   "America/Noronha": "Noronha",
+   "America/Nuuk": "Nuuk",
+   "America/Ojinaga": "Ojinaga",
+   "America/Panama": "Panama",
+   "America/Paramaribo": "Paramaribo",
+   "America/Indiana/Petersburg": "Petersburg (Indiana)",
+   "America/Phoenix": "Phoenix",
+   "America/Port_of_Spain": "Port of Spain",
+   "America/Port-au-Prince": "Port-au-Prince",
+   "America/Porto_Velho": "Porto Velho",
+   "America/Puerto_Rico": "Puerto Rico",
+   "America/Punta_Arenas": "Punta Arenas",
+   "America/Rankin_Inlet": "Rankin Inlet",
+   "America/Recife": "Recife",
+   "America/Regina": "Regina",
+   "America/Resolute": "Resolute",
+   "America/Rio_Branco": "Rio Branco",
+   "America/Argentina/Rio_Gallegos": "Rio Gallegos (Argentina)",
+   "America/Argentina/Salta": "Salta (Argentina)",
+   "America/Argentina/San_Juan": "San Juan (Argentina)",
+   "America/Argentina/San_Luis": "San Luis (Argentina)",
+   "America/Santarem": "Santarem",
+   "America/Santiago": "Santiago",
+   "America/Santo_Domingo": "Santo Domingo",
+   "America/Sao_Paulo": "Sao Paulo",
+   "America/Scoresbysund": "Scoresbysund",
+   "America/Sitka": "Sitka",
+   "America/St_Barthelemy": "St Barthelemy",
+   "America/St_Johns": "St Johns",
+   "America/St_Kitts": "St Kitts",
+   "America/St_Lucia": "St Lucia",
+   "America/St_Thomas": "St Thomas",
+   "America/St_Vincent": "St Vincent",
+   "America/Swift_Current": "Swift Current",
+   "America/Tegucigalpa": "Tegucigalpa",
+   "America/Indiana/Tell_City": "Tell City (Indiana)",
+   "America/Thule": "Thule",
+   "America/Tijuana": "Tijuana",
+   "America/Toronto": "Toronto",
+   "America/Tortola": "Tortola",
+   "America/Argentina/Tucuman": "Tucuman (Argentina)",
+   "America/Argentina/Ushuaia": "Ushuaia (Argentina)",
+   "America/Vancouver": "Vancouver",
+   "America/Indiana/Vevay": "Vevay (Indiana)",
+   "America/Indiana/Vincennes": "Vincennes (Indiana)",
+   "America/Whitehorse": "Whitehorse",
+   "America/Indiana/Winamac": "Winamac (Indiana)",
+   "America/Winnipeg": "Winnipeg",
+   "America/Yakutat": "Yakutat"
+  },
+  "Antarctica": {
+   "Antarctica/Casey": "Casey",
+   "Antarctica/Davis": "Davis",
+   "Antarctica/DumontDUrville": "DumontDUrville",
+   "Antarctica/Macquarie": "Macquarie",
+   "Antarctica/Mawson": "Mawson",
+   "Antarctica/McMurdo": "McMurdo",
+   "Antarctica/Palmer": "Palmer",
+   "Antarctica/Rothera": "Rothera",
+   "Antarctica/Syowa": "Syowa",
+   "Antarctica/Troll": "Troll",
+   "Antarctica/Vostok": "Vostok"
+  },
+  "Arctic": {
+   "Arctic/Longyearbyen": "Longyearbyen"
+  },
+  "Asia": {
+   "Asia/Aden": "Aden",
+   "Asia/Almaty": "Almaty",
+   "Asia/Amman": "Amman",
+   "Asia/Anadyr": "Anadyr",
+   "Asia/Aqtau": "Aqtau",
+   "Asia/Aqtobe": "Aqtobe",
+   "Asia/Ashgabat": "Ashgabat",
+   "Asia/Atyrau": "Atyrau",
+   "Asia/Baghdad": "Baghdad",
+   "Asia/Bahrain": "Bahrain",
+   "Asia/Baku": "Baku",
+   "Asia/Bangkok": "Bangkok",
+   "Asia/Barnaul": "Barnaul",
+   "Asia/Beirut": "Beirut",
+   "Asia/Bishkek": "Bishkek",
+   "Asia/Brunei": "Brunei",
+   "Asia/Chita": "Chita",
+   "Asia/Colombo": "Colombo",
+   "Asia/Damascus": "Damascus",
+   "Asia/Dhaka": "Dhaka",
+   "Asia/Dili": "Dili",
+   "Asia/Dubai": "Dubai",
+   "Asia/Dushanbe": "Dushanbe",
+   "Asia/Famagusta": "Famagusta",
+   "Asia/Gaza": "Gaza",
+   "Asia/Hebron": "Hebron",
+   "Asia/Ho_Chi_Minh": "Ho Chi Minh",
+   "Asia/Hong_Kong": "Hong Kong",
+   "Asia/Hovd": "Hovd",
+   "Asia/Irkutsk": "Irkutsk",
+   "Asia/Jakarta": "Jakarta",
+   "Asia/Jayapura": "Jayapura",
+   "Asia/Jerusalem": "Jerusalem",
+   "Asia/Kabul": "Kabul",
+   "Asia/Kamchatka": "Kamchatka",
+   "Asia/Karachi": "Karachi",
+   "Asia/Kathmandu": "Kathmandu",
+   "Asia/Khandyga": "Khandyga",
+   "Asia/Kolkata": "Kolkata",
+   "Asia/Krasnoyarsk": "Krasnoyarsk",
+   "Asia/Kuala_Lumpur": "Kuala Lumpur",
+   "Asia/Kuching": "Kuching",
+   "Asia/Kuwait": "Kuwait",
+   "Asia/Macau": "Macau",
+   "Asia/Magadan": "Magadan",
+   "Asia/Makassar": "Makassar",
+   "Asia/Manila": "Manila",
+   "Asia/Muscat": "Muscat",
+   "Asia/Nicosia": "Nicosia",
+   "Asia/Novokuznetsk": "Novokuznetsk",
+   "Asia/Novosibirsk": "Novosibirsk",
+   "Asia/Omsk": "Omsk",
+   "Asia/Oral": "Oral",
+   "Asia/Phnom_Penh": "Phnom Penh",
+   "Asia/Pontianak": "Pontianak",
+   "Asia/Pyongyang": "Pyongyang",
+   "Asia/Qatar": "Qatar",
+   "Asia/Qostanay": "Qostanay",
+   "Asia/Qyzylorda": "Qyzylorda",
+   "Asia/Riyadh": "Riyadh",
+   "Asia/Sakhalin": "Sakhalin",
+   "Asia/Samarkand": "Samarkand",
+   "Asia/Seoul": "Seoul",
+   "Asia/Shanghai": "Shanghai",
+   "Asia/Singapore": "Singapore",
+   "Asia/Srednekolymsk": "Srednekolymsk",
+   "Asia/Taipei": "Taipei",
+   "Asia/Tashkent": "Tashkent",
+   "Asia/Tbilisi": "Tbilisi",
+   "Asia/Tehran": "Tehran",
+   "Asia/Thimphu": "Thimphu",
+   "Asia/Tokyo": "Tokyo",
+   "Asia/Tomsk": "Tomsk",
+   "Asia/Ulaanbaatar": "Ulaanbaatar",
+   "Asia/Urumqi": "Urumqi",
+   "Asia/Ust-Nera": "Ust-Nera",
+   "Asia/Vientiane": "Vientiane",
+   "Asia/Vladivostok": "Vladivostok",
+   "Asia/Yakutsk": "Yakutsk",
+   "Asia/Yangon": "Yangon",
+   "Asia/Yekaterinburg": "Yekaterinburg",
+   "Asia/Yerevan": "Yerevan"
+  },
+  "Atlantic": {
+   "Atlantic/Azores": "Azores",
+   "Atlantic/Bermuda": "Bermuda",
+   "Atlantic/Canary": "Canary",
+   "Atlantic/Cape_Verde": "Cape Verde",
+   "Atlantic/Faroe": "Faroe",
+   "Atlantic/Madeira": "Madeira",
+   "Atlantic/Reykjavik": "Reykjavik",
+   "Atlantic/South_Georgia": "South Georgia",
+   "Atlantic/St_Helena": "St Helena",
+   "Atlantic/Stanley": "Stanley"
+  },
+  "Australia": {
+   "Australia/Adelaide": "Adelaide",
+   "Australia/Brisbane": "Brisbane",
+   "Australia/Broken_Hill": "Broken Hill",
+   "Australia/Darwin": "Darwin",
+   "Australia/Eucla": "Eucla",
+   "Australia/Hobart": "Hobart",
+   "Australia/Lindeman": "Lindeman",
+   "Australia/Lord_Howe": "Lord Howe",
+   "Australia/Melbourne": "Melbourne",
+   "Australia/Perth": "Perth",
+   "Australia/Sydney": "Sydney"
+  },
+  "Europe": {
+   "Europe/Amsterdam": "Amsterdam",
+   "Europe/Andorra": "Andorra",
+   "Europe/Astrakhan": "Astrakhan",
+   "Europe/Athens": "Athens",
+   "Europe/Belgrade": "Belgrade",
+   "Europe/Berlin": "Berlin",
+   "Europe/Bratislava": "Bratislava",
+   "Europe/Brussels": "Brussels",
+   "Europe/Bucharest": "Bucharest",
+   "Europe/Budapest": "Budapest",
+   "Europe/Busingen": "Busingen",
+   "Europe/Chisinau": "Chisinau",
+   "Europe/Copenhagen": "Copenhagen",
+   "Europe/Dublin": "Dublin",
+   "Europe/Gibraltar": "Gibraltar",
+   "Europe/Guernsey": "Guernsey",
+   "Europe/Helsinki": "Helsinki",
+   "Europe/Isle_of_Man": "Isle of Man",
+   "Europe/Istanbul": "Istanbul",
+   "Europe/Jersey": "Jersey",
+   "Europe/Kaliningrad": "Kaliningrad",
+   "Europe/Kirov": "Kirov",
+   "Europe/Kyiv": "Kyiv",
+   "Europe/Lisbon": "Lisbon",
+   "Europe/Ljubljana": "Ljubljana",
+   "Europe/London": "London",
+   "Europe/Luxembourg": "Luxembourg",
+   "Europe/Madrid": "Madrid",
+   "Europe/Malta": "Malta",
+   "Europe/Mariehamn": "Mariehamn",
+   "Europe/Minsk": "Minsk",
+   "Europe/Monaco": "Monaco",
+   "Europe/Moscow": "Moscow",
+   "Europe/Oslo": "Oslo",
+   "Europe/Paris": "Paris",
+   "Europe/Podgorica": "Podgorica",
+   "Europe/Prague": "Prague",
+   "Europe/Riga": "Riga",
+   "Europe/Rome": "Rome",
+   "Europe/Samara": "Samara",
+   "Europe/San_Marino": "San Marino",
+   "Europe/Sarajevo": "Sarajevo",
+   "Europe/Saratov": "Saratov",
+   "Europe/Simferopol": "Simferopol",
+   "Europe/Skopje": "Skopje",
+   "Europe/Sofia": "Sofia",
+   "Europe/Stockholm": "Stockholm",
+   "Europe/Tallinn": "Tallinn",
+   "Europe/Tirane": "Tirane",
+   "Europe/Ulyanovsk": "Ulyanovsk",
+   "Europe/Vaduz": "Vaduz",
+   "Europe/Vatican": "Vatican",
+   "Europe/Vienna": "Vienna",
+   "Europe/Vilnius": "Vilnius",
+   "Europe/Volgograd": "Volgograd",
+   "Europe/Warsaw": "Warsaw",
+   "Europe/Zagreb": "Zagreb",
+   "Europe/Zurich": "Zurich"
+  },
+  "Indian": {
+   "Indian/Antananarivo": "Antananarivo",
+   "Indian/Chagos": "Chagos",
+   "Indian/Christmas": "Christmas",
+   "Indian/Cocos": "Cocos",
+   "Indian/Comoro": "Comoro",
+   "Indian/Kerguelen": "Kerguelen",
+   "Indian/Mahe": "Mahe",
+   "Indian/Maldives": "Maldives",
+   "Indian/Mauritius": "Mauritius",
+   "Indian/Mayotte": "Mayotte",
+   "Indian/Reunion": "Reunion"
+  },
+  "Pacific": {
+   "Pacific/Apia": "Apia",
+   "Pacific/Auckland": "Auckland",
+   "Pacific/Bougainville": "Bougainville",
+   "Pacific/Chatham": "Chatham",
+   "Pacific/Chuuk": "Chuuk",
+   "Pacific/Easter": "Easter",
+   "Pacific/Efate": "Efate",
+   "Pacific/Fakaofo": "Fakaofo",
+   "Pacific/Fiji": "Fiji",
+   "Pacific/Funafuti": "Funafuti",
+   "Pacific/Galapagos": "Galapagos",
+   "Pacific/Gambier": "Gambier",
+   "Pacific/Guadalcanal": "Guadalcanal",
+   "Pacific/Guam": "Guam",
+   "Pacific/Honolulu": "Honolulu",
+   "Pacific/Kanton": "Kanton",
+   "Pacific/Kiritimati": "Kiritimati",
+   "Pacific/Kosrae": "Kosrae",
+   "Pacific/Kwajalein": "Kwajalein",
+   "Pacific/Majuro": "Majuro",
+   "Pacific/Marquesas": "Marquesas",
+   "Pacific/Midway": "Midway",
+   "Pacific/Nauru": "Nauru",
+   "Pacific/Niue": "Niue",
+   "Pacific/Norfolk": "Norfolk",
+   "Pacific/Noumea": "Noumea",
+   "Pacific/Pago_Pago": "Pago Pago",
+   "Pacific/Palau": "Palau",
+   "Pacific/Pitcairn": "Pitcairn",
+   "Pacific/Pohnpei": "Pohnpei",
+   "Pacific/Port_Moresby": "Port Moresby",
+   "Pacific/Rarotonga": "Rarotonga",
+   "Pacific/Saipan": "Saipan",
+   "Pacific/Tahiti": "Tahiti",
+   "Pacific/Tarawa": "Tarawa",
+   "Pacific/Tongatapu": "Tongatapu",
+   "Pacific/Wake": "Wake",
+   "Pacific/Wallis": "Wallis"
+  },
+  "UTC": {
+   "$markup": "UTC"
+  }
+ },
+ "standard": {
+  "#pre_render": [
+   "::preRenderAddFieldsetMarkup",
+   "::preRenderAddFieldsetMarkup"
+  ],
+  "fieldsets": {
+   "#type": "value",
+   "#value": [
+    "more",
+    "admin_label"
+   ]
+  },
+  "admin_label": {
+   "#type": "details",
+   "#title": {
+    "$markup": "Administrative title"
+   },
+   "#weight": 150,
+   "admin_label": {
+    "#type": "textfield",
+    "#title": {
+     "$markup": "Administrative title"
+    },
+    "#description": {
+     "$markup": "This title will be displayed on the views edit page instead of the default one. This might be useful if you have the same item twice."
+    },
+    "#default_value": "",
+    "#parents": [
+     "options",
+     "admin_label"
+    ]
+   }
+  },
+  "more": {
+   "#type": "details",
+   "#title": {
+    "$markup": "More"
+   },
+   "#weight": 200,
+   "#optional": true
+  },
+  "custom_label": {
+   "#type": "checkbox",
+   "#title": {
+    "$markup": "Create a label"
+   },
+   "#default_value": true,
+   "#weight": -103
+  },
+  "label": {
+   "#type": "textfield",
+   "#title": {
+    "$markup": "Label"
+   },
+   "#default_value": {
+    "$markup": "Title"
+   },
+   "#states": {
+    "visible": {
+     ":input[name=\"options[custom_label]\"]": {
+      "checked": true
+     }
+    }
+   },
+   "#weight": -102
+  },
+  "element_label_colon": {
+   "#type": "checkbox",
+   "#title": {
+    "$markup": "Place a colon after the label"
+   },
+   "#default_value": false,
+   "#states": {
+    "visible": {
+     ":input[name=\"options[custom_label]\"]": {
+      "checked": true
+     }
+    }
+   },
+   "#weight": -101
+  },
+  "exclude": {
+   "#type": "checkbox",
+   "#title": {
+    "$markup": "Exclude from display"
+   },
+   "#default_value": false,
+   "#description": {
+    "$markup": "Enable to load this field as hidden. Often used to group fields, or to use as token in another field."
+   },
+   "#weight": -100
+  },
+  "style_settings": {
+   "#type": "details",
+   "#title": {
+    "$markup": "Style settings"
+   },
+   "#weight": 99
+  },
+  "element_type_enable": {
+   "#type": "checkbox",
+   "#title": {
+    "$markup": "Customize field HTML"
+   },
+   "#default_value": false,
+   "#fieldset": "style_settings"
+  },
+  "element_type": {
+   "#title": {
+    "$markup": "HTML element"
+   },
+   "#options": {
+    "": {
+     "$markup": "- Use default -"
+    },
+    "0": {
+     "$markup": "- None -"
+    },
+    "div": "DIV",
+    "span": "SPAN",
+    "h1": "H1",
+    "h2": "H2",
+    "h3": "H3",
+    "h4": "H4",
+    "h5": "H5",
+    "h6": "H6",
+    "p": "P",
+    "header": "HEADER",
+    "footer": "FOOTER",
+    "article": "ARTICLE",
+    "section": "SECTION",
+    "aside": "ASIDE",
+    "details": "DETAILS",
+    "blockquote": "BLOCKQUOTE",
+    "figure": "FIGURE",
+    "address": "ADDRESS",
+    "code": "CODE",
+    "pre": "PRE",
+    "var": "VAR",
+    "samp": "SAMP",
+    "kbd": "KBD",
+    "strong": "STRONG",
+    "em": "EM",
+    "del": "DEL",
+    "ins": "INS",
+    "q": "Q",
+    "s": "S"
+   },
+   "#type": "select",
+   "#default_value": "",
+   "#description": {
+    "$markup": "Choose the HTML element to wrap around this field, e.g. H1, H2, etc."
+   },
+   "#states": {
+    "visible": {
+     ":input[name=\"options[element_type_enable]\"]": {
+      "checked": true
+     }
+    }
+   },
+   "#fieldset": "style_settings"
+  },
+  "element_class_enable": {
+   "#type": "checkbox",
+   "#title": {
+    "$markup": "Add HTML class"
+   },
+   "#states": {
+    "visible": {
+     ":input[name=\"options[element_type_enable]\"]": {
+      "checked": true
+     }
+    }
+   },
+   "#default_value": false,
+   "#fieldset": "style_settings"
+  },
+  "element_class": {
+   "#title": {
+    "$markup": "CSS class"
+   },
+   "#description": {
+    "$markup": "You may use token substitutions from the rewriting section in this class."
+   },
+   "#type": "textfield",
+   "#default_value": "",
+   "#states": {
+    "visible": {
+     ":input[name=\"options[element_type_enable]\"]": {
+      "checked": true
+     },
+     ":input[name=\"options[element_class_enable]\"]": {
+      "checked": true
+     }
+    }
+   },
+   "#fieldset": "style_settings"
+  },
+  "element_label_type_enable": {
+   "#type": "checkbox",
+   "#title": {
+    "$markup": "Customize label HTML"
+   },
+   "#default_value": false,
+   "#fieldset": "style_settings"
+  },
+  "element_label_type": {
+   "#title": {
+    "$markup": "Label HTML element"
+   },
+   "#options": {
+    "": {
+     "$markup": "- Use default -"
+    },
+    "0": {
+     "$markup": "- None -"
+    },
+    "div": "DIV",
+    "span": "SPAN",
+    "h1": "H1",
+    "h2": "H2",
+    "h3": "H3",
+    "h4": "H4",
+    "h5": "H5",
+    "h6": "H6",
+    "p": "P",
+    "header": "HEADER",
+    "footer": "FOOTER",
+    "article": "ARTICLE",
+    "section": "SECTION",
+    "aside": "ASIDE",
+    "details": "DETAILS",
+    "blockquote": "BLOCKQUOTE",
+    "figure": "FIGURE",
+    "address": "ADDRESS",
+    "code": "CODE",
+    "pre": "PRE",
+    "var": "VAR",
+    "samp": "SAMP",
+    "kbd": "KBD",
+    "strong": "STRONG",
+    "em": "EM",
+    "del": "DEL",
+    "ins": "INS",
+    "q": "Q",
+    "s": "S"
+   },
+   "#type": "select",
+   "#default_value": "",
+   "#description": {
+    "$markup": "Choose the HTML element to wrap around this label, e.g. H1, H2, etc."
+   },
+   "#states": {
+    "visible": {
+     ":input[name=\"options[element_label_type_enable]\"]": {
+      "checked": true
+     }
+    }
+   },
+   "#fieldset": "style_settings"
+  },
+  "element_label_class_enable": {
+   "#type": "checkbox",
+   "#title": {
+    "$markup": "Add HTML class"
+   },
+   "#states": {
+    "visible": {
+     ":input[name=\"options[element_label_type_enable]\"]": {
+      "checked": true
+     }
+    }
+   },
+   "#default_value": false,
+   "#fieldset": "style_settings"
+  },
+  "element_label_class": {
+   "#title": {
+    "$markup": "CSS class"
+   },
+   "#description": {
+    "$markup": "You may use token substitutions from the rewriting section in this class."
+   },
+   "#type": "textfield",
+   "#default_value": "",
+   "#states": {
+    "visible": {
+     ":input[name=\"options[element_label_type_enable]\"]": {
+      "checked": true
+     },
+     ":input[name=\"options[element_label_class_enable]\"]": {
+      "checked": true
+     }
+    }
+   },
+   "#fieldset": "style_settings"
+  },
+  "element_wrapper_type_enable": {
+   "#type": "checkbox",
+   "#title": {
+    "$markup": "Customize field and label wrapper HTML"
+   },
+   "#default_value": false,
+   "#fieldset": "style_settings"
+  },
+  "element_wrapper_type": {
+   "#title": {
+    "$markup": "Wrapper HTML element"
+   },
+   "#options": {
+    "": {
+     "$markup": "- Use default -"
+    },
+    "0": {
+     "$markup": "- None -"
+    },
+    "div": "DIV",
+    "span": "SPAN",
+    "h1": "H1",
+    "h2": "H2",
+    "h3": "H3",
+    "h4": "H4",
+    "h5": "H5",
+    "h6": "H6",
+    "p": "P",
+    "header": "HEADER",
+    "footer": "FOOTER",
+    "article": "ARTICLE",
+    "section": "SECTION",
+    "aside": "ASIDE",
+    "details": "DETAILS",
+    "blockquote": "BLOCKQUOTE",
+    "figure": "FIGURE",
+    "address": "ADDRESS",
+    "code": "CODE",
+    "pre": "PRE",
+    "var": "VAR",
+    "samp": "SAMP",
+    "kbd": "KBD",
+    "strong": "STRONG",
+    "em": "EM",
+    "del": "DEL",
+    "ins": "INS",
+    "q": "Q",
+    "s": "S"
+   },
+   "#type": "select",
+   "#default_value": "",
+   "#description": {
+    "$markup": "Choose the HTML element to wrap around this field and label, e.g. H1, H2, etc. This may not be used if the field and label are not rendered together, such as with a table."
+   },
+   "#states": {
+    "visible": {
+     ":input[name=\"options[element_wrapper_type_enable]\"]": {
+      "checked": true
+     }
+    }
+   },
+   "#fieldset": "style_settings"
+  },
+  "element_wrapper_class_enable": {
+   "#type": "checkbox",
+   "#title": {
+    "$markup": "Add HTML class"
+   },
+   "#states": {
+    "visible": {
+     ":input[name=\"options[element_wrapper_type_enable]\"]": {
+      "checked": true
+     }
+    }
+   },
+   "#default_value": false,
+   "#fieldset": "style_settings"
+  },
+  "element_wrapper_class": {
+   "#title": {
+    "$markup": "CSS class"
+   },
+   "#description": {
+    "$markup": "You may use token substitutions from the rewriting section in this class."
+   },
+   "#type": "textfield",
+   "#default_value": "",
+   "#states": {
+    "visible": {
+     ":input[name=\"options[element_wrapper_class_enable]\"]": {
+      "checked": true
+     },
+     ":input[name=\"options[element_wrapper_type_enable]\"]": {
+      "checked": true
+     }
+    }
+   },
+   "#fieldset": "style_settings"
+  },
+  "element_default_classes": {
+   "#type": "checkbox",
+   "#title": {
+    "$markup": "Add default classes"
+   },
+   "#default_value": true,
+   "#description": {
+    "$markup": "Use default Views classes to identify the field, field label and field content."
+   },
+   "#fieldset": "style_settings"
+  },
+  "alter": {
+   "#title": {
+    "$markup": "Rewrite results"
+   },
+   "#type": "details",
+   "#weight": 100,
+   "#tree": true,
+   "alter_text": {
+    "#type": "checkbox",
+    "#title": {
+     "$markup": "Override the output of this field with custom text"
+    },
+    "#default_value": false
+   },
+   "text": {
+    "#title": {
+     "$markup": "Text"
+    },
+    "#type": "textarea",
+    "#default_value": "",
+    "#description": {
+     "$markup": "The text to display for this field. You may enter data from this view as per the \"Replacement patterns\" below. You may include <a href=\"https://twig.symfony.com/doc/3.x\">Twig</a> or the following allowed HTML tags: <code>&lt;a&gt; &lt;abbr&gt; &lt;acronym&gt; &lt;address&gt; &lt;article&gt; &lt;aside&gt; &lt;b&gt; &lt;bdi&gt; &lt;bdo&gt; &lt;big&gt; &lt;blockquote&gt; &lt;br&gt; &lt;caption&gt; &lt;cite&gt; &lt;code&gt; &lt;col&gt; &lt;colgroup&gt; &lt;command&gt; &lt;dd&gt; &lt;del&gt; &lt;details&gt; &lt;dfn&gt; &lt;div&gt; &lt;dl&gt; &lt;dt&gt; &lt;em&gt; &lt;figcaption&gt; &lt;figure&gt; &lt;footer&gt; &lt;h1&gt; &lt;h2&gt; &lt;h3&gt; &lt;h4&gt; &lt;h5&gt; &lt;h6&gt; &lt;header&gt; &lt;hgroup&gt; &lt;hr&gt; &lt;i&gt; &lt;img&gt; &lt;ins&gt; &lt;kbd&gt; &lt;li&gt; &lt;mark&gt; &lt;menu&gt; &lt;meter&gt; &lt;nav&gt; &lt;ol&gt; &lt;output&gt; &lt;p&gt; &lt;pre&gt; &lt;progress&gt; &lt;q&gt; &lt;rp&gt; &lt;rt&gt; &lt;ruby&gt; &lt;s&gt; &lt;samp&gt; &lt;section&gt; &lt;small&gt; &lt;span&gt; &lt;strong&gt; &lt;sub&gt; &lt;summary&gt; &lt;sup&gt; &lt;table&gt; &lt;tbody&gt; &lt;td&gt; &lt;tfoot&gt; &lt;th&gt; &lt;thead&gt; &lt;time&gt; &lt;tr&gt; &lt;tt&gt; &lt;u&gt; &lt;ul&gt; &lt;var&gt; &lt;wbr&gt;</code>"
+    },
+    "#states": {
+     "visible": {
+      ":input[name=\"options[alter][alter_text]\"]": {
+       "checked": true
+      }
+     }
+    }
+   },
+   "make_link": {
+    "#type": "checkbox",
+    "#title": {
+     "$markup": "Output this field as a custom link"
+    },
+    "#default_value": false
+   },
+   "path": {
+    "#title": {
+     "$markup": "Link path"
+    },
+    "#type": "textfield",
+    "#default_value": "",
+    "#description": {
+     "$markup": "The Drupal path or absolute URL for this link. You may enter data from this view as per the \"Replacement patterns\" below."
+    },
+    "#states": {
+     "visible": {
+      ":input[name=\"options[alter][make_link]\"]": {
+       "checked": true
+      }
+     }
+    },
+    "#maxlength": 255
+   },
+   "absolute": {
+    "#type": "checkbox",
+    "#title": {
+     "$markup": "Use absolute path"
+    },
+    "#default_value": false,
+    "#states": {
+     "visible": {
+      ":input[name=\"options[alter][make_link]\"]": {
+       "checked": true
+      }
+     }
+    }
+   },
+   "replace_spaces": {
+    "#type": "checkbox",
+    "#title": {
+     "$markup": "Replace spaces with dashes"
+    },
+    "#default_value": false,
+    "#states": {
+     "visible": {
+      ":input[name=\"options[alter][make_link]\"]": {
+       "checked": true
+      }
+     }
+    }
+   },
+   "external": {
+    "#type": "checkbox",
+    "#title": {
+     "$markup": "External server URL"
+    },
+    "#default_value": false,
+    "#description": {
+     "$markup": "Links to an external server using a full URL: e.g. 'http://www.example.com' or 'www.example.com'."
+    },
+    "#states": {
+     "visible": {
+      ":input[name=\"options[alter][make_link]\"]": {
+       "checked": true
+      }
+     }
+    }
+   },
+   "path_case": {
+    "#type": "select",
+    "#title": {
+     "$markup": "Transform the case"
+    },
+    "#description": {
+     "$markup": "When printing URL paths, how to transform the case of the filter value."
+    },
+    "#states": {
+     "visible": {
+      ":input[name=\"options[alter][make_link]\"]": {
+       "checked": true
+      }
+     }
+    },
+    "#options": {
+     "none": {
+      "$markup": "No transform"
+     },
+     "upper": {
+      "$markup": "Upper case"
+     },
+     "lower": {
+      "$markup": "Lower case"
+     },
+     "ucfirst": {
+      "$markup": "Capitalize first letter"
+     },
+     "ucwords": {
+      "$markup": "Capitalize each word"
+     }
+    },
+    "#default_value": "none"
+   },
+   "link_class": {
+    "#title": {
+     "$markup": "Link class"
+    },
+    "#type": "textfield",
+    "#default_value": "",
+    "#description": {
+     "$markup": "The CSS class to apply to the link."
+    },
+    "#states": {
+     "visible": {
+      ":input[name=\"options[alter][make_link]\"]": {
+       "checked": true
+      }
+     }
+    }
+   },
+   "alt": {
+    "#title": {
+     "$markup": "Title text"
+    },
+    "#type": "textfield",
+    "#default_value": "",
+    "#description": {
+     "$markup": "Text to place as \"title\" text which most browsers display as a tooltip when hovering over the link."
+    },
+    "#states": {
+     "visible": {
+      ":input[name=\"options[alter][make_link]\"]": {
+       "checked": true
+      }
+     }
+    }
+   },
+   "rel": {
+    "#title": {
+     "$markup": "Rel Text"
+    },
+    "#type": "textfield",
+    "#default_value": "",
+    "#description": {
+     "$markup": "Include Rel attribute for use in lightbox2 or other javascript utility."
+    },
+    "#states": {
+     "visible": {
+      ":input[name=\"options[alter][make_link]\"]": {
+       "checked": true
+      }
+     }
+    }
+   },
+   "prefix": {
+    "#title": {
+     "$markup": "Prefix text"
+    },
+    "#type": "textfield",
+    "#default_value": "",
+    "#description": {
+     "$markup": "Any text to display before this link. You may include HTML."
+    },
+    "#states": {
+     "visible": {
+      ":input[name=\"options[alter][make_link]\"]": {
+       "checked": true
+      }
+     }
+    }
+   },
+   "suffix": {
+    "#title": {
+     "$markup": "Suffix text"
+    },
+    "#type": "textfield",
+    "#default_value": "",
+    "#description": {
+     "$markup": "Any text to display after this link. You may include HTML."
+    },
+    "#states": {
+     "visible": {
+      ":input[name=\"options[alter][make_link]\"]": {
+       "checked": true
+      }
+     }
+    }
+   },
+   "target": {
+    "#title": {
+     "$markup": "Target"
+    },
+    "#type": "textfield",
+    "#default_value": "",
+    "#description": {
+     "$markup": "Target of the link, such as _blank, _parent or an iframe's name. This field is rarely used."
+    },
+    "#states": {
+     "visible": {
+      ":input[name=\"options[alter][make_link]\"]": {
+       "checked": true
+      }
+     }
+    }
+   },
+   "help": {
+    "#type": "details",
+    "#title": {
+     "$markup": "Replacement patterns"
+    },
+    "#value": [
+     {
+      "#markup": "<p>You must add some additional fields to this display before using this field. These fields may be marked as <em>Exclude from display</em> if you prefer. Note that due to rendering order, you cannot use fields that come after this field; if you need a field not listed here, rearrange your fields.</p>"
+     },
+     {
+      "#markup": "<p>The following replacement tokens are available for this field. Note that due to rendering order, you cannot use fields that come after this field; if you need a field not listed here, rearrange your fields.</p>"
+     },
+     {
+      "#theme": "item_list",
+      "#items": [
+       "{{ node_bulk_form }} == Node operations bulk form",
+       "{{ title }} == Title"
+      ]
+     }
+    ],
+    "#states": {
+     "visible": [
+      {
+       ":input[name=\"options[alter][make_link]\"]": {
+        "checked": true
+       }
+      },
+      {
+       ":input[name=\"options[alter][alter_text]\"]": {
+        "checked": true
+       }
+      },
+      {
+       ":input[name=\"options[alter][more_link]\"]": {
+        "checked": true
+       }
+      }
+     ]
+    }
+   },
+   "trim": {
+    "#type": "checkbox",
+    "#title": {
+     "$markup": "Trim this field to a maximum number of characters"
+    },
+    "#default_value": false
+   },
+   "max_length": {
+    "#title": {
+     "$markup": "Maximum number of characters"
+    },
+    "#type": "textfield",
+    "#default_value": 0,
+    "#states": {
+     "visible": {
+      ":input[name=\"options[alter][trim]\"]": {
+       "checked": true
+      }
+     }
+    }
+   },
+   "word_boundary": {
+    "#type": "checkbox",
+    "#title": {
+     "$markup": "Trim only on a word boundary"
+    },
+    "#description": {
+     "$markup": "If checked, this field be trimmed only on a word boundary. This is guaranteed to be the maximum characters stated or less. If there are no word boundaries this could trim a field to nothing."
+    },
+    "#default_value": true,
+    "#states": {
+     "visible": {
+      ":input[name=\"options[alter][trim]\"]": {
+       "checked": true
+      }
+     }
+    }
+   },
+   "ellipsis": {
+    "#type": "checkbox",
+    "#title": {
+     "$markup": "Add \"…\" at the end of trimmed text"
+    },
+    "#default_value": true,
+    "#states": {
+     "visible": {
+      ":input[name=\"options[alter][trim]\"]": {
+       "checked": true
+      }
+     }
+    }
+   },
+   "more_link": {
+    "#type": "checkbox",
+    "#title": {
+     "$markup": "Add a read-more link if output is trimmed"
+    },
+    "#default_value": false,
+    "#states": {
+     "visible": {
+      ":input[name=\"options[alter][trim]\"]": {
+       "checked": true
+      }
+     }
+    }
+   },
+   "more_link_text": {
+    "#type": "textfield",
+    "#title": {
+     "$markup": "More link label"
+    },
+    "#default_value": "",
+    "#description": {
+     "$markup": "You may use the \"Replacement patterns\" above."
+    },
+    "#states": {
+     "visible": {
+      ":input[name=\"options[alter][trim]\"]": {
+       "checked": true
+      },
+      ":input[name=\"options[alter][more_link]\"]": {
+       "checked": true
+      }
+     }
+    }
+   },
+   "more_link_path": {
+    "#type": "textfield",
+    "#title": {
+     "$markup": "More link path"
+    },
+    "#default_value": "",
+    "#description": {
+     "$markup": "This can be an internal Drupal path such as node/add or an external URL such as \"https://www.drupal.org\". You may use the \"Replacement patterns\" above."
+    },
+    "#states": {
+     "visible": {
+      ":input[name=\"options[alter][trim]\"]": {
+       "checked": true
+      },
+      ":input[name=\"options[alter][more_link]\"]": {
+       "checked": true
+      }
+     }
+    }
+   },
+   "html": {
+    "#type": "checkbox",
+    "#title": {
+     "$markup": "Field can contain HTML"
+    },
+    "#description": {
+     "$markup": "An HTML corrector will be run to ensure HTML tags are properly closed after trimming."
+    },
+    "#default_value": false,
+    "#states": {
+     "visible": {
+      ":input[name=\"options[alter][trim]\"]": {
+       "checked": true
+      }
+     }
+    }
+   },
+   "strip_tags": {
+    "#type": "checkbox",
+    "#title": {
+     "$markup": "Strip HTML tags"
+    },
+    "#default_value": false
+   },
+   "preserve_tags": {
+    "#type": "textfield",
+    "#title": {
+     "$markup": "Preserve certain tags"
+    },
+    "#description": {
+     "$markup": "List the tags that need to be preserved during the stripping process. example &quot;&lt;p&gt; &lt;br&gt;&quot; which will preserve all p and br elements"
+    },
+    "#default_value": "",
+    "#states": {
+     "visible": {
+      ":input[name=\"options[alter][strip_tags]\"]": {
+       "checked": true
+      }
+     }
+    }
+   },
+   "trim_whitespace": {
+    "#type": "checkbox",
+    "#title": {
+     "$markup": "Remove whitespace"
+    },
+    "#default_value": false
+   },
+   "nl2br": {
+    "#type": "checkbox",
+    "#title": {
+     "$markup": "Convert newlines to HTML &lt;br&gt; tags"
+    },
+    "#default_value": false
+   }
+  },
+  "empty_field_behavior": {
+   "#type": "details",
+   "#title": {
+    "$markup": "No results behavior"
+   },
+   "#weight": 100
+  },
+  "empty": {
+   "#type": "textarea",
+   "#title": {
+    "$markup": "No results text"
+   },
+   "#default_value": "",
+   "#description": {
+    "$markup": "Provide text to display if this field contains an empty result. You may include HTML. You may enter data from this view as per the \"Replacement patterns\" in the \"Rewrite Results\" section above."
+   },
+   "#fieldset": "empty_field_behavior"
+  },
+  "empty_zero": {
+   "#type": "checkbox",
+   "#title": {
+    "$markup": "Count the number 0 as empty"
+   },
+   "#default_value": false,
+   "#description": {
+    "$markup": "Enable to display the \"no results text\" if the field contains the number 0."
+   },
+   "#fieldset": "empty_field_behavior"
+  },
+  "hide_empty": {
+   "#type": "checkbox",
+   "#title": {
+    "$markup": "Hide if empty"
+   },
+   "#default_value": false,
+   "#description": {
+    "$markup": "Enable to hide this field if it is empty. Note that the field label or rewritten output may still be displayed. To hide labels, check the style or row style settings for empty fields. To hide rewritten content, check the \"Hide rewriting if empty\" checkbox."
+   },
+   "#fieldset": "empty_field_behavior"
+  },
+  "hide_alter_empty": {
+   "#type": "checkbox",
+   "#title": {
+    "$markup": "Hide rewriting if empty"
+   },
+   "#default_value": true,
+   "#description": {
+    "$markup": "Do not display rewritten content if this field is empty."
+   },
+   "#fieldset": "empty_field_behavior"
+  }
+ },
+ "cases": {
+  "custom": {
+   "plugin": "custom",
+   "item": {
+    "id": "nothing",
+    "table": "views",
+    "field": "nothing",
+    "plugin_id": "custom"
+   },
+   "definition": null,
+   "diff": [
+    [
+     "~",
+     "/#pre_render",
+     [
+      "::preRenderAddFieldsetMarkup",
+      "::preRenderAddFieldsetMarkup",
+      "::preRenderCustomForm"
+     ]
+    ],
+    [
+     "~",
+     "/label/#default_value/$markup",
+     "Custom text"
+    ],
+    [
+     "-",
+     "/alter/alter_text",
+     null
+    ],
+    [
+     "-",
+     "/alter/text/#states",
+     null
+    ],
+    [
+     "~",
+     "/alter/help/#value/2/#items",
+     [
+      "{{ nothing }} == Custom text"
+     ]
+    ],
+    [
+     "-",
+     "/alter/help/#states",
+     null
+    ],
+    [
+     "~",
+     "/hide_alter_empty/#default_value",
+     false
+    ]
+   ],
+   "keys": [
+    "#pre_render",
+    "fieldsets",
+    "admin_label",
+    "more",
+    "custom_label",
+    "label",
+    "element_label_colon",
+    "exclude",
+    "style_settings",
+    "element_type_enable",
+    "element_type",
+    "element_class_enable",
+    "element_class",
+    "element_label_type_enable",
+    "element_label_type",
+    "element_label_class_enable",
+    "element_label_class",
+    "element_wrapper_type_enable",
+    "element_wrapper_type",
+    "element_wrapper_class_enable",
+    "element_wrapper_class",
+    "element_default_classes",
+    "alter",
+    "empty_field_behavior",
+    "empty",
+    "empty_zero",
+    "hide_empty",
+    "hide_alter_empty"
+   ]
+  },
+  "custom-set": {
+   "plugin": "custom",
+   "item": {
+    "alter": {
+     "text": "<b>{{ title }}</b>"
+    },
+    "hide_alter_empty": true,
+    "id": "nothing",
+    "table": "views",
+    "field": "nothing",
+    "plugin_id": "custom"
+   },
+   "definition": null,
+   "diff": [
+    [
+     "~",
+     "/#pre_render",
+     [
+      "::preRenderAddFieldsetMarkup",
+      "::preRenderAddFieldsetMarkup",
+      "::preRenderCustomForm"
+     ]
+    ],
+    [
+     "~",
+     "/label/#default_value/$markup",
+     "Custom text"
+    ],
+    [
+     "-",
+     "/alter/alter_text",
+     null
+    ],
+    [
+     "~",
+     "/alter/text/#default_value",
+     "<b>{{ title }}</b>"
+    ],
+    [
+     "-",
+     "/alter/text/#states",
+     null
+    ],
+    [
+     "~",
+     "/alter/help/#value/2/#items",
+     [
+      "{{ nothing }} == Custom text"
+     ]
+    ],
+    [
+     "-",
+     "/alter/help/#states",
+     null
+    ]
+   ],
+   "keys": [
+    "#pre_render",
+    "fieldsets",
+    "admin_label",
+    "more",
+    "custom_label",
+    "label",
+    "element_label_colon",
+    "exclude",
+    "style_settings",
+    "element_type_enable",
+    "element_type",
+    "element_class_enable",
+    "element_class",
+    "element_label_type_enable",
+    "element_label_type",
+    "element_label_class_enable",
+    "element_label_class",
+    "element_wrapper_type_enable",
+    "element_wrapper_type",
+    "element_wrapper_class_enable",
+    "element_wrapper_class",
+    "element_default_classes",
+    "alter",
+    "empty_field_behavior",
+    "empty",
+    "empty_zero",
+    "hide_empty",
+    "hide_alter_empty"
+   ]
+  },
+  "counter": {
+   "plugin": "counter",
+   "item": {
+    "id": "counter",
+    "table": "views",
+    "field": "counter",
+    "plugin_id": "counter"
+   },
+   "definition": null,
+   "diff": [
+    [
+     "~",
+     "/label/#default_value/$markup",
+     "View result counter"
+    ],
+    [
+     "~",
+     "/alter/help/#value/2/#items",
+     [
+      "{{ counter }} == View result counter"
+     ]
+    ],
+    [
+     "+",
+     "/counter_start",
+     {
+      "#type": "textfield",
+      "#title": {
+       "$markup": "Starting value"
+      },
+      "#default_value": 1,
+      "#description": {
+       "$markup": "Specify the number the counter should start at."
+      },
+      "#size": 2
+     }
+    ]
+   ],
+   "keys": [
+    "counter_start",
+    "#pre_render",
+    "fieldsets",
+    "admin_label",
+    "more",
+    "custom_label",
+    "label",
+    "element_label_colon",
+    "exclude",
+    "style_settings",
+    "element_type_enable",
+    "element_type",
+    "element_class_enable",
+    "element_class",
+    "element_label_type_enable",
+    "element_label_type",
+    "element_label_class_enable",
+    "element_label_class",
+    "element_wrapper_type_enable",
+    "element_wrapper_type",
+    "element_wrapper_class_enable",
+    "element_wrapper_class",
+    "element_default_classes",
+    "alter",
+    "empty_field_behavior",
+    "empty",
+    "empty_zero",
+    "hide_empty",
+    "hide_alter_empty"
+   ]
+  },
+  "counter-set": {
+   "plugin": "counter",
+   "item": {
+    "counter_start": "5",
+    "id": "counter",
+    "table": "views",
+    "field": "counter",
+    "plugin_id": "counter"
+   },
+   "definition": null,
+   "diff": [
+    [
+     "~",
+     "/label/#default_value/$markup",
+     "View result counter"
+    ],
+    [
+     "~",
+     "/alter/help/#value/2/#items",
+     [
+      "{{ counter }} == View result counter"
+     ]
+    ],
+    [
+     "+",
+     "/counter_start",
+     {
+      "#type": "textfield",
+      "#title": {
+       "$markup": "Starting value"
+      },
+      "#default_value": "5",
+      "#description": {
+       "$markup": "Specify the number the counter should start at."
+      },
+      "#size": 2
+     }
+    ]
+   ],
+   "keys": [
+    "counter_start",
+    "#pre_render",
+    "fieldsets",
+    "admin_label",
+    "more",
+    "custom_label",
+    "label",
+    "element_label_colon",
+    "exclude",
+    "style_settings",
+    "element_type_enable",
+    "element_type",
+    "element_class_enable",
+    "element_class",
+    "element_label_type_enable",
+    "element_label_type",
+    "element_label_class_enable",
+    "element_label_class",
+    "element_wrapper_type_enable",
+    "element_wrapper_type",
+    "element_wrapper_class_enable",
+    "element_wrapper_class",
+    "element_default_classes",
+    "alter",
+    "empty_field_behavior",
+    "empty",
+    "empty_zero",
+    "hide_empty",
+    "hide_alter_empty"
+   ]
+  },
+  "dropbutton": {
+   "plugin": "dropbutton",
+   "item": {
+    "id": "dropbutton",
+    "table": "views",
+    "field": "dropbutton",
+    "plugin_id": "dropbutton"
+   },
+   "definition": null,
+   "diff": [
+    [
+     "~",
+     "/label/#default_value/$markup",
+     "Dropbutton"
+    ],
+    [
+     "~",
+     "/alter/help/#value/2/#items",
+     [
+      "{{ dropbutton }} == Dropbutton"
+     ]
+    ],
+    [
+     "+",
+     "/fields",
+     {
+      "#type": "checkboxes",
+      "#title": {
+       "$markup": "Fields"
+      },
+      "#description": {
+       "$markup": "Fields to be included as links."
+      },
+      "#options": [],
+      "#default_value": []
+     }
+    ],
+    [
+     "+",
+     "/destination",
+     {
+      "#type": "checkbox",
+      "#title": {
+       "$markup": "Include destination"
+      },
+      "#description": {
+       "$markup": "Include a \"destination\" parameter in the link to return the user to the original view upon completing the link action."
+      },
+      "#default_value": true
+     }
+    ]
+   ],
+   "keys": [
+    "#pre_render",
+    "fieldsets",
+    "admin_label",
+    "more",
+    "custom_label",
+    "label",
+    "element_label_colon",
+    "exclude",
+    "style_settings",
+    "element_type_enable",
+    "element_type",
+    "element_class_enable",
+    "element_class",
+    "element_label_type_enable",
+    "element_label_type",
+    "element_label_class_enable",
+    "element_label_class",
+    "element_wrapper_type_enable",
+    "element_wrapper_type",
+    "element_wrapper_class_enable",
+    "element_wrapper_class",
+    "element_default_classes",
+    "alter",
+    "empty_field_behavior",
+    "empty",
+    "empty_zero",
+    "hide_empty",
+    "hide_alter_empty",
+    "fields",
+    "destination"
+   ]
+  },
+  "dropbutton-set": {
+   "plugin": "dropbutton",
+   "item": {
+    "fields": {
+     "title": "title",
+     "type": 0
+    },
+    "destination": false,
+    "id": "dropbutton",
+    "table": "views",
+    "field": "dropbutton",
+    "plugin_id": "dropbutton"
+   },
+   "definition": null,
+   "diff": [
+    [
+     "~",
+     "/label/#default_value/$markup",
+     "Dropbutton"
+    ],
+    [
+     "~",
+     "/alter/help/#value/2/#items",
+     [
+      "{{ dropbutton }} == Dropbutton"
+     ]
+    ],
+    [
+     "+",
+     "/fields",
+     {
+      "#type": "checkboxes",
+      "#title": {
+       "$markup": "Fields"
+      },
+      "#description": {
+       "$markup": "Fields to be included as links."
+      },
+      "#options": [],
+      "#default_value": {
+       "title": "title",
+       "type": 0
+      }
+     }
+    ],
+    [
+     "+",
+     "/destination",
+     {
+      "#type": "checkbox",
+      "#title": {
+       "$markup": "Include destination"
+      },
+      "#description": {
+       "$markup": "Include a \"destination\" parameter in the link to return the user to the original view upon completing the link action."
+      },
+      "#default_value": false
+     }
+    ]
+   ],
+   "keys": [
+    "#pre_render",
+    "fieldsets",
+    "admin_label",
+    "more",
+    "custom_label",
+    "label",
+    "element_label_colon",
+    "exclude",
+    "style_settings",
+    "element_type_enable",
+    "element_type",
+    "element_class_enable",
+    "element_class",
+    "element_label_type_enable",
+    "element_label_type",
+    "element_label_class_enable",
+    "element_label_class",
+    "element_wrapper_type_enable",
+    "element_wrapper_type",
+    "element_wrapper_class_enable",
+    "element_wrapper_class",
+    "element_default_classes",
+    "alter",
+    "empty_field_behavior",
+    "empty",
+    "empty_zero",
+    "hide_empty",
+    "hide_alter_empty",
+    "fields",
+    "destination"
+   ]
+  },
+  "entity_link": {
+   "plugin": "entity_link",
+   "item": {
+    "id": "view_node",
+    "table": "node",
+    "field": "view_node",
+    "plugin_id": "entity_link"
+   },
+   "definition": null,
+   "diff": [
+    [
+     "~",
+     "/label/#default_value/$markup",
+     "Link to Content"
+    ],
+    [
+     "+",
+     "/alter/path/#access",
+     false
+    ],
+    [
+     "+",
+     "/alter/external/#access",
+     false
+    ],
+    [
+     "~",
+     "/alter/help/#value/2/#items",
+     [
+      "{{ view_node }} == Link to Content"
+     ]
+    ],
+    [
+     "+",
+     "/alter/query",
+     {
+      "#access": false
+     }
+    ],
+    [
+     "+",
+     "/output_url_as_text",
+     {
+      "#type": "checkbox",
+      "#title": {
+       "$markup": "Output the URL as text"
+      },
+      "#default_value": false
+     }
+    ],
+    [
+     "+",
+     "/absolute",
+     {
+      "#type": "checkbox",
+      "#title": {
+       "$markup": "Use absolute link (begins with \"http://\")"
+      },
+      "#default_value": false,
+      "#description": {
+       "$markup": "Enable this option to output an absolute link. Required if you want to use the path as a link destination."
+      }
+     }
+    ],
+    [
+     "+",
+     "/text",
+     {
+      "#type": "textfield",
+      "#title": {
+       "$markup": "Text to display"
+      },
+      "#default_value": {
+       "$markup": "view"
+      },
+      "#states": {
+       "visible": {
+        ":input[name=\"options[output_url_as_text]\"]": {
+         "checked": false
+        }
+       }
+      }
+     }
+    ]
+   ],
+   "keys": [
+    "output_url_as_text",
+    "absolute",
+    "text",
+    "#pre_render",
+    "fieldsets",
+    "admin_label",
+    "more",
+    "custom_label",
+    "label",
+    "element_label_colon",
+    "exclude",
+    "style_settings",
+    "element_type_enable",
+    "element_type",
+    "element_class_enable",
+    "element_class",
+    "element_label_type_enable",
+    "element_label_type",
+    "element_label_class_enable",
+    "element_label_class",
+    "element_wrapper_type_enable",
+    "element_wrapper_type",
+    "element_wrapper_class_enable",
+    "element_wrapper_class",
+    "element_default_classes",
+    "alter",
+    "empty_field_behavior",
+    "empty",
+    "empty_zero",
+    "hide_empty",
+    "hide_alter_empty"
+   ]
+  },
+  "entity_link-set": {
+   "plugin": "entity_link",
+   "item": {
+    "text": "Open",
+    "output_url_as_text": true,
+    "absolute": true,
+    "id": "view_node",
+    "table": "node",
+    "field": "view_node",
+    "plugin_id": "entity_link"
+   },
+   "definition": null,
+   "diff": [
+    [
+     "~",
+     "/label/#default_value/$markup",
+     "Link to Content"
+    ],
+    [
+     "+",
+     "/alter/path/#access",
+     false
+    ],
+    [
+     "+",
+     "/alter/external/#access",
+     false
+    ],
+    [
+     "~",
+     "/alter/help/#value/2/#items",
+     [
+      "{{ view_node }} == Link to Content"
+     ]
+    ],
+    [
+     "+",
+     "/alter/query",
+     {
+      "#access": false
+     }
+    ],
+    [
+     "+",
+     "/output_url_as_text",
+     {
+      "#type": "checkbox",
+      "#title": {
+       "$markup": "Output the URL as text"
+      },
+      "#default_value": true
+     }
+    ],
+    [
+     "+",
+     "/absolute",
+     {
+      "#type": "checkbox",
+      "#title": {
+       "$markup": "Use absolute link (begins with \"http://\")"
+      },
+      "#default_value": true,
+      "#description": {
+       "$markup": "Enable this option to output an absolute link. Required if you want to use the path as a link destination."
+      }
+     }
+    ],
+    [
+     "+",
+     "/text",
+     {
+      "#type": "textfield",
+      "#title": {
+       "$markup": "Text to display"
+      },
+      "#default_value": "Open",
+      "#states": {
+       "visible": {
+        ":input[name=\"options[output_url_as_text]\"]": {
+         "checked": false
+        }
+       }
+      }
+     }
+    ]
+   ],
+   "keys": [
+    "output_url_as_text",
+    "absolute",
+    "text",
+    "#pre_render",
+    "fieldsets",
+    "admin_label",
+    "more",
+    "custom_label",
+    "label",
+    "element_label_colon",
+    "exclude",
+    "style_settings",
+    "element_type_enable",
+    "element_type",
+    "element_class_enable",
+    "element_class",
+    "element_label_type_enable",
+    "element_label_type",
+    "element_label_class_enable",
+    "element_label_class",
+    "element_wrapper_type_enable",
+    "element_wrapper_type",
+    "element_wrapper_class_enable",
+    "element_wrapper_class",
+    "element_default_classes",
+    "alter",
+    "empty_field_behavior",
+    "empty",
+    "empty_zero",
+    "hide_empty",
+    "hide_alter_empty"
+   ]
+  },
+  "entity_link_edit": {
+   "plugin": "entity_link_edit",
+   "item": {
+    "id": "edit_node",
+    "table": "node",
+    "field": "edit_node",
+    "plugin_id": "entity_link_edit"
+   },
+   "definition": null,
+   "diff": [
+    [
+     "~",
+     "/label/#default_value/$markup",
+     "Link to edit Content"
+    ],
+    [
+     "+",
+     "/alter/path/#access",
+     false
+    ],
+    [
+     "+",
+     "/alter/external/#access",
+     false
+    ],
+    [
+     "~",
+     "/alter/help/#value/2/#items",
+     [
+      "{{ edit_node }} == Link to edit Content"
+     ]
+    ],
+    [
+     "+",
+     "/alter/query",
+     {
+      "#access": false
+     }
+    ],
+    [
+     "+",
+     "/output_url_as_text",
+     {
+      "#type": "checkbox",
+      "#title": {
+       "$markup": "Output the URL as text"
+      },
+      "#default_value": false
+     }
+    ],
+    [
+     "+",
+     "/absolute",
+     {
+      "#type": "checkbox",
+      "#title": {
+       "$markup": "Use absolute link (begins with \"http://\")"
+      },
+      "#default_value": false,
+      "#description": {
+       "$markup": "Enable this option to output an absolute link. Required if you want to use the path as a link destination."
+      }
+     }
+    ],
+    [
+     "+",
+     "/text",
+     {
+      "#type": "textfield",
+      "#title": {
+       "$markup": "Text to display"
+      },
+      "#default_value": {
+       "$markup": "edit"
+      },
+      "#states": {
+       "visible": {
+        ":input[name=\"options[output_url_as_text]\"]": {
+         "checked": false
+        }
+       }
+      }
+     }
+    ]
+   ],
+   "keys": [
+    "output_url_as_text",
+    "absolute",
+    "text",
+    "#pre_render",
+    "fieldsets",
+    "admin_label",
+    "more",
+    "custom_label",
+    "label",
+    "element_label_colon",
+    "exclude",
+    "style_settings",
+    "element_type_enable",
+    "element_type",
+    "element_class_enable",
+    "element_class",
+    "element_label_type_enable",
+    "element_label_type",
+    "element_label_class_enable",
+    "element_label_class",
+    "element_wrapper_type_enable",
+    "element_wrapper_type",
+    "element_wrapper_class_enable",
+    "element_wrapper_class",
+    "element_default_classes",
+    "alter",
+    "empty_field_behavior",
+    "empty",
+    "empty_zero",
+    "hide_empty",
+    "hide_alter_empty"
+   ]
+  },
+  "entity_link_delete": {
+   "plugin": "entity_link_delete",
+   "item": {
+    "id": "delete_node",
+    "table": "node",
+    "field": "delete_node",
+    "plugin_id": "entity_link_delete"
+   },
+   "definition": null,
+   "diff": [
+    [
+     "~",
+     "/label/#default_value/$markup",
+     "Link to delete Content"
+    ],
+    [
+     "+",
+     "/alter/path/#access",
+     false
+    ],
+    [
+     "+",
+     "/alter/external/#access",
+     false
+    ],
+    [
+     "~",
+     "/alter/help/#value/2/#items",
+     [
+      "{{ delete_node }} == Link to delete Content"
+     ]
+    ],
+    [
+     "+",
+     "/alter/query",
+     {
+      "#access": false
+     }
+    ],
+    [
+     "+",
+     "/output_url_as_text",
+     {
+      "#type": "checkbox",
+      "#title": {
+       "$markup": "Output the URL as text"
+      },
+      "#default_value": false
+     }
+    ],
+    [
+     "+",
+     "/absolute",
+     {
+      "#type": "checkbox",
+      "#title": {
+       "$markup": "Use absolute link (begins with \"http://\")"
+      },
+      "#default_value": false,
+      "#description": {
+       "$markup": "Enable this option to output an absolute link. Required if you want to use the path as a link destination."
+      }
+     }
+    ],
+    [
+     "+",
+     "/text",
+     {
+      "#type": "textfield",
+      "#title": {
+       "$markup": "Text to display"
+      },
+      "#default_value": {
+       "$markup": "delete"
+      },
+      "#states": {
+       "visible": {
+        ":input[name=\"options[output_url_as_text]\"]": {
+         "checked": false
+        }
+       }
+      }
+     }
+    ]
+   ],
+   "keys": [
+    "output_url_as_text",
+    "absolute",
+    "text",
+    "#pre_render",
+    "fieldsets",
+    "admin_label",
+    "more",
+    "custom_label",
+    "label",
+    "element_label_colon",
+    "exclude",
+    "style_settings",
+    "element_type_enable",
+    "element_type",
+    "element_class_enable",
+    "element_class",
+    "element_label_type_enable",
+    "element_label_type",
+    "element_label_class_enable",
+    "element_label_class",
+    "element_wrapper_type_enable",
+    "element_wrapper_type",
+    "element_wrapper_class_enable",
+    "element_wrapper_class",
+    "element_default_classes",
+    "alter",
+    "empty_field_behavior",
+    "empty",
+    "empty_zero",
+    "hide_empty",
+    "hide_alter_empty"
+   ]
+  },
+  "entity_operations": {
+   "plugin": "entity_operations",
+   "item": {
+    "id": "operations",
+    "table": "node",
+    "field": "operations",
+    "plugin_id": "entity_operations"
+   },
+   "definition": null,
+   "diff": [
+    [
+     "~",
+     "/label/#default_value/$markup",
+     "Operations links"
+    ],
+    [
+     "~",
+     "/alter/help/#value/2/#items",
+     [
+      "{{ node_bulk_form }} == Node operations bulk form",
+      "{{ title }} == ",
+      "{{ type }} == ",
+      "{{ name }} == ",
+      "{{ status }} == ",
+      "{{ changed }} == ",
+      "{{ langcode }} == ",
+      "{{ operations }} == Operations links"
+     ]
+    ],
+    [
+     "+",
+     "/destination",
+     {
+      "#type": "checkbox",
+      "#title": {
+       "$markup": "Include destination"
+      },
+      "#description": {
+       "$markup": "Enforce a <code>destination</code> parameter in the link to return the user to the original view upon completing the link action. Most operations include a destination by default and this setting is no longer needed."
+      },
+      "#default_value": false
+     }
+    ]
+   ],
+   "keys": [
+    "#pre_render",
+    "fieldsets",
+    "admin_label",
+    "more",
+    "custom_label",
+    "label",
+    "element_label_colon",
+    "exclude",
+    "style_settings",
+    "element_type_enable",
+    "element_type",
+    "element_class_enable",
+    "element_class",
+    "element_label_type_enable",
+    "element_label_type",
+    "element_label_class_enable",
+    "element_label_class",
+    "element_wrapper_type_enable",
+    "element_wrapper_type",
+    "element_wrapper_class_enable",
+    "element_wrapper_class",
+    "element_default_classes",
+    "alter",
+    "empty_field_behavior",
+    "empty",
+    "empty_zero",
+    "hide_empty",
+    "hide_alter_empty",
+    "destination"
+   ]
+  },
+  "entity_operations-set": {
+   "plugin": "entity_operations",
+   "item": {
+    "destination": true,
+    "id": "operations",
+    "table": "node",
+    "field": "operations",
+    "plugin_id": "entity_operations"
+   },
+   "definition": null,
+   "diff": [
+    [
+     "~",
+     "/label/#default_value/$markup",
+     "Operations links"
+    ],
+    [
+     "~",
+     "/alter/help/#value/2/#items",
+     [
+      "{{ node_bulk_form }} == Node operations bulk form",
+      "{{ title }} == ",
+      "{{ type }} == ",
+      "{{ name }} == ",
+      "{{ status }} == ",
+      "{{ changed }} == ",
+      "{{ langcode }} == ",
+      "{{ operations }} == Operations links"
+     ]
+    ],
+    [
+     "+",
+     "/destination",
+     {
+      "#type": "checkbox",
+      "#title": {
+       "$markup": "Include destination"
+      },
+      "#description": {
+       "$markup": "Enforce a <code>destination</code> parameter in the link to return the user to the original view upon completing the link action. Most operations include a destination by default and this setting is no longer needed."
+      },
+      "#default_value": true
+     }
+    ]
+   ],
+   "keys": [
+    "#pre_render",
+    "fieldsets",
+    "admin_label",
+    "more",
+    "custom_label",
+    "label",
+    "element_label_colon",
+    "exclude",
+    "style_settings",
+    "element_type_enable",
+    "element_type",
+    "element_class_enable",
+    "element_class",
+    "element_label_type_enable",
+    "element_label_type",
+    "element_label_class_enable",
+    "element_label_class",
+    "element_wrapper_type_enable",
+    "element_wrapper_type",
+    "element_wrapper_class_enable",
+    "element_wrapper_class",
+    "element_default_classes",
+    "alter",
+    "empty_field_behavior",
+    "empty",
+    "empty_zero",
+    "hide_empty",
+    "hide_alter_empty",
+    "destination"
+   ]
+  },
+  "boolean": {
+   "plugin": "boolean",
+   "item": {
+    "id": "status",
+    "table": "node_field_data",
+    "field": "status",
+    "plugin_id": "boolean"
+   },
+   "definition": {
+    "id": "boolean"
+   },
+   "diff": [
+    [
+     "~",
+     "/label/#default_value/$markup",
+     "Published"
+    ],
+    [
+     "~",
+     "/alter/help/#value/2/#items",
+     [
+      "{{ node_bulk_form }} == Node operations bulk form",
+      "{{ title }} == ",
+      "{{ type }} == ",
+      "{{ name }} == ",
+      "{{ status }} == Published"
+     ]
+    ],
+    [
+     "+",
+     "/type",
+     {
+      "#type": "select",
+      "#title": {
+       "$markup": "Output format"
+      },
+      "#options": {
+       "yes-no": "Yes/No",
+       "true-false": "True/False",
+       "on-off": "On/Off",
+       "enabled-disabled": "Enabled/Disabled",
+       "boolean": "1/0",
+       "unicode-yes-no": "✔/✖",
+       "custom": "Custom"
+      },
+      "#default_value": "yes-no"
+     }
+    ],
+    [
+     "+",
+     "/type_custom_true",
+     {
+      "#type": "textfield",
+      "#title": {
+       "$markup": "Custom output for TRUE"
+      },
+      "#default_value": "",
+      "#states": {
+       "visible": {
+        "select[name=\"options[type]\"]": {
+         "value": "custom"
+        }
+       }
+      }
+     }
+    ],
+    [
+     "+",
+     "/type_custom_false",
+     {
+      "#type": "textfield",
+      "#title": {
+       "$markup": "Custom output for FALSE"
+      },
+      "#default_value": "",
+      "#states": {
+       "visible": {
+        "select[name=\"options[type]\"]": {
+         "value": "custom"
+        }
+       }
+      }
+     }
+    ],
+    [
+     "+",
+     "/not",
+     {
+      "#type": "checkbox",
+      "#title": {
+       "$markup": "Reverse"
+      },
+      "#description": {
+       "$markup": "If checked, true will be displayed as false."
+      },
+      "#default_value": false
+     }
+    ]
+   ],
+   "keys": [
+    "type",
+    "type_custom_true",
+    "type_custom_false",
+    "not",
+    "#pre_render",
+    "fieldsets",
+    "admin_label",
+    "more",
+    "custom_label",
+    "label",
+    "element_label_colon",
+    "exclude",
+    "style_settings",
+    "element_type_enable",
+    "element_type",
+    "element_class_enable",
+    "element_class",
+    "element_label_type_enable",
+    "element_label_type",
+    "element_label_class_enable",
+    "element_label_class",
+    "element_wrapper_type_enable",
+    "element_wrapper_type",
+    "element_wrapper_class_enable",
+    "element_wrapper_class",
+    "element_default_classes",
+    "alter",
+    "empty_field_behavior",
+    "empty",
+    "empty_zero",
+    "hide_empty",
+    "hide_alter_empty"
+   ]
+  },
+  "boolean-set": {
+   "plugin": "boolean",
+   "item": {
+    "type": "custom",
+    "type_custom_true": "Live",
+    "type_custom_false": "Draft",
+    "not": true,
+    "id": "status",
+    "table": "node_field_data",
+    "field": "status",
+    "plugin_id": "boolean"
+   },
+   "definition": {
+    "id": "boolean"
+   },
+   "diff": [
+    [
+     "~",
+     "/label/#default_value/$markup",
+     "Published"
+    ],
+    [
+     "~",
+     "/alter/help/#value/2/#items",
+     [
+      "{{ node_bulk_form }} == Node operations bulk form",
+      "{{ title }} == ",
+      "{{ type }} == ",
+      "{{ name }} == ",
+      "{{ status }} == Published"
+     ]
+    ],
+    [
+     "+",
+     "/type",
+     {
+      "#type": "select",
+      "#title": {
+       "$markup": "Output format"
+      },
+      "#options": {
+       "yes-no": "Yes/No",
+       "true-false": "True/False",
+       "on-off": "On/Off",
+       "enabled-disabled": "Enabled/Disabled",
+       "boolean": "1/0",
+       "unicode-yes-no": "✔/✖",
+       "custom": "Custom"
+      },
+      "#default_value": "custom"
+     }
+    ],
+    [
+     "+",
+     "/type_custom_true",
+     {
+      "#type": "textfield",
+      "#title": {
+       "$markup": "Custom output for TRUE"
+      },
+      "#default_value": "Live",
+      "#states": {
+       "visible": {
+        "select[name=\"options[type]\"]": {
+         "value": "custom"
+        }
+       }
+      }
+     }
+    ],
+    [
+     "+",
+     "/type_custom_false",
+     {
+      "#type": "textfield",
+      "#title": {
+       "$markup": "Custom output for FALSE"
+      },
+      "#default_value": "Draft",
+      "#states": {
+       "visible": {
+        "select[name=\"options[type]\"]": {
+         "value": "custom"
+        }
+       }
+      }
+     }
+    ],
+    [
+     "+",
+     "/not",
+     {
+      "#type": "checkbox",
+      "#title": {
+       "$markup": "Reverse"
+      },
+      "#description": {
+       "$markup": "If checked, true will be displayed as false."
+      },
+      "#default_value": true
+     }
+    ]
+   ],
+   "keys": [
+    "type",
+    "type_custom_true",
+    "type_custom_false",
+    "not",
+    "#pre_render",
+    "fieldsets",
+    "admin_label",
+    "more",
+    "custom_label",
+    "label",
+    "element_label_colon",
+    "exclude",
+    "style_settings",
+    "element_type_enable",
+    "element_type",
+    "element_class_enable",
+    "element_class",
+    "element_label_type_enable",
+    "element_label_type",
+    "element_label_class_enable",
+    "element_label_class",
+    "element_wrapper_type_enable",
+    "element_wrapper_type",
+    "element_wrapper_class_enable",
+    "element_wrapper_class",
+    "element_default_classes",
+    "alter",
+    "empty_field_behavior",
+    "empty",
+    "empty_zero",
+    "hide_empty",
+    "hide_alter_empty"
+   ]
+  },
+  "markup": {
+   "plugin": "markup",
+   "item": {
+    "id": "title",
+    "table": "node_field_data",
+    "field": "title",
+    "plugin_id": "markup"
+   },
+   "definition": {
+    "id": "markup",
+    "format": "basic_html"
+   },
+   "diff": [],
+   "keys": [
+    "#pre_render",
+    "fieldsets",
+    "admin_label",
+    "more",
+    "custom_label",
+    "label",
+    "element_label_colon",
+    "exclude",
+    "style_settings",
+    "element_type_enable",
+    "element_type",
+    "element_class_enable",
+    "element_class",
+    "element_label_type_enable",
+    "element_label_type",
+    "element_label_class_enable",
+    "element_label_class",
+    "element_wrapper_type_enable",
+    "element_wrapper_type",
+    "element_wrapper_class_enable",
+    "element_wrapper_class",
+    "element_default_classes",
+    "alter",
+    "empty_field_behavior",
+    "empty",
+    "empty_zero",
+    "hide_empty",
+    "hide_alter_empty"
+   ]
+  },
+  "url": {
+   "plugin": "url",
+   "item": {
+    "id": "title",
+    "table": "node_field_data",
+    "field": "title",
+    "plugin_id": "url"
+   },
+   "definition": {
+    "id": "url"
+   },
+   "diff": [
+    [
+     "+",
+     "/display_as_link",
+     {
+      "#title": {
+       "$markup": "Display as link"
+      },
+      "#type": "checkbox",
+      "#default_value": true
+     }
+    ]
+   ],
+   "keys": [
+    "display_as_link",
+    "#pre_render",
+    "fieldsets",
+    "admin_label",
+    "more",
+    "custom_label",
+    "label",
+    "element_label_colon",
+    "exclude",
+    "style_settings",
+    "element_type_enable",
+    "element_type",
+    "element_class_enable",
+    "element_class",
+    "element_label_type_enable",
+    "element_label_type",
+    "element_label_class_enable",
+    "element_label_class",
+    "element_wrapper_type_enable",
+    "element_wrapper_type",
+    "element_wrapper_class_enable",
+    "element_wrapper_class",
+    "element_default_classes",
+    "alter",
+    "empty_field_behavior",
+    "empty",
+    "empty_zero",
+    "hide_empty",
+    "hide_alter_empty"
+   ]
+  },
+  "url-set": {
+   "plugin": "url",
+   "item": {
+    "display_as_link": false,
+    "id": "title",
+    "table": "node_field_data",
+    "field": "title",
+    "plugin_id": "url"
+   },
+   "definition": {
+    "id": "url"
+   },
+   "diff": [
+    [
+     "+",
+     "/display_as_link",
+     {
+      "#title": {
+       "$markup": "Display as link"
+      },
+      "#type": "checkbox",
+      "#default_value": false
+     }
+    ]
+   ],
+   "keys": [
+    "display_as_link",
+    "#pre_render",
+    "fieldsets",
+    "admin_label",
+    "more",
+    "custom_label",
+    "label",
+    "element_label_colon",
+    "exclude",
+    "style_settings",
+    "element_type_enable",
+    "element_type",
+    "element_class_enable",
+    "element_class",
+    "element_label_type_enable",
+    "element_label_type",
+    "element_label_class_enable",
+    "element_label_class",
+    "element_wrapper_type_enable",
+    "element_wrapper_type",
+    "element_wrapper_class_enable",
+    "element_wrapper_class",
+    "element_default_classes",
+    "alter",
+    "empty_field_behavior",
+    "empty",
+    "empty_zero",
+    "hide_empty",
+    "hide_alter_empty"
+   ]
+  },
+  "date": {
+   "plugin": "date",
+   "item": {
+    "id": "created",
+    "table": "node_field_data",
+    "field": "created",
+    "plugin_id": "date"
+   },
+   "definition": {
+    "id": "date"
+   },
+   "diff": [
+    [
+     "~",
+     "/label/#default_value/$markup",
+     "Authored on"
+    ],
+    [
+     "~",
+     "/alter/help/#value/2/#items",
+     [
+      "{{ created }} == Authored on"
+     ]
+    ],
+    [
+     "+",
+     "/date_format",
+     {
+      "#type": "select",
+      "#title": {
+       "$markup": "Date format"
+      },
+      "#options": {
+       "fallback": {
+        "$markup": "Fallback date format format: Wed, 2 Dec 2026 - 08:26"
+       },
+       "html_date": {
+        "$markup": "HTML Date format: 2026-12-02"
+       },
+       "html_datetime": {
+        "$markup": "HTML Datetime format: 2026-12-02T08:26:40+0000"
+       },
+       "html_month": {
+        "$markup": "HTML Month format: 2026-12"
+       },
+       "html_time": {
+        "$markup": "HTML Time format: 08:26:40"
+       },
+       "html_week": {
+        "$markup": "HTML Week format: 2026-W49"
+       },
+       "html_year": {
+        "$markup": "HTML Year format: 2026"
+       },
+       "html_yearless_date": {
+        "$markup": "HTML Yearless date format: 12-02"
+       },
+       "long": {
+        "$markup": "Default long date format: Wednesday, 2 December 2026 - 08:26"
+       },
+       "medium": {
+        "$markup": "Default medium date format: Wed, 2 Dec 2026 - 08:26"
+       },
+       "short": {
+        "$markup": "Default short date format: 2 Dec 2026 - 08:26"
+       },
+       "custom": {
+        "$markup": "Custom"
+       },
+       "raw time ago": {
+        "$markup": "Time ago"
+       },
+       "time ago": {
+        "$markup": "Time ago (with \"ago\" appended)"
+       },
+       "raw time hence": {
+        "$markup": "Time hence"
+       },
+       "time hence": {
+        "$markup": "Time hence (with \"hence\" appended)"
+       },
+       "raw time span": {
+        "$markup": "Time span (future dates have \"-\" prepended)"
+       },
+       "inverse time span": {
+        "$markup": "Time span (past dates have \"-\" prepended)"
+       },
+       "time span": {
+        "$markup": "Time span (with \"ago/hence\" appended)"
+       }
+      },
+      "#default_value": "small"
+     }
+    ],
+    [
+     "+",
+     "/custom_date_format",
+     {
+      "#type": "textfield",
+      "#title": {
+       "$markup": "Custom date format"
+      },
+      "#description": {
+       "$markup": "If \"Custom\", see <a href=\"https://www.php.net/manual/datetime.format.php#refsect1-datetime.format-parameters\" target=\"_blank\">the PHP docs</a> for date formats. Otherwise, enter the number of different time units to display, which defaults to 2."
+      },
+      "#default_value": "",
+      "#states": {
+       "visible": [
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "custom"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "raw time ago"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "time ago"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "raw time hence"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "time hence"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "raw time span"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "time span"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "raw time span"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "inverse time span"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "time span"
+         }
+        }
+       ]
+      }
+     }
+    ],
+    [
+     "+",
+     "/timezone",
+     {
+      "#type": "select",
+      "#title": {
+       "$markup": "Timezone"
+      },
+      "#description": {
+       "$markup": "Timezone to be used for date output."
+      },
+      "#options": "$timezones",
+      "#default_value": "",
+      "#states": {
+       "visible": [
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "custom"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "fallback"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "html_date"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "html_datetime"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "html_month"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "html_time"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "html_week"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "html_year"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "html_yearless_date"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "long"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "medium"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "short"
+         }
+        }
+       ]
+      }
+     }
+    ]
+   ],
+   "keys": [
+    "date_format",
+    "custom_date_format",
+    "timezone",
+    "#pre_render",
+    "fieldsets",
+    "admin_label",
+    "more",
+    "custom_label",
+    "label",
+    "element_label_colon",
+    "exclude",
+    "style_settings",
+    "element_type_enable",
+    "element_type",
+    "element_class_enable",
+    "element_class",
+    "element_label_type_enable",
+    "element_label_type",
+    "element_label_class_enable",
+    "element_label_class",
+    "element_wrapper_type_enable",
+    "element_wrapper_type",
+    "element_wrapper_class_enable",
+    "element_wrapper_class",
+    "element_default_classes",
+    "alter",
+    "empty_field_behavior",
+    "empty",
+    "empty_zero",
+    "hide_empty",
+    "hide_alter_empty"
+   ]
+  },
+  "date-set": {
+   "plugin": "date",
+   "item": {
+    "date_format": "custom",
+    "custom_date_format": "Y-m",
+    "timezone": "Europe/Paris",
+    "id": "created",
+    "table": "node_field_data",
+    "field": "created",
+    "plugin_id": "date"
+   },
+   "definition": {
+    "id": "date"
+   },
+   "diff": [
+    [
+     "~",
+     "/label/#default_value/$markup",
+     "Authored on"
+    ],
+    [
+     "~",
+     "/alter/help/#value/2/#items",
+     [
+      "{{ created }} == Authored on"
+     ]
+    ],
+    [
+     "+",
+     "/date_format",
+     {
+      "#type": "select",
+      "#title": {
+       "$markup": "Date format"
+      },
+      "#options": {
+       "fallback": {
+        "$markup": "Fallback date format format: Wed, 2 Dec 2026 - 08:26"
+       },
+       "html_date": {
+        "$markup": "HTML Date format: 2026-12-02"
+       },
+       "html_datetime": {
+        "$markup": "HTML Datetime format: 2026-12-02T08:26:40+0000"
+       },
+       "html_month": {
+        "$markup": "HTML Month format: 2026-12"
+       },
+       "html_time": {
+        "$markup": "HTML Time format: 08:26:40"
+       },
+       "html_week": {
+        "$markup": "HTML Week format: 2026-W49"
+       },
+       "html_year": {
+        "$markup": "HTML Year format: 2026"
+       },
+       "html_yearless_date": {
+        "$markup": "HTML Yearless date format: 12-02"
+       },
+       "long": {
+        "$markup": "Default long date format: Wednesday, 2 December 2026 - 08:26"
+       },
+       "medium": {
+        "$markup": "Default medium date format: Wed, 2 Dec 2026 - 08:26"
+       },
+       "short": {
+        "$markup": "Default short date format: 2 Dec 2026 - 08:26"
+       },
+       "custom": {
+        "$markup": "Custom"
+       },
+       "raw time ago": {
+        "$markup": "Time ago"
+       },
+       "time ago": {
+        "$markup": "Time ago (with \"ago\" appended)"
+       },
+       "raw time hence": {
+        "$markup": "Time hence"
+       },
+       "time hence": {
+        "$markup": "Time hence (with \"hence\" appended)"
+       },
+       "raw time span": {
+        "$markup": "Time span (future dates have \"-\" prepended)"
+       },
+       "inverse time span": {
+        "$markup": "Time span (past dates have \"-\" prepended)"
+       },
+       "time span": {
+        "$markup": "Time span (with \"ago/hence\" appended)"
+       }
+      },
+      "#default_value": "custom"
+     }
+    ],
+    [
+     "+",
+     "/custom_date_format",
+     {
+      "#type": "textfield",
+      "#title": {
+       "$markup": "Custom date format"
+      },
+      "#description": {
+       "$markup": "If \"Custom\", see <a href=\"https://www.php.net/manual/datetime.format.php#refsect1-datetime.format-parameters\" target=\"_blank\">the PHP docs</a> for date formats. Otherwise, enter the number of different time units to display, which defaults to 2."
+      },
+      "#default_value": "Y-m",
+      "#states": {
+       "visible": [
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "custom"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "raw time ago"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "time ago"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "raw time hence"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "time hence"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "raw time span"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "time span"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "raw time span"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "inverse time span"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "time span"
+         }
+        }
+       ]
+      }
+     }
+    ],
+    [
+     "+",
+     "/timezone",
+     {
+      "#type": "select",
+      "#title": {
+       "$markup": "Timezone"
+      },
+      "#description": {
+       "$markup": "Timezone to be used for date output."
+      },
+      "#options": "$timezones",
+      "#default_value": "Europe/Paris",
+      "#states": {
+       "visible": [
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "custom"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "fallback"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "html_date"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "html_datetime"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "html_month"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "html_time"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "html_week"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "html_year"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "html_yearless_date"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "long"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "medium"
+         }
+        },
+        {
+         ":input[name=\"options[date_format]\"]": {
+          "value": "short"
+         }
+        }
+       ]
+      }
+     }
+    ]
+   ],
+   "keys": [
+    "date_format",
+    "custom_date_format",
+    "timezone",
+    "#pre_render",
+    "fieldsets",
+    "admin_label",
+    "more",
+    "custom_label",
+    "label",
+    "element_label_colon",
+    "exclude",
+    "style_settings",
+    "element_type_enable",
+    "element_type",
+    "element_class_enable",
+    "element_class",
+    "element_label_type_enable",
+    "element_label_type",
+    "element_label_class_enable",
+    "element_label_class",
+    "element_wrapper_type_enable",
+    "element_wrapper_type",
+    "element_wrapper_class_enable",
+    "element_wrapper_class",
+    "element_default_classes",
+    "alter",
+    "empty_field_behavior",
+    "empty",
+    "empty_zero",
+    "hide_empty",
+    "hide_alter_empty"
+   ]
+  },
+  "numeric": {
+   "plugin": "numeric",
+   "item": {
+    "id": "nid",
+    "table": "node_field_data",
+    "field": "nid",
+    "plugin_id": "numeric"
+   },
+   "definition": {
+    "id": "numeric"
+   },
+   "diff": [
+    [
+     "~",
+     "/label/#default_value/$markup",
+     "ID"
+    ],
+    [
+     "~",
+     "/alter/help/#value/2/#items",
+     [
+      "{{ nid }} == ID"
+     ]
+    ],
+    [
+     "+",
+     "/separator",
+     {
+      "#type": "select",
+      "#title": {
+       "$markup": "Thousands marker"
+      },
+      "#options": {
+       "": {
+        "$markup": "- None -"
+       },
+       ",": {
+        "$markup": "Comma"
+       },
+       " ": {
+        "$markup": "Space"
+       },
+       ".": {
+        "$markup": "Decimal"
+       },
+       "'": {
+        "$markup": "Apostrophe"
+       }
+      },
+      "#default_value": ",",
+      "#description": {
+       "$markup": "What single character to use as the thousands separator."
+      },
+      "#size": 2
+     }
+    ],
+    [
+     "+",
+     "/format_plural",
+     {
+      "#type": "checkbox",
+      "#title": {
+       "$markup": "Format plural"
+      },
+      "#description": {
+       "$markup": "If checked, special handling will be used for plurality."
+      },
+      "#default_value": false
+     }
+    ],
+    [
+     "+",
+     "/format_plural_string",
+     {
+      "#type": "value",
+      "#default_value": "@count\u0003@count"
+     }
+    ],
+    [
+     "+",
+     "/format_plural_values",
+     [
+      {
+       "#type": "textfield",
+       "#title": {
+        "$markup": "Singular form"
+       },
+       "#default_value": "@count",
+       "#description": {
+        "$markup": "Text to use for the singular form, @count will be replaced with the value."
+       },
+       "#states": {
+        "visible": {
+         ":input[name=\"options[format_plural]\"]": {
+          "checked": true
+         }
+        }
+       }
+      },
+      {
+       "#type": "textfield",
+       "#title": {
+        "$markup": "Plural form"
+       },
+       "#default_value": "@count",
+       "#description": {
+        "$markup": "Text to use for the plural form, @count will be replaced with the value."
+       },
+       "#states": {
+        "visible": {
+         ":input[name=\"options[format_plural]\"]": {
+          "checked": true
+         }
+        }
+       }
+      }
+     ]
+    ],
+    [
+     "+",
+     "/prefix",
+     {
+      "#type": "textfield",
+      "#title": {
+       "$markup": "Prefix"
+      },
+      "#default_value": "",
+      "#description": {
+       "$markup": "Text to put before the number, such as currency symbol."
+      }
+     }
+    ],
+    [
+     "+",
+     "/suffix",
+     {
+      "#type": "textfield",
+      "#title": {
+       "$markup": "Suffix"
+      },
+      "#default_value": "",
+      "#description": {
+       "$markup": "Text to put after the number, such as currency symbol."
+      }
+     }
+    ]
+   ],
+   "keys": [
+    "separator",
+    "format_plural",
+    "format_plural_string",
+    "format_plural_values",
+    "prefix",
+    "suffix",
+    "#pre_render",
+    "fieldsets",
+    "admin_label",
+    "more",
+    "custom_label",
+    "label",
+    "element_label_colon",
+    "exclude",
+    "style_settings",
+    "element_type_enable",
+    "element_type",
+    "element_class_enable",
+    "element_class",
+    "element_label_type_enable",
+    "element_label_type",
+    "element_label_class_enable",
+    "element_label_class",
+    "element_wrapper_type_enable",
+    "element_wrapper_type",
+    "element_wrapper_class_enable",
+    "element_wrapper_class",
+    "element_default_classes",
+    "alter",
+    "empty_field_behavior",
+    "empty",
+    "empty_zero",
+    "hide_empty",
+    "hide_alter_empty"
+   ]
+  },
+  "numeric-set": {
+   "plugin": "numeric",
+   "item": {
+    "separator": " ",
+    "format_plural": true,
+    "format_plural_string": "1 item\u0003@count items",
+    "prefix": "#",
+    "suffix": "!",
+    "id": "nid",
+    "table": "node_field_data",
+    "field": "nid",
+    "plugin_id": "numeric"
+   },
+   "definition": {
+    "id": "numeric"
+   },
+   "diff": [
+    [
+     "~",
+     "/label/#default_value/$markup",
+     "ID"
+    ],
+    [
+     "~",
+     "/alter/help/#value/2/#items",
+     [
+      "{{ nid }} == ID"
+     ]
+    ],
+    [
+     "+",
+     "/separator",
+     {
+      "#type": "select",
+      "#title": {
+       "$markup": "Thousands marker"
+      },
+      "#options": {
+       "": {
+        "$markup": "- None -"
+       },
+       ",": {
+        "$markup": "Comma"
+       },
+       " ": {
+        "$markup": "Space"
+       },
+       ".": {
+        "$markup": "Decimal"
+       },
+       "'": {
+        "$markup": "Apostrophe"
+       }
+      },
+      "#default_value": " ",
+      "#description": {
+       "$markup": "What single character to use as the thousands separator."
+      },
+      "#size": 2
+     }
+    ],
+    [
+     "+",
+     "/format_plural",
+     {
+      "#type": "checkbox",
+      "#title": {
+       "$markup": "Format plural"
+      },
+      "#description": {
+       "$markup": "If checked, special handling will be used for plurality."
+      },
+      "#default_value": true
+     }
+    ],
+    [
+     "+",
+     "/format_plural_string",
+     {
+      "#type": "value",
+      "#default_value": "1 item\u0003@count items"
+     }
+    ],
+    [
+     "+",
+     "/format_plural_values",
+     [
+      {
+       "#type": "textfield",
+       "#title": {
+        "$markup": "Singular form"
+       },
+       "#default_value": "1 item",
+       "#description": {
+        "$markup": "Text to use for the singular form, @count will be replaced with the value."
+       },
+       "#states": {
+        "visible": {
+         ":input[name=\"options[format_plural]\"]": {
+          "checked": true
+         }
+        }
+       }
+      },
+      {
+       "#type": "textfield",
+       "#title": {
+        "$markup": "Plural form"
+       },
+       "#default_value": "@count items",
+       "#description": {
+        "$markup": "Text to use for the plural form, @count will be replaced with the value."
+       },
+       "#states": {
+        "visible": {
+         ":input[name=\"options[format_plural]\"]": {
+          "checked": true
+         }
+        }
+       }
+      }
+     ]
+    ],
+    [
+     "+",
+     "/prefix",
+     {
+      "#type": "textfield",
+      "#title": {
+       "$markup": "Prefix"
+      },
+      "#default_value": "#",
+      "#description": {
+       "$markup": "Text to put before the number, such as currency symbol."
+      }
+     }
+    ],
+    [
+     "+",
+     "/suffix",
+     {
+      "#type": "textfield",
+      "#title": {
+       "$markup": "Suffix"
+      },
+      "#default_value": "!",
+      "#description": {
+       "$markup": "Text to put after the number, such as currency symbol."
+      }
+     }
+    ]
+   ],
+   "keys": [
+    "separator",
+    "format_plural",
+    "format_plural_string",
+    "format_plural_values",
+    "prefix",
+    "suffix",
+    "#pre_render",
+    "fieldsets",
+    "admin_label",
+    "more",
+    "custom_label",
+    "label",
+    "element_label_colon",
+    "exclude",
+    "style_settings",
+    "element_type_enable",
+    "element_type",
+    "element_class_enable",
+    "element_class",
+    "element_label_type_enable",
+    "element_label_type",
+    "element_label_class_enable",
+    "element_label_class",
+    "element_wrapper_type_enable",
+    "element_wrapper_type",
+    "element_wrapper_class_enable",
+    "element_wrapper_class",
+    "element_default_classes",
+    "alter",
+    "empty_field_behavior",
+    "empty",
+    "empty_zero",
+    "hide_empty",
+    "hide_alter_empty"
+   ]
+  },
+  "numeric-float": {
+   "plugin": "numeric",
+   "item": {
+    "set_precision": true,
+    "precision": 2,
+    "decimal": ",",
+    "id": "nid",
+    "table": "node_field_data",
+    "field": "nid",
+    "plugin_id": "numeric"
+   },
+   "definition": {
+    "id": "numeric",
+    "float": true
+   },
+   "diff": [
+    [
+     "~",
+     "/label/#default_value/$markup",
+     "ID"
+    ],
+    [
+     "~",
+     "/alter/help/#value/2/#items",
+     [
+      "{{ nid }} == ID"
+     ]
+    ],
+    [
+     "+",
+     "/set_precision",
+     {
+      "#type": "checkbox",
+      "#title": {
+       "$markup": "Round"
+      },
+      "#description": {
+       "$markup": "If checked, the number will be rounded."
+      },
+      "#default_value": true
+     }
+    ],
+    [
+     "+",
+     "/precision",
+     {
+      "#type": "textfield",
+      "#title": {
+       "$markup": "Precision"
+      },
+      "#default_value": 2,
+      "#description": {
+       "$markup": "Specify how many digits to print after the decimal point."
+      },
+      "#states": {
+       "visible": {
+        ":input[name=\"options[set_precision]\"]": {
+         "checked": true
+        }
+       }
+      },
+      "#size": 2
+     }
+    ],
+    [
+     "+",
+     "/decimal",
+     {
+      "#type": "textfield",
+      "#title": {
+       "$markup": "Decimal point"
+      },
+      "#default_value": ",",
+      "#description": {
+       "$markup": "What single character to use as a decimal point."
+      },
+      "#size": 2
+     }
+    ],
+    [
+     "+",
+     "/separator",
+     {
+      "#type": "select",
+      "#title": {
+       "$markup": "Thousands marker"
+      },
+      "#options": {
+       "": {
+        "$markup": "- None -"
+       },
+       ",": {
+        "$markup": "Comma"
+       },
+       " ": {
+        "$markup": "Space"
+       },
+       ".": {
+        "$markup": "Decimal"
+       },
+       "'": {
+        "$markup": "Apostrophe"
+       }
+      },
+      "#default_value": ",",
+      "#description": {
+       "$markup": "What single character to use as the thousands separator."
+      },
+      "#size": 2
+     }
+    ],
+    [
+     "+",
+     "/format_plural",
+     {
+      "#type": "checkbox",
+      "#title": {
+       "$markup": "Format plural"
+      },
+      "#description": {
+       "$markup": "If checked, special handling will be used for plurality."
+      },
+      "#default_value": false
+     }
+    ],
+    [
+     "+",
+     "/format_plural_string",
+     {
+      "#type": "value",
+      "#default_value": "@count\u0003@count"
+     }
+    ],
+    [
+     "+",
+     "/format_plural_values",
+     [
+      {
+       "#type": "textfield",
+       "#title": {
+        "$markup": "Singular form"
+       },
+       "#default_value": "@count",
+       "#description": {
+        "$markup": "Text to use for the singular form, @count will be replaced with the value."
+       },
+       "#states": {
+        "visible": {
+         ":input[name=\"options[format_plural]\"]": {
+          "checked": true
+         }
+        }
+       }
+      },
+      {
+       "#type": "textfield",
+       "#title": {
+        "$markup": "Plural form"
+       },
+       "#default_value": "@count",
+       "#description": {
+        "$markup": "Text to use for the plural form, @count will be replaced with the value."
+       },
+       "#states": {
+        "visible": {
+         ":input[name=\"options[format_plural]\"]": {
+          "checked": true
+         }
+        }
+       }
+      }
+     ]
+    ],
+    [
+     "+",
+     "/prefix",
+     {
+      "#type": "textfield",
+      "#title": {
+       "$markup": "Prefix"
+      },
+      "#default_value": "",
+      "#description": {
+       "$markup": "Text to put before the number, such as currency symbol."
+      }
+     }
+    ],
+    [
+     "+",
+     "/suffix",
+     {
+      "#type": "textfield",
+      "#title": {
+       "$markup": "Suffix"
+      },
+      "#default_value": "",
+      "#description": {
+       "$markup": "Text to put after the number, such as currency symbol."
+      }
+     }
+    ]
+   ],
+   "keys": [
+    "set_precision",
+    "precision",
+    "decimal",
+    "separator",
+    "format_plural",
+    "format_plural_string",
+    "format_plural_values",
+    "prefix",
+    "suffix",
+    "#pre_render",
+    "fieldsets",
+    "admin_label",
+    "more",
+    "custom_label",
+    "label",
+    "element_label_colon",
+    "exclude",
+    "style_settings",
+    "element_type_enable",
+    "element_type",
+    "element_class_enable",
+    "element_class",
+    "element_label_type_enable",
+    "element_label_type",
+    "element_label_class_enable",
+    "element_label_class",
+    "element_wrapper_type_enable",
+    "element_wrapper_type",
+    "element_wrapper_class_enable",
+    "element_wrapper_class",
+    "element_default_classes",
+    "alter",
+    "empty_field_behavior",
+    "empty",
+    "empty_zero",
+    "hide_empty",
+    "hide_alter_empty"
+   ]
+  }
+ }
+}

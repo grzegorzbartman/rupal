@@ -1,0 +1,36 @@
+[package]
+name = "rupal-module-editor"
+description = "Rupal port of the Drupal core module `editor` (server side): editor plugin type, text_format editor attachments, the editor XSS filter."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+rupal-update = { path = "../../crates/rupal-update" }
+rupal-config = { path = "../../crates/rupal-config" }
+inventory = "0.3"
+rupal-component.workspace = true
+rupal-form = { path = "../../crates/rupal-form" }
+rupal-hook = { path = "../../crates/rupal-hook" }
+rupal-module-filter = { path = "../filter" }
+rupal-page = { path = "../../crates/rupal-page" }
+rupal-php-compat = { path = "../../crates/rupal-php-compat" }
+rupal-plugin = { path = "../../crates/rupal-plugin" }
+rupal-render = { path = "../../crates/rupal-render" }
+rupal-service = { path = "../../crates/rupal-service" }
+rupal-string-translation = { path = "../../crates/rupal-string-translation" }
+rupal-template = { path = "../../crates/rupal-template" }
+rupal-typed-data = { path = "../../crates/rupal-typed-data" }
+thiserror.workspace = true
+
+[dev-dependencies]
+rupal-test-support = { path = "../../crates/rupal-test-support" }
+rupal-module-ckeditor5 = { path = "../ckeditor5" }
+rupal-yaml = { path = "../../crates/rupal-yaml" }
+serde_json = { workspace = true, features = ["preserve_order"] }

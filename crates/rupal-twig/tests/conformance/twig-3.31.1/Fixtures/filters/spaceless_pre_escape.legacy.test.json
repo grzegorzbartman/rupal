@@ -1,0 +1,13 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "payload": "<script>   alert(1)   </script>"
+            },
+            "config": {},
+            "objects": [],
+            "skip": null
+        }
+    ]
+}

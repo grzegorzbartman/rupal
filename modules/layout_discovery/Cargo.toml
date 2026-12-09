@@ -1,0 +1,22 @@
+[package]
+name = "rupal-module-layout-discovery"
+description = "Rupal port of the Drupal core module `layout_discovery`: the layout plugin type, the core layouts (layout_onecol, layout_twocol, layout_twocol_bricks, layout_threecol_25_50_25, layout_threecol_33_34_33), the `layout` theme hooks and preprocessLayout()."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+rupal-update = { path = "../../crates/rupal-update" }
+inventory = "0.3"
+rupal-hook = { path = "../../crates/rupal-hook" }
+rupal-extension = { path = "../../crates/rupal-extension" }
+rupal-page = { path = "../../crates/rupal-page" }
+rupal-php-compat = { path = "../../crates/rupal-php-compat" }
+rupal-plugin = { path = "../../crates/rupal-plugin" }
+rupal-theme = { path = "../../crates/rupal-theme" }

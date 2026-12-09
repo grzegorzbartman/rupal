@@ -1,0 +1,923 @@
+{
+ "date": [
+  [
+   "-",
+   "/defaults/break_phrase",
+   null
+  ],
+  [
+   "-",
+   "/defaults/not",
+   null
+  ],
+  [
+   "~",
+   "/form/#pre_render/0/0",
+   "Drupal\\views\\Plugin\\views\\argument\\Date"
+  ],
+  [
+   "~",
+   "/form/#pre_render/1/0",
+   "Drupal\\views\\Plugin\\views\\argument\\Date"
+  ],
+  [
+   "~",
+   "/form/#pre_render/2/0",
+   "Drupal\\views\\Plugin\\views\\argument\\Date"
+  ],
+  [
+   "~",
+   "/form/default_action/#process/0",
+   "Drupal\\views\\Plugin\\views\\argument\\Date::processContainerRadios"
+  ],
+  [
+   "~",
+   "/form/summary/number_of_records/#options/0/$t",
+   "Date"
+  ],
+  [
+   "-",
+   "/form/break_phrase",
+   null
+  ],
+  [
+   "-",
+   "/form/not",
+   null
+  ]
+ ],
+ "date_fulldate": [
+  [
+   "-",
+   "/defaults/break_phrase",
+   null
+  ],
+  [
+   "-",
+   "/defaults/not",
+   null
+  ],
+  [
+   "~",
+   "/form/#pre_render/0/0",
+   "Drupal\\views\\Plugin\\views\\argument\\FullDate"
+  ],
+  [
+   "~",
+   "/form/#pre_render/1/0",
+   "Drupal\\views\\Plugin\\views\\argument\\FullDate"
+  ],
+  [
+   "~",
+   "/form/#pre_render/2/0",
+   "Drupal\\views\\Plugin\\views\\argument\\FullDate"
+  ],
+  [
+   "~",
+   "/form/default_action/#process/0",
+   "Drupal\\views\\Plugin\\views\\argument\\FullDate::processContainerRadios"
+  ],
+  [
+   "~",
+   "/form/summary/number_of_records/#options/0/$t",
+   "Date"
+  ],
+  [
+   "-",
+   "/form/break_phrase",
+   null
+  ],
+  [
+   "-",
+   "/form/not",
+   null
+  ]
+ ],
+ "date_year_month": [
+  [
+   "-",
+   "/defaults/break_phrase",
+   null
+  ],
+  [
+   "-",
+   "/defaults/not",
+   null
+  ],
+  [
+   "~",
+   "/form/#pre_render/0/0",
+   "Drupal\\views\\Plugin\\views\\argument\\YearMonthDate"
+  ],
+  [
+   "~",
+   "/form/#pre_render/1/0",
+   "Drupal\\views\\Plugin\\views\\argument\\YearMonthDate"
+  ],
+  [
+   "~",
+   "/form/#pre_render/2/0",
+   "Drupal\\views\\Plugin\\views\\argument\\YearMonthDate"
+  ],
+  [
+   "~",
+   "/form/default_action/#process/0",
+   "Drupal\\views\\Plugin\\views\\argument\\YearMonthDate::processContainerRadios"
+  ],
+  [
+   "~",
+   "/form/summary/number_of_records/#options/0/$t",
+   "Date"
+  ],
+  [
+   "-",
+   "/form/break_phrase",
+   null
+  ],
+  [
+   "-",
+   "/form/not",
+   null
+  ]
+ ],
+ "date_year": [
+  [
+   "-",
+   "/defaults/break_phrase",
+   null
+  ],
+  [
+   "-",
+   "/defaults/not",
+   null
+  ],
+  [
+   "~",
+   "/form/#pre_render/0/0",
+   "Drupal\\views\\Plugin\\views\\argument\\YearDate"
+  ],
+  [
+   "~",
+   "/form/#pre_render/1/0",
+   "Drupal\\views\\Plugin\\views\\argument\\YearDate"
+  ],
+  [
+   "~",
+   "/form/#pre_render/2/0",
+   "Drupal\\views\\Plugin\\views\\argument\\YearDate"
+  ],
+  [
+   "~",
+   "/form/default_action/#process/0",
+   "Drupal\\views\\Plugin\\views\\argument\\YearDate::processContainerRadios"
+  ],
+  [
+   "~",
+   "/form/summary/number_of_records/#options/0/$t",
+   "Date"
+  ],
+  [
+   "-",
+   "/form/break_phrase",
+   null
+  ],
+  [
+   "-",
+   "/form/not",
+   null
+  ]
+ ],
+ "date_month": [
+  [
+   "-",
+   "/defaults/break_phrase",
+   null
+  ],
+  [
+   "-",
+   "/defaults/not",
+   null
+  ],
+  [
+   "~",
+   "/form/#pre_render/0/0",
+   "Drupal\\views\\Plugin\\views\\argument\\MonthDate"
+  ],
+  [
+   "~",
+   "/form/#pre_render/1/0",
+   "Drupal\\views\\Plugin\\views\\argument\\MonthDate"
+  ],
+  [
+   "~",
+   "/form/#pre_render/2/0",
+   "Drupal\\views\\Plugin\\views\\argument\\MonthDate"
+  ],
+  [
+   "~",
+   "/form/default_action/#process/0",
+   "Drupal\\views\\Plugin\\views\\argument\\MonthDate::processContainerRadios"
+  ],
+  [
+   "~",
+   "/form/summary/number_of_records/#options/0/$t",
+   "Date"
+  ],
+  [
+   "-",
+   "/form/break_phrase",
+   null
+  ],
+  [
+   "-",
+   "/form/not",
+   null
+  ]
+ ],
+ "date_day": [
+  [
+   "-",
+   "/defaults/break_phrase",
+   null
+  ],
+  [
+   "-",
+   "/defaults/not",
+   null
+  ],
+  [
+   "~",
+   "/form/#pre_render/0/0",
+   "Drupal\\views\\Plugin\\views\\argument\\DayDate"
+  ],
+  [
+   "~",
+   "/form/#pre_render/1/0",
+   "Drupal\\views\\Plugin\\views\\argument\\DayDate"
+  ],
+  [
+   "~",
+   "/form/#pre_render/2/0",
+   "Drupal\\views\\Plugin\\views\\argument\\DayDate"
+  ],
+  [
+   "~",
+   "/form/default_action/#process/0",
+   "Drupal\\views\\Plugin\\views\\argument\\DayDate::processContainerRadios"
+  ],
+  [
+   "~",
+   "/form/summary/number_of_records/#options/0/$t",
+   "Date"
+  ],
+  [
+   "-",
+   "/form/break_phrase",
+   null
+  ],
+  [
+   "-",
+   "/form/not",
+   null
+  ]
+ ],
+ "date_week": [
+  [
+   "-",
+   "/defaults/break_phrase",
+   null
+  ],
+  [
+   "-",
+   "/defaults/not",
+   null
+  ],
+  [
+   "~",
+   "/form/#pre_render/0/0",
+   "Drupal\\views\\Plugin\\views\\argument\\WeekDate"
+  ],
+  [
+   "~",
+   "/form/#pre_render/1/0",
+   "Drupal\\views\\Plugin\\views\\argument\\WeekDate"
+  ],
+  [
+   "~",
+   "/form/#pre_render/2/0",
+   "Drupal\\views\\Plugin\\views\\argument\\WeekDate"
+  ],
+  [
+   "~",
+   "/form/default_action/#process/0",
+   "Drupal\\views\\Plugin\\views\\argument\\WeekDate::processContainerRadios"
+  ],
+  [
+   "~",
+   "/form/summary/number_of_records/#options/0/$t",
+   "Date"
+  ],
+  [
+   "-",
+   "/form/break_phrase",
+   null
+  ],
+  [
+   "-",
+   "/form/not",
+   null
+  ]
+ ],
+ "node_type": [
+  [
+   "-",
+   "/defaults/not",
+   null
+  ],
+  [
+   "+",
+   "/defaults/glossary",
+   false
+  ],
+  [
+   "+",
+   "/defaults/limit",
+   0
+  ],
+  [
+   "+",
+   "/defaults/case",
+   "none"
+  ],
+  [
+   "+",
+   "/defaults/path_case",
+   "none"
+  ],
+  [
+   "+",
+   "/defaults/transform_dash",
+   false
+  ],
+  [
+   "~",
+   "/form/#pre_render/0/0",
+   "Drupal\\node\\Plugin\\views\\argument\\Type"
+  ],
+  [
+   "~",
+   "/form/#pre_render/1/0",
+   "Drupal\\node\\Plugin\\views\\argument\\Type"
+  ],
+  [
+   "~",
+   "/form/#pre_render/2/0",
+   "Drupal\\node\\Plugin\\views\\argument\\Type"
+  ],
+  [
+   "~",
+   "/form/default_action/#process/0",
+   "Drupal\\node\\Plugin\\views\\argument\\Type::processContainerRadios"
+  ],
+  [
+   "~",
+   "/form/summary/number_of_records/#options/0/$t",
+   "Alphabetical"
+  ],
+  [
+   "-",
+   "/form/not",
+   null
+  ],
+  [
+   "+",
+   "/form/glossary",
+   {
+    "#type": "checkbox",
+    "#title": {
+     "$t": "Glossary mode"
+    },
+    "#description": {
+     "$t": "Glossary mode applies a limit to the number of characters used in the filter value, which allows the summary view to act as a glossary."
+    },
+    "#default_value": {
+     "$v": "opt.glossary"
+    },
+    "#group": "options][more"
+   }
+  ],
+  [
+   "+",
+   "/form/limit",
+   {
+    "#type": "textfield",
+    "#title": {
+     "$t": "Character limit"
+    },
+    "#description": {
+     "$t": "How many characters of the filter value to filter against. If set to 1, all fields starting with the first letter in the filter value would be matched."
+    },
+    "#default_value": {
+     "$v": "opt.limit"
+    },
+    "#states": {
+     "visible": {
+      ":input[name=\"options[glossary]\"]": {
+       "checked": true
+      }
+     }
+    },
+    "#group": "options][more"
+   }
+  ],
+  [
+   "+",
+   "/form/case",
+   {
+    "#type": "select",
+    "#title": {
+     "$t": "Case"
+    },
+    "#description": {
+     "$t": "When printing the title and summary, how to transform the case of the filter value."
+    },
+    "#options": {
+     "none": {
+      "$t": "No transform"
+     },
+     "upper": {
+      "$t": "Upper case"
+     },
+     "lower": {
+      "$t": "Lower case"
+     },
+     "ucfirst": {
+      "$t": "Capitalize first letter"
+     },
+     "ucwords": {
+      "$t": "Capitalize each word"
+     }
+    },
+    "#default_value": {
+     "$v": "opt.case"
+    },
+    "#group": "options][more"
+   }
+  ],
+  [
+   "+",
+   "/form/path_case",
+   {
+    "#type": "select",
+    "#title": {
+     "$t": "Case in path"
+    },
+    "#description": {
+     "$t": "When printing URL paths, how to transform the case of the filter value. Do not use this unless with Postgres as it uses case sensitive comparisons."
+    },
+    "#options": {
+     "none": {
+      "$t": "No transform"
+     },
+     "upper": {
+      "$t": "Upper case"
+     },
+     "lower": {
+      "$t": "Lower case"
+     },
+     "ucfirst": {
+      "$t": "Capitalize first letter"
+     },
+     "ucwords": {
+      "$t": "Capitalize each word"
+     }
+    },
+    "#default_value": {
+     "$v": "opt.path_case"
+    },
+    "#group": "options][more"
+   }
+  ],
+  [
+   "+",
+   "/form/transform_dash",
+   {
+    "#type": "checkbox",
+    "#title": {
+     "$t": "Transform spaces to dashes in URL"
+    },
+    "#default_value": {
+     "$v": "opt.transform_dash"
+    },
+    "#group": "options][more"
+   }
+  ]
+ ],
+ "string": [
+  [
+   "-",
+   "/defaults/not",
+   null
+  ],
+  [
+   "+",
+   "/defaults/glossary",
+   false
+  ],
+  [
+   "+",
+   "/defaults/limit",
+   0
+  ],
+  [
+   "+",
+   "/defaults/case",
+   "none"
+  ],
+  [
+   "+",
+   "/defaults/path_case",
+   "none"
+  ],
+  [
+   "+",
+   "/defaults/transform_dash",
+   false
+  ],
+  [
+   "~",
+   "/form/#pre_render/0/0",
+   "Drupal\\views\\Plugin\\views\\argument\\StringArgument"
+  ],
+  [
+   "~",
+   "/form/#pre_render/1/0",
+   "Drupal\\views\\Plugin\\views\\argument\\StringArgument"
+  ],
+  [
+   "~",
+   "/form/#pre_render/2/0",
+   "Drupal\\views\\Plugin\\views\\argument\\StringArgument"
+  ],
+  [
+   "~",
+   "/form/default_action/#process/0",
+   "Drupal\\views\\Plugin\\views\\argument\\StringArgument::processContainerRadios"
+  ],
+  [
+   "~",
+   "/form/summary/number_of_records/#options/0/$t",
+   "Alphabetical"
+  ],
+  [
+   "-",
+   "/form/not",
+   null
+  ],
+  [
+   "+",
+   "/form/glossary",
+   {
+    "#type": "checkbox",
+    "#title": {
+     "$t": "Glossary mode"
+    },
+    "#description": {
+     "$t": "Glossary mode applies a limit to the number of characters used in the filter value, which allows the summary view to act as a glossary."
+    },
+    "#default_value": {
+     "$v": "opt.glossary"
+    },
+    "#group": "options][more"
+   }
+  ],
+  [
+   "+",
+   "/form/limit",
+   {
+    "#type": "textfield",
+    "#title": {
+     "$t": "Character limit"
+    },
+    "#description": {
+     "$t": "How many characters of the filter value to filter against. If set to 1, all fields starting with the first letter in the filter value would be matched."
+    },
+    "#default_value": {
+     "$v": "opt.limit"
+    },
+    "#states": {
+     "visible": {
+      ":input[name=\"options[glossary]\"]": {
+       "checked": true
+      }
+     }
+    },
+    "#group": "options][more"
+   }
+  ],
+  [
+   "+",
+   "/form/case",
+   {
+    "#type": "select",
+    "#title": {
+     "$t": "Case"
+    },
+    "#description": {
+     "$t": "When printing the title and summary, how to transform the case of the filter value."
+    },
+    "#options": {
+     "none": {
+      "$t": "No transform"
+     },
+     "upper": {
+      "$t": "Upper case"
+     },
+     "lower": {
+      "$t": "Lower case"
+     },
+     "ucfirst": {
+      "$t": "Capitalize first letter"
+     },
+     "ucwords": {
+      "$t": "Capitalize each word"
+     }
+    },
+    "#default_value": {
+     "$v": "opt.case"
+    },
+    "#group": "options][more"
+   }
+  ],
+  [
+   "+",
+   "/form/path_case",
+   {
+    "#type": "select",
+    "#title": {
+     "$t": "Case in path"
+    },
+    "#description": {
+     "$t": "When printing URL paths, how to transform the case of the filter value. Do not use this unless with Postgres as it uses case sensitive comparisons."
+    },
+    "#options": {
+     "none": {
+      "$t": "No transform"
+     },
+     "upper": {
+      "$t": "Upper case"
+     },
+     "lower": {
+      "$t": "Lower case"
+     },
+     "ucfirst": {
+      "$t": "Capitalize first letter"
+     },
+     "ucwords": {
+      "$t": "Capitalize each word"
+     }
+    },
+    "#default_value": {
+     "$v": "opt.path_case"
+    },
+    "#group": "options][more"
+   }
+  ],
+  [
+   "+",
+   "/form/transform_dash",
+   {
+    "#type": "checkbox",
+    "#title": {
+     "$t": "Transform spaces to dashes in URL"
+    },
+    "#default_value": {
+     "$v": "opt.transform_dash"
+    },
+    "#group": "options][more"
+   }
+  ]
+ ],
+ "entity_target_id": [
+  [
+   "~",
+   "/form/#pre_render/0/0",
+   "Drupal\\views\\Plugin\\views\\argument\\EntityReferenceArgument"
+  ],
+  [
+   "~",
+   "/form/#pre_render/1/0",
+   "Drupal\\views\\Plugin\\views\\argument\\EntityReferenceArgument"
+  ],
+  [
+   "~",
+   "/form/#pre_render/2/0",
+   "Drupal\\views\\Plugin\\views\\argument\\EntityReferenceArgument"
+  ],
+  [
+   "~",
+   "/form/default_action/#process/0",
+   "Drupal\\views\\Plugin\\views\\argument\\EntityReferenceArgument::processContainerRadios"
+  ]
+ ],
+ "taxonomy_index_tid": [
+  [
+   "-",
+   "/defaults/not",
+   null
+  ],
+  [
+   "+",
+   "/defaults/add_table",
+   false
+  ],
+  [
+   "+",
+   "/defaults/require_value",
+   false
+  ],
+  [
+   "+",
+   "/defaults/reduce_duplicates",
+   false
+  ],
+  [
+   "~",
+   "/form/#pre_render/0/0",
+   "Drupal\\taxonomy\\Plugin\\views\\argument\\IndexTid"
+  ],
+  [
+   "~",
+   "/form/#pre_render/1/0",
+   "Drupal\\taxonomy\\Plugin\\views\\argument\\IndexTid"
+  ],
+  [
+   "~",
+   "/form/#pre_render/2/0",
+   "Drupal\\taxonomy\\Plugin\\views\\argument\\IndexTid"
+  ],
+  [
+   "~",
+   "/form/default_action/#process/0",
+   "Drupal\\taxonomy\\Plugin\\views\\argument\\IndexTid::processContainerRadios"
+  ],
+  [
+   "~",
+   "/form/summary/number_of_records/#options/0/$t",
+   "Default sort"
+  ],
+  [
+   "-",
+   "/form/not",
+   null
+  ],
+  [
+   "+",
+   "/form/add_table",
+   {
+    "#type": "checkbox",
+    "#title": {
+     "$t": "Allow multiple filter values to work together"
+    },
+    "#description": {
+     "$t": "If selected, multiple instances of this filter can work together, as though multiple values were supplied to the same filter. This setting is not compatible with the \"Reduce duplicates\" setting."
+    },
+    "#default_value": {
+     "$v": "opt.add_table"
+    },
+    "#group": "options][more"
+   }
+  ],
+  [
+   "+",
+   "/form/require_value",
+   {
+    "#type": "checkbox",
+    "#title": {
+     "$t": "Do not display items with no value in summary"
+    },
+    "#default_value": {
+     "$v": "opt.require_value"
+    },
+    "#group": "options][more"
+   }
+  ],
+  [
+   "+",
+   "/form/reduce_duplicates",
+   {
+    "#type": "checkbox",
+    "#title": {
+     "$t": "Reduce duplicates"
+    },
+    "#description": {
+     "$t": "This filter can cause items that have more than one of the selected options to appear as duplicate results. If this filter causes duplicate results to occur, this checkbox can reduce those duplicates; however, the more terms it has to search for, the less performant the query will be, so use this with caution. Shouldn't be set on single-value fields, as it may cause values to disappear from display, if used on an incompatible field."
+    },
+    "#default_value": {
+     "$v": "opt.reduce_duplicates"
+    },
+    "#weight": 4
+   }
+  ]
+ ],
+ "many_to_one": [
+  [
+   "-",
+   "/defaults/not",
+   null
+  ],
+  [
+   "+",
+   "/defaults/add_table",
+   false
+  ],
+  [
+   "+",
+   "/defaults/require_value",
+   false
+  ],
+  [
+   "+",
+   "/defaults/reduce_duplicates",
+   false
+  ],
+  [
+   "~",
+   "/form/#pre_render/0/0",
+   "Drupal\\views\\Plugin\\views\\argument\\ManyToOne"
+  ],
+  [
+   "~",
+   "/form/#pre_render/1/0",
+   "Drupal\\views\\Plugin\\views\\argument\\ManyToOne"
+  ],
+  [
+   "~",
+   "/form/#pre_render/2/0",
+   "Drupal\\views\\Plugin\\views\\argument\\ManyToOne"
+  ],
+  [
+   "~",
+   "/form/default_action/#process/0",
+   "Drupal\\views\\Plugin\\views\\argument\\ManyToOne::processContainerRadios"
+  ],
+  [
+   "~",
+   "/form/summary/number_of_records/#options/0/$t",
+   "Default sort"
+  ],
+  [
+   "-",
+   "/form/not",
+   null
+  ],
+  [
+   "+",
+   "/form/add_table",
+   {
+    "#type": "checkbox",
+    "#title": {
+     "$t": "Allow multiple filter values to work together"
+    },
+    "#description": {
+     "$t": "If selected, multiple instances of this filter can work together, as though multiple values were supplied to the same filter. This setting is not compatible with the \"Reduce duplicates\" setting."
+    },
+    "#default_value": {
+     "$v": "opt.add_table"
+    },
+    "#group": "options][more"
+   }
+  ],
+  [
+   "+",
+   "/form/require_value",
+   {
+    "#type": "checkbox",
+    "#title": {
+     "$t": "Do not display items with no value in summary"
+    },
+    "#default_value": {
+     "$v": "opt.require_value"
+    },
+    "#group": "options][more"
+   }
+  ],
+  [
+   "+",
+   "/form/reduce_duplicates",
+   {
+    "#type": "checkbox",
+    "#title": {
+     "$t": "Reduce duplicates"
+    },
+    "#description": {
+     "$t": "This filter can cause items that have more than one of the selected options to appear as duplicate results. If this filter causes duplicate results to occur, this checkbox can reduce those duplicates; however, the more terms it has to search for, the less performant the query will be, so use this with caution. Shouldn't be set on single-value fields, as it may cause values to disappear from display, if used on an incompatible field."
+    },
+    "#default_value": {
+     "$v": "opt.reduce_duplicates"
+    },
+    "#weight": 4
+   }
+  ]
+ ]
+}

@@ -1,0 +1,5701 @@
+[
+    {
+        "name": "link-node",
+        "alter": {
+            "nid": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "title": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "x": {
+                "alter_text": false,
+                "text": "",
+                "make_link": true,
+                "path": "node/{{ nid }}",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            }
+        },
+        "options": {
+            "nid": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "nid",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "title": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "title",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "x": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "x",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            }
+        },
+        "rows": [
+            {
+                "nid": 1,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "1",
+                        "final": "1"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Article 1",
+                        "final": "<a href=\"/node/1\">Article 1</a>"
+                    }
+                ]
+            },
+            {
+                "nid": 4,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "4",
+                        "final": "4"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Page 4",
+                        "final": "Page 4"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Page 4",
+                        "final": "<a href=\"/node/4\">Page 4</a>"
+                    }
+                ]
+            },
+            {
+                "nid": 5,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "5",
+                        "final": "5"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "<a href=\"/node/5\">Café &amp; &lt;em&gt;tea&lt;/em&gt; 5</a>"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "link-leading-slash",
+        "alter": {
+            "nid": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "title": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "x": {
+                "alter_text": false,
+                "text": "",
+                "make_link": true,
+                "path": "/node/{{ nid }}/edit",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            }
+        },
+        "options": {
+            "nid": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "nid",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "title": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "title",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "x": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "x",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            }
+        },
+        "rows": [
+            {
+                "nid": 1,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "1",
+                        "final": "1"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Article 1",
+                        "final": "<a href=\"/node/1/edit\">Article 1</a>"
+                    }
+                ]
+            },
+            {
+                "nid": 4,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "4",
+                        "final": "4"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Page 4",
+                        "final": "Page 4"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Page 4",
+                        "final": "<a href=\"/node/4/edit\">Page 4</a>"
+                    }
+                ]
+            },
+            {
+                "nid": 5,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "5",
+                        "final": "5"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "<a href=\"/node/5/edit\">Café &amp; &lt;em&gt;tea&lt;/em&gt; 5</a>"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "link-absolute",
+        "alter": {
+            "nid": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "title": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "x": {
+                "alter_text": false,
+                "text": "",
+                "make_link": true,
+                "path": "node/{{ nid }}",
+                "absolute": true,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            }
+        },
+        "options": {
+            "nid": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "nid",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "title": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "title",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "x": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "x",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            }
+        },
+        "rows": [
+            {
+                "nid": 1,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "1",
+                        "final": "1"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Article 1",
+                        "final": "<a href=\"http://vrw-scratch/node/1\">Article 1</a>"
+                    }
+                ]
+            },
+            {
+                "nid": 4,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "4",
+                        "final": "4"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Page 4",
+                        "final": "Page 4"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Page 4",
+                        "final": "<a href=\"http://vrw-scratch/node/4\">Page 4</a>"
+                    }
+                ]
+            },
+            {
+                "nid": 5,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "5",
+                        "final": "5"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "<a href=\"http://vrw-scratch/node/5\">Café &amp; &lt;em&gt;tea&lt;/em&gt; 5</a>"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "link-external",
+        "alter": {
+            "nid": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "title": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "x": {
+                "alter_text": false,
+                "text": "",
+                "make_link": true,
+                "path": "example.com/n/{{ nid }}",
+                "absolute": false,
+                "external": true,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            }
+        },
+        "options": {
+            "nid": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "nid",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "title": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "title",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "x": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "x",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            }
+        },
+        "rows": [
+            {
+                "nid": 1,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "1",
+                        "final": "1"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Article 1",
+                        "final": "<a href=\"http://example.com/n/1\">Article 1</a>"
+                    }
+                ]
+            },
+            {
+                "nid": 4,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "4",
+                        "final": "4"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Page 4",
+                        "final": "Page 4"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Page 4",
+                        "final": "<a href=\"http://example.com/n/4\">Page 4</a>"
+                    }
+                ]
+            },
+            {
+                "nid": 5,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "5",
+                        "final": "5"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "<a href=\"http://example.com/n/5\">Café &amp; &lt;em&gt;tea&lt;/em&gt; 5</a>"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "link-external-scheme",
+        "alter": {
+            "nid": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "title": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "x": {
+                "alter_text": false,
+                "text": "",
+                "make_link": true,
+                "path": "https://example.com/a b/{{ nid }}?x=1&y=%y&z=#frag",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": true,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            }
+        },
+        "options": {
+            "nid": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "nid",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "title": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "title",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "x": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "x",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            }
+        },
+        "rows": [
+            {
+                "nid": 1,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "1",
+                        "final": "1"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Article 1",
+                        "final": "<a href=\"https://example.com/a-b/1?x=1&amp;z#frag\">Article 1</a>"
+                    }
+                ]
+            },
+            {
+                "nid": 4,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "4",
+                        "final": "4"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Page 4",
+                        "final": "Page 4"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Page 4",
+                        "final": "<a href=\"https://example.com/a-b/4?x=1&amp;z#frag\">Page 4</a>"
+                    }
+                ]
+            },
+            {
+                "nid": 5,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "5",
+                        "final": "5"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "<a href=\"https://example.com/a-b/5?x=1&amp;z#frag\">Café &amp; &lt;em&gt;tea&lt;/em&gt; 5</a>"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "link-attributes",
+        "alter": {
+            "nid": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "title": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "x": {
+                "alter_text": false,
+                "text": "",
+                "make_link": true,
+                "path": "node/{{ nid }}",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "Go to {{ title }}",
+                "rel": "nofollow",
+                "link_class": "my-link n-{{ nid }}",
+                "prefix": "<em>Pre</em> {{ nid }}: ",
+                "suffix": " <b>suf</b><script>x</script>",
+                "target": " _blank ",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            }
+        },
+        "options": {
+            "nid": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "nid",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "title": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "title",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "x": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "x",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            }
+        },
+        "rows": [
+            {
+                "nid": 1,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "1",
+                        "final": "1"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Article 1",
+                        "final": "<em>Pre</em> 1: <a href=\"/node/1\" title=\"Go to Article 1\" class=\"my-link n-1\" rel=\"nofollow\" target=\"_blank\">Article 1</a> <b>suf</b>x"
+                    }
+                ]
+            },
+            {
+                "nid": 4,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "4",
+                        "final": "4"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Page 4",
+                        "final": "Page 4"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Page 4",
+                        "final": "<em>Pre</em> 4: <a href=\"/node/4\" title=\"Go to Page 4\" class=\"my-link n-4\" rel=\"nofollow\" target=\"_blank\">Page 4</a> <b>suf</b>x"
+                    }
+                ]
+            },
+            {
+                "nid": 5,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "5",
+                        "final": "5"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "<em>Pre</em> 5: <a href=\"/node/5\" title=\"Go to Café &amp; tea 5\" class=\"my-link n-5\" rel=\"nofollow\" target=\"_blank\">Café &amp; &lt;em&gt;tea&lt;/em&gt; 5</a> <b>suf</b>x"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "link-alt-equal",
+        "alter": {
+            "nid": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "title": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "x": {
+                "alter_text": false,
+                "text": "",
+                "make_link": true,
+                "path": "node/{{ nid }}",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "{{ x }}",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            }
+        },
+        "options": {
+            "nid": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "nid",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "title": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "title",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "x": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "x",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            }
+        },
+        "rows": [
+            {
+                "nid": 1,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "1",
+                        "final": "1"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Article 1",
+                        "final": "<a href=\"/node/1\">Article 1</a>"
+                    }
+                ]
+            },
+            {
+                "nid": 4,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "4",
+                        "final": "4"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Page 4",
+                        "final": "Page 4"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Page 4",
+                        "final": "<a href=\"/node/4\">Page 4</a>"
+                    }
+                ]
+            },
+            {
+                "nid": 5,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "5",
+                        "final": "5"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "<a href=\"/node/5\">Café &amp; &lt;em&gt;tea&lt;/em&gt; 5</a>"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "link-front",
+        "alter": {
+            "nid": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "title": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "x": {
+                "alter_text": false,
+                "text": "",
+                "make_link": true,
+                "path": "<front>",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            }
+        },
+        "options": {
+            "nid": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "nid",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "title": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "title",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "x": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "x",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            }
+        },
+        "rows": [
+            {
+                "nid": 1,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "1",
+                        "final": "1"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Article 1",
+                        "final": "<a href=\"/\">Article 1</a>"
+                    }
+                ]
+            },
+            {
+                "nid": 4,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "4",
+                        "final": "4"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Page 4",
+                        "final": "Page 4"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Page 4",
+                        "final": "<a href=\"/\">Page 4</a>"
+                    }
+                ]
+            },
+            {
+                "nid": 5,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "5",
+                        "final": "5"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "<a href=\"/\">Café &amp; &lt;em&gt;tea&lt;/em&gt; 5</a>"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "link-query-fragment",
+        "alter": {
+            "nid": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "title": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "x": {
+                "alter_text": false,
+                "text": "",
+                "make_link": true,
+                "path": "node/{{ nid }}?a=b&c=%c&d=#top",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            }
+        },
+        "options": {
+            "nid": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "nid",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "title": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "title",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "x": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "x",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            }
+        },
+        "rows": [
+            {
+                "nid": 1,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "1",
+                        "final": "1"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Article 1",
+                        "final": "<a href=\"/node/1?a=b&amp;d#top\">Article 1</a>"
+                    }
+                ]
+            },
+            {
+                "nid": 4,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "4",
+                        "final": "4"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Page 4",
+                        "final": "Page 4"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Page 4",
+                        "final": "<a href=\"/node/4?a=b&amp;d#top\">Page 4</a>"
+                    }
+                ]
+            },
+            {
+                "nid": 5,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "5",
+                        "final": "5"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "<a href=\"/node/5?a=b&amp;d#top\">Café &amp; &lt;em&gt;tea&lt;/em&gt; 5</a>"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "link-unrouted-case",
+        "alter": {
+            "nid": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "title": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "x": {
+                "alter_text": false,
+                "text": "",
+                "make_link": true,
+                "path": "Some/Path-{{ nid }}",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "lower",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            }
+        },
+        "options": {
+            "nid": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "nid",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "title": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "title",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "x": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "x",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            }
+        },
+        "rows": [
+            {
+                "nid": 1,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "1",
+                        "final": "1"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Article 1",
+                        "final": "<a href=\"/Some/Path-1\">Article 1</a>"
+                    }
+                ]
+            },
+            {
+                "nid": 4,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "4",
+                        "final": "4"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Page 4",
+                        "final": "Page 4"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Page 4",
+                        "final": "<a href=\"/Some/Path-4\">Page 4</a>"
+                    }
+                ]
+            },
+            {
+                "nid": 5,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "5",
+                        "final": "5"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "<a href=\"/Some/Path-5\">Café &amp; &lt;em&gt;tea&lt;/em&gt; 5</a>"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "link-unrouted-ucwords",
+        "alter": {
+            "nid": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "title": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "x": {
+                "alter_text": false,
+                "text": "",
+                "make_link": true,
+                "path": "some/path {{ nid }}",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": true,
+                "path_case": "ucwords",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            }
+        },
+        "options": {
+            "nid": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "nid",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "title": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "title",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "x": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "x",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            }
+        },
+        "rows": [
+            {
+                "nid": 1,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "1",
+                        "final": "1"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Article 1",
+                        "final": "<a href=\"/some/path-1\">Article 1</a>"
+                    }
+                ]
+            },
+            {
+                "nid": 4,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "4",
+                        "final": "4"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Page 4",
+                        "final": "Page 4"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Page 4",
+                        "final": "<a href=\"/some/path-4\">Page 4</a>"
+                    }
+                ]
+            },
+            {
+                "nid": 5,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "5",
+                        "final": "5"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "<a href=\"/some/path-5\">Café &amp; &lt;em&gt;tea&lt;/em&gt; 5</a>"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "link-title-token",
+        "alter": {
+            "nid": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "title": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "x": {
+                "alter_text": false,
+                "text": "",
+                "make_link": true,
+                "path": "search/node?keys={{ title }}",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            }
+        },
+        "options": {
+            "nid": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "nid",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "title": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "title",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "x": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "x",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            }
+        },
+        "rows": [
+            {
+                "nid": 1,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "1",
+                        "final": "1"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "1",
+                        "final": "<a href=\"/search/node?keys=Article%201\">1</a>"
+                    }
+                ]
+            },
+            {
+                "nid": 4,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "4",
+                        "final": "4"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Page 4",
+                        "final": "Page 4"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "4",
+                        "final": "<a href=\"/search/node?keys=Page%204\">4</a>"
+                    }
+                ]
+            },
+            {
+                "nid": 5,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "5",
+                        "final": "5"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "5",
+                        "final": "<a href=\"/search/node?keys=Caf%C3%A9%20&amp;tea_5\">5</a>"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "link-admin",
+        "alter": {
+            "nid": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "title": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "x": {
+                "alter_text": false,
+                "text": "",
+                "make_link": true,
+                "path": "admin/content?type=article",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            }
+        },
+        "options": {
+            "nid": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "nid",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "title": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "title",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "x": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "x",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            }
+        },
+        "rows": [
+            {
+                "nid": 1,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "1",
+                        "final": "1"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Article 1",
+                        "final": "<a href=\"/admin/content?type=article\">Article 1</a>"
+                    }
+                ]
+            },
+            {
+                "nid": 4,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "4",
+                        "final": "4"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Page 4",
+                        "final": "Page 4"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Page 4",
+                        "final": "<a href=\"/admin/content?type=article\">Page 4</a>"
+                    }
+                ]
+            },
+            {
+                "nid": 5,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "5",
+                        "final": "5"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "<a href=\"/admin/content?type=article\">Café &amp; &lt;em&gt;tea&lt;/em&gt; 5</a>"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "link-empty-path",
+        "alter": {
+            "nid": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "title": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "x": {
+                "alter_text": false,
+                "text": "",
+                "make_link": true,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            }
+        },
+        "options": {
+            "nid": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "nid",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "title": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "title",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "x": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "x",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            }
+        },
+        "rows": [
+            {
+                "nid": 1,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "1",
+                        "final": "1"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    }
+                ]
+            },
+            {
+                "nid": 4,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "4",
+                        "final": "4"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Page 4",
+                        "final": "Page 4"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Page 4",
+                        "final": "Page 4"
+                    }
+                ]
+            },
+            {
+                "nid": 5,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "5",
+                        "final": "5"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "link-self-token",
+        "alter": {
+            "nid": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "title": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "x": {
+                "alter_text": false,
+                "text": "",
+                "make_link": true,
+                "path": "node/{{ x }}",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "Node {{ x }}",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            }
+        },
+        "options": {
+            "nid": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "nid",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "title": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "title",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "x": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "x",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            }
+        },
+        "rows": [
+            {
+                "nid": 1,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "1",
+                        "final": "1"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "1",
+                        "final": "<a href=\"/node/1\" title=\"Node 1\">1</a>"
+                    }
+                ]
+            },
+            {
+                "nid": 4,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "4",
+                        "final": "4"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Page 4",
+                        "final": "Page 4"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "4",
+                        "final": "<a href=\"/node/4\" title=\"Node 4\">4</a>"
+                    }
+                ]
+            },
+            {
+                "nid": 5,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "5",
+                        "final": "5"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "5",
+                        "final": "<a href=\"/node/5\" title=\"Node 5\">5</a>"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "strip-body",
+        "alter": {
+            "nid": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "title": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "body": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": true,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            }
+        },
+        "options": {
+            "nid": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "nid",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "title": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "title",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "body": {
+                "entity_type": "node",
+                "entity_field": "body",
+                "type": "text_default",
+                "settings": [],
+                "id": "body",
+                "table": "node__body",
+                "field": "body",
+                "relationship": "none",
+                "plugin_id": "field"
+            }
+        },
+        "rows": [
+            {
+                "nid": 1,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "1",
+                        "final": "1"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    },
+                    {
+                        "id": "body",
+                        "raw": "<p>Body of node 1 with <strong>bold</strong> text.</p>",
+                        "final": "Body of node 1 with bold text."
+                    }
+                ]
+            },
+            {
+                "nid": 7,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "7",
+                        "final": "7"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 7",
+                        "final": "Article 7"
+                    },
+                    {
+                        "id": "body",
+                        "raw": "<p>Body of node 7 with <strong>bold</strong> text.</p>",
+                        "final": "Body of node 7 with bold text."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "strip-preserve",
+        "alter": {
+            "nid": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "title": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "body": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": true,
+                "trim": false,
+                "preserve_tags": "<strong> <em>",
+                "html": false
+            }
+        },
+        "options": {
+            "nid": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "nid",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "title": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "title",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "body": {
+                "entity_type": "node",
+                "entity_field": "body",
+                "type": "text_default",
+                "settings": [],
+                "id": "body",
+                "table": "node__body",
+                "field": "body",
+                "relationship": "none",
+                "plugin_id": "field"
+            }
+        },
+        "rows": [
+            {
+                "nid": 1,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "1",
+                        "final": "1"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    },
+                    {
+                        "id": "body",
+                        "raw": "<p>Body of node 1 with <strong>bold</strong> text.</p>",
+                        "final": "Body of node 1 with <strong>bold</strong> text."
+                    }
+                ]
+            },
+            {
+                "nid": 7,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "7",
+                        "final": "7"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 7",
+                        "final": "Article 7"
+                    },
+                    {
+                        "id": "body",
+                        "raw": "<p>Body of node 7 with <strong>bold</strong> text.</p>",
+                        "final": "Body of node 7 with <strong>bold</strong> text."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "trim-plain",
+        "alter": {
+            "nid": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "title": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "body": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 12,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": true,
+                "preserve_tags": "",
+                "html": false
+            }
+        },
+        "options": {
+            "nid": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "nid",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "title": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "title",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "body": {
+                "entity_type": "node",
+                "entity_field": "body",
+                "type": "text_default",
+                "settings": [],
+                "id": "body",
+                "table": "node__body",
+                "field": "body",
+                "relationship": "none",
+                "plugin_id": "field"
+            }
+        },
+        "rows": [
+            {
+                "nid": 1,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "1",
+                        "final": "1"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    },
+                    {
+                        "id": "body",
+                        "raw": "<p>Body of node 1 with <strong>bold</strong> text.</p>",
+                        "final": "<p>Body of…"
+                    }
+                ]
+            },
+            {
+                "nid": 7,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "7",
+                        "final": "7"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 7",
+                        "final": "Article 7"
+                    },
+                    {
+                        "id": "body",
+                        "raw": "<p>Body of node 7 with <strong>bold</strong> text.</p>",
+                        "final": "<p>Body of…"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "trim-word-ellipsis-html",
+        "alter": {
+            "nid": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "title": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "body": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 30,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": true,
+                "preserve_tags": "",
+                "html": true
+            }
+        },
+        "options": {
+            "nid": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "nid",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "title": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "title",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "body": {
+                "entity_type": "node",
+                "entity_field": "body",
+                "type": "text_default",
+                "settings": [],
+                "id": "body",
+                "table": "node__body",
+                "field": "body",
+                "relationship": "none",
+                "plugin_id": "field"
+            }
+        },
+        "rows": [
+            {
+                "nid": 1,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "1",
+                        "final": "1"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    },
+                    {
+                        "id": "body",
+                        "raw": "<p>Body of node 1 with <strong>bold</strong> text.</p>",
+                        "final": "<p>Body of node 1 with…</p>"
+                    }
+                ]
+            },
+            {
+                "nid": 7,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "7",
+                        "final": "7"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 7",
+                        "final": "Article 7"
+                    },
+                    {
+                        "id": "body",
+                        "raw": "<p>Body of node 7 with <strong>bold</strong> text.</p>",
+                        "final": "<p>Body of node 7 with…</p>"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "trim-html-cut",
+        "alter": {
+            "nid": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "title": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "body": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 24,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": true,
+                "preserve_tags": "",
+                "html": true
+            }
+        },
+        "options": {
+            "nid": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "nid",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "title": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "title",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "body": {
+                "entity_type": "node",
+                "entity_field": "body",
+                "type": "text_default",
+                "settings": [],
+                "id": "body",
+                "table": "node__body",
+                "field": "body",
+                "relationship": "none",
+                "plugin_id": "field"
+            }
+        },
+        "rows": [
+            {
+                "nid": 1,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "1",
+                        "final": "1"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    },
+                    {
+                        "id": "body",
+                        "raw": "<p>Body of node 1 with <strong>bold</strong> text.</p>",
+                        "final": "<p>Body of node 1 with…</p>"
+                    }
+                ]
+            },
+            {
+                "nid": 7,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "7",
+                        "final": "7"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 7",
+                        "final": "Article 7"
+                    },
+                    {
+                        "id": "body",
+                        "raw": "<p>Body of node 7 with <strong>bold</strong> text.</p>",
+                        "final": "<p>Body of node 7 with…</p>"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "trim-title-entity",
+        "alter": {
+            "nid": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "title": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "x": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 7,
+                "word_boundary": false,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": true,
+                "preserve_tags": "",
+                "html": false
+            }
+        },
+        "options": {
+            "nid": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "nid",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "title": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "title",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "x": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "x",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            }
+        },
+        "rows": [
+            {
+                "nid": 1,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "1",
+                        "final": "1"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Article 1",
+                        "final": "Article…"
+                    }
+                ]
+            },
+            {
+                "nid": 5,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "5",
+                        "final": "5"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "Café…"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "trim-title-word",
+        "alter": {
+            "nid": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "title": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "x": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 9,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": true,
+                "preserve_tags": "",
+                "html": false
+            }
+        },
+        "options": {
+            "nid": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "nid",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "title": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "title",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "x": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "x",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            }
+        },
+        "rows": [
+            {
+                "nid": 1,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "1",
+                        "final": "1"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    }
+                ]
+            },
+            {
+                "nid": 5,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "5",
+                        "final": "5"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "Café…"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "trim-strip-more",
+        "alter": {
+            "nid": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "title": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "body": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 15,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": true,
+                "more_link_text": "Read <b>{{ nid }}</b>",
+                "more_link_path": "node/{{ nid }}",
+                "strip_tags": true,
+                "trim": true,
+                "preserve_tags": "",
+                "html": false
+            }
+        },
+        "options": {
+            "nid": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "nid",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "title": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "title",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "body": {
+                "entity_type": "node",
+                "entity_field": "body",
+                "type": "text_default",
+                "settings": [],
+                "id": "body",
+                "table": "node__body",
+                "field": "body",
+                "relationship": "none",
+                "plugin_id": "field"
+            }
+        },
+        "rows": [
+            {
+                "nid": 1,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "1",
+                        "final": "1"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    },
+                    {
+                        "id": "body",
+                        "raw": "<p>Body of node 1 with <strong>bold</strong> text.</p>",
+                        "final": "Body of node 1… <a href=\"/node/1\" class=\"views-more-link\">Read &lt;b&gt;1&lt;/b&gt;</a>"
+                    }
+                ]
+            },
+            {
+                "nid": 7,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "7",
+                        "final": "7"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 7",
+                        "final": "Article 7"
+                    },
+                    {
+                        "id": "body",
+                        "raw": "<p>Body of node 7 with <strong>bold</strong> text.</p>",
+                        "final": "Body of node 7… <a href=\"/node/7\" class=\"views-more-link\">Read &lt;b&gt;7&lt;/b&gt;</a>"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "trim-more-default",
+        "alter": {
+            "nid": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "title": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "x": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 4,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": true,
+                "more_link_text": "",
+                "more_link_path": "/node/{{ nid }}",
+                "strip_tags": false,
+                "trim": true,
+                "preserve_tags": "",
+                "html": false
+            }
+        },
+        "options": {
+            "nid": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "nid",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "title": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "title",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "x": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "x",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            }
+        },
+        "rows": [
+            {
+                "nid": 1,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "1",
+                        "final": "1"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Article 1",
+                        "final": "… <a href=\"/node/1\" class=\"views-more-link\">more</a>"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "nl2br-text",
+        "alter": {
+            "nid": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "title": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "x": {
+                "alter_text": true,
+                "text": "Line {{ x }}\nSecond\r\nThird",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": true,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            }
+        },
+        "options": {
+            "nid": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "nid",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "title": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "title",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "x": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "x",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            }
+        },
+        "rows": [
+            {
+                "nid": 1,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "1",
+                        "final": "1"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Article 1",
+                        "final": "Line Article 1<br />\nSecond<br />\nThird"
+                    }
+                ]
+            },
+            {
+                "nid": 5,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "5",
+                        "final": "5"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "Line Café &amp; &lt;em&gt;tea&lt;/em&gt; 5<br />\nSecond<br />\nThird"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "trim-whitespace",
+        "alter": {
+            "nid": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "title": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "x": {
+                "alter_text": true,
+                "text": "  [{{ x }}]\n ",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": true,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            }
+        },
+        "options": {
+            "nid": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "nid",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "title": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "title",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "x": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "x",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            }
+        },
+        "rows": [
+            {
+                "nid": 1,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "1",
+                        "final": "1"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "1",
+                        "final": "[1]"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "combo-all",
+        "alter": {
+            "nid": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "title": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "x": {
+                "alter_text": true,
+                "text": "<p>{{ x }} by\n{{ nid }}</p>",
+                "make_link": true,
+                "path": "node/{{ nid }}",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "c",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": true,
+                "max_length": 14,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": true,
+                "trim": true,
+                "preserve_tags": "",
+                "html": false
+            }
+        },
+        "options": {
+            "nid": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "nid",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "title": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "title",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "x": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "x",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            }
+        },
+        "rows": [
+            {
+                "nid": 1,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "1",
+                        "final": "1"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Article 1",
+                        "final": "<a href=\"/node/1\" class=\"c\">Article 1 by<br />\n1</a>"
+                    }
+                ]
+            },
+            {
+                "nid": 5,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "5",
+                        "final": "5"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "<a href=\"/node/5\" class=\"c\">Café &amp;…</a>"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "combo-tokens-chain",
+        "alter": {
+            "nid": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "title": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "t2": {
+                "alter_text": false,
+                "text": "",
+                "make_link": true,
+                "path": "node/{{ nid }}",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": true,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "x": {
+                "alter_text": false,
+                "text": "",
+                "make_link": true,
+                "path": "node/{{ nid }}",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "{{ t2 }}",
+                "rel": "",
+                "link_class": "",
+                "prefix": "[{{ t2 }}] ",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            }
+        },
+        "options": {
+            "nid": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "nid",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "title": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "title",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "t2": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "t2",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "x": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "x",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            }
+        },
+        "rows": [
+            {
+                "nid": 1,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "1",
+                        "final": "1"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    },
+                    {
+                        "id": "t2",
+                        "raw": "Article 1",
+                        "final": "<a href=\"/node/1\">Article 1</a>"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "1",
+                        "final": "[<a href=\"/node/1\">Article 1</a>] <a href=\"/node/1\" title=\"Article 1\">1</a>"
+                    }
+                ]
+            },
+            {
+                "nid": 5,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "5",
+                        "final": "5"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5"
+                    },
+                    {
+                        "id": "t2",
+                        "raw": "Café &amp; &lt;em&gt;tea&lt;/em&gt; 5",
+                        "final": "<a href=\"/node/5\">Café &amp; &lt;em&gt;tea&lt;/em&gt; 5</a>"
+                    },
+                    {
+                        "id": "x",
+                        "raw": "5",
+                        "final": "[<a href=\"/node/5\">Café &amp; &lt;em&gt;tea&lt;/em&gt; 5</a>] <a href=\"/node/5\" title=\"Café &amp; tea 5\">5</a>"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "combo-body-link",
+        "alter": {
+            "nid": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "title": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "body": {
+                "alter_text": false,
+                "text": "",
+                "make_link": true,
+                "path": "node/{{ nid }}",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "_self",
+                "nl2br": false,
+                "max_length": 20,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": true,
+                "preserve_tags": "",
+                "html": true
+            }
+        },
+        "options": {
+            "nid": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "nid",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "title": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "title",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "body": {
+                "entity_type": "node",
+                "entity_field": "body",
+                "type": "text_default",
+                "settings": [],
+                "id": "body",
+                "table": "node__body",
+                "field": "body",
+                "relationship": "none",
+                "plugin_id": "field"
+            }
+        },
+        "rows": [
+            {
+                "nid": 1,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "1",
+                        "final": "1"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    },
+                    {
+                        "id": "body",
+                        "raw": "<p>Body of node 1 with <strong>bold</strong> text.</p>",
+                        "final": "<a href=\"/node/1\" target=\"_self\"><p>Body of node 1…</p></a>"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "entity-link-url-text",
+        "alter": {
+            "nid": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "title": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "view_node": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "view_node_1": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "view_node_2": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "edit_node": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "edit_node_1": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            },
+            "delete_node": {
+                "alter_text": false,
+                "text": "",
+                "make_link": false,
+                "path": "",
+                "absolute": false,
+                "external": false,
+                "replace_spaces": false,
+                "path_case": "none",
+                "trim_whitespace": false,
+                "alt": "",
+                "rel": "",
+                "link_class": "",
+                "prefix": "",
+                "suffix": "",
+                "target": "",
+                "nl2br": false,
+                "max_length": 0,
+                "word_boundary": true,
+                "ellipsis": true,
+                "more_link": false,
+                "more_link_text": "",
+                "more_link_path": "",
+                "strip_tags": false,
+                "trim": false,
+                "preserve_tags": "",
+                "html": false
+            }
+        },
+        "options": {
+            "nid": {
+                "entity_type": "node",
+                "entity_field": "nid",
+                "type": "number_integer",
+                "settings": {
+                    "thousand_separator": "",
+                    "prefix_suffix": true
+                },
+                "id": "nid",
+                "table": "node_field_data",
+                "field": "nid",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "title": {
+                "entity_type": "node",
+                "entity_field": "title",
+                "type": "string",
+                "settings": {
+                    "link_to_entity": false
+                },
+                "id": "title",
+                "table": "node_field_data",
+                "field": "title",
+                "relationship": "none",
+                "plugin_id": "field"
+            },
+            "view_node": {
+                "output_url_as_text": true,
+                "id": "view_node",
+                "table": "node",
+                "field": "view_node",
+                "relationship": "none",
+                "plugin_id": "entity_link"
+            },
+            "view_node_1": {
+                "output_url_as_text": true,
+                "absolute": true,
+                "id": "view_node_1",
+                "table": "node",
+                "field": "view_node",
+                "relationship": "none",
+                "plugin_id": "entity_link"
+            },
+            "view_node_2": {
+                "absolute": true,
+                "text": "Open",
+                "id": "view_node_2",
+                "table": "node",
+                "field": "view_node",
+                "relationship": "none",
+                "plugin_id": "entity_link"
+            },
+            "edit_node": {
+                "output_url_as_text": true,
+                "id": "edit_node",
+                "table": "node",
+                "field": "edit_node",
+                "relationship": "none",
+                "plugin_id": "entity_link_edit"
+            },
+            "edit_node_1": {
+                "output_url_as_text": true,
+                "absolute": true,
+                "id": "edit_node_1",
+                "table": "node",
+                "field": "edit_node",
+                "relationship": "none",
+                "plugin_id": "entity_link_edit"
+            },
+            "delete_node": {
+                "absolute": true,
+                "id": "delete_node",
+                "table": "node",
+                "field": "delete_node",
+                "relationship": "none",
+                "plugin_id": "entity_link_delete"
+            }
+        },
+        "rows": [
+            {
+                "nid": 1,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "1",
+                        "final": "1"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Article 1",
+                        "final": "Article 1"
+                    },
+                    {
+                        "id": "view_node",
+                        "raw": "/node/1",
+                        "final": "/node/1"
+                    },
+                    {
+                        "id": "view_node_1",
+                        "raw": "http://vrw-scratch/node/1",
+                        "final": "http://vrw-scratch/node/1"
+                    },
+                    {
+                        "id": "view_node_2",
+                        "raw": "<a href=\"http://vrw-scratch/node/1\" hreflang=\"en\">Open</a>",
+                        "final": "<a href=\"http://vrw-scratch/node/1\" hreflang=\"en\">Open</a>"
+                    },
+                    {
+                        "id": "edit_node",
+                        "raw": "/node/1/edit",
+                        "final": "/node/1/edit"
+                    },
+                    {
+                        "id": "edit_node_1",
+                        "raw": "http://vrw-scratch/node/1/edit",
+                        "final": "http://vrw-scratch/node/1/edit"
+                    },
+                    {
+                        "id": "delete_node",
+                        "raw": "<a href=\"http://vrw-scratch/node/1/delete?destination=/\" hreflang=\"en\">delete</a>",
+                        "final": "<a href=\"http://vrw-scratch/node/1/delete?destination=/\" hreflang=\"en\">delete</a>"
+                    }
+                ]
+            },
+            {
+                "nid": 4,
+                "fields": [
+                    {
+                        "id": "nid",
+                        "raw": "4",
+                        "final": "4"
+                    },
+                    {
+                        "id": "title",
+                        "raw": "Page 4",
+                        "final": "Page 4"
+                    },
+                    {
+                        "id": "view_node",
+                        "raw": "/node/4",
+                        "final": "/node/4"
+                    },
+                    {
+                        "id": "view_node_1",
+                        "raw": "http://vrw-scratch/node/4",
+                        "final": "http://vrw-scratch/node/4"
+                    },
+                    {
+                        "id": "view_node_2",
+                        "raw": "<a href=\"http://vrw-scratch/node/4\" hreflang=\"en\">Open</a>",
+                        "final": "<a href=\"http://vrw-scratch/node/4\" hreflang=\"en\">Open</a>"
+                    },
+                    {
+                        "id": "edit_node",
+                        "raw": "/node/4/edit",
+                        "final": "/node/4/edit"
+                    },
+                    {
+                        "id": "edit_node_1",
+                        "raw": "http://vrw-scratch/node/4/edit",
+                        "final": "http://vrw-scratch/node/4/edit"
+                    },
+                    {
+                        "id": "delete_node",
+                        "raw": "<a href=\"http://vrw-scratch/node/4/delete?destination=/\" hreflang=\"en\">delete</a>",
+                        "final": "<a href=\"http://vrw-scratch/node/4/delete?destination=/\" hreflang=\"en\">delete</a>"
+                    }
+                ]
+            }
+        ]
+    }
+]

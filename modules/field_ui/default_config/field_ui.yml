@@ -1,0 +1,6 @@
+# Default config of `field_ui` (Rupal): `install` is
+# installed with the extension, `optional` when its dependencies are met.
+# Config names and keys are Drupal's.
+install:
+  field_ui.settings:
+    field_prefix: field_

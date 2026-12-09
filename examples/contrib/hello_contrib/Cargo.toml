@@ -1,0 +1,17 @@
+[package]
+# The crate name and the Drupal module name differ on purpose:
+# crate `rupal-contrib-hello`, module `contrib_hello` (see `module!` in lib.rs).
+name = "rupal-contrib-hello"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+# Only the facade (later: by version or git rev, the same one as the site
+# binary). The attribute macros emit `::rupal::hook::...` paths.
+rupal = { path = "../../../crates/rupal" }
+# The module that declares the hook, service and plugin type we use.
+spike_a = { path = "../../../modules/spike_a" }

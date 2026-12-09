@@ -1,0 +1,34 @@
+_meta:
+  version: '1.0'
+  entity_type: 'media'
+  uuid: '3033cd60-1122-5836-a2c8-838d42a5abbd'
+  bundle: 'image'
+  default_langcode: 'en'
+  depends:
+    5cda2edd-3ee2-5adf-8b8a-1e63035f013e: 'file'
+default:
+  name:
+    -
+      value: 'A bowl of orange squash soup with a swirl of cream and green herbs'
+  status:
+    -
+      value: true
+  field_media_image:
+    -
+      entity: '5cda2edd-3ee2-5adf-8b8a-1e63035f013e'
+      alt: 'A bowl of orange squash soup with a swirl of cream and green herbs'
+      title: ''
+      width: 1200
+      height: 800
+translations:
+  es:
+    name:
+      -
+        value: 'Un cuenco de sopa de calabaza naranja con nata y hierbas verdes'
+    field_media_image:
+      -
+        entity: '5cda2edd-3ee2-5adf-8b8a-1e63035f013e'
+        alt: 'Un cuenco de sopa de calabaza naranja con nata y hierbas verdes'
+        title: ''
+        width: 1200
+        height: 800

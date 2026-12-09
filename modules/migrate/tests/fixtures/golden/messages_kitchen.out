@@ -1,0 +1,8 @@
+[
+    {
+        "level": "4",
+        "source_ids": "k3",
+        "destination_ids": "",
+        "message": "rmt_kitchen:pseudo_opt: The row has no opt."
+    }
+]

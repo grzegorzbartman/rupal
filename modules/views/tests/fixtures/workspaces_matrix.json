@@ -1,0 +1,423 @@
+[
+    {
+        "name": "live-content",
+        "workspace": null,
+        "view": "content",
+        "display": "page_1",
+        "query": {},
+        "sql": "SELECT \"node_field_data\".\"nid\" AS \"nid\", \"users_field_data_node_field_data\".\"uid\" AS \"users_field_data_node_field_data_uid\"\nFROM\n{node_field_data} \"node_field_data\"\nINNER JOIN {users_field_data} \"users_field_data_node_field_data\" ON node_field_data.uid = users_field_data_node_field_data.uid\nWHERE (node_field_data.status = 1 OR (node_field_data.uid = 1 AND 1 <> 0 AND 1 = 1) OR 1 = 1)\nORDER BY \"node_field_data\".\"changed\" DESC\nLIMIT 50 OFFSET 0",
+        "args": {},
+        "count_sql": "SELECT \"node_field_data\".\"nid\" AS \"nid\", \"users_field_data_node_field_data\".\"uid\" AS \"users_field_data_node_field_data_uid\"\nFROM\n{node_field_data} \"node_field_data\"\nINNER JOIN {users_field_data} \"users_field_data_node_field_data\" ON node_field_data.uid = users_field_data_node_field_data.uid\nWHERE (node_field_data.status = 1 OR (node_field_data.uid = 1 AND 1 <> 0 AND 1 = 1) OR 1 = 1)\nORDER BY \"node_field_data\".\"changed\" DESC",
+        "count_args": {},
+        "rows": [
+            [
+                4,
+                "WSV Delta in stage",
+                5
+            ],
+            [
+                3,
+                "WSV Gamma",
+                3
+            ],
+            [
+                2,
+                "WSV Beta",
+                2
+            ],
+            [
+                1,
+                "WSV Alpha",
+                1
+            ]
+        ],
+        "total_rows": "4"
+    },
+    {
+        "name": "live-content-title",
+        "workspace": null,
+        "view": "content",
+        "display": "page_1",
+        "query": {
+            "title": "Beta"
+        },
+        "sql": "SELECT \"node_field_data\".\"nid\" AS \"nid\", \"users_field_data_node_field_data\".\"uid\" AS \"users_field_data_node_field_data_uid\"\nFROM\n{node_field_data} \"node_field_data\"\nINNER JOIN {users_field_data} \"users_field_data_node_field_data\" ON node_field_data.uid = users_field_data_node_field_data.uid\nWHERE (\"node_field_data\".\"title\" LIKE :db_condition_placeholder_0 ESCAPE '\\\\') AND ((node_field_data.status = 1 OR (node_field_data.uid = 1 AND 1 <> 0 AND 1 = 1) OR 1 = 1))\nORDER BY \"node_field_data\".\"changed\" DESC\nLIMIT 50 OFFSET 0",
+        "args": {
+            ":db_condition_placeholder_0": "%Beta%"
+        },
+        "count_sql": "SELECT \"node_field_data\".\"nid\" AS \"nid\", \"users_field_data_node_field_data\".\"uid\" AS \"users_field_data_node_field_data_uid\"\nFROM\n{node_field_data} \"node_field_data\"\nINNER JOIN {users_field_data} \"users_field_data_node_field_data\" ON node_field_data.uid = users_field_data_node_field_data.uid\nWHERE (\"node_field_data\".\"title\" LIKE :db_condition_placeholder_0 ESCAPE '\\\\') AND ((node_field_data.status = 1 OR (node_field_data.uid = 1 AND 1 <> 0 AND 1 = 1) OR 1 = 1))\nORDER BY \"node_field_data\".\"changed\" DESC",
+        "count_args": {
+            ":db_condition_placeholder_0": "%Beta%"
+        },
+        "rows": [
+            [
+                2,
+                "WSV Beta",
+                2
+            ]
+        ],
+        "total_rows": "1"
+    },
+    {
+        "name": "live-content-status",
+        "workspace": null,
+        "view": "content",
+        "display": "page_1",
+        "query": {
+            "status": "1"
+        },
+        "sql": "SELECT \"node_field_data\".\"nid\" AS \"nid\", \"users_field_data_node_field_data\".\"uid\" AS \"users_field_data_node_field_data_uid\"\nFROM\n{node_field_data} \"node_field_data\"\nINNER JOIN {users_field_data} \"users_field_data_node_field_data\" ON node_field_data.uid = users_field_data_node_field_data.uid\nWHERE (\"node_field_data\".\"status\" = :db_condition_placeholder_0) AND ((node_field_data.status = 1 OR (node_field_data.uid = 1 AND 1 <> 0 AND 1 = 1) OR 1 = 1))\nORDER BY \"node_field_data\".\"changed\" DESC\nLIMIT 50 OFFSET 0",
+        "args": {
+            ":db_condition_placeholder_0": 1
+        },
+        "count_sql": "SELECT \"node_field_data\".\"nid\" AS \"nid\", \"users_field_data_node_field_data\".\"uid\" AS \"users_field_data_node_field_data_uid\"\nFROM\n{node_field_data} \"node_field_data\"\nINNER JOIN {users_field_data} \"users_field_data_node_field_data\" ON node_field_data.uid = users_field_data_node_field_data.uid\nWHERE (\"node_field_data\".\"status\" = :db_condition_placeholder_0) AND ((node_field_data.status = 1 OR (node_field_data.uid = 1 AND 1 <> 0 AND 1 = 1) OR 1 = 1))\nORDER BY \"node_field_data\".\"changed\" DESC",
+        "count_args": {
+            ":db_condition_placeholder_0": 1
+        },
+        "rows": [
+            [
+                3,
+                "WSV Gamma",
+                3
+            ],
+            [
+                2,
+                "WSV Beta",
+                2
+            ],
+            [
+                1,
+                "WSV Alpha",
+                1
+            ]
+        ],
+        "total_rows": "3"
+    },
+    {
+        "name": "live-content-order-title",
+        "workspace": null,
+        "view": "content",
+        "display": "page_1",
+        "query": {
+            "order": "title",
+            "sort": "asc"
+        },
+        "sql": "SELECT \"node_field_data\".\"nid\" AS \"nid\", \"users_field_data_node_field_data\".\"uid\" AS \"users_field_data_node_field_data_uid\"\nFROM\n{node_field_data} \"node_field_data\"\nINNER JOIN {users_field_data} \"users_field_data_node_field_data\" ON node_field_data.uid = users_field_data_node_field_data.uid\nWHERE (node_field_data.status = 1 OR (node_field_data.uid = 1 AND 1 <> 0 AND 1 = 1) OR 1 = 1)\nORDER BY \"node_field_data\".\"title\" ASC\nLIMIT 50 OFFSET 0",
+        "args": {},
+        "count_sql": "SELECT \"node_field_data\".\"nid\" AS \"nid\", \"users_field_data_node_field_data\".\"uid\" AS \"users_field_data_node_field_data_uid\"\nFROM\n{node_field_data} \"node_field_data\"\nINNER JOIN {users_field_data} \"users_field_data_node_field_data\" ON node_field_data.uid = users_field_data_node_field_data.uid\nWHERE (node_field_data.status = 1 OR (node_field_data.uid = 1 AND 1 <> 0 AND 1 = 1) OR 1 = 1)\nORDER BY \"node_field_data\".\"title\" ASC",
+        "count_args": {},
+        "rows": [
+            [
+                1,
+                "WSV Alpha",
+                1
+            ],
+            [
+                2,
+                "WSV Beta",
+                2
+            ],
+            [
+                4,
+                "WSV Delta in stage",
+                5
+            ],
+            [
+                3,
+                "WSV Gamma",
+                3
+            ]
+        ],
+        "total_rows": "4"
+    },
+    {
+        "name": "live-frontpage",
+        "workspace": null,
+        "view": "promoted_content",
+        "display": "page_1",
+        "query": {},
+        "sql": "SELECT \"node_field_data\".\"sticky\" AS \"node_field_data_sticky\", \"node_field_data\".\"created\" AS \"node_field_data_created\", \"node_field_data\".\"nid\" AS \"nid\"\nFROM\n{node_field_data} \"node_field_data\"\nWHERE (\"node_field_data\".\"promote\" = :db_condition_placeholder_0) AND (\"node_field_data\".\"status\" = :db_condition_placeholder_1)\nORDER BY \"node_field_data_sticky\" DESC, \"node_field_data_created\" DESC\nLIMIT 10 OFFSET 0",
+        "args": {
+            ":db_condition_placeholder_0": 1,
+            ":db_condition_placeholder_1": 1
+        },
+        "count_sql": "SELECT \"node_field_data\".\"sticky\" AS \"node_field_data_sticky\", \"node_field_data\".\"created\" AS \"node_field_data_created\", \"node_field_data\".\"nid\" AS \"nid\"\nFROM\n{node_field_data} \"node_field_data\"\nWHERE (\"node_field_data\".\"promote\" = :db_condition_placeholder_0) AND (\"node_field_data\".\"status\" = :db_condition_placeholder_1)\nORDER BY \"node_field_data_sticky\" DESC, \"node_field_data_created\" DESC",
+        "count_args": {
+            ":db_condition_placeholder_0": 1,
+            ":db_condition_placeholder_1": 1
+        },
+        "rows": [
+            [
+                3,
+                "WSV Gamma",
+                3
+            ],
+            [
+                1,
+                "WSV Alpha",
+                1
+            ]
+        ],
+        "total_rows": "2"
+    },
+    {
+        "name": "live-fields",
+        "workspace": null,
+        "view": "rupal_fields",
+        "display": "default",
+        "query": {},
+        "sql": "SELECT \"node__field_tags\".\"field_tags_target_id\" AS \"node__field_tags_field_tags_target_id\", \"node_field_data\".\"nid\" AS \"node_field_data_nid\", \"node_field_data\".\"nid\" AS \"nid\"\nFROM\n{node_field_data} \"node_field_data\"\nLEFT JOIN {node__body} \"node__body\" ON node_field_data.nid = node__body.entity_id AND (node__body.deleted = :views_join_condition_0 AND node__body.langcode = node_field_data.langcode)\nLEFT JOIN {node__field_tags} \"node__field_tags\" ON node_field_data.nid = node__field_tags.entity_id AND (node__field_tags.deleted = :views_join_condition_2 AND node__field_tags.langcode = node_field_data.langcode)\nWHERE (\"node__body\".\"body_value\" LIKE :db_condition_placeholder_4 ESCAPE '\\\\') AND (\"node_field_data\".\"status\" = :db_condition_placeholder_5)\nORDER BY \"node__field_tags_field_tags_target_id\" ASC, \"node_field_data_nid\" DESC\nLIMIT 5 OFFSET 0",
+        "args": {
+            ":db_condition_placeholder_4": "%from PHP%",
+            ":db_condition_placeholder_5": 1,
+            ":views_join_condition_0": 0,
+            ":views_join_condition_2": 0
+        },
+        "count_sql": "SELECT \"node__field_tags\".\"field_tags_target_id\" AS \"node__field_tags_field_tags_target_id\", \"node_field_data\".\"nid\" AS \"node_field_data_nid\", \"node_field_data\".\"nid\" AS \"nid\"\nFROM\n{node_field_data} \"node_field_data\"\nLEFT JOIN {node__body} \"node__body\" ON node_field_data.nid = node__body.entity_id AND (node__body.deleted = :views_join_condition_0 AND node__body.langcode = node_field_data.langcode)\nLEFT JOIN {node__field_tags} \"node__field_tags\" ON node_field_data.nid = node__field_tags.entity_id AND (node__field_tags.deleted = :views_join_condition_2 AND node__field_tags.langcode = node_field_data.langcode)\nWHERE (\"node__body\".\"body_value\" LIKE :db_condition_placeholder_4 ESCAPE '\\\\') AND (\"node_field_data\".\"status\" = :db_condition_placeholder_5)\nORDER BY \"node__field_tags_field_tags_target_id\" ASC, \"node_field_data_nid\" DESC",
+        "count_args": {
+            ":db_condition_placeholder_4": "%from PHP%",
+            ":db_condition_placeholder_5": 1,
+            ":views_join_condition_0": 0,
+            ":views_join_condition_2": 0
+        },
+        "rows": [
+            [
+                1,
+                "WSV Alpha",
+                1
+            ]
+        ],
+        "total_rows": 1
+    },
+    {
+        "name": "stage-content",
+        "workspace": "stage",
+        "view": "content",
+        "display": "page_1",
+        "query": {},
+        "sql": "SELECT \"node_field_data\".\"nid\" AS \"nid\", \"users_field_data_node_field_data\".\"uid\" AS \"users_field_data_node_field_data_uid\"\nFROM\n{node_field_data} \"node_field_data\"\nINNER JOIN {users_field_data} \"users_field_data_node_field_data\" ON node_field_data.uid = users_field_data_node_field_data.uid\nWHERE (node_field_data.status = 1 OR (node_field_data.uid = 1 AND 1 <> 0 AND 1 = 1) OR 1 = 1)\nORDER BY \"node_field_data\".\"changed\" DESC\nLIMIT 50 OFFSET 0",
+        "args": {},
+        "count_sql": "SELECT \"node_field_data\".\"nid\" AS \"nid\", \"users_field_data_node_field_data\".\"uid\" AS \"users_field_data_node_field_data_uid\"\nFROM\n{node_field_data} \"node_field_data\"\nINNER JOIN {users_field_data} \"users_field_data_node_field_data\" ON node_field_data.uid = users_field_data_node_field_data.uid\nWHERE (node_field_data.status = 1 OR (node_field_data.uid = 1 AND 1 <> 0 AND 1 = 1) OR 1 = 1)\nORDER BY \"node_field_data\".\"changed\" DESC",
+        "count_args": {},
+        "rows": [
+            [
+                4,
+                "WSV Delta in stage",
+                6
+            ],
+            [
+                3,
+                "WSV Gamma",
+                3
+            ],
+            [
+                2,
+                "WSV Beta in stage",
+                4
+            ],
+            [
+                1,
+                "WSV Alpha",
+                1
+            ]
+        ],
+        "total_rows": "4"
+    },
+    {
+        "name": "stage-content-title",
+        "workspace": "stage",
+        "view": "content",
+        "display": "page_1",
+        "query": {
+            "title": "Beta"
+        },
+        "sql": "SELECT \"node_field_data\".\"nid\" AS \"nid\", \"users_field_data_node_field_data\".\"uid\" AS \"users_field_data_node_field_data_uid\"\nFROM\n{node_field_data} \"node_field_data\"\nINNER JOIN {users_field_data} \"users_field_data_node_field_data\" ON node_field_data.uid = users_field_data_node_field_data.uid\nLEFT JOIN {workspace_association} \"workspace_association\" ON node_field_data.nid = workspace_association.target_entity_id AND (workspace_association.target_entity_type_id = :views_join_condition_0 AND workspace_association.workspace = :views_join_condition_1)\nLEFT JOIN {node_field_revision} \"node_field_revision\" ON COALESCE(workspace_association.target_entity_revision_id, node_field_data.vid) = node_field_revision.vid\nWHERE (\"node_field_revision\".\"title\" LIKE :db_condition_placeholder_2 ESCAPE '\\\\') AND ((node_field_data.status = 1 OR (node_field_data.uid = 1 AND 1 <> 0 AND 1 = 1) OR 1 = 1))\nORDER BY \"node_field_data\".\"changed\" DESC\nLIMIT 50 OFFSET 0",
+        "args": {
+            ":db_condition_placeholder_2": "%Beta%",
+            ":views_join_condition_0": "node",
+            ":views_join_condition_1": "stage"
+        },
+        "count_sql": "SELECT \"node_field_data\".\"nid\" AS \"nid\", \"users_field_data_node_field_data\".\"uid\" AS \"users_field_data_node_field_data_uid\"\nFROM\n{node_field_data} \"node_field_data\"\nINNER JOIN {users_field_data} \"users_field_data_node_field_data\" ON node_field_data.uid = users_field_data_node_field_data.uid\nLEFT JOIN {workspace_association} \"workspace_association\" ON node_field_data.nid = workspace_association.target_entity_id AND (workspace_association.target_entity_type_id = :views_join_condition_0 AND workspace_association.workspace = :views_join_condition_1)\nLEFT JOIN {node_field_revision} \"node_field_revision\" ON COALESCE(workspace_association.target_entity_revision_id, node_field_data.vid) = node_field_revision.vid\nWHERE (\"node_field_revision\".\"title\" LIKE :db_condition_placeholder_2 ESCAPE '\\\\') AND ((node_field_data.status = 1 OR (node_field_data.uid = 1 AND 1 <> 0 AND 1 = 1) OR 1 = 1))\nORDER BY \"node_field_data\".\"changed\" DESC",
+        "count_args": {
+            ":db_condition_placeholder_2": "%Beta%",
+            ":views_join_condition_0": "node",
+            ":views_join_condition_1": "stage"
+        },
+        "rows": [
+            [
+                2,
+                "WSV Beta in stage",
+                4
+            ]
+        ],
+        "total_rows": "1"
+    },
+    {
+        "name": "stage-content-status",
+        "workspace": "stage",
+        "view": "content",
+        "display": "page_1",
+        "query": {
+            "status": "1"
+        },
+        "sql": "SELECT \"node_field_data\".\"nid\" AS \"nid\", \"users_field_data_node_field_data\".\"uid\" AS \"users_field_data_node_field_data_uid\"\nFROM\n{node_field_data} \"node_field_data\"\nINNER JOIN {users_field_data} \"users_field_data_node_field_data\" ON node_field_data.uid = users_field_data_node_field_data.uid\nLEFT JOIN {workspace_association} \"workspace_association\" ON node_field_data.nid = workspace_association.target_entity_id AND (workspace_association.target_entity_type_id = :views_join_condition_0 AND workspace_association.workspace = :views_join_condition_1)\nLEFT JOIN {node_field_revision} \"node_field_revision\" ON COALESCE(workspace_association.target_entity_revision_id, node_field_data.vid) = node_field_revision.vid\nWHERE (\"node_field_revision\".\"status\" = :db_condition_placeholder_2) AND ((node_field_data.status = 1 OR (node_field_data.uid = 1 AND 1 <> 0 AND 1 = 1) OR 1 = 1))\nORDER BY \"node_field_data\".\"changed\" DESC\nLIMIT 50 OFFSET 0",
+        "args": {
+            ":db_condition_placeholder_2": 1,
+            ":views_join_condition_0": "node",
+            ":views_join_condition_1": "stage"
+        },
+        "count_sql": "SELECT \"node_field_data\".\"nid\" AS \"nid\", \"users_field_data_node_field_data\".\"uid\" AS \"users_field_data_node_field_data_uid\"\nFROM\n{node_field_data} \"node_field_data\"\nINNER JOIN {users_field_data} \"users_field_data_node_field_data\" ON node_field_data.uid = users_field_data_node_field_data.uid\nLEFT JOIN {workspace_association} \"workspace_association\" ON node_field_data.nid = workspace_association.target_entity_id AND (workspace_association.target_entity_type_id = :views_join_condition_0 AND workspace_association.workspace = :views_join_condition_1)\nLEFT JOIN {node_field_revision} \"node_field_revision\" ON COALESCE(workspace_association.target_entity_revision_id, node_field_data.vid) = node_field_revision.vid\nWHERE (\"node_field_revision\".\"status\" = :db_condition_placeholder_2) AND ((node_field_data.status = 1 OR (node_field_data.uid = 1 AND 1 <> 0 AND 1 = 1) OR 1 = 1))\nORDER BY \"node_field_data\".\"changed\" DESC",
+        "count_args": {
+            ":db_condition_placeholder_2": 1,
+            ":views_join_condition_0": "node",
+            ":views_join_condition_1": "stage"
+        },
+        "rows": [
+            [
+                4,
+                "WSV Delta in stage",
+                6
+            ],
+            [
+                3,
+                "WSV Gamma",
+                3
+            ],
+            [
+                2,
+                "WSV Beta in stage",
+                4
+            ],
+            [
+                1,
+                "WSV Alpha",
+                1
+            ]
+        ],
+        "total_rows": "4"
+    },
+    {
+        "name": "stage-content-order-title",
+        "workspace": "stage",
+        "view": "content",
+        "display": "page_1",
+        "query": {
+            "order": "title",
+            "sort": "asc"
+        },
+        "sql": "SELECT \"node_field_data\".\"nid\" AS \"nid\", \"users_field_data_node_field_data\".\"uid\" AS \"users_field_data_node_field_data_uid\"\nFROM\n{node_field_data} \"node_field_data\"\nINNER JOIN {users_field_data} \"users_field_data_node_field_data\" ON node_field_data.uid = users_field_data_node_field_data.uid\nWHERE (node_field_data.status = 1 OR (node_field_data.uid = 1 AND 1 <> 0 AND 1 = 1) OR 1 = 1)\nORDER BY \"node_field_data\".\"title\" ASC\nLIMIT 50 OFFSET 0",
+        "args": {},
+        "count_sql": "SELECT \"node_field_data\".\"nid\" AS \"nid\", \"users_field_data_node_field_data\".\"uid\" AS \"users_field_data_node_field_data_uid\"\nFROM\n{node_field_data} \"node_field_data\"\nINNER JOIN {users_field_data} \"users_field_data_node_field_data\" ON node_field_data.uid = users_field_data_node_field_data.uid\nWHERE (node_field_data.status = 1 OR (node_field_data.uid = 1 AND 1 <> 0 AND 1 = 1) OR 1 = 1)\nORDER BY \"node_field_data\".\"title\" ASC",
+        "count_args": {},
+        "rows": [
+            [
+                1,
+                "WSV Alpha",
+                1
+            ],
+            [
+                2,
+                "WSV Beta in stage",
+                4
+            ],
+            [
+                4,
+                "WSV Delta in stage",
+                6
+            ],
+            [
+                3,
+                "WSV Gamma",
+                3
+            ]
+        ],
+        "total_rows": "4"
+    },
+    {
+        "name": "stage-frontpage",
+        "workspace": "stage",
+        "view": "promoted_content",
+        "display": "page_1",
+        "query": {},
+        "sql": "SELECT \"node_field_revision\".\"sticky\" AS \"node_field_data_sticky\", \"node_field_revision\".\"created\" AS \"node_field_data_created\", \"node_field_data\".\"nid\" AS \"nid\"\nFROM\n{node_field_data} \"node_field_data\"\nLEFT JOIN {workspace_association} \"workspace_association\" ON node_field_data.nid = workspace_association.target_entity_id AND (workspace_association.target_entity_type_id = :views_join_condition_0 AND workspace_association.workspace = :views_join_condition_1)\nLEFT JOIN {node_field_revision} \"node_field_revision\" ON COALESCE(workspace_association.target_entity_revision_id, node_field_data.vid) = node_field_revision.vid\nWHERE (\"node_field_revision\".\"promote\" = :db_condition_placeholder_2) AND (\"node_field_revision\".\"status\" = :db_condition_placeholder_3)\nORDER BY \"node_field_data_sticky\" DESC, \"node_field_data_created\" DESC\nLIMIT 10 OFFSET 0",
+        "args": {
+            ":db_condition_placeholder_2": 1,
+            ":db_condition_placeholder_3": 1,
+            ":views_join_condition_0": "node",
+            ":views_join_condition_1": "stage"
+        },
+        "count_sql": "SELECT \"node_field_revision\".\"sticky\" AS \"node_field_data_sticky\", \"node_field_revision\".\"created\" AS \"node_field_data_created\", \"node_field_data\".\"nid\" AS \"nid\"\nFROM\n{node_field_data} \"node_field_data\"\nLEFT JOIN {workspace_association} \"workspace_association\" ON node_field_data.nid = workspace_association.target_entity_id AND (workspace_association.target_entity_type_id = :views_join_condition_0 AND workspace_association.workspace = :views_join_condition_1)\nLEFT JOIN {node_field_revision} \"node_field_revision\" ON COALESCE(workspace_association.target_entity_revision_id, node_field_data.vid) = node_field_revision.vid\nWHERE (\"node_field_revision\".\"promote\" = :db_condition_placeholder_2) AND (\"node_field_revision\".\"status\" = :db_condition_placeholder_3)\nORDER BY \"node_field_data_sticky\" DESC, \"node_field_data_created\" DESC",
+        "count_args": {
+            ":db_condition_placeholder_2": 1,
+            ":db_condition_placeholder_3": 1,
+            ":views_join_condition_0": "node",
+            ":views_join_condition_1": "stage"
+        },
+        "rows": [
+            [
+                2,
+                "WSV Beta in stage",
+                4
+            ],
+            [
+                4,
+                "WSV Delta in stage",
+                6
+            ],
+            [
+                3,
+                "WSV Gamma",
+                3
+            ],
+            [
+                1,
+                "WSV Alpha",
+                1
+            ]
+        ],
+        "total_rows": "4"
+    },
+    {
+        "name": "stage-fields",
+        "workspace": "stage",
+        "view": "rupal_fields",
+        "display": "default",
+        "query": {},
+        "sql": "SELECT \"node__field_tags\".\"field_tags_target_id\" AS \"node__field_tags_field_tags_target_id\", \"node_field_data\".\"nid\" AS \"node_field_data_nid\", \"node_field_data\".\"nid\" AS \"nid\"\nFROM\n{node_field_data} \"node_field_data\"\nLEFT JOIN {workspace_association} \"workspace_association\" ON node_field_data.nid = workspace_association.target_entity_id AND (workspace_association.target_entity_type_id = :views_join_condition_0 AND workspace_association.workspace = :views_join_condition_1)\nLEFT JOIN {node_revision__body} \"node__body\" ON COALESCE(workspace_association.target_entity_revision_id, node_field_data.vid) = node__body.revision_id AND (node__body.deleted = :views_join_condition_2 AND node__body.langcode = node_field_data.langcode)\nLEFT JOIN {node_revision__field_tags} \"node__field_tags\" ON COALESCE(workspace_association.target_entity_revision_id, node_field_data.vid) = node__field_tags.revision_id AND (node__field_tags.deleted = :views_join_condition_4 AND node__field_tags.langcode = node_field_data.langcode)\nLEFT JOIN {node_field_revision} \"node_field_revision\" ON COALESCE(workspace_association.target_entity_revision_id, node_field_data.vid) = node_field_revision.vid\nWHERE (\"node__body\".\"body_value\" LIKE :db_condition_placeholder_6 ESCAPE '\\\\') AND (\"node_field_revision\".\"status\" = :db_condition_placeholder_7)\nORDER BY \"node__field_tags_field_tags_target_id\" ASC, \"node_field_data_nid\" DESC\nLIMIT 5 OFFSET 0",
+        "args": {
+            ":db_condition_placeholder_6": "%from PHP%",
+            ":db_condition_placeholder_7": 1,
+            ":views_join_condition_0": "node",
+            ":views_join_condition_1": "stage",
+            ":views_join_condition_2": 0,
+            ":views_join_condition_4": 0
+        },
+        "count_sql": "SELECT \"node__field_tags\".\"field_tags_target_id\" AS \"node__field_tags_field_tags_target_id\", \"node_field_data\".\"nid\" AS \"node_field_data_nid\", \"node_field_data\".\"nid\" AS \"nid\"\nFROM\n{node_field_data} \"node_field_data\"\nLEFT JOIN {workspace_association} \"workspace_association\" ON node_field_data.nid = workspace_association.target_entity_id AND (workspace_association.target_entity_type_id = :views_join_condition_0 AND workspace_association.workspace = :views_join_condition_1)\nLEFT JOIN {node_revision__body} \"node__body\" ON COALESCE(workspace_association.target_entity_revision_id, node_field_data.vid) = node__body.revision_id AND (node__body.deleted = :views_join_condition_2 AND node__body.langcode = node_field_data.langcode)\nLEFT JOIN {node_revision__field_tags} \"node__field_tags\" ON COALESCE(workspace_association.target_entity_revision_id, node_field_data.vid) = node__field_tags.revision_id AND (node__field_tags.deleted = :views_join_condition_4 AND node__field_tags.langcode = node_field_data.langcode)\nLEFT JOIN {node_field_revision} \"node_field_revision\" ON COALESCE(workspace_association.target_entity_revision_id, node_field_data.vid) = node_field_revision.vid\nWHERE (\"node__body\".\"body_value\" LIKE :db_condition_placeholder_6 ESCAPE '\\\\') AND (\"node_field_revision\".\"status\" = :db_condition_placeholder_7)\nORDER BY \"node__field_tags_field_tags_target_id\" ASC, \"node_field_data_nid\" DESC",
+        "count_args": {
+            ":db_condition_placeholder_6": "%from PHP%",
+            ":db_condition_placeholder_7": 1,
+            ":views_join_condition_0": "node",
+            ":views_join_condition_1": "stage",
+            ":views_join_condition_2": 0,
+            ":views_join_condition_4": 0
+        },
+        "rows": [
+            [
+                4,
+                "WSV Delta in stage",
+                6
+            ],
+            [
+                2,
+                "WSV Beta in stage",
+                4
+            ],
+            [
+                1,
+                "WSV Alpha",
+                1
+            ]
+        ],
+        "total_rows": 3
+    }
+]

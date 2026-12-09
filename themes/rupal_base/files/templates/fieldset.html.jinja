@@ -1,0 +1,12 @@
+<fieldset{{ attributes.addClass('r-fieldset', 'r-fieldset--error' if errors) }}>
+  {% set legend_span_attributes = create_attribute({'class': ['r-fieldset__legend-text']}) %}
+  <legend{{ legend.attributes.addClass('r-fieldset__legend') }}><span{{ legend_span_attributes.addClass('r-label--required' if required) }}>{{ legend.title }}</span></legend>
+  <div class="r-fieldset__content">
+    {% if description_display == 'before' and description.content %}<div{{ description.attributes.addClass('r-description') }}>{{ description.content }}</div>{% endif %}
+    {% if errors %}<div class="r-form-item__error" role="alert">{{ errors }}</div>{% endif %}
+    {% if prefix %}<span class="r-field-prefix">{{ prefix }}</span>{% endif %}
+    {{ children }}
+    {% if suffix %}<span class="r-field-suffix">{{ suffix }}</span>{% endif %}
+    {% if description_display in ['after', 'invisible'] and description.content %}<div{{ description.attributes.addClass('r-description', 'r-visually-hidden' if description_display == 'invisible') }}>{{ description.content }}</div>{% endif %}
+  </div>
+</fieldset>

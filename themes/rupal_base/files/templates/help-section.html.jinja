@@ -1,0 +1,12 @@
+{# help_section: one section of /admin/help (title, description, links, empty). #}
+<section class="r-help-section">
+  <h2 class="r-help-section__title">{{ title }}</h2>
+  {% if description %}<p class="r-help-section__description">{{ description }}</p>{% endif %}
+  {% if links %}
+    <ul class="r-help-section__links">
+      {% for link in links|values %}<li>{{ link }}</li>{% endfor %}
+    </ul>
+  {% else %}
+    <p class="r-help-section__empty">{{ empty }}</p>
+  {% endif %}
+</section>

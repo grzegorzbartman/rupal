@@ -1,0 +1,10 @@
+name: anonymous
+user: anonymous
+requests:
+  - GET /
+  - GET /user/login
+  - GET /user/register
+  - GET /user/password
+  - GET /node/999999
+  - GET /admin
+  - GET /robots.txt

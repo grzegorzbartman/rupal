@@ -1,0 +1,21 @@
+_meta:
+  version: '1.0'
+  entity_type: 'file'
+  uuid: 'fc3c0761-4eef-5725-be14-b074369122e4'
+  default_langcode: 'en'
+default:
+  filename:
+    -
+      value: 'oat-cookies.jpg'
+  uri:
+    -
+      value: 'public://demo/oat-cookies.jpg'
+  status:
+    -
+      value: true
+  filemime:
+    -
+      value: 'image/jpeg'
+  filesize:
+    -
+      value: 53682

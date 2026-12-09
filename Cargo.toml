@@ -1,0 +1,95 @@
+[workspace]
+resolver = "3"
+members = ["crates/*", "modules/*", "themes/*"]
+# Spike S6: contrib module and site binary outside the workspace (own workspace).
+# fuzz/: cargo-fuzz targets, own workspace and lockfile.
+exclude = ["examples/contrib", "fuzz"]
+
+[workspace.package]
+version = "0.0.1"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+# AGPL-3.0-or-later (LICENSE); third-party material in THIRD_PARTY_NOTICES.md.
+license = "AGPL-3.0-or-later"
+repository = "https://github.com/grzegorzbartman/rupal"
+# Version scheme: `version` is Rupal's own semver,
+# restricted to what Drupal's `ExtensionVersion` reads (MAJOR.MINOR.PATCH with
+# an optional `-alphaN`, `-betaN`, `-rcN` or `-dev`). Change it only with
+# `scripts/release.sh`.
+
+# The Drupal core version that Rupal implements.
+# `rupal_kernel::version::DRUPAL_CORE_VERSION` must be equal (a test checks it).
+[workspace.metadata.rupal]
+drupal-core = "12.0.0-rc1"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_debug_implementations = "warn"
+
+[workspace.lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+todo = "deny"
+unimplemented = "deny"
+dbg_macro = "deny"
+
+[workspace.dependencies]
+rupal-component = { path = "crates/rupal-component" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+
+[profile.dev]
+debug = "line-tables-only"
+
+# Release binaries (scripts/release.sh, .github/workflows/release.yml):
+# the release profile without symbols. A separate profile keeps `--release` builds
+# (benchmarks) unchanged.
+[profile.dist]
+inherits = "release"
+strip = "symbols"
+
+[profile.dev.package."*"]
+debug = false
+
+# Password hashing primitives are too slow without optimization: argon2id with
+# PHP's default cost (64 MiB, t=4) takes seconds in a debug build (rupal-password tests).
+# The image toolkit (modules/image): AV1 encoding and image
+# resampling take seconds per derivative without optimization.
+[profile.dev.package.rav1e]
+opt-level = 3
+
+[profile.dev.package.ravif]
+opt-level = 3
+
+[profile.dev.package.image]
+opt-level = 3
+
+[profile.dev.package.zune-jpeg]
+opt-level = 3
+
+[profile.dev.package.png]
+opt-level = 3
+
+[profile.dev.package.image-webp]
+opt-level = 3
+
+[profile.dev.package.fdeflate]
+opt-level = 3
+
+[profile.dev.package.argon2]
+opt-level = 3
+
+[profile.dev.package.blake2]
+opt-level = 3
+
+[profile.dev.package.blowfish]
+opt-level = 3
+
+[profile.dev.package.sha2]
+opt-level = 3
+
+[profile.dev.package.md-5]
+opt-level = 3

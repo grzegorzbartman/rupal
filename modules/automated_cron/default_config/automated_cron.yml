@@ -1,0 +1,6 @@
+# Default config of `automated_cron` (Rupal): `install` is
+# installed with the extension, `optional` when its dependencies are met.
+# Config names and keys are Drupal's.
+install:
+  automated_cron.settings:
+    interval: 10800

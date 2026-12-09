@@ -1,0 +1,8 @@
+{#- Views UI: a bucket of display settings (Title, Format, Fields, Filter criteria ...). -#}
+<section{{ attributes.addClass("r-views-bucket", name|clean_class if name, "r-views-bucket--overridden" if overridden) }}>
+  <div class="r-views-bucket__header">
+    {% if title %}<h3 class="r-views-bucket__title">{{ title }}</h3>{% endif %}
+    {% if actions %}<div class="r-views-bucket__actions">{{ actions }}</div>{% endif %}
+  </div>
+  <div class="r-views-bucket__content">{{ content }}</div>
+</section>

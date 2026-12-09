@@ -1,0 +1,57 @@
+{#- Macros of the Navigation sidebar menus (menu--admin--navigation,
+    menu--content--navigation). An item is a link, or, with children, a `details`
+    element whose summary opens a flyout (wide screens) or the children below
+    it (narrow screens). The flyout lists the children; a child with children
+    opens them below it. `key` is the menu link plugin ID: the class
+    `r-icon--<key>` picks the icon (css/sidebar.css) and
+    `r-nav__item--<key>` names the item. -#}
+{% macro key_class(key) -%}{{ key|replace({'.': '-'})|clean_class }}{%- endmacro %}
+
+{% macro icon(key) -%}
+  <span class="r-nav__icon r-icon--{{ key_class(key) }}" aria-hidden="true"></span>
+{%- endmacro %}
+
+{% macro leaf(key, item, title) -%}
+  {% set active = item.in_active_trail %}
+  {% set text %}{{ icon(key) }}<span class="r-nav__label">{{ title or item.title }}</span>{% endset %}
+  <li class="r-nav__item r-nav__item--{{ key_class(key) }}">
+    {{ link(text, item.url, {'class': ['r-nav__button', 'is-active' if active else none], 'aria-current': 'page' if active else none}) }}
+  </li>
+{%- endmacro %}
+
+{% macro sub_items(items, level) -%}
+  <ul class="r-nav__sub r-nav__sub--level-{{ level }}">
+    {% for key, child in items|items %}
+      <li class="r-nav__sub-item">
+        {% if child.below and level < 3 %}
+          <details class="r-nav__accordion"{% if child.in_active_trail %} open{% endif %}>
+            <summary class="r-nav__sub-link r-nav__sub-link--parent{{ ' is-active-trail' if child.in_active_trail }}">
+              <span class="r-nav__sub-label">{{ child.title }}</span><span class="r-nav__chevron r-nav__chevron--down" aria-hidden="true"></span>
+            </summary>
+            {{ sub_items(child.below, level + 1) }}
+          </details>
+        {% else %}
+          {{ link(child.title, child.url, {'class': ['r-nav__sub-link', 'r-nav__sub-link--level-' ~ level, 'is-active' if child.in_active_trail else none], 'aria-current': 'page' if child.in_active_trail and not child.below else none}) }}
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+{%- endmacro %}
+
+{% macro parent(key, item, title) -%}
+  <li class="r-nav__item r-nav__item--parent r-nav__item--{{ key_class(key) }}">
+    <details class="r-nav__disclosure" data-r-nav-disclosure>
+      <summary class="r-nav__button{{ ' is-active-trail' if item.in_active_trail }}">
+        {{ icon(key) }}<span class="r-nav__label">{{ title or item.title }}</span><span class="r-nav__chevron" aria-hidden="true"></span>
+      </summary>
+      <div class="r-nav__flyout">
+        {{ link(title or item.title, item.url, {'class': ['r-nav__flyout-title']}) }}
+        {{ sub_items(item.below, 2) }}
+      </div>
+    </details>
+  </li>
+{%- endmacro %}
+
+{% macro entry(key, item) -%}
+  {% if item.below %}{{ parent(key, item, none) }}{% else %}{{ leaf(key, item, none) }}{% endif %}
+{%- endmacro %}

@@ -1,0 +1,32 @@
+{
+ "source": "core/modules/system/templates/status-messages.html.twig",
+ "vars": {
+  "attributes": {
+   "__attribute": {
+    "role": "contentinfo",
+    "aria-label": "x",
+    "class": [
+     "messages-list"
+    ]
+   }
+  },
+  "message_list": {
+   "status": [
+    {
+     "__markup": "Saved <em>it</em>."
+    }
+   ],
+   "error": [
+    "Bad & wrong",
+    {
+     "__markup": "Second"
+    }
+   ]
+  },
+  "status_headings": {
+   "status": "Status message",
+   "error": "Error message",
+   "warning": "Warning message"
+  }
+ }
+}

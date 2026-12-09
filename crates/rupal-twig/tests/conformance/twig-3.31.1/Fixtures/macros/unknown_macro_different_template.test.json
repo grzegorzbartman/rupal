@@ -1,0 +1,13 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "foo_template": "foo.twig"
+            },
+            "config": {},
+            "objects": [],
+            "skip": null
+        }
+    ]
+}

@@ -1,0 +1,33 @@
+{
+ "source": "core/modules/system/templates/html.html.twig",
+ "vars": {
+  "html_attributes": {
+   "__attribute": {
+    "lang": "en",
+    "dir": "ltr"
+   }
+  },
+  "attributes": {
+   "__attribute": {
+    "class": [
+     "path-frontpage",
+     "user-logged-in"
+    ]
+   }
+  },
+  "placeholder_token": "abc123",
+  "head_title": [
+   {
+    "__markup": "Home"
+   },
+   "Site & <Name>"
+  ],
+  "page_top": {
+   "__markup": "<div class=\"top\">top</div>"
+  },
+  "page": {
+   "#markup": "<div>Page body</div>"
+  },
+  "page_bottom": ""
+ }
+}

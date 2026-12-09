@@ -1,0 +1,381 @@
+{
+ "config_added": {
+  "file.settings": "a:5:{s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"2bwjZB1IjEYbppgZT3g7YW_5h_LDZYNa3DaDEfWX82U\";}s:11:\"description\";a:2:{s:4:\"type\";s:9:\"textfield\";s:6:\"length\";i:128;}s:4:\"icon\";a:1:{s:9:\"directory\";s:23:\"core/modules/file/icons\";}s:35:\"make_unused_managed_files_temporary\";b:0;s:21:\"filename_sanitization\";a:6:{s:13:\"transliterate\";b:0;s:18:\"replace_whitespace\";b:0;s:24:\"replace_non_alphanumeric\";b:0;s:22:\"deduplicate_separators\";b:0;s:9:\"lowercase\";b:0;s:21:\"replacement_character\";s:1:\"-\";}}",
+  "image.settings": "a:4:{s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"k-yDFHbqNfpe-Srg4sdCSqaosCl2D8uwyEY5esF8gEw\";}s:13:\"preview_image\";s:29:\"core/modules/image/sample.png\";s:26:\"allow_insecure_derivatives\";b:0;s:20:\"suppress_itok_output\";b:0;}",
+  "image.style.large": "a:8:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:0:{}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"yrvYt4IlFH9AKX1vx-_N6OfeG_6HgylGP7hhB9AMH3k\";}s:4:\"name\";s:5:\"large\";s:5:\"label\";s:16:\"Large (480\u00d7480)\";s:7:\"effects\";a:2:{s:36:\"ddd73aa7-4bd6-4c85-b600-bdf2b1628d1d\";a:4:{s:4:\"uuid\";s:36:\"ddd73aa7-4bd6-4c85-b600-bdf2b1628d1d\";s:2:\"id\";s:11:\"image_scale\";s:6:\"weight\";i:0;s:4:\"data\";a:3:{s:5:\"width\";i:480;s:6:\"height\";i:480;s:7:\"upscale\";b:0;}}s:36:\"6e8fe467-84c1-4ef0-a73b-7eccf1cc20e8\";a:4:{s:4:\"uuid\";s:36:\"6e8fe467-84c1-4ef0-a73b-7eccf1cc20e8\";s:2:\"id\";s:18:\"image_convert_avif\";s:6:\"weight\";i:2;s:4:\"data\";a:1:{s:9:\"extension\";s:4:\"webp\";}}}}",
+  "image.style.max_1300x1300": "a:8:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:1:{s:8:\"enforced\";a:1:{s:6:\"module\";a:1:{i:0;s:16:\"responsive_image\";}}}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"X3-ZQ6iPC2spe4OPsAIAmKENtR_PN3pdjr3FX-czdZ0\";}s:4:\"name\";s:13:\"max_1300x1300\";s:5:\"label\";s:13:\"Max 1300x1300\";s:7:\"effects\";a:2:{s:36:\"04caae9a-fa3e-4ea6-ae09-9c26aec7d308\";a:4:{s:4:\"uuid\";s:36:\"04caae9a-fa3e-4ea6-ae09-9c26aec7d308\";s:2:\"id\";s:11:\"image_scale\";s:6:\"weight\";i:1;s:4:\"data\";a:3:{s:5:\"width\";i:1300;s:6:\"height\";i:1300;s:7:\"upscale\";b:0;}}s:36:\"e8c9d6ba-a017-4a87-9999-7ce52e138e1d\";a:4:{s:4:\"uuid\";s:36:\"e8c9d6ba-a017-4a87-9999-7ce52e138e1d\";s:2:\"id\";s:18:\"image_convert_avif\";s:6:\"weight\";i:2;s:4:\"data\";a:1:{s:9:\"extension\";s:4:\"webp\";}}}}",
+  "image.style.max_2600x2600": "a:8:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:1:{s:8:\"enforced\";a:1:{s:6:\"module\";a:1:{i:0;s:16:\"responsive_image\";}}}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"LpXDiiSHIrVh57K4zfVEgyL2AIE83M9fOIioRO93Pw8\";}s:4:\"name\";s:13:\"max_2600x2600\";s:5:\"label\";s:13:\"Max 2600x2600\";s:7:\"effects\";a:2:{s:36:\"9b311dd1-0351-45a1-9500-cd069e4670cb\";a:4:{s:4:\"uuid\";s:36:\"9b311dd1-0351-45a1-9500-cd069e4670cb\";s:2:\"id\";s:11:\"image_scale\";s:6:\"weight\";i:1;s:4:\"data\";a:3:{s:5:\"width\";i:2600;s:6:\"height\";i:2600;s:7:\"upscale\";b:0;}}s:36:\"3c42f186-7beb-4dbf-b720-bff9dfeaa677\";a:4:{s:4:\"uuid\";s:36:\"3c42f186-7beb-4dbf-b720-bff9dfeaa677\";s:2:\"id\";s:18:\"image_convert_avif\";s:6:\"weight\";i:2;s:4:\"data\";a:1:{s:9:\"extension\";s:4:\"webp\";}}}}",
+  "image.style.max_325x325": "a:8:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:1:{s:8:\"enforced\";a:1:{s:6:\"module\";a:1:{i:0;s:16:\"responsive_image\";}}}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"ar-7Zu3_7dtDjNoxnxO7hIdbVV_ZMMB3S-02aELo6Dc\";}s:4:\"name\";s:11:\"max_325x325\";s:5:\"label\";s:11:\"Max 325x325\";s:7:\"effects\";a:2:{s:36:\"cb842cc8-682f-42a6-bd05-5a1ac726f0d8\";a:4:{s:4:\"uuid\";s:36:\"cb842cc8-682f-42a6-bd05-5a1ac726f0d8\";s:2:\"id\";s:11:\"image_scale\";s:6:\"weight\";i:1;s:4:\"data\";a:3:{s:5:\"width\";i:325;s:6:\"height\";i:325;s:7:\"upscale\";b:0;}}s:36:\"f2b6c795-26ae-4130-aa18-aa120ea3ba98\";a:4:{s:4:\"uuid\";s:36:\"f2b6c795-26ae-4130-aa18-aa120ea3ba98\";s:2:\"id\";s:18:\"image_convert_avif\";s:6:\"weight\";i:2;s:4:\"data\";a:1:{s:9:\"extension\";s:4:\"webp\";}}}}",
+  "image.style.max_650x650": "a:8:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:1:{s:8:\"enforced\";a:1:{s:6:\"module\";a:1:{i:0;s:16:\"responsive_image\";}}}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"wMHrd4w7Dr-QIb_dkrQ-EqOdWqGSYx0tjGkpKxl8VcI\";}s:4:\"name\";s:11:\"max_650x650\";s:5:\"label\";s:11:\"Max 650x650\";s:7:\"effects\";a:2:{s:36:\"949c201a-77f5-48f6-ba00-be91eb1aad47\";a:4:{s:4:\"uuid\";s:36:\"949c201a-77f5-48f6-ba00-be91eb1aad47\";s:2:\"id\";s:11:\"image_scale\";s:6:\"weight\";i:1;s:4:\"data\";a:3:{s:5:\"width\";i:650;s:6:\"height\";i:650;s:7:\"upscale\";b:0;}}s:36:\"4a2a7af8-8ea3-419d-b5f8-256d57016102\";a:4:{s:4:\"uuid\";s:36:\"4a2a7af8-8ea3-419d-b5f8-256d57016102\";s:2:\"id\";s:18:\"image_convert_avif\";s:6:\"weight\";i:2;s:4:\"data\";a:1:{s:9:\"extension\";s:4:\"webp\";}}}}",
+  "image.style.medium": "a:8:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:0:{}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"aUG-EM9kKTKhcsdttoYmG5tug7pU2mNOQzcpp91jfFQ\";}s:4:\"name\";s:6:\"medium\";s:5:\"label\";s:17:\"Medium (220\u00d7220)\";s:7:\"effects\";a:2:{s:36:\"bddf0d06-42f9-4c75-a700-a33cafa25ea0\";a:4:{s:4:\"uuid\";s:36:\"bddf0d06-42f9-4c75-a700-a33cafa25ea0\";s:2:\"id\";s:11:\"image_scale\";s:6:\"weight\";i:0;s:4:\"data\";a:3:{s:5:\"width\";i:220;s:6:\"height\";i:220;s:7:\"upscale\";b:0;}}s:36:\"c410ed2f-aa30-4d9c-a224-d2865d9188cd\";a:4:{s:4:\"uuid\";s:36:\"c410ed2f-aa30-4d9c-a224-d2865d9188cd\";s:2:\"id\";s:18:\"image_convert_avif\";s:6:\"weight\";i:2;s:4:\"data\";a:1:{s:9:\"extension\";s:4:\"webp\";}}}}",
+  "image.style.thumbnail": "a:8:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:0:{}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"JXYDC3SLZUXSwnTjR9rBo6uZF3vDSZd8S7EA5ZOH7kM\";}s:4:\"name\";s:9:\"thumbnail\";s:5:\"label\";s:20:\"Thumbnail (100\u00d7100)\";s:7:\"effects\";a:2:{s:36:\"1cfec298-8620-4749-b100-ccb6c4500779\";a:4:{s:4:\"uuid\";s:36:\"1cfec298-8620-4749-b100-ccb6c4500779\";s:2:\"id\";s:11:\"image_scale\";s:6:\"weight\";i:0;s:4:\"data\";a:3:{s:5:\"width\";i:100;s:6:\"height\";i:100;s:7:\"upscale\";b:0;}}s:36:\"c4eb9942-2c9e-4a81-949f-6161a44b6559\";a:4:{s:4:\"uuid\";s:36:\"c4eb9942-2c9e-4a81-949f-6161a44b6559\";s:2:\"id\";s:18:\"image_convert_avif\";s:6:\"weight\";i:2;s:4:\"data\";a:1:{s:9:\"extension\";s:4:\"webp\";}}}}",
+  "image.style.wide": "a:8:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:0:{}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"vbPSqe3wbFSkaEY0zGy3NVpofBxcTZYrT6N2YPQX7nI\";}s:4:\"name\";s:4:\"wide\";s:5:\"label\";s:11:\"Wide (1090)\";s:7:\"effects\";a:2:{s:36:\"09959c15-59ce-4f6d-90df-e2d7cf32bce5\";a:4:{s:4:\"uuid\";s:36:\"09959c15-59ce-4f6d-90df-e2d7cf32bce5\";s:2:\"id\";s:11:\"image_scale\";s:6:\"weight\";i:1;s:4:\"data\";a:3:{s:5:\"width\";i:1090;s:6:\"height\";N;s:7:\"upscale\";b:0;}}s:36:\"294c5f76-42a4-43ce-82c2-81c2f4723da0\";a:4:{s:4:\"uuid\";s:36:\"294c5f76-42a4-43ce-82c2-81c2f4723da0\";s:2:\"id\";s:18:\"image_convert_avif\";s:6:\"weight\";i:2;s:4:\"data\";a:1:{s:9:\"extension\";s:4:\"webp\";}}}}",
+  "responsive_image.styles.narrow": "a:10:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:1:{s:6:\"config\";a:3:{i:0;s:25:\"image.style.max_1300x1300\";i:1;s:23:\"image.style.max_325x325\";i:2;s:23:\"image.style.max_650x650\";}}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"1fz2MyYtYoMZflU_DJxt75jmZUBaeYNSPnkP8KQM9Tw\";}s:2:\"id\";s:6:\"narrow\";s:5:\"label\";s:6:\"Narrow\";s:20:\"image_style_mappings\";a:1:{i:0;a:4:{s:18:\"image_mapping_type\";s:5:\"sizes\";s:13:\"image_mapping\";a:2:{s:5:\"sizes\";s:82:\"(min-width: 1290px) 325px, (min-width: 851px) 25vw, (min-width: 560px) 50vw, 100vw\";s:18:\"sizes_image_styles\";a:3:{i:0;s:13:\"max_1300x1300\";i:1;s:11:\"max_650x650\";i:2;s:11:\"max_325x325\";}}s:13:\"breakpoint_id\";s:32:\"responsive_image.viewport_sizing\";s:10:\"multiplier\";s:2:\"1x\";}}s:16:\"breakpoint_group\";s:16:\"responsive_image\";s:20:\"fallback_image_style\";s:11:\"max_325x325\";}",
+  "responsive_image.styles.wide": "a:10:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:1:{s:6:\"config\";a:4:{i:0;s:25:\"image.style.max_1300x1300\";i:1;s:25:\"image.style.max_2600x2600\";i:2;s:23:\"image.style.max_325x325\";i:3;s:23:\"image.style.max_650x650\";}}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"Unkmln__qi9qOxcbi45MSohgU9fqi18TmoteHuiN9Ws\";}s:2:\"id\";s:4:\"wide\";s:5:\"label\";s:4:\"Wide\";s:20:\"image_style_mappings\";a:1:{i:0;a:4:{s:18:\"image_mapping_type\";s:5:\"sizes\";s:13:\"image_mapping\";a:2:{s:5:\"sizes\";s:33:\"(min-width: 1290px) 1290px, 100vw\";s:18:\"sizes_image_styles\";a:4:{i:0;s:13:\"max_2600x2600\";i:1;s:13:\"max_1300x1300\";i:2;s:11:\"max_650x650\";i:3;s:11:\"max_325x325\";}}s:13:\"breakpoint_id\";s:32:\"responsive_image.viewport_sizing\";s:10:\"multiplier\";s:2:\"1x\";}}s:16:\"breakpoint_group\";s:16:\"responsive_image\";s:20:\"fallback_image_style\";s:11:\"max_325x325\";}"
+ },
+ "config_changed": {
+  "core.extension": "a:4:{s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"4GIX5Esnc_umpXUBj4IIocRX7Mt5fPhm4AgXfE3E56E\";}s:6:\"module\";a:18:{s:5:\"block\";i:0;s:10:\"breakpoint\";i:0;s:5:\"dblog\";i:0;s:18:\"dynamic_page_cache\";i:0;s:5:\"field\";i:0;s:4:\"file\";i:0;s:6:\"filter\";i:0;s:5:\"image\";i:0;s:5:\"mysql\";i:0;s:4:\"node\";i:0;s:10:\"page_cache\";i:0;s:10:\"path_alias\";i:0;s:16:\"responsive_image\";i:0;s:6:\"system\";i:0;s:4:\"text\";i:0;s:6:\"update\";i:0;s:4:\"user\";i:0;s:7:\"minimal\";i:1000;}s:5:\"theme\";a:1:{s:5:\"stark\";i:0;}s:7:\"profile\";s:7:\"minimal\";}"
+ },
+ "config_removed": [],
+ "content_rows": {},
+ "key_value": {
+  "config.checkpoint.#0": {
+   "core.extension": {
+    "_core": {
+     "default_config_hash": "4GIX5Esnc_umpXUBj4IIocRX7Mt5fPhm4AgXfE3E56E"
+    },
+    "module": {
+     "block": 0,
+     "dblog": 0,
+     "dynamic_page_cache": 0,
+     "field": 0,
+     "filter": 0,
+     "minimal": 1000,
+     "mysql": 0,
+     "node": 0,
+     "page_cache": 0,
+     "path_alias": 0,
+     "system": 0,
+     "text": 0,
+     "update": 0,
+     "user": 0
+    },
+    "profile": "minimal",
+    "theme": {
+     "stark": 0
+    }
+   },
+   "file.settings": false,
+   "image.settings": false,
+   "image.style.large": false,
+   "image.style.max_1300x1300": false,
+   "image.style.max_2600x2600": false,
+   "image.style.max_325x325": false,
+   "image.style.max_650x650": false,
+   "image.style.medium": false,
+   "image.style.thumbnail": false,
+   "image.style.wide": false,
+   "responsive_image.styles.narrow": false,
+   "responsive_image.styles.wide": false
+  },
+  "config.entity.key_store.image_style": {
+   "uuid:<[\"image.style.large\"]>": [
+    "image.style.large"
+   ],
+   "uuid:<[\"image.style.max_1300x1300\"]>": [
+    "image.style.max_1300x1300"
+   ],
+   "uuid:<[\"image.style.max_2600x2600\"]>": [
+    "image.style.max_2600x2600"
+   ],
+   "uuid:<[\"image.style.max_325x325\"]>": [
+    "image.style.max_325x325"
+   ],
+   "uuid:<[\"image.style.max_650x650\"]>": [
+    "image.style.max_650x650"
+   ],
+   "uuid:<[\"image.style.medium\"]>": [
+    "image.style.medium"
+   ],
+   "uuid:<[\"image.style.thumbnail\"]>": [
+    "image.style.thumbnail"
+   ],
+   "uuid:<[\"image.style.wide\"]>": [
+    "image.style.wide"
+   ]
+  },
+  "config.entity.key_store.responsive_image_style": {
+   "uuid:<[\"responsive_image.styles.narrow\"]>": [
+    "responsive_image.styles.narrow"
+   ],
+   "uuid:<[\"responsive_image.styles.wide\"]>": [
+    "responsive_image.styles.wide"
+   ]
+  },
+  "post_update": {
+   "existing_updates": [
+    "block_post_update_remove_syndicate_blocks",
+    "block_post_update_disable_blocks_with_missing_contexts",
+    "block_post_update_disabled_region_update",
+    "block_post_update_fix_negate_in_conditions",
+    "block_post_update_replace_node_type_condition",
+    "block_post_update_make_weight_integer",
+    "block_post_update_set_menu_block_depth_to_null_if_zero",
+    "dblog_post_update_convert_recent_messages_to_view",
+    "field_post_update_clear_purge_batch_size",
+    "field_post_update_save_custom_storage_property",
+    "field_post_update_entity_reference_handler_setting",
+    "field_post_update_email_widget_size_setting",
+    "field_post_update_remove_handler_submit_setting",
+    "filter_post_update_sort_allowed_html",
+    "filter_post_update_sort_filters",
+    "filter_post_update_consolidate_filter_config",
+    "node_post_update_configure_status_field_widget",
+    "node_post_update_node_revision_views_data",
+    "node_post_update_glossary_view_published",
+    "node_post_update_rebuild_node_revision_routes",
+    "node_post_update_modify_base_field_author_override",
+    "node_post_update_set_node_type_description_and_help_to_null",
+    "node_post_update_create_promote_base_field_overrides",
+    "node_post_update_add_rebuild_permission_to_roles",
+    "path_alias_post_update_drop_path_alias_status_index",
+    "path_alias_post_update_update_path_alias_revision_indexes",
+    "system_post_update_clear_admin_compact_mode_config",
+    "system_post_update_mark_installation_finished",
+    "system_post_update_migrate_compress_setting",
+    "system_post_update_remove_non_admin_routes_state",
+    "system_post_update_recalculate_configuration_entity_dependencies",
+    "system_post_update_add_region_to_entity_displays",
+    "system_post_update_hashes_clear_cache",
+    "system_post_update_timestamp_plugins",
+    "system_post_update_classy_message_library",
+    "system_post_update_field_type_plugins",
+    "system_post_update_field_formatter_entity_schema",
+    "system_post_update_fix_jquery_extend",
+    "system_post_update_change_action_plugins",
+    "system_post_update_change_delete_action_plugins",
+    "system_post_update_language_item_callback",
+    "system_post_update_extra_fields",
+    "system_post_update_states_clear_cache",
+    "system_post_update_add_expand_all_items_key_in_system_menu_block",
+    "system_post_update_clear_menu_cache",
+    "system_post_update_layout_plugin_schema_change",
+    "system_post_update_entity_reference_autocomplete_match_limit",
+    "system_post_update_extra_fields_form_display",
+    "system_post_update_uninstall_simpletest",
+    "system_post_update_uninstall_entity_reference_module",
+    "system_post_update_entity_revision_metadata_bc_cleanup",
+    "system_post_update_uninstall_classy",
+    "system_post_update_uninstall_stable",
+    "system_post_update_claro_dropbutton_variants",
+    "system_post_update_schema_version_int",
+    "system_post_update_delete_rss_settings",
+    "system_post_update_remove_key_value_expire_all_index",
+    "system_post_update_service_advisory_settings",
+    "system_post_update_delete_authorize_settings",
+    "system_post_update_sort_all_config",
+    "system_post_update_enable_provider_database_driver",
+    "system_post_update_linkset_settings",
+    "system_post_update_enable_password_compatibility",
+    "system_post_update_remove_asset_entries",
+    "system_post_update_remove_asset_query_string",
+    "system_post_update_add_description_to_entity_view_mode",
+    "system_post_update_add_description_to_entity_form_mode",
+    "system_post_update_set_blank_log_url_to_null",
+    "system_post_update_mailer_dsn_settings",
+    "system_post_update_mailer_structured_dsn_settings",
+    "system_post_update_amend_config_sync_readme_url",
+    "system_post_update_mail_notification_setting",
+    "system_post_update_set_cron_logging_setting_to_boolean",
+    "system_post_update_move_development_settings_to_keyvalue",
+    "system_post_update_add_langcode_to_all_translatable_config",
+    "system_post_update_convert_empty_country_and_timezone_settings_to_null",
+    "system_post_update_sdc_uninstall",
+    "system_post_update_remove_rss_cdata_subscriber",
+    "system_post_update_remove_path_key",
+    "system_post_update_convert_empty_description_entity_form_modes_to_null",
+    "system_post_update_delete_rss_config",
+    "text_post_update_update_field_dependencies",
+    "text_post_update_update_field_storage_dependencies",
+    "text_post_update_update_form_display_dependencies",
+    "text_post_update_update_view_dependencies",
+    "text_post_update_update_view_display_dependencies",
+    "text_post_update_add_required_summary_flag",
+    "text_post_update_add_required_summary_flag_form_display",
+    "text_post_update_allowed_formats",
+    "user_post_update_add_created_to_display",
+    "user_post_update_enforce_order_of_permissions",
+    "user_post_update_update_roles",
+    "user_post_update_sort_permissions",
+    "user_post_update_sort_permissions_again",
+    "update_post_update_clear_disk_cache_again",
+    "file_post_update_add_txt_if_allows_insecure_extensions",
+    "file_post_update_add_permissions_to_roles",
+    "file_post_update_add_default_filename_sanitization_configuration",
+    "file_post_update_add_playsinline",
+    "image_post_update_image_style_dependencies",
+    "image_post_update_scale_and_crop_effect_add_anchor",
+    "image_post_update_image_loading_attribute",
+    "responsive_image_post_update_recreate_dependencies",
+    "responsive_image_post_update_order_multiplier_numerically",
+    "responsive_image_post_update_image_loading_attribute"
+   ]
+  },
+  "state": {
+   "config.checkpoints": {
+    "#0": {
+     "__class": "Drupal\\Core\\Config\\Checkpoint\\Checkpoint",
+     "id": "#0",
+     "label": "Backup before the 'Standard Responsive Images' recipe.",
+     "parent": null,
+     "timestamp": "<time>"
+    }
+   }
+  },
+  "system.schema": {
+   "breakpoint": 8000,
+   "file": 8700,
+   "image": 8201,
+   "responsive_image": 8000
+  }
+ },
+ "menu_tree_added": [
+  "entity.image_style.collection",
+  "entity.responsive_image_style.collection"
+ ],
+ "menu_tree_removed": [],
+ "menu_tree_rows": {
+  "entity.image_style.collection": {
+   "class": "Drupal\\Core\\Menu\\MenuLinkDefault",
+   "depth": 4,
+   "description": "O:48:\"Drupal\\Core\\StringTranslation\\TranslatableMarkup\":3:{s:9:\"\u0000*\u0000string\";s:78:\"Configure styles that can be used for resizing or adjusting images on display.\";s:12:\"\u0000*\u0000arguments\";a:0:{}s:10:\"\u0000*\u0000options\";a:0:{}}",
+   "discovered": 1,
+   "enabled": 1,
+   "expanded": 0,
+   "form_class": "Drupal\\Core\\Menu\\Form\\MenuLinkDefaultForm",
+   "has_children": 0,
+   "id": "entity.image_style.collection",
+   "menu_name": "admin",
+   "metadata": "a:0:{}",
+   "mlid": 42,
+   "options": "a:0:{}",
+   "p1": 2,
+   "p2": 9,
+   "p3": 10,
+   "p4": 42,
+   "p5": 0,
+   "p6": 0,
+   "p7": 0,
+   "p8": 0,
+   "p9": 0,
+   "parent": "system.admin_config_media",
+   "provider": "image",
+   "route_name": "entity.image_style.collection",
+   "route_param_key": "",
+   "route_parameters": "a:0:{}",
+   "title": "O:48:\"Drupal\\Core\\StringTranslation\\TranslatableMarkup\":3:{s:9:\"\u0000*\u0000string\";s:12:\"Image styles\";s:12:\"\u0000*\u0000arguments\";a:0:{}s:10:\"\u0000*\u0000options\";a:0:{}}",
+   "url": "",
+   "weight": 0
+  },
+  "entity.responsive_image_style.collection": {
+   "class": "Drupal\\Core\\Menu\\MenuLinkDefault",
+   "depth": 4,
+   "description": "O:48:\"Drupal\\Core\\StringTranslation\\TranslatableMarkup\":3:{s:9:\"\u0000*\u0000string\";s:31:\"Manage responsive image styles.\";s:12:\"\u0000*\u0000arguments\";a:0:{}s:10:\"\u0000*\u0000options\";a:0:{}}",
+   "discovered": 1,
+   "enabled": 1,
+   "expanded": 0,
+   "form_class": "Drupal\\Core\\Menu\\Form\\MenuLinkDefaultForm",
+   "has_children": 0,
+   "id": "entity.responsive_image_style.collection",
+   "menu_name": "admin",
+   "metadata": "a:0:{}",
+   "mlid": 43,
+   "options": "a:0:{}",
+   "p1": 2,
+   "p2": 9,
+   "p3": 10,
+   "p4": 43,
+   "p5": 0,
+   "p6": 0,
+   "p7": 0,
+   "p8": 0,
+   "p9": 0,
+   "parent": "system.admin_config_media",
+   "provider": "responsive_image",
+   "route_name": "entity.responsive_image_style.collection",
+   "route_param_key": "",
+   "route_parameters": "a:0:{}",
+   "title": "O:48:\"Drupal\\Core\\StringTranslation\\TranslatableMarkup\":3:{s:9:\"\u0000*\u0000string\";s:23:\"Responsive image styles\";s:12:\"\u0000*\u0000arguments\";a:0:{}s:10:\"\u0000*\u0000options\";a:0:{}}",
+   "url": "",
+   "weight": 10
+  }
+ },
+ "runtime_counts": {
+  "cache_bootstrap": [
+   null,
+   4
+  ],
+  "cache_config": [
+   null,
+   22
+  ],
+  "cache_container": [
+   null,
+   1
+  ],
+  "cache_default": [
+   null,
+   2
+  ],
+  "cache_discovery": [
+   null,
+   41
+  ],
+  "cache_file_parsing": [
+   null,
+   2
+  ],
+  "cache_menu": [
+   null,
+   0
+  ],
+  "cachetags": [
+   null,
+   18
+  ],
+  "menu_tree": [
+   41,
+   43
+  ],
+  "router": [
+   176,
+   193
+  ],
+  "semaphore": [
+   null,
+   0
+  ],
+  "watchdog": [
+   15,
+   19
+  ]
+ },
+ "runtime_key_value": {
+  "entity.definitions.installed": [
+   "file.entity_type",
+   "file.field_storage_definitions",
+   "image_style.entity_type",
+   "responsive_image_style.entity_type"
+  ],
+  "entity.storage_schema.sql": [
+   "file.entity_schema_data",
+   "file.field_schema_data.changed",
+   "file.field_schema_data.created",
+   "file.field_schema_data.fid",
+   "file.field_schema_data.filemime",
+   "file.field_schema_data.filename",
+   "file.field_schema_data.filesize",
+   "file.field_schema_data.langcode",
+   "file.field_schema_data.status",
+   "file.field_schema_data.uid",
+   "file.field_schema_data.uri",
+   "file.field_schema_data.uuid"
+  ],
+  "hook_data": [
+   "hook_list",
+   "preprocess_for_suggestions",
+   "theme_hook_list"
+  ],
+  "state": [
+   "router.path_roots",
+   "routing.menu_masks.router",
+   "twig_extension_hash_prefix"
+  ]
+ },
+ "tables_added": {
+  "file_managed": "CREATE TABLE `file_managed` (\n  `fid` int unsigned NOT NULL AUTO_INCREMENT,\n  `uuid` varchar(128) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL,\n  `langcode` varchar(12) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL,\n  `uid` int unsigned DEFAULT NULL COMMENT 'The ID of the target entity.',\n  `filename` varchar(255) DEFAULT NULL,\n  `uri` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_bin NOT NULL,\n  `filemime` varchar(255) CHARACTER SET ascii COLLATE ascii_general_ci DEFAULT NULL,\n  `filesize` bigint unsigned DEFAULT NULL,\n  `status` tinyint NOT NULL,\n  `created` int DEFAULT NULL,\n  `changed` int NOT NULL,\n  PRIMARY KEY (`fid`),\n  UNIQUE KEY `file_field__uuid__value` (`uuid`),\n  KEY `file_field__uid__target_id` (`uid`),\n  KEY `file_field__uri` (`uri`(191)),\n  KEY `file_field__status` (`status`),\n  KEY `file_field__changed` (`changed`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='The base table for file entities.'",
+  "file_usage": "CREATE TABLE `file_usage` (\n  `fid` int unsigned NOT NULL COMMENT 'File ID.',\n  `module` varchar(50) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL DEFAULT '' COMMENT 'The name of the module that is using the file.',\n  `type` varchar(64) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL DEFAULT '' COMMENT 'The name of the object type in which the file is used.',\n  `id` varchar(64) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL DEFAULT '0' COMMENT 'The primary key of the object using the file.',\n  `count` int unsigned NOT NULL DEFAULT '0' COMMENT 'The number of times this file is used by this object.',\n  PRIMARY KEY (`fid`,`type`,`id`,`module`),\n  KEY `type_id` (`type`,`id`),\n  KEY `fid_count` (`fid`,`count`),\n  KEY `fid_module` (`fid`,`module`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Track where a file is used.'"
+ },
+ "tables_changed": {},
+ "tables_removed": []
+}

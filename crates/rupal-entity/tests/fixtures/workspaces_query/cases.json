@@ -1,0 +1,21 @@
+{
+ "comment": "Entity queries in Live and in the `stage` workspace on the scratch site of parity/journeys/workspaces/query_parity.sh (views_setup.php + query_setup.php: articles 1-3 in Live, 2 edited and 4 created in stage; aliases and main menu links). PHP: parity/journeys/workspaces/query_matrix.php; Rust: tests/workspaces_query.rs. Each case runs in Live and in stage.",
+ "cases": [
+  {"name": "node/all", "entity_type": "node", "conditions": [], "sort": [["nid", "ASC"]]},
+  {"name": "node/title_contains", "entity_type": "node", "conditions": [["title", "stage", "CONTAINS"]], "sort": [["nid", "ASC"]]},
+  {"name": "node/status_changed_range", "entity_type": "node", "conditions": [["status", 1]], "sort": [["changed", "DESC"]], "range": [0, 10]},
+  {"name": "node/count_type", "entity_type": "node", "conditions": [["type", "article"]], "sort": [], "count": true},
+  {"name": "node/count_promote", "entity_type": "node", "conditions": [["promote", 1]], "sort": [], "count": true},
+  {"name": "node/body_contains", "entity_type": "node", "conditions": [["body.value", "from PHP", "CONTAINS"]], "sort": [["nid", "ASC"]]},
+  {"name": "node/uid_name", "entity_type": "node", "conditions": [["uid.entity:user.name", "admin"]], "sort": [["title", "ASC"]]},
+  {"name": "node/or_title", "entity_type": "node", "conditions": [{"or": [["title", "WSV Alpha"], ["sticky", 1]]}], "sort": [["nid", "ASC"]]},
+  {"name": "node/sort_title_range", "entity_type": "node", "conditions": [], "sort": [["title", "ASC"]], "range": [0, 2]},
+  {"name": "node/no_sort", "entity_type": "node", "conditions": [["type", "article"]], "sort": []},
+  {"name": "path_alias/path", "entity_type": "path_alias", "conditions": [["path", "/node/1"]], "sort": []},
+  {"name": "path_alias/alias", "entity_type": "path_alias", "conditions": [["alias", "/wsq-delta"]], "sort": []},
+  {"name": "path_alias/all", "entity_type": "path_alias", "conditions": [], "sort": [["id", "ASC"]]},
+  {"name": "path_alias/status_count", "entity_type": "path_alias", "conditions": [["status", 1]], "sort": [], "count": true},
+  {"name": "menu_link_content/main", "entity_type": "menu_link_content", "conditions": [["menu_name", "main"]], "sort": [["id", "ASC"]]},
+  {"name": "menu_link_content/enabled_title", "entity_type": "menu_link_content", "conditions": [["enabled", 1]], "sort": [["title", "ASC"]]}
+ ]
+}

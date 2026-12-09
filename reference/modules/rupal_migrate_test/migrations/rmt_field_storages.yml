@@ -1,0 +1,33 @@
+id: rmt_field_storages
+label: 'RMT field storages'
+migration_tags:
+  - rmt_structure
+source:
+  plugin: embedded_data
+  data_rows:
+    -
+      name: field_rmt_note
+      type: string
+      cardinality: 1
+      settings:
+        max_length: 128
+        not_a_setting: dropped
+    -
+      name: field_rmt_count
+      type: integer
+      cardinality: 3
+      settings:
+        unsigned: true
+  ids:
+    name:
+      type: string
+  constants:
+    entity_type: node
+process:
+  entity_type: constants/entity_type
+  field_name: name
+  type: type
+  cardinality: cardinality
+  settings: settings
+destination:
+  plugin: 'entity:field_storage_config'

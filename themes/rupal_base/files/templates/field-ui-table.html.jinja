@@ -1,0 +1,9 @@
+{#
+  field_ui_table: the table of the Field UI display forms (field rows and
+  region rows); the variables of `table`. The wrapper ID is the target of
+  the form's AJAX (plugin settings, `#ajax['wrapper']`, and the server's
+  replace command `#field-display-overview-wrapper`).
+#}
+<div id="field-display-overview-wrapper">
+{% include "table.html.jinja" %}
+</div>

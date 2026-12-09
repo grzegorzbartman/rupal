@@ -1,0 +1,17 @@
+{
+ "source": "core/modules/system/templates/block--system-branding-block.html.twig",
+ "vars": {
+  "attributes": {
+   "__attribute": {
+    "id": "block-branding"
+   }
+  },
+  "title_attributes": {
+   "__attribute": {}
+  },
+  "label": "",
+  "site_logo": "/core/misc/logo.svg",
+  "site_name": "Rupal & Co",
+  "site_slogan": "Fast <and> safe"
+ }
+}

@@ -1,0 +1,67 @@
+_meta:
+  version: '1.0'
+  entity_type: 'node'
+  uuid: 'f26601e0-ca96-5f9a-93b7-3bab9a424208'
+  bundle: 'article'
+  default_langcode: 'en'
+  depends:
+    e200b89d-8938-5c9e-8709-cbd56663d777: 'media'
+    9280c27c-2258-5e5c-801e-156ca29cd2b4: 'taxonomy_term'
+    b326cdad-6b5b-5676-832c-a17f0bb4d315: 'taxonomy_term'
+default:
+  title:
+    -
+      value: 'How to keep fresh herbs for longer'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  created:
+    -
+      value: 1794297600
+  changed:
+    -
+      value: 1794297600
+  promote:
+    -
+      value: true
+  sticky:
+    -
+      value: false
+  moderation_state:
+    -
+      value: 'published'
+  path:
+    -
+      alias: '/articles/keep-fresh-herbs-longer'
+      langcode: 'en'
+  field_body:
+    -
+      value: '<p>Fresh herbs bring colour and scent to almost any dish, but they wilt quickly. A few habits keep them lively for a week or more.</p><p>Treat soft herbs such as parsley, coriander and basil like flowers: trim the stems and stand them in a glass of water. Basil stays on the counter; the others go in the fridge with a loose bag over the leaves.</p><p>Woody herbs such as rosemary and thyme prefer to be wrapped in a slightly damp paper towel in a closed box. When you have too much, chop the herbs, cover them with oil in an ice cube tray and freeze them for winter cooking.</p>'
+      format: 'basic_html'
+  field_media_image:
+    -
+      entity: 'e200b89d-8938-5c9e-8709-cbd56663d777'
+  field_tags:
+    -
+      entity: '9280c27c-2258-5e5c-801e-156ca29cd2b4'
+    -
+      entity: 'b326cdad-6b5b-5676-832c-a17f0bb4d315'
+translations:
+  es:
+    title:
+      -
+        value: 'Cómo conservar las hierbas frescas durante más tiempo'
+    moderation_state:
+      -
+        value: 'published'
+    path:
+      -
+        alias: '/articulos/conservar-hierbas-frescas'
+        langcode: 'es'
+    field_body:
+      -
+        value: '<p>Las hierbas frescas dan color y aroma a casi cualquier plato, pero se marchitan pronto. Unos pocos hábitos las mantienen vivas una semana o más.</p><p>Trata las hierbas tiernas como el perejil, el cilantro y la albahaca como si fueran flores: corta los tallos y ponlas en un vaso con agua. La albahaca se queda fuera; las demás van a la nevera con una bolsa suelta sobre las hojas.</p><p>Las hierbas leñosas como el romero y el tomillo prefieren ir envueltas en papel de cocina algo húmedo dentro de una caja cerrada. Si te sobran, pícalas, cúbrelas con aceite en una cubitera y congélalas para cocinar en invierno.</p>'
+        format: 'basic_html'

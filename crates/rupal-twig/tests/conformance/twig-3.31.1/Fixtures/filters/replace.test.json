@@ -1,0 +1,18 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "traversable": {
+                    "%this%": "foo",
+                    "%that%": "bar"
+                }
+            },
+            "config": {},
+            "objects": [
+                "ArrayObject (as array)"
+            ],
+            "skip": null
+        }
+    ]
+}

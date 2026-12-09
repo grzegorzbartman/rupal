@@ -1,0 +1,34 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "user": {
+                    "name": "Fabien",
+                    "email": "fabien@example.com"
+                },
+                "user_map": {
+                    "first_name": "Fabien",
+                    "last_name": "Potencier"
+                },
+                "user_obj": {
+                    "__php_object": "class@anonymous"
+                },
+                "null_obj": null,
+                "pair_traversable": {
+                    "__php_object": "class@anonymous"
+                },
+                "short_traversable": [
+                    "one"
+                ]
+            },
+            "config": {},
+            "objects": [
+                "stdClass",
+                "class@anonymous",
+                "ArrayIterator (as array)"
+            ],
+            "skip": "php-object: class@anonymous"
+        }
+    ]
+}

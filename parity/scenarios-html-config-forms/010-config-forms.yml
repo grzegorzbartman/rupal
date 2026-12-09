@@ -1,0 +1,24 @@
+# The simple settings forms on ConfigFormBase on the scratch site of
+# parity/journeys/config-forms/scratch.sh. Full page, logged in as admin
+# (scripts/parity-html-admin.sh with SCENARIOS=parity/scenarios-html-config-forms
+# and the scratch variables). The scratch settings.php overrides
+# system.logging:error_level, so the logging page shows the message of
+# ConfigFormBase::checkConfigOverrides().
+name: config-forms
+user: admin
+requests:
+  - GET /admin/config/development/logging
+  - GET /admin/config/services/linkset
+  - GET /admin/config/development/maintenance
+  - GET /admin/config/system/cron
+  - GET /admin/config/media/image-toolkit
+  - GET /admin/config/media/file-system
+  # Standard coverage part 2.
+  - GET /admin/config/system/site-information
+  - GET /admin/config/regional/settings
+  - GET /admin/config/development/settings
+  - GET /admin/config/people/accounts
+  - GET /admin/people/role-settings
+  - GET /admin/structure/views/settings
+  - GET /admin/structure/views/settings/advanced
+  - GET /admin/config/user-interface/navigation/settings

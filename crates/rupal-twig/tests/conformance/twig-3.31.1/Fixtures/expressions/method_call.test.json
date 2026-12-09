@@ -1,0 +1,23 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "foo": "bar",
+                "items": {
+                    "foo": {
+                        "__php_object": "Twig\\Tests\\TwigTestFoo"
+                    },
+                    "bar": "foo"
+                }
+            },
+            "config": {
+                "strict_variables": false
+            },
+            "objects": [
+                "Twig\\Tests\\TwigTestFoo"
+            ],
+            "skip": "php-object: Twig\\Tests\\TwigTestFoo"
+        }
+    ]
+}

@@ -1,0 +1,14 @@
+<div data-drupal-messages class="r-messages">
+  {% for type, messages in message_list|items %}
+    <div role="{{ 'alert' if type == 'error' else 'status' }}" aria-label="{{ status_headings[type] }}" class="r-message r-message--{{ type|clean_class }}">
+      <h2 class="r-visually-hidden">{{ status_headings[type] }}</h2>
+      {% if messages|length > 1 %}
+        <ul class="r-message__list">
+          {% for k, message in messages|items %}<li>{{ message }}</li>{% endfor %}
+        </ul>
+      {% else %}
+        {% for k, message in messages|items %}<p class="r-message__text">{{ message }}</p>{% endfor %}
+      {% endif %}
+    </div>
+  {% endfor %}
+</div>

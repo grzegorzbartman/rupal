@@ -1,0 +1,312 @@
+{
+ "config_added": {
+  "editor.editor.full_html": "a:9:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:2:{s:6:\"config\";a:1:{i:0;s:23:\"filter.format.full_html\";}s:6:\"module\";a:1:{i:0;s:9:\"ckeditor5\";}}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"lurcn8yf33g3Dkzdc55cTfJa9salGp9ytSYyG1s7QMI\";}s:6:\"format\";s:9:\"full_html\";s:6:\"editor\";s:9:\"ckeditor5\";s:8:\"settings\";a:2:{s:7:\"toolbar\";a:1:{s:5:\"items\";a:21:{i:0;s:4:\"bold\";i:1;s:6:\"italic\";i:2;s:13:\"strikethrough\";i:3;s:11:\"superscript\";i:4;s:9:\"subscript\";i:5;s:12:\"removeFormat\";i:6;s:1:\"|\";i:7;s:4:\"link\";i:8;s:1:\"|\";i:9;s:12:\"bulletedList\";i:10;s:12:\"numberedList\";i:11;s:1:\"|\";i:12;s:10:\"blockQuote\";i:13;s:17:\"drupalInsertImage\";i:14;s:11:\"insertTable\";i:15;s:14:\"horizontalLine\";i:16;s:1:\"|\";i:17;s:7:\"heading\";i:18;s:9:\"codeBlock\";i:19;s:1:\"|\";i:20;s:13:\"sourceEditing\";}}s:7:\"plugins\";a:5:{s:19:\"ckeditor5_codeBlock\";a:1:{s:9:\"languages\";a:14:{i:0;a:2:{s:5:\"label\";s:10:\"Plain text\";s:8:\"language\";s:9:\"plaintext\";}i:1;a:2:{s:5:\"label\";s:1:\"C\";s:8:\"language\";s:1:\"c\";}i:2;a:2:{s:5:\"label\";s:2:\"C#\";s:8:\"language\";s:2:\"cs\";}i:3;a:2:{s:5:\"label\";s:3:\"C++\";s:8:\"language\";s:3:\"cpp\";}i:4;a:2:{s:5:\"label\";s:3:\"CSS\";s:8:\"language\";s:3:\"css\";}i:5;a:2:{s:5:\"label\";s:4:\"Diff\";s:8:\"language\";s:4:\"diff\";}i:6;a:2:{s:5:\"label\";s:4:\"HTML\";s:8:\"language\";s:4:\"html\";}i:7;a:2:{s:5:\"label\";s:4:\"Java\";s:8:\"language\";s:4:\"java\";}i:8;a:2:{s:5:\"label\";s:10:\"JavaScript\";s:8:\"language\";s:10:\"javascript\";}i:9;a:2:{s:5:\"label\";s:3:\"PHP\";s:8:\"language\";s:3:\"php\";}i:10;a:2:{s:5:\"label\";s:6:\"Python\";s:8:\"language\";s:6:\"python\";}i:11;a:2:{s:5:\"label\";s:4:\"Ruby\";s:8:\"language\";s:4:\"ruby\";}i:12;a:2:{s:5:\"label\";s:10:\"TypeScript\";s:8:\"language\";s:10:\"typescript\";}i:13;a:2:{s:5:\"label\";s:3:\"XML\";s:8:\"language\";s:3:\"xml\";}}}s:17:\"ckeditor5_heading\";a:1:{s:16:\"enabled_headings\";a:5:{i:0;s:8:\"heading2\";i:1;s:8:\"heading3\";i:2;s:8:\"heading4\";i:3;s:8:\"heading5\";i:4;s:8:\"heading6\";}}s:21:\"ckeditor5_imageResize\";a:1:{s:12:\"allow_resize\";b:1;}s:14:\"ckeditor5_list\";a:2:{s:10:\"properties\";a:3:{s:8:\"reversed\";b:1;s:10:\"startIndex\";b:1;s:6:\"styles\";b:1;}s:10:\"multiBlock\";b:1;}s:23:\"ckeditor5_sourceEditing\";a:1:{s:12:\"allowed_tags\";a:0:{}}}}s:12:\"image_upload\";a:5:{s:6:\"status\";b:1;s:6:\"scheme\";s:6:\"public\";s:9:\"directory\";s:13:\"inline-images\";s:8:\"max_size\";N;s:14:\"max_dimensions\";a:2:{s:5:\"width\";N;s:6:\"height\";N;}}}",
+  "file.settings": "a:5:{s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"2bwjZB1IjEYbppgZT3g7YW_5h_LDZYNa3DaDEfWX82U\";}s:11:\"description\";a:2:{s:4:\"type\";s:9:\"textfield\";s:6:\"length\";i:128;}s:4:\"icon\";a:1:{s:9:\"directory\";s:23:\"core/modules/file/icons\";}s:35:\"make_unused_managed_files_temporary\";b:0;s:21:\"filename_sanitization\";a:6:{s:13:\"transliterate\";b:0;s:18:\"replace_whitespace\";b:0;s:24:\"replace_non_alphanumeric\";b:0;s:22:\"deduplicate_separators\";b:0;s:9:\"lowercase\";b:0;s:21:\"replacement_character\";s:1:\"-\";}}",
+  "filter.format.full_html": "a:9:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:1:{s:6:\"module\";a:1:{i:0;s:6:\"editor\";}}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"H9eVV5rpNoL_UXnrdUIaSEHy7LeZXQd9OtDMcR4Ag0A\";}s:4:\"name\";s:9:\"Full HTML\";s:6:\"format\";s:9:\"full_html\";s:6:\"weight\";i:2;s:7:\"filters\";a:5:{s:21:\"editor_file_reference\";a:5:{s:2:\"id\";s:21:\"editor_file_reference\";s:8:\"provider\";s:6:\"editor\";s:6:\"status\";b:1;s:6:\"weight\";i:11;s:8:\"settings\";a:0:{}}s:12:\"filter_align\";a:5:{s:2:\"id\";s:12:\"filter_align\";s:8:\"provider\";s:6:\"filter\";s:6:\"status\";b:1;s:6:\"weight\";i:8;s:8:\"settings\";a:0:{}}s:14:\"filter_caption\";a:5:{s:2:\"id\";s:14:\"filter_caption\";s:8:\"provider\";s:6:\"filter\";s:6:\"status\";b:1;s:6:\"weight\";i:9;s:8:\"settings\";a:0:{}}s:20:\"filter_htmlcorrector\";a:5:{s:2:\"id\";s:20:\"filter_htmlcorrector\";s:8:\"provider\";s:6:\"filter\";s:6:\"status\";b:1;s:6:\"weight\";i:10;s:8:\"settings\";a:0:{}}s:22:\"filter_image_lazy_load\";a:5:{s:2:\"id\";s:22:\"filter_image_lazy_load\";s:8:\"provider\";s:6:\"filter\";s:6:\"status\";b:1;s:6:\"weight\";i:15;s:8:\"settings\";a:0:{}}}}"
+ },
+ "config_changed": {
+  "core.extension": "a:4:{s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"4GIX5Esnc_umpXUBj4IIocRX7Mt5fPhm4AgXfE3E56E\";}s:6:\"module\";a:17:{s:5:\"block\";i:0;s:9:\"ckeditor5\";i:0;s:5:\"dblog\";i:0;s:18:\"dynamic_page_cache\";i:0;s:6:\"editor\";i:0;s:5:\"field\";i:0;s:4:\"file\";i:0;s:6:\"filter\";i:0;s:5:\"mysql\";i:0;s:4:\"node\";i:0;s:10:\"page_cache\";i:0;s:10:\"path_alias\";i:0;s:6:\"system\";i:0;s:4:\"text\";i:0;s:6:\"update\";i:0;s:4:\"user\";i:0;s:7:\"minimal\";i:1000;}s:5:\"theme\";a:1:{s:5:\"stark\";i:0;}s:7:\"profile\";s:7:\"minimal\";}"
+ },
+ "config_removed": [],
+ "content_rows": {},
+ "key_value": {
+  "config.checkpoint.#0": {
+   "core.extension": {
+    "_core": {
+     "default_config_hash": "4GIX5Esnc_umpXUBj4IIocRX7Mt5fPhm4AgXfE3E56E"
+    },
+    "module": {
+     "block": 0,
+     "dblog": 0,
+     "dynamic_page_cache": 0,
+     "field": 0,
+     "filter": 0,
+     "minimal": 1000,
+     "mysql": 0,
+     "node": 0,
+     "page_cache": 0,
+     "path_alias": 0,
+     "system": 0,
+     "text": 0,
+     "update": 0,
+     "user": 0
+    },
+    "profile": "minimal",
+    "theme": {
+     "stark": 0
+    }
+   },
+   "editor.editor.full_html": false,
+   "file.settings": false,
+   "filter.format.full_html": false
+  },
+  "config.entity.key_store.editor": {
+   "uuid:<[\"editor.editor.full_html\"]>": [
+    "editor.editor.full_html"
+   ]
+  },
+  "config.entity.key_store.filter_format": {
+   "uuid:<[\"filter.format.full_html\"]>": [
+    "filter.format.full_html"
+   ]
+  },
+  "post_update": {
+   "existing_updates": [
+    "block_post_update_remove_syndicate_blocks",
+    "block_post_update_disable_blocks_with_missing_contexts",
+    "block_post_update_disabled_region_update",
+    "block_post_update_fix_negate_in_conditions",
+    "block_post_update_replace_node_type_condition",
+    "block_post_update_make_weight_integer",
+    "block_post_update_set_menu_block_depth_to_null_if_zero",
+    "dblog_post_update_convert_recent_messages_to_view",
+    "field_post_update_clear_purge_batch_size",
+    "field_post_update_save_custom_storage_property",
+    "field_post_update_entity_reference_handler_setting",
+    "field_post_update_email_widget_size_setting",
+    "field_post_update_remove_handler_submit_setting",
+    "filter_post_update_sort_allowed_html",
+    "filter_post_update_sort_filters",
+    "filter_post_update_consolidate_filter_config",
+    "node_post_update_configure_status_field_widget",
+    "node_post_update_node_revision_views_data",
+    "node_post_update_glossary_view_published",
+    "node_post_update_rebuild_node_revision_routes",
+    "node_post_update_modify_base_field_author_override",
+    "node_post_update_set_node_type_description_and_help_to_null",
+    "node_post_update_create_promote_base_field_overrides",
+    "node_post_update_add_rebuild_permission_to_roles",
+    "path_alias_post_update_drop_path_alias_status_index",
+    "path_alias_post_update_update_path_alias_revision_indexes",
+    "system_post_update_clear_admin_compact_mode_config",
+    "system_post_update_mark_installation_finished",
+    "system_post_update_migrate_compress_setting",
+    "system_post_update_remove_non_admin_routes_state",
+    "system_post_update_recalculate_configuration_entity_dependencies",
+    "system_post_update_add_region_to_entity_displays",
+    "system_post_update_hashes_clear_cache",
+    "system_post_update_timestamp_plugins",
+    "system_post_update_classy_message_library",
+    "system_post_update_field_type_plugins",
+    "system_post_update_field_formatter_entity_schema",
+    "system_post_update_fix_jquery_extend",
+    "system_post_update_change_action_plugins",
+    "system_post_update_change_delete_action_plugins",
+    "system_post_update_language_item_callback",
+    "system_post_update_extra_fields",
+    "system_post_update_states_clear_cache",
+    "system_post_update_add_expand_all_items_key_in_system_menu_block",
+    "system_post_update_clear_menu_cache",
+    "system_post_update_layout_plugin_schema_change",
+    "system_post_update_entity_reference_autocomplete_match_limit",
+    "system_post_update_extra_fields_form_display",
+    "system_post_update_uninstall_simpletest",
+    "system_post_update_uninstall_entity_reference_module",
+    "system_post_update_entity_revision_metadata_bc_cleanup",
+    "system_post_update_uninstall_classy",
+    "system_post_update_uninstall_stable",
+    "system_post_update_claro_dropbutton_variants",
+    "system_post_update_schema_version_int",
+    "system_post_update_delete_rss_settings",
+    "system_post_update_remove_key_value_expire_all_index",
+    "system_post_update_service_advisory_settings",
+    "system_post_update_delete_authorize_settings",
+    "system_post_update_sort_all_config",
+    "system_post_update_enable_provider_database_driver",
+    "system_post_update_linkset_settings",
+    "system_post_update_enable_password_compatibility",
+    "system_post_update_remove_asset_entries",
+    "system_post_update_remove_asset_query_string",
+    "system_post_update_add_description_to_entity_view_mode",
+    "system_post_update_add_description_to_entity_form_mode",
+    "system_post_update_set_blank_log_url_to_null",
+    "system_post_update_mailer_dsn_settings",
+    "system_post_update_mailer_structured_dsn_settings",
+    "system_post_update_amend_config_sync_readme_url",
+    "system_post_update_mail_notification_setting",
+    "system_post_update_set_cron_logging_setting_to_boolean",
+    "system_post_update_move_development_settings_to_keyvalue",
+    "system_post_update_add_langcode_to_all_translatable_config",
+    "system_post_update_convert_empty_country_and_timezone_settings_to_null",
+    "system_post_update_sdc_uninstall",
+    "system_post_update_remove_rss_cdata_subscriber",
+    "system_post_update_remove_path_key",
+    "system_post_update_convert_empty_description_entity_form_modes_to_null",
+    "system_post_update_delete_rss_config",
+    "text_post_update_update_field_dependencies",
+    "text_post_update_update_field_storage_dependencies",
+    "text_post_update_update_form_display_dependencies",
+    "text_post_update_update_view_dependencies",
+    "text_post_update_update_view_display_dependencies",
+    "text_post_update_add_required_summary_flag",
+    "text_post_update_add_required_summary_flag_form_display",
+    "text_post_update_allowed_formats",
+    "user_post_update_add_created_to_display",
+    "user_post_update_enforce_order_of_permissions",
+    "user_post_update_update_roles",
+    "user_post_update_sort_permissions",
+    "user_post_update_sort_permissions_again",
+    "update_post_update_clear_disk_cache_again",
+    "ckeditor5_post_update_alignment_buttons",
+    "ckeditor5_post_update_image_toolbar_item",
+    "ckeditor5_post_update_plugins_settings_export_order",
+    "ckeditor5_post_update_code_block",
+    "ckeditor5_post_update_list_multiblock",
+    "ckeditor5_post_update_list_start_reversed",
+    "ckeditor5_post_update_list_type",
+    "ckeditor5_post_update_list_type_again",
+    "editor_post_update_clear_cache_for_file_reference_filter",
+    "editor_post_update_image_lazy_load",
+    "editor_post_update_sanitize_image_upload_settings",
+    "file_post_update_add_txt_if_allows_insecure_extensions",
+    "file_post_update_add_permissions_to_roles",
+    "file_post_update_add_default_filename_sanitization_configuration",
+    "file_post_update_add_playsinline"
+   ]
+  },
+  "state": {
+   "config.checkpoints": {
+    "#0": {
+     "__class": "Drupal\\Core\\Config\\Checkpoint\\Checkpoint",
+     "id": "#0",
+     "label": "Backup before the 'Full HTML editor' recipe.",
+     "parent": null,
+     "timestamp": "<time>"
+    }
+   },
+   "system.theme.files": {
+    "default_admin": "core/themes/default_admin/default_admin.info.yml",
+    "stark": "core/themes/stark/stark.info.yml",
+    "starterkit_theme": "core/themes/starterkit_theme/starterkit_theme.info.yml"
+   }
+  },
+  "system.schema": {
+   "ckeditor5": 8000,
+   "editor": 8001,
+   "file": 8700
+  }
+ },
+ "menu_tree_added": [],
+ "menu_tree_removed": [],
+ "menu_tree_rows": {
+  "filter.admin_overview": {
+   "class": "Drupal\\Core\\Menu\\MenuLinkDefault",
+   "depth": 4,
+   "description": "O:48:\"Drupal\\Core\\StringTranslation\\TranslatableMarkup\":3:{s:9:\"\u0000*\u0000string\";s:78:\"Select and configure text editors, and how content is filtered when displayed.\";s:12:\"\u0000*\u0000arguments\";a:0:{}s:10:\"\u0000*\u0000options\";a:0:{}}",
+   "discovered": 1,
+   "enabled": 1,
+   "expanded": 0,
+   "form_class": "Drupal\\Core\\Menu\\Form\\MenuLinkDefaultForm",
+   "has_children": 0,
+   "id": "filter.admin_overview",
+   "menu_name": "admin",
+   "metadata": "a:0:{}",
+   "mlid": 30,
+   "options": "a:0:{}",
+   "p1": 2,
+   "p2": 9,
+   "p3": 29,
+   "p4": 30,
+   "p5": 0,
+   "p6": 0,
+   "p7": 0,
+   "p8": 0,
+   "p9": 0,
+   "parent": "system.admin_config_content",
+   "provider": "filter",
+   "route_name": "filter.admin_overview",
+   "route_param_key": "",
+   "route_parameters": "a:0:{}",
+   "title": "O:48:\"Drupal\\Core\\StringTranslation\\TranslatableMarkup\":3:{s:9:\"\u0000*\u0000string\";s:24:\"Text formats and editors\";s:12:\"\u0000*\u0000arguments\";a:0:{}s:10:\"\u0000*\u0000options\";a:0:{}}",
+   "url": "",
+   "weight": 0
+  }
+ },
+ "runtime_counts": {
+  "cache_bootstrap": [
+   null,
+   7
+  ],
+  "cache_config": [
+   null,
+   12
+  ],
+  "cache_container": [
+   null,
+   1
+  ],
+  "cache_default": [
+   null,
+   2
+  ],
+  "cache_discovery": [
+   null,
+   40
+  ],
+  "cache_file_parsing": [
+   null,
+   3
+  ],
+  "cache_menu": [
+   null,
+   0
+  ],
+  "cachetags": [
+   null,
+   17
+  ],
+  "menu_tree": [
+   41,
+   41
+  ],
+  "router": [
+   176,
+   182
+  ],
+  "semaphore": [
+   null,
+   0
+  ],
+  "watchdog": [
+   15,
+   18
+  ]
+ },
+ "runtime_key_value": {
+  "entity.definitions.installed": [
+   "editor.entity_type",
+   "file.entity_type",
+   "file.field_storage_definitions"
+  ],
+  "entity.storage_schema.sql": [
+   "file.entity_schema_data",
+   "file.field_schema_data.changed",
+   "file.field_schema_data.created",
+   "file.field_schema_data.fid",
+   "file.field_schema_data.filemime",
+   "file.field_schema_data.filename",
+   "file.field_schema_data.filesize",
+   "file.field_schema_data.langcode",
+   "file.field_schema_data.status",
+   "file.field_schema_data.uid",
+   "file.field_schema_data.uri",
+   "file.field_schema_data.uuid"
+  ],
+  "hook_data": [
+   "hook_list",
+   "packed_order_operations",
+   "preprocess_for_suggestions",
+   "theme_hook_list"
+  ],
+  "state": [
+   "router.path_roots",
+   "twig_extension_hash_prefix"
+  ]
+ },
+ "tables_added": {
+  "file_managed": "CREATE TABLE `file_managed` (\n  `fid` int unsigned NOT NULL AUTO_INCREMENT,\n  `uuid` varchar(128) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL,\n  `langcode` varchar(12) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL,\n  `uid` int unsigned DEFAULT NULL COMMENT 'The ID of the target entity.',\n  `filename` varchar(255) DEFAULT NULL,\n  `uri` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_bin NOT NULL,\n  `filemime` varchar(255) CHARACTER SET ascii COLLATE ascii_general_ci DEFAULT NULL,\n  `filesize` bigint unsigned DEFAULT NULL,\n  `status` tinyint NOT NULL,\n  `created` int DEFAULT NULL,\n  `changed` int NOT NULL,\n  PRIMARY KEY (`fid`),\n  UNIQUE KEY `file_field__uuid__value` (`uuid`),\n  KEY `file_field__uid__target_id` (`uid`),\n  KEY `file_field__uri` (`uri`(191)),\n  KEY `file_field__status` (`status`),\n  KEY `file_field__changed` (`changed`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='The base table for file entities.'",
+  "file_usage": "CREATE TABLE `file_usage` (\n  `fid` int unsigned NOT NULL COMMENT 'File ID.',\n  `module` varchar(50) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL DEFAULT '' COMMENT 'The name of the module that is using the file.',\n  `type` varchar(64) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL DEFAULT '' COMMENT 'The name of the object type in which the file is used.',\n  `id` varchar(64) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL DEFAULT '0' COMMENT 'The primary key of the object using the file.',\n  `count` int unsigned NOT NULL DEFAULT '0' COMMENT 'The number of times this file is used by this object.',\n  PRIMARY KEY (`fid`,`type`,`id`,`module`),\n  KEY `type_id` (`type`,`id`),\n  KEY `fid_count` (`fid`,`count`),\n  KEY `fid_module` (`fid`,`module`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Track where a file is used.'"
+ },
+ "tables_changed": {},
+ "tables_removed": []
+}

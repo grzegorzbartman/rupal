@@ -1,0 +1,201 @@
+{
+ "promoted_content": {
+  "default": {
+   "max-age": -1,
+   "contexts": [
+    "user.permissions",
+    "url.query_args",
+    "user.node_grants:view",
+    "languages:language_interface"
+   ],
+   "tags": []
+  },
+  "feed_1": {
+   "max-age": -1,
+   "contexts": [
+    "user.permissions",
+    "user.node_grants:view",
+    "languages:language_interface"
+   ],
+   "tags": []
+  },
+  "page_1": {
+   "max-age": -1,
+   "contexts": [
+    "user.permissions",
+    "url.query_args",
+    "user.node_grants:view",
+    "languages:language_interface"
+   ],
+   "tags": []
+  }
+ },
+ "block_content": {
+  "default": {
+   "max-age": -1,
+   "contexts": [
+    "user.permissions",
+    "url",
+    "url.query_args",
+    "languages:language_content",
+    "languages:language_interface"
+   ],
+   "tags": []
+  },
+  "page_1": {
+   "max-age": -1,
+   "contexts": [
+    "user.permissions",
+    "url",
+    "url.query_args",
+    "languages:language_content",
+    "languages:language_interface"
+   ],
+   "tags": []
+  }
+ },
+ "content": {
+  "default": {
+   "max-age": 0,
+   "contexts": [
+    "user.permissions",
+    "url",
+    "url.query_args",
+    "user.node_grants:view",
+    "languages:language_content",
+    "user",
+    "languages:language_interface"
+   ],
+   "tags": []
+  },
+  "page_1": {
+   "max-age": 0,
+   "contexts": [
+    "user.permissions",
+    "url",
+    "url.query_args",
+    "user.node_grants:view",
+    "languages:language_content",
+    "user",
+    "languages:language_interface"
+   ],
+   "tags": []
+  }
+ },
+ "files": {
+  "default": {
+   "max-age": -1,
+   "contexts": [
+    "user.permissions",
+    "url",
+    "url.query_args",
+    "languages:language_content",
+    "languages:language_interface"
+   ],
+   "tags": []
+  },
+  "page_1": {
+   "max-age": -1,
+   "contexts": [
+    "user.permissions",
+    "url",
+    "url.query_args",
+    "languages:language_content",
+    "languages:language_interface"
+   ],
+   "tags": []
+  },
+  "page_2": {
+   "max-age": -1,
+   "contexts": [
+    "user.permissions",
+    "url.query_args",
+    "url",
+    "languages:language_interface"
+   ],
+   "tags": []
+  }
+ },
+ "taxonomy_term": {
+  "default": {
+   "max-age": -1,
+   "contexts": [
+    "user.permissions",
+    "url.query_args",
+    "user.node_grants:view",
+    "url",
+    "languages:language_interface"
+   ],
+   "tags": []
+  },
+  "feed_1": {
+   "max-age": -1,
+   "contexts": [
+    "user.permissions",
+    "user.node_grants:view",
+    "url",
+    "languages:language_interface"
+   ],
+   "tags": []
+  },
+  "page_1": {
+   "max-age": -1,
+   "contexts": [
+    "user.permissions",
+    "url.query_args",
+    "user.node_grants:view",
+    "url",
+    "languages:language_interface"
+   ],
+   "tags": []
+  }
+ },
+ "user_admin_people": {
+  "default": {
+   "max-age": 0,
+   "contexts": [
+    "user.permissions",
+    "url",
+    "url.query_args",
+    "languages:language_content",
+    "languages:language_interface"
+   ],
+   "tags": []
+  },
+  "page_1": {
+   "max-age": 0,
+   "contexts": [
+    "user.permissions",
+    "url",
+    "url.query_args",
+    "languages:language_content",
+    "languages:language_interface"
+   ],
+   "tags": []
+  }
+ },
+ "watchdog": {
+  "default": {
+   "max-age": -1,
+   "contexts": [
+    "user.permissions",
+    "url",
+    "url.query_args",
+    "languages:language_content",
+    "languages:language_interface"
+   ],
+   "tags": []
+  },
+  "page": {
+   "max-age": -1,
+   "contexts": [
+    "user.permissions",
+    "url",
+    "url.query_args",
+    "languages:language_content",
+    "languages:language_interface"
+   ],
+   "tags": []
+  }
+ }
+}

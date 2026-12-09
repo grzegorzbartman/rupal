@@ -1,0 +1,8 @@
+# Content translation with a German translation (the state after step 1 of
+# journey.py): the hreflang links of both
+# translations, the German page by its alias and by its system path.
+name: ct-translated-anonymous
+requests:
+  - GET /node/1
+  - GET /de/hallo-welt
+  - GET /de/node/1

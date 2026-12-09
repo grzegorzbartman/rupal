@@ -1,0 +1,403 @@
+{
+ "drupal": "12.0.0-rc1",
+ "modules": [
+  "announcements_feed",
+  "automated_cron",
+  "big_pipe",
+  "block",
+  "block_content",
+  "breakpoint",
+  "ckeditor5",
+  "config",
+  "content_moderation",
+  "contextual",
+  "datetime",
+  "dblog",
+  "dynamic_page_cache",
+  "editor",
+  "field",
+  "field_ui",
+  "file",
+  "filter",
+  "help",
+  "image",
+  "layout_builder",
+  "layout_discovery",
+  "link",
+  "menu_link_content",
+  "menu_ui",
+  "mysql",
+  "navigation",
+  "node",
+  "options",
+  "page_cache",
+  "path",
+  "path_alias",
+  "standard",
+  "system",
+  "taxonomy",
+  "text",
+  "update",
+  "user",
+  "views",
+  "views_ui",
+  "workflows"
+ ],
+ "routes": [
+  {
+   "name": "entity.block_content.latest_version",
+   "path": "/admin/content/block/{block_content}/latest",
+   "host": "",
+   "schemes": [],
+   "methods": [
+    "GET",
+    "POST"
+   ],
+   "condition": "",
+   "defaults": {
+    "_entity_view": "block_content.full",
+    "_title_callback": "\\Drupal\\Core\\Entity\\Controller\\EntityController::title"
+   },
+   "requirements": {
+    "_entity_access": "block_content.view",
+    "_content_moderation_latest_version": "TRUE",
+    "block_content": "\\d+"
+   },
+   "options": {
+    "compiler_class": "Drupal\\Core\\Routing\\RouteCompiler",
+    "_content_moderation_entity_type": "block_content",
+    "parameters": {
+     "block_content": {
+      "type": "entity:block_content",
+      "load_latest_revision": true,
+      "converter": "paramconverter.entity"
+     }
+    },
+    "_admin_route": true,
+    "_access_checks": [
+     "access_check.entity",
+     "access_check.latest_revision"
+    ],
+    "utf8": true
+   },
+   "compiled": {
+    "fit": 29,
+    "pattern_outline": "/admin/content/block/%/latest",
+    "num_parts": 5,
+    "regex": "{^/admin/content/block/(?P<block_content>\\d+)/latest$}sDu",
+    "path_variables": [
+     "block_content"
+    ],
+    "variables": [
+     "block_content"
+    ]
+   }
+  },
+  {
+   "name": "entity.menu_link_content.latest_version",
+   "path": "/admin/structure/menu/item/{menu_link_content}/edit/latest",
+   "host": "",
+   "schemes": [],
+   "methods": [
+    "GET",
+    "POST"
+   ],
+   "condition": "",
+   "defaults": {
+    "_entity_view": "menu_link_content.full",
+    "_title_callback": "\\Drupal\\Core\\Entity\\Controller\\EntityController::title"
+   },
+   "requirements": {
+    "_entity_access": "menu_link_content.view",
+    "_content_moderation_latest_version": "TRUE",
+    "menu_link_content": "\\d+"
+   },
+   "options": {
+    "compiler_class": "Drupal\\Core\\Routing\\RouteCompiler",
+    "_content_moderation_entity_type": "menu_link_content",
+    "parameters": {
+     "menu_link_content": {
+      "type": "entity:menu_link_content",
+      "load_latest_revision": true,
+      "converter": "paramconverter.entity"
+     }
+    },
+    "_admin_route": true,
+    "_access_checks": [
+     "access_check.entity",
+     "access_check.latest_revision"
+    ],
+    "utf8": true
+   },
+   "compiled": {
+    "fit": 123,
+    "pattern_outline": "/admin/structure/menu/item/%/edit/latest",
+    "num_parts": 7,
+    "regex": "{^/admin/structure/menu/item/(?P<menu_link_content>\\d+)/edit/latest$}sDu",
+    "path_variables": [
+     "menu_link_content"
+    ],
+    "variables": [
+     "menu_link_content"
+    ]
+   }
+  },
+  {
+   "name": "entity.node.latest_version",
+   "path": "/node/{node}/latest",
+   "host": "",
+   "schemes": [],
+   "methods": [
+    "GET",
+    "POST"
+   ],
+   "condition": "",
+   "defaults": {
+    "_entity_view": "node.full",
+    "_title_callback": "\\Drupal\\Core\\Entity\\Controller\\EntityController::title"
+   },
+   "requirements": {
+    "_entity_access": "node.view",
+    "_content_moderation_latest_version": "TRUE",
+    "node": "\\d+"
+   },
+   "options": {
+    "compiler_class": "Drupal\\Core\\Routing\\RouteCompiler",
+    "_content_moderation_entity_type": "node",
+    "parameters": {
+     "node": {
+      "type": "entity:node",
+      "load_latest_revision": true,
+      "converter": "paramconverter.entity"
+     }
+    },
+    "_access_checks": [
+     "access_check.entity",
+     "access_check.latest_revision"
+    ],
+    "utf8": true
+   },
+   "compiled": {
+    "fit": 5,
+    "pattern_outline": "/node/%/latest",
+    "num_parts": 3,
+    "regex": "{^/node/(?P<node>\\d+)/latest$}sDu",
+    "path_variables": [
+     "node"
+    ],
+    "variables": [
+     "node"
+    ]
+   }
+  },
+  {
+   "name": "entity.taxonomy_term.latest_version",
+   "path": "/taxonomy/term/{taxonomy_term}/latest",
+   "host": "",
+   "schemes": [],
+   "methods": [
+    "GET",
+    "POST"
+   ],
+   "condition": "",
+   "defaults": {
+    "_entity_view": "taxonomy_term.full",
+    "_title_callback": "\\Drupal\\Core\\Entity\\Controller\\EntityController::title"
+   },
+   "requirements": {
+    "_entity_access": "taxonomy_term.view",
+    "_content_moderation_latest_version": "TRUE",
+    "taxonomy_term": "\\d+"
+   },
+   "options": {
+    "compiler_class": "Drupal\\Core\\Routing\\RouteCompiler",
+    "_content_moderation_entity_type": "taxonomy_term",
+    "parameters": {
+     "taxonomy_term": {
+      "type": "entity:taxonomy_term",
+      "load_latest_revision": true,
+      "converter": "paramconverter.entity"
+     }
+    },
+    "_access_checks": [
+     "access_check.entity",
+     "access_check.latest_revision"
+    ],
+    "utf8": true
+   },
+   "compiled": {
+    "fit": 13,
+    "pattern_outline": "/taxonomy/term/%/latest",
+    "num_parts": 4,
+    "regex": "{^/taxonomy/term/(?P<taxonomy_term>\\d+)/latest$}sDu",
+    "path_variables": [
+     "taxonomy_term"
+    ],
+    "variables": [
+     "taxonomy_term"
+    ]
+   }
+  },
+  {
+   "name": "entity.workflow.add_form",
+   "path": "/admin/config/workflow/workflows/add",
+   "host": "",
+   "schemes": [],
+   "methods": [
+    "GET",
+    "POST"
+   ],
+   "condition": "",
+   "defaults": {
+    "_entity_form": "workflow.add",
+    "entity_type_id": "workflow",
+    "_title_callback": "Drupal\\Core\\Entity\\Controller\\EntityController::addTitle"
+   },
+   "requirements": {
+    "_entity_create_access": "workflow"
+   },
+   "options": {
+    "compiler_class": "Drupal\\Core\\Routing\\RouteCompiler",
+    "_admin_route": true,
+    "_access_checks": [
+     "access_check.entity_create"
+    ],
+    "utf8": true
+   },
+   "compiled": {
+    "fit": 31,
+    "pattern_outline": "/admin/config/workflow/workflows/add",
+    "num_parts": 5,
+    "regex": "{^/admin/config/workflow/workflows/add$}sDu",
+    "path_variables": [],
+    "variables": []
+   }
+  },
+  {
+   "name": "entity.workflow.collection",
+   "path": "/admin/config/workflow/workflows",
+   "host": "",
+   "schemes": [],
+   "methods": [
+    "GET",
+    "POST"
+   ],
+   "condition": "",
+   "defaults": {
+    "_entity_list": "workflow",
+    "_title": "Workflows",
+    "_title_arguments": [],
+    "_title_context": ""
+   },
+   "requirements": {
+    "_permission": "administer workflows"
+   },
+   "options": {
+    "compiler_class": "Drupal\\Core\\Routing\\RouteCompiler",
+    "_admin_route": true,
+    "_access_checks": [
+     "access_check.permission"
+    ],
+    "utf8": true
+   },
+   "compiled": {
+    "fit": 15,
+    "pattern_outline": "/admin/config/workflow/workflows",
+    "num_parts": 4,
+    "regex": "{^/admin/config/workflow/workflows$}sDu",
+    "path_variables": [],
+    "variables": []
+   }
+  },
+  {
+   "name": "entity.workflow.delete_form",
+   "path": "/admin/config/workflow/workflows/manage/{workflow}/delete",
+   "host": "",
+   "schemes": [],
+   "methods": [
+    "GET",
+    "POST"
+   ],
+   "condition": "",
+   "defaults": {
+    "_entity_form": "workflow.delete",
+    "_title_callback": "\\Drupal\\Core\\Entity\\Controller\\EntityController::deleteTitle"
+   },
+   "requirements": {
+    "_entity_access": "workflow.delete",
+    "workflow": "[\\x20-\\x7E]+"
+   },
+   "options": {
+    "compiler_class": "Drupal\\Core\\Routing\\RouteCompiler",
+    "parameters": {
+     "workflow": {
+      "type": "entity:workflow",
+      "converter": "paramconverter.configentity_admin"
+     }
+    },
+    "_admin_route": true,
+    "_access_checks": [
+     "access_check.entity"
+    ],
+    "utf8": true
+   },
+   "compiled": {
+    "fit": 125,
+    "pattern_outline": "/admin/config/workflow/workflows/manage/%/delete",
+    "num_parts": 7,
+    "regex": "{^/admin/config/workflow/workflows/manage/(?P<workflow>[\\x20-\\x7E]+)/delete$}sDu",
+    "path_variables": [
+     "workflow"
+    ],
+    "variables": [
+     "workflow"
+    ]
+   }
+  },
+  {
+   "name": "entity.workflow.edit_form",
+   "path": "/admin/config/workflow/workflows/manage/{workflow}",
+   "host": "",
+   "schemes": [],
+   "methods": [
+    "GET",
+    "POST"
+   ],
+   "condition": "",
+   "defaults": {
+    "_entity_form": "workflow.edit",
+    "_title_callback": "\\Drupal\\Core\\Entity\\Controller\\EntityController::editTitle"
+   },
+   "requirements": {
+    "_entity_access": "workflow.update",
+    "workflow": "[\\x20-\\x7E]+"
+   },
+   "options": {
+    "compiler_class": "Drupal\\Core\\Routing\\RouteCompiler",
+    "parameters": {
+     "workflow": {
+      "type": "entity:workflow",
+      "converter": "paramconverter.configentity_admin"
+     }
+    },
+    "_admin_route": true,
+    "_access_checks": [
+     "access_check.entity"
+    ],
+    "utf8": true
+   },
+   "compiled": {
+    "fit": 62,
+    "pattern_outline": "/admin/config/workflow/workflows/manage/%",
+    "num_parts": 6,
+    "regex": "{^/admin/config/workflow/workflows/manage/(?P<workflow>[\\x20-\\x7E]+)$}sDu",
+    "path_variables": [
+     "workflow"
+    ],
+    "variables": [
+     "workflow"
+    ]
+   }
+  }
+ ]
+}

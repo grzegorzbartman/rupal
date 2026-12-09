@@ -1,0 +1,39 @@
+[package]
+name = "rupal-module-migrate"
+description = "Rupal port of the Drupal core module `migrate`: migration plugins from `migrations/*.yml`, `MigrateExecutable` (import, rollback, high water, track changes), the `sql` ID map with PHP's `migrate_map_*`/`migrate_message_*` tables, the core source, process and destination plugins, and drush's `migrate:*` commands."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+indexmap = "2"
+inventory = "0.3"
+regex = "1"
+rupal-component.workspace = true
+rupal-config = { path = "../../crates/rupal-config" }
+rupal-page = { path = "../../crates/rupal-page" }
+rupal-database = { path = "../../crates/rupal-database" }
+rupal-entity = { path = "../../crates/rupal-entity" }
+rupal-entity-form = { path = "../../crates/rupal-entity-form" }
+rupal-field = { path = "../../crates/rupal-field" }
+rupal-file = { path = "../../crates/rupal-file" }
+rupal-hook = { path = "../../crates/rupal-hook" }
+rupal-installer = { path = "../../crates/rupal-installer" }
+rupal-kernel = { path = "../../crates/rupal-kernel" }
+rupal-module-file = { path = "../file" }
+rupal-php-compat = { path = "../../crates/rupal-php-compat" }
+rupal-recipe = { path = "../../crates/rupal-recipe" }
+rupal-update = { path = "../../crates/rupal-update" }
+rupal-yaml = { path = "../../crates/rupal-yaml" }
+serde = "1"
+serde_json = "1"
+thiserror.workspace = true
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }

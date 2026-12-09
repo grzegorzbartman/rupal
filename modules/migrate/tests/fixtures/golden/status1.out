@@ -1,0 +1,98 @@
+[
+    {
+        "id": "rmt_articles",
+        "status": "Idle",
+        "total": 6,
+        "imported": "3 (50%)",
+        "unprocessed": 0,
+        "last_imported": "2026-12-06 06:09:27"
+    },
+    {
+        "id": "rmt_field_instances",
+        "status": "Idle",
+        "total": 4,
+        "imported": 0,
+        "unprocessed": 4,
+        "last_imported": ""
+    },
+    {
+        "id": "rmt_field_storages",
+        "status": "Idle",
+        "total": 2,
+        "imported": 0,
+        "unprocessed": 2,
+        "last_imported": ""
+    },
+    {
+        "id": "rmt_files",
+        "status": "Idle",
+        "total": 3,
+        "imported": "2 (66.7%)",
+        "unprocessed": 0,
+        "last_imported": "2026-12-06 06:09:26"
+    },
+    {
+        "id": "rmt_kitchen",
+        "status": "Idle",
+        "total": 3,
+        "imported": "2 (66.7%)",
+        "unprocessed": 0,
+        "last_imported": "2026-12-06 06:09:23"
+    },
+    {
+        "id": "rmt_node_types",
+        "status": "Idle",
+        "total": 2,
+        "imported": 0,
+        "unprocessed": 2,
+        "last_imported": ""
+    },
+    {
+        "id": "rmt_site",
+        "status": "Idle",
+        "total": 1,
+        "imported": "1 (100%)",
+        "unprocessed": 0,
+        "last_imported": "2026-12-06 06:09:28"
+    },
+    {
+        "id": "rmt_sql_pages",
+        "status": "Idle",
+        "total": 3,
+        "imported": "3 (100%)",
+        "unprocessed": 0,
+        "last_imported": "2026-12-06 06:09:28"
+    },
+    {
+        "id": "rmt_sql_tracked",
+        "status": "Idle",
+        "total": 2,
+        "imported": "2 (100%)",
+        "unprocessed": 0,
+        "last_imported": "2026-12-06 06:09:28"
+    },
+    {
+        "id": "rmt_tags",
+        "status": "Idle",
+        "total": 4,
+        "imported": "4 (100%)",
+        "unprocessed": 0,
+        "last_imported": "2026-12-06 06:09:25"
+    },
+    {
+        "id": "rmt_users",
+        "status": "Idle",
+        "total": 3,
+        "imported": "2 (66.7%)",
+        "unprocessed": 0,
+        "last_imported": "2026-12-06 06:09:24"
+    },
+    {
+        "id": "rmt_vocabulary",
+        "status": "Idle",
+        "total": 1,
+        "imported": "1 (100%)",
+        "unprocessed": 0,
+        "last_imported": "2026-12-06 06:09:22"
+    }
+]

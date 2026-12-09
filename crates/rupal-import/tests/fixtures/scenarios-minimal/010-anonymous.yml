@@ -1,0 +1,17 @@
+# Anonymous pages of a minimal-profile import scratch site (import_sites.sh
+# parity minimal <this dir> <port>; content from import_setup_minimal.php).
+# revision 2: the third profile of the plan's exit criteria.
+name: imp-minimal
+user: anonymous
+requests:
+# The minimal front page is /user/login.
+  - GET /
+  - GET /node/1
+# Unpublished: 403.
+  - GET /node/2
+  - GET /user/login
+  - GET /user/password
+# Registration is for administrators only on minimal: 403.
+  - GET /user/register
+  - GET /user/2
+  - GET /no-such-page

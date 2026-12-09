@@ -1,0 +1,163 @@
+# JSON:API parity request set: "<user> <path>", GET only.
+# user: anon | admin. Content: parity/jsonapi/setup.php (fixed UUIDs).
+# A1..A6 articles 01000000-...-00000000000{1..6} (A6 unpublished), P1/P2 pages 7/8,
+# T1 Rust, T2 PHP, T3 Drupal, T4 Cargo (parent Rust), T5 Hidden (unpublished),
+# alice 0d..2, bob 0d..3 (blocked), file 0f..1, node type article 0a..1.
+anon /jsonapi
+anon /jsonapi/node/article/01000000-0000-4000-8000-000000000001
+anon /jsonapi/node/article/01000000-0000-4000-8000-000000000002
+anon /jsonapi/node/article/01000000-0000-4000-8000-000000000003
+anon /jsonapi/node/page/01000000-0000-4000-8000-000000000007
+anon /jsonapi/node/article/01000000-0000-4000-8000-000000000006
+anon /jsonapi/node/article/01000000-0000-4000-8000-999999999999
+anon /jsonapi/node/page/01000000-0000-4000-8000-000000000001
+anon /jsonapi/taxonomy_term/tags/0e000000-0000-4000-8000-000000000001
+anon /jsonapi/taxonomy_term/tags/0e000000-0000-4000-8000-000000000004
+anon /jsonapi/taxonomy_term/tags/0e000000-0000-4000-8000-000000000005
+anon /jsonapi/user/user/0d000000-0000-4000-8000-000000000002
+anon /jsonapi/user/user/0d000000-0000-4000-8000-000000000003
+anon /jsonapi/file/file/0f000000-0000-4000-8000-000000000001
+anon /jsonapi/node_type/node_type/0a000000-0000-4000-8000-000000000001
+anon /jsonapi/node/article
+anon /jsonapi/node/page
+anon /jsonapi/taxonomy_term/tags
+anon /jsonapi/user/user
+anon /jsonapi/file/file
+anon /jsonapi/node/article?fields[node--article]=title,created
+anon /jsonapi/node/article/01000000-0000-4000-8000-000000000001?fields[node--article]=title,field_tags
+anon /jsonapi/node/article/01000000-0000-4000-8000-000000000001?fields[node--article]=nonexistent
+anon /jsonapi/node/article?sort=created
+anon /jsonapi/node/article?sort=-created
+anon /jsonapi/node/article?sort=title
+anon /jsonapi/node/article?sort=-sticky,title
+anon /jsonapi/node/article?sort[c][path]=created&sort[c][direction]=DESC
+anon /jsonapi/node/article?sort=nonexistent
+anon /jsonapi/taxonomy_term/tags?sort=weight,name
+anon /jsonapi/node/article?page[limit]=2
+anon /jsonapi/node/article?page[limit]=2&page[offset]=2
+anon /jsonapi/node/article?page[offset]=4&page[limit]=2
+anon /jsonapi/node/article?page[limit]=100
+anon /jsonapi/node/article?page[offset]=-1
+anon /jsonapi/node/article?sort=created&page[limit]=2&page[offset]=1
+anon /jsonapi/node/article?filter[title]=First article
+anon /jsonapi/node/article?filter[status]=1
+anon /jsonapi/node/article?filter[promote]=0
+anon /jsonapi/node/article?filter[t][condition][path]=title&filter[t][condition][operator]=CONTAINS&filter[t][condition][value]=ir
+anon /jsonapi/node/article?filter[t][condition][path]=title&filter[t][condition][operator]=STARTS_WITH&filter[t][condition][value]=F
+anon /jsonapi/node/article?filter[c][condition][path]=created&filter[c][condition][operator]=>&filter[c][condition][value]=1767150000
+anon /jsonapi/node/article?filter[c][condition][path]=created&filter[c][condition][operator]=BETWEEN&filter[c][condition][value][]=1767060000&filter[c][condition][value][]=1767210000
+anon /jsonapi/node/article?filter[n][condition][path]=drupal_internal__nid&filter[n][condition][operator]=IN&filter[n][condition][value][]=1&filter[n][condition][value][]=3
+anon /jsonapi/node/article?filter[n][condition][path]=drupal_internal__nid&filter[n][condition][operator]=<>&filter[n][condition][value]=2
+anon /jsonapi/node/article?filter[g][group][conjunction]=OR&filter[a][condition][path]=title&filter[a][condition][value]=Second article&filter[a][condition][memberOf]=g&filter[b][condition][path]=sticky&filter[b][condition][value]=0&filter[b][condition][memberOf]=g
+anon /jsonapi/node/article?filter[i][condition][path]=field_image.id&filter[i][condition][operator]=IS NULL
+anon /jsonapi/node/article?filter[field_tags.name]=Rust
+anon /jsonapi/node/article?filter[field_tags.id]=0e000000-0000-4000-8000-000000000003
+anon /jsonapi/node/article?filter[uid.id]=0d000000-0000-4000-8000-000000000002
+anon /jsonapi/node/article?filter[uid.name]=alice
+anon /jsonapi/node/article?filter[nope]=1
+anon /jsonapi/node/article?filter[t][condition][path]=title&filter[t][condition][operator]=LIKEISH&filter[t][condition][value]=x
+anon /jsonapi/taxonomy_term/tags?filter[parent.id]=0e000000-0000-4000-8000-000000000001
+anon /jsonapi/node/article/01000000-0000-4000-8000-000000000001?include=field_tags
+anon /jsonapi/node/article/01000000-0000-4000-8000-000000000001?include=field_tags,uid
+anon /jsonapi/node/article/01000000-0000-4000-8000-000000000001?include=field_image
+anon /jsonapi/node/article/01000000-0000-4000-8000-000000000004?include=field_tags
+anon /jsonapi/node/article/01000000-0000-4000-8000-000000000004?include=field_tags.parent
+anon /jsonapi/node/article/01000000-0000-4000-8000-000000000001?include=nonexistent
+anon /jsonapi/node/article/01000000-0000-4000-8000-000000000001?include=node_type
+anon /jsonapi/node/article?include=field_tags&sort=created
+anon /jsonapi/node/article?include=field_tags&fields[node--article]=title,field_tags&fields[taxonomy_term--tags]=name
+anon /jsonapi/node/article/01000000-0000-4000-8000-000000000001/field_tags
+anon /jsonapi/node/article/01000000-0000-4000-8000-000000000001/relationships/field_tags
+anon /jsonapi/node/article/01000000-0000-4000-8000-000000000001/uid
+anon /jsonapi/node/article/01000000-0000-4000-8000-000000000001/relationships/uid
+anon /jsonapi/node/article/01000000-0000-4000-8000-000000000004/field_tags
+anon /jsonapi/node/article/01000000-0000-4000-8000-000000000004/relationships/field_tags
+anon /jsonapi/node/article/01000000-0000-4000-8000-000000000001/field_image
+anon /jsonapi/node/article/01000000-0000-4000-8000-000000000002/field_image
+anon /jsonapi/node/article/01000000-0000-4000-8000-000000000001/nonexistent
+anon /jsonapi/node/article/01000000-0000-4000-8000-000000000001/relationships/nonexistent
+anon /jsonapi/taxonomy_term/tags/0e000000-0000-4000-8000-000000000004/parent
+anon /jsonapi/node/article/01000000-0000-4000-8000-000000000001/field_tags?include=parent
+anon /jsonapi/nonexistent/thing
+admin /jsonapi
+admin /jsonapi/node/article
+admin /jsonapi/node/article/01000000-0000-4000-8000-000000000006
+admin /jsonapi/node/article?filter[status]=0
+admin /jsonapi/user/user
+admin /jsonapi/user/user/0d000000-0000-4000-8000-000000000002
+admin /jsonapi/user/user/0d000000-0000-4000-8000-000000000003
+admin /jsonapi/node_type/node_type
+admin /jsonapi/node_type/node_type/0a000000-0000-4000-8000-000000000001
+admin /jsonapi/taxonomy_term/tags
+admin /jsonapi/node/article/01000000-0000-4000-8000-000000000001?include=uid,field_tags,field_image
+admin /jsonapi/node/article?filter[uid.name]=alice
+admin /jsonapi/node/article/01000000-0000-4000-8000-000000000004?include=field_tags
+admin /jsonapi/node/article/01000000-0000-4000-8000-000000000001?resourceVersion=id%3A1
+# Second round: filters and sorts through relationships, path
+# errors of FieldResolver, member order, more include/fields/sort/page sets,
+# user and term collections; repeated admin requests show dynamic cache HITs.
+anon /jsonapi/node/article?filter[field_tags.name]=PHP&sort=-created
+anon /jsonapi/node/article?filter[field_tags.name][value]=Rust&filter[field_tags.name][operator]=<>
+anon /jsonapi/node/article?filter[uid.name]=admin
+anon /jsonapi/node/article?sort=uid.name,title
+anon /jsonapi/node/article?sort=-field_tags.name
+anon /jsonapi/node/article?filter[field_tags.id]=0e000000-0000-4000-8000-000000000001&include=field_tags
+anon /jsonapi/node/article?filter[field_tags.parent.name]=Rust
+anon /jsonapi/node/article?filter[field_tags.meta.drupal_internal__target_id]=1
+anon /jsonapi/node/article?filter[field_tags.drupal_internal__target_id]=1
+anon /jsonapi/node/article?filter[field_tags]=1
+anon /jsonapi/node/article?filter[title.value]=x
+anon /jsonapi/node/article?filter[body.value][value]=Second&filter[body.value][operator]=CONTAINS
+anon /jsonapi/node/article?filter[body.nope]=x
+anon /jsonapi/node/article?filter[u][condition][path]=field_image&filter[u][condition][operator]=IS NOT NULL
+anon /jsonapi/node/article?filter[g][group][conjunction]=OR&filter[a][condition][path]=field_tags.name&filter[a][condition][value]=Drupal&filter[a][condition][memberOf]=g&filter[b][condition][path]=field_tags.name&filter[b][condition][value]=Cargo&filter[b][condition][memberOf]=g
+anon /jsonapi/node/article?filter[a][condition][path]=title&filter[a][condition][value]=First article&filter[a][condition][memberOf]=g&filter[g][group][conjunction]=AND&filter[s][condition][path]=status&filter[s][condition][value]=1
+anon /jsonapi/taxonomy_term/tags?filter[parent.name]=Rust
+anon /jsonapi/taxonomy_term/tags?filter[p][condition][path]=parent.id&filter[p][condition][operator]=IS NULL
+anon /jsonapi/taxonomy_term/tags?sort=-name&page[limit]=2
+anon /jsonapi/taxonomy_term/tags?fields[taxonomy_term--tags]=name,parent&include=parent
+anon /jsonapi/user/user?filter[name]=alice
+anon /jsonapi/user/user?sort=name
+anon /jsonapi/user/user?fields[user--user]=name&page[limit]=1
+anon /jsonapi/file/file?filter[uid.name]=admin
+anon /jsonapi/node/article?include=uid,field_image&fields[node--article]=title,uid,field_image&fields[user--user]=name&fields[file--file]=uri
+anon /jsonapi/node/article?page[offset]=2&page[limit]=2&sort=title&include=field_tags
+anon /jsonapi/node/page?sort=-title&fields[node--page]=title
+anon /jsonapi/node/article/01000000-0000-4000-8000-000000000004?include=field_tags,field_tags.parent,uid
+anon /jsonapi/node/article/01000000-0000-4000-8000-000000000001/field_tags?fields[taxonomy_term--tags]=name
+anon /jsonapi/node/article?filter[c][condition][path]=created&filter[c][condition][operator]=NOT BETWEEN&filter[c][condition][value][]=1767060000&filter[c][condition][value][]=1767210000
+anon /jsonapi/node/article?filter[t][condition][path]=title&filter[t][condition][operator]=ENDS_WITH&filter[t][condition][value]=article&sort=drupal_internal__nid
+anon /jsonapi/node/article?filter[n][condition][path]=drupal_internal__nid&filter[n][condition][operator]=NOT IN&filter[n][condition][value][]=1&filter[n][condition][value][]=2
+admin /jsonapi/node/article?filter[field_tags.name]=Rust
+admin /jsonapi/node/article?filter[field_tags.name]=Rust
+admin /jsonapi/user/user?filter[status]=0
+admin /jsonapi/node/article?filter[uid.id]=0d000000-0000-4000-8000-000000000002&sort=-created
+admin /jsonapi/taxonomy_term/tags?filter[status]=0
+admin /jsonapi/node/article?sort=uid.name,-title
+admin /jsonapi/node/article/01000000-0000-4000-8000-000000000006?include=field_tags
+admin /jsonapi/node/article?filter[revision_uid.name]=admin
+# JsonApiRequestValidator: custom query parameter names (a valid member name
+# with a character outside a-z), `_format`, and router errors that come first.
+anon /jsonapi/node/article/01000000-0000-4000-8000-000000000001?_r=1
+anon /jsonapi/node/article?filter[x]=1&_r=1&r-=2&z=3
+anon /jsonapi?_format=api_json
+anon /jsonapi/node/article?r_x=1&R=2&sort=title
+anon /jsonapi/node/article/01000000-0000-4000-8000-999999999999?_r=1
+admin /jsonapi/node/article/01000000-0000-4000-8000-000000000006?r=1
+# Revisions: resourceVersion on nodes. A1 has revisions 1 and 2 (default).
+anon /jsonapi/node/article/01000000-0000-4000-8000-000000000001?resourceVersion=id%3A1
+admin /jsonapi/node/article/01000000-0000-4000-8000-000000000001?resourceVersion=id%3A2
+admin /jsonapi/node/article/01000000-0000-4000-8000-000000000001?resourceVersion=id%3A3
+admin /jsonapi/node/article/01000000-0000-4000-8000-000000000001?resourceVersion=id%3A999
+admin /jsonapi/node/article/01000000-0000-4000-8000-000000000001?resourceVersion=rel%3Alatest-version
+admin /jsonapi/node/article/01000000-0000-4000-8000-000000000001?resourceVersion=rel%3Aworking-copy
+anon /jsonapi/node/article/01000000-0000-4000-8000-000000000001?resourceVersion=rel%3Alatest-version
+admin /jsonapi/node/article/01000000-0000-4000-8000-000000000001?resourceVersion=rel%3Anope
+admin /jsonapi/node/article/01000000-0000-4000-8000-000000000001?resourceVersion=foo
+admin /jsonapi/node/article/01000000-0000-4000-8000-000000000001?resourceVersion=id%3Aabc
+admin /jsonapi/node/article/01000000-0000-4000-8000-000000000001/field_tags?resourceVersion=id%3A1
+admin /jsonapi/node/article/01000000-0000-4000-8000-000000000001/relationships/field_tags?resourceVersion=id%3A1
+admin /jsonapi/node/article?resourceVersion=rel%3Alatest-version
+admin /jsonapi/taxonomy_term/tags/0e000000-0000-4000-8000-000000000001?resourceVersion=id%3A1
+admin /jsonapi/node_type/node_type/0a000000-0000-4000-8000-000000000001?resourceVersion=id%3A1
+admin /jsonapi/node/article/01000000-0000-4000-8000-000000000001?resourceVersion=id%3A1&include=field_tags

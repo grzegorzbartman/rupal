@@ -1,0 +1,8 @@
+{#- The `default_summary` style of an argument summary:
+    a list of `rows`, each a `link` to the view with the row's argument and
+    its `count` (shown with `options.count`). -#}
+<div class="r-view-summary">
+  <ul class="r-view-summary__list">
+  {% for key, row in rows|items %}<li class="r-view-summary__item">{{ row.link }}{% if options.count %} <span class="r-view-summary__count">({{ row.count }})</span>{% endif %}</li>
+  {% endfor %}</ul>
+</div>

@@ -1,0 +1,20 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "morePersonalDetails": {
+                    "favoriteColor": "orange"
+                },
+                "iterablePersonalDetails": {
+                    "favoriteShoes": "barefoot"
+                }
+            },
+            "config": {},
+            "objects": [
+                "ArrayObject (as array)"
+            ],
+            "skip": null
+        }
+    ]
+}

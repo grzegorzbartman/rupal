@@ -1,0 +1,43 @@
+_meta:
+  version: '1.0'
+  entity_type: 'block_content'
+  uuid: '663b31fd-2c1c-5fa8-9e9e-7aa115b491d1'
+  bundle: 'banner_block'
+  default_langcode: 'en'
+  depends:
+    386ae5a1-26b6-5896-bfc5-8867ecbd642e: 'media'
+default:
+  info:
+    -
+      value: 'Home banner'
+  reusable:
+    -
+      value: true
+  field_title:
+    -
+      value: 'Simple food, cooked with care'
+  field_summary:
+    -
+      value: 'Seasonal recipes, kitchen tips and short reads from the Rupal Kitchen. Pick a recipe and start cooking tonight.'
+  field_content_link:
+    -
+      uri: 'internal:/recipes'
+      title: 'Browse the recipes'
+  field_media_image:
+    -
+      entity: '386ae5a1-26b6-5896-bfc5-8867ecbd642e'
+translations:
+  es:
+    info:
+      -
+        value: 'Banner de inicio'
+    field_title:
+      -
+        value: 'Comida sencilla, cocinada con cariño'
+    field_summary:
+      -
+        value: 'Recetas de temporada, trucos de cocina y lecturas breves de Rupal Kitchen. Elige una receta y empieza a cocinar esta noche.'
+    field_content_link:
+      -
+        uri: 'internal:/recipes'
+        title: 'Ver las recetas'

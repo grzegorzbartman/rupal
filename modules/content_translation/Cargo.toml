@@ -1,0 +1,36 @@
+[package]
+name = "rupal-module-content-translation"
+description = "Rupal port of the Drupal core module `content_translation`, the translation routes, the overview, the node translation forms and the hreflang links."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+rupal-update = { path = "../../crates/rupal-update" }
+rupal-config = { path = "../../crates/rupal-config" }
+inventory = "0.3"
+rupal-component.workspace = true
+rupal-database = { path = "../../crates/rupal-database" }
+rupal-entity = { path = "../../crates/rupal-entity" }
+rupal-entity-form = { path = "../../crates/rupal-entity-form" }
+rupal-field = { path = "../../crates/rupal-field" }
+rupal-kernel = { path = "../../crates/rupal-kernel" }
+rupal-form = { path = "../../crates/rupal-form" }
+rupal-hook = { path = "../../crates/rupal-hook" }
+rupal-module-language = { path = "../language" }
+rupal-module-node = { path = "../node" }
+rupal-module-taxonomy = { path = "../taxonomy" }
+rupal-module-block-content = { path = "../block_content" }
+rupal-module-media = { path = "../media" }
+rupal-page = { path = "../../crates/rupal-page" }
+rupal-php-compat = { path = "../../crates/rupal-php-compat" }
+rupal-plugin = { path = "../../crates/rupal-plugin" }
+rupal-render = { path = "../../crates/rupal-render" }
+rupal-routing = { path = "../../crates/rupal-routing" }
+rupal-theme = { path = "../../crates/rupal-theme" }

@@ -1,0 +1,13 @@
+name: 'Rupal rollback'
+description: 'Recipe parity test of Rupal (revision 1): an invalid config action rolls the configuration back to the checkpoint.'
+type: 'Test'
+install:
+  - announcements_feed
+config:
+  actions:
+    system.site:
+      simpleConfigUpdate:
+        slogan: 'Not kept'
+    system.logging:
+      simpleConfigUpdate:
+        error_level: loud

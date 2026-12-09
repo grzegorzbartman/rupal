@@ -1,0 +1,21 @@
+_meta:
+  version: '1.0'
+  entity_type: 'taxonomy_term'
+  uuid: '48b6f377-95ea-58b8-8ef3-6848e6499caa'
+  bundle: 'tags'
+  default_langcode: 'en'
+default:
+  name:
+    -
+      value: 'Vegan'
+  weight:
+    -
+      value: 1
+  status:
+    -
+      value: true
+translations:
+  es:
+    name:
+      -
+        value: 'Vegano'

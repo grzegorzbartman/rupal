@@ -1,0 +1,15 @@
+{#- Rupal Admin: the breadcrumb of the top bar. The link to the front page
+    becomes "Back to site" (with its icon), then the trail. -#}
+{% if breadcrumb %}
+  <nav class="r-breadcrumb" aria-label="{{ 'Breadcrumb'|t }}">
+    <ol>
+      {% for key, item in breadcrumb|items %}
+        {% if loop.first and item.url and item.url|string == path('<front>') %}
+          <li class="r-breadcrumb__item r-breadcrumb__item--back"><a class="r-breadcrumb__back" href="{{ item.url }}" title="{{ 'Return to site content'|t }}">{{ 'Back to site'|t }}</a></li>
+        {% else %}
+          <li class="r-breadcrumb__item">{% if item.url %}<a href="{{ item.url }}">{{ item.text }}</a>{% else %}<span aria-current="page">{{ item.text }}</span>{% endif %}</li>
+        {% endif %}
+      {% endfor %}
+    </ol>
+  </nav>
+{% endif %}

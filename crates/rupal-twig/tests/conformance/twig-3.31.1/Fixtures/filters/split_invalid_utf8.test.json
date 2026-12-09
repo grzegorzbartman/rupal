@@ -1,0 +1,17 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "value": {
+                    "__php_object": "non-utf8-string"
+                }
+            },
+            "config": {},
+            "objects": [
+                "non-utf8-string"
+            ],
+            "skip": "php-object: non-utf8-string"
+        }
+    ]
+}

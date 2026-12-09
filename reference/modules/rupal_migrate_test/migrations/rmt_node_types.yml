@@ -1,0 +1,33 @@
+id: rmt_node_types
+label: 'RMT node types'
+migration_tags:
+  - rmt_structure
+source:
+  plugin: embedded_data
+  data_rows:
+    -
+      type: rmt_recipe
+      name: Recipe
+      description: 'A recipe with servings.'
+      help: ''
+      revision: false
+      preview: 2
+      submitted: false
+    -
+      type: rmt_event
+      name: Event
+      description: ''
+      help: 'Give the event a date in the note.'
+  ids:
+    type:
+      type: string
+process:
+  type: type
+  name: name
+  description: description
+  help: help
+  new_revision: revision
+  preview_mode: preview
+  display_submitted: submitted
+destination:
+  plugin: 'entity:node_type'

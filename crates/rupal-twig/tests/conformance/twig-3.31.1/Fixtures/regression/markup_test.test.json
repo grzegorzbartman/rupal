@@ -1,0 +1,18 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "spaces": {
+                    "__markup": "    "
+                },
+                "empty": {
+                    "__markup": ""
+                }
+            },
+            "config": {},
+            "objects": [],
+            "skip": null
+        }
+    ]
+}

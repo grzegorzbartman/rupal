@@ -1,0 +1,5 @@
+<div class="r-entity-form">
+  <div class="r-entity-form__main">{{ form|without('advanced', 'footer', 'actions', 'gin_actions') }}</div>
+  <div class="r-entity-form__side">{{ form.advanced }}</div>
+  <div class="r-entity-form__footer">{{ form.footer }}{{ form.actions }}</div>
+</div>

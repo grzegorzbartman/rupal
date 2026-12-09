@@ -1,0 +1,55 @@
+id: rmt_files
+label: 'RMT files'
+migration_tags:
+  - rmt
+source:
+  plugin: embedded_data
+  data_rows:
+    -
+      fid: 1
+      name: alpha.txt
+      owner: 1
+    -
+      fid: 2
+      name: beta.txt
+      owner: 2
+    -
+      fid: 3
+      name: missing.txt
+      owner: 1
+  ids:
+    fid:
+      type: integer
+  constants:
+    source_base: modules/custom/rupal_migrate_test/fixtures/
+    destination_base: 'public://rmt/'
+process:
+  source_path:
+    plugin: concat
+    source:
+      - constants/source_base
+      - name
+  destination_path:
+    plugin: concat
+    source:
+      - constants/destination_base
+      - name
+  uri:
+    plugin: file_copy
+    source:
+      - '@source_path'
+      - '@destination_path'
+  filename: name
+  uid:
+    plugin: migration_lookup
+    migration: rmt_users
+    source: owner
+    no_stub: true
+  status:
+    plugin: default_value
+    default_value: 1
+destination:
+  plugin: 'entity:file'
+migration_dependencies:
+  required:
+    - rmt_users

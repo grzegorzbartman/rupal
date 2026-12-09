@@ -1,0 +1,15 @@
+{% if links %}
+  {% set list = links|items|list %}
+  <div class="r-dropbutton{% if list|length > 1 %} r-dropbutton--multiple{% endif %}">
+    {% set first = list[0][1] %}
+    <span class="r-dropbutton__main">{% if first.link %}{{ first.link }}{% else %}{{ first.text }}{% endif %}</span>
+    {% if list|length > 1 %}
+      <details class="r-dropbutton__more">
+        <summary><span class="r-visually-hidden">{{ 'List additional actions'|t }}</span></summary>
+        <ul>
+          {% for key, item in list[1:] %}<li>{% if item.link %}{{ item.link }}{% else %}{{ item.text }}{% endif %}</li>{% endfor %}
+        </ul>
+      </details>
+    {% endif %}
+  </div>
+{% endif %}

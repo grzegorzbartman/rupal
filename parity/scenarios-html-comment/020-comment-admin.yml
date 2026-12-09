@@ -1,0 +1,13 @@
+# As 010-comment-anonymous.yml, logged in as admin (BigPipe comment links,
+# contextual links), the permalinks (no BigPipe in the sub-request) and the node
+# form with the `comment_default` widget. The comment admin
+# views: 030-comment-admin-views.yml.
+name: comment-admin
+user: admin
+requests:
+  - GET /node/1
+  - GET /comment/reply/node/1/comment
+  - GET /comment/reply/node/1/comment/2
+  - GET /comment/1
+  - GET /comment/3
+  - GET /node/1/edit

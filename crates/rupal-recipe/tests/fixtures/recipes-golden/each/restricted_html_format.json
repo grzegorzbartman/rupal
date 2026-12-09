@@ -1,0 +1,108 @@
+{
+ "config_added": {
+  "filter.format.restricted_html": "a:9:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:0:{}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"ZnWhP3_KhtfKd4QMr-YPgaOGd-4QbIXrecv7hPTuPzU\";}s:4:\"name\";s:15:\"Restricted HTML\";s:6:\"format\";s:15:\"restricted_html\";s:6:\"weight\";i:1;s:7:\"filters\";a:3:{s:12:\"filter_autop\";a:5:{s:2:\"id\";s:12:\"filter_autop\";s:8:\"provider\";s:6:\"filter\";s:6:\"status\";b:1;s:6:\"weight\";i:0;s:8:\"settings\";a:0:{}}s:11:\"filter_html\";a:5:{s:2:\"id\";s:11:\"filter_html\";s:8:\"provider\";s:6:\"filter\";s:6:\"status\";b:1;s:6:\"weight\";i:-10;s:8:\"settings\";a:3:{s:12:\"allowed_html\";s:149:\"<a href hreflang> <blockquote cite> <cite> <code> <dd> <dl> <dt> <em> <h2 id> <h3 id> <h4 id> <h5 id> <h6 id> <li> <ol start type> <strong> <ul type>\";s:16:\"filter_html_help\";b:1;s:20:\"filter_html_nofollow\";b:0;}}s:10:\"filter_url\";a:5:{s:2:\"id\";s:10:\"filter_url\";s:8:\"provider\";s:6:\"filter\";s:6:\"status\";b:1;s:6:\"weight\";i:0;s:8:\"settings\";a:1:{s:17:\"filter_url_length\";i:72;}}}}"
+ },
+ "config_changed": {
+  "user.role.anonymous": "a:10:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:2:{s:6:\"config\";a:1:{i:0;s:29:\"filter.format.restricted_html\";}s:6:\"module\";a:2:{i:0;s:6:\"filter\";i:1;s:6:\"system\";}}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"j5zLMOdJBqC0bMvSdth5UebkprJB8g_2FXHqhfpJzow\";}s:2:\"id\";s:9:\"anonymous\";s:5:\"label\";s:14:\"Anonymous user\";s:6:\"weight\";i:0;s:8:\"is_admin\";b:0;s:11:\"permissions\";a:2:{i:0;s:14:\"access content\";i:1;s:31:\"use text format restricted_html\";}}"
+ },
+ "config_removed": [],
+ "content_rows": {},
+ "key_value": {
+  "config.checkpoint.#0": {
+   "filter.format.restricted_html": false,
+   "user.role.anonymous": {
+    "_core": {
+     "default_config_hash": "j5zLMOdJBqC0bMvSdth5UebkprJB8g_2FXHqhfpJzow"
+    },
+    "dependencies": {
+     "module": [
+      "system"
+     ]
+    },
+    "id": "anonymous",
+    "is_admin": false,
+    "label": "Anonymous user",
+    "langcode": "en",
+    "permissions": [
+     "access content"
+    ],
+    "status": true,
+    "uuid": "fef282a5-2de8-4e50-8022-a8e66a5081e6",
+    "weight": 0
+   }
+  },
+  "config.entity.key_store.filter_format": {
+   "uuid:<[\"filter.format.restricted_html\"]>": [
+    "filter.format.restricted_html"
+   ]
+  },
+  "state": {
+   "config.checkpoints": {
+    "#0": {
+     "__class": "Drupal\\Core\\Config\\Checkpoint\\Checkpoint",
+     "id": "#0",
+     "label": "Backup before the 'Restricted HTML' recipe.",
+     "parent": null,
+     "timestamp": "<time>"
+    }
+   }
+  }
+ },
+ "menu_tree_added": [],
+ "menu_tree_removed": [],
+ "menu_tree_rows": {},
+ "runtime_counts": {
+  "cache_bootstrap": [
+   null,
+   5
+  ],
+  "cache_config": [
+   null,
+   8
+  ],
+  "cache_container": [
+   null,
+   1
+  ],
+  "cache_default": [
+   null,
+   3
+  ],
+  "cache_discovery": [
+   null,
+   6
+  ],
+  "cachetags": [
+   null,
+   3
+  ],
+  "menu_tree": [
+   41,
+   41
+  ],
+  "router": [
+   176,
+   176
+  ],
+  "semaphore": [
+   null,
+   0
+  ],
+  "watchdog": [
+   15,
+   15
+  ]
+ },
+ "runtime_key_value": {
+  "hook_data": [
+   "preprocess_for_suggestions",
+   "theme_hook_list"
+  ],
+  "state": [
+   "twig_extension_hash_prefix"
+  ]
+ },
+ "tables_added": {},
+ "tables_changed": {},
+ "tables_removed": []
+}

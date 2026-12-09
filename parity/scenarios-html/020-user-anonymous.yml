@@ -1,0 +1,10 @@
+# The user module pages for an anonymous visitor (docs/guides/modules/user.md).
+name: user-anonymous
+user: anonymous
+requests:
+  - GET /user/login
+  - GET /user/password
+  - GET /user/1
+  - GET /user
+  - GET /user/logout
+  - GET /user/register

@@ -1,0 +1,32 @@
+{
+    "databases": {
+        "default": {
+            "default": {
+                "database": "db",
+                "username": "db",
+                "password": "db",
+                "prefix": "",
+                "host": "db",
+                "port": "5432",
+                "driver": "pgsql",
+                "namespace": "Drupal\\pgsql\\Driver\\Database\\pgsql",
+                "autoload": "core/modules/pgsql/src/Driver/Database/pgsql/"
+            }
+        }
+    },
+    "settings": {
+        "hash_salt": "rupal-test-fixture-salt",
+        "update_free_access": false,
+        "container_yamls": [
+            "/var/www/html/web/sites/default/services.yml"
+        ],
+        "file_scan_ignore_directories": [
+            "node_modules",
+            "bower_components"
+        ],
+        "entity_update_batch_size": 50,
+        "entity_update_backup": true,
+        "config_sync_directory": "sites/default/files/config_pVGrJ0csb5UQrDanM8eIV3yB7nZqbY8sNF4hihnf4vbimj26TcghUWtlcKY-jAQoTpU1ENroIA/sync"
+    },
+    "config": []
+}

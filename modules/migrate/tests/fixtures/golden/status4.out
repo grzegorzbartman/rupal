@@ -1,0 +1,42 @@
+[
+    {
+        "id": "Tag: rmt_structure",
+        "status": null,
+        "total": null,
+        "imported": null,
+        "unprocessed": null,
+        "last_imported": null
+    },
+    {
+        "id": " rmt_field_instances",
+        "status": "Idle",
+        "total": 4,
+        "imported": "3 (75%)",
+        "unprocessed": 0,
+        "last_imported": "2026-12-06 06:09:40"
+    },
+    {
+        "id": " rmt_field_storages",
+        "status": "Idle",
+        "total": 2,
+        "imported": "2 (100%)",
+        "unprocessed": 0,
+        "last_imported": "2026-12-06 06:09:39"
+    },
+    {
+        "id": " rmt_node_types",
+        "status": "Idle",
+        "total": 2,
+        "imported": "2 (100%)",
+        "unprocessed": 0,
+        "last_imported": "2026-12-06 06:09:42"
+    },
+    {
+        "id": null,
+        "status": null,
+        "total": null,
+        "imported": null,
+        "unprocessed": null,
+        "last_imported": null
+    }
+]

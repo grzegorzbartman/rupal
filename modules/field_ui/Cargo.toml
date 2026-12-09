@@ -1,0 +1,54 @@
+[package]
+name = "rupal-module-field-ui"
+description = "Rupal port of the Drupal core module `field_ui`: manage fields, add field, field settings, delete field, manage form display and manage display for node bundles."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[features]
+# The legacy Drupal-theme path.
+drupal-themes = ["rupal-page/drupal-themes"]
+
+[dependencies]
+inventory = "0.3"
+# Rupal's library map: the names of the attached core libraries.
+rupal-template = { path = "../../crates/rupal-template" }
+rupal-config = { path = "../../crates/rupal-config" }
+async-trait = "0.1"
+rupal-component.workspace = true
+rupal-database = { path = "../../crates/rupal-database" }
+rupal-logger = { path = "../../crates/rupal-logger" }
+rupal-entity = { path = "../../crates/rupal-entity" }
+rupal-entity-form = { path = "../../crates/rupal-entity-form" }
+rupal-field = { path = "../../crates/rupal-field" }
+rupal-form = { path = "../../crates/rupal-form" }
+# ByteSizeMarkup of the upload limit (file field settings).
+rupal-file = { path = "../../crates/rupal-file" }
+rupal-hook = { path = "../../crates/rupal-hook" }
+rupal-keyvalue = { path = "../../crates/rupal-keyvalue" }
+rupal-module-node = { path = "../node" }
+rupal-module-block-content = { path = "../block_content" }
+rupal-module-taxonomy = { path = "../taxonomy" }
+rupal-module-media = { path = "../media" }
+rupal-string-translation = { path = "../../crates/rupal-string-translation" }
+rupal-page = { path = "../../crates/rupal-page" }
+rupal-php-compat = { path = "../../crates/rupal-php-compat" }
+rupal-plugin = { path = "../../crates/rupal-plugin" }
+rupal-render = { path = "../../crates/rupal-render" }
+rupal-routing = { path = "../../crates/rupal-routing" }
+rupal-theme = { path = "../../crates/rupal-theme" }
+# DateFormatter::formatDiff() of the time ago summaries.
+rupal-token = { path = "../../crates/rupal-token" }
+jiff = { version = "1.1", default-features = false, features = ["std", "tz-fat", "tzdb-bundle-always", "perf-inline"] }
+serde_json.workspace = true
+
+[dev-dependencies]
+serde_json = { workspace = true, features = ["preserve_order"] }
+# The config schema of `entity_reference_selection.default:user` (field_settings_golden).
+rupal-module-user = { path = "../user" }

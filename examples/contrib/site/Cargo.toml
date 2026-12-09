@@ -1,0 +1,14 @@
+[package]
+name = "contrib-site"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+rupal-kernel = { path = "../../../crates/rupal-kernel" }
+spike_a = { path = "../../../modules/spike_a" }
+# Step 1 for a contrib module: add its crate here ...
+rupal-contrib-hello = { path = "../hello_contrib" }

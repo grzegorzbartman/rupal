@@ -1,0 +1,14 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "subject": "aX",
+                "regexp": "~(*LIMIT_MATCH=1)^(a+)+$~"
+            },
+            "config": {},
+            "objects": [],
+            "skip": null
+        }
+    ]
+}

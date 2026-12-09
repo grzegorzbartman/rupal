@@ -1,0 +1,3077 @@
+# Default config of `standard` (Rupal): `install` is
+# installed with the extension, `optional` when its dependencies are met.
+# `rupal` is Rupal's own addition, installed after the
+# profile unless `site:install --drupal-defaults` (with the modules `comment` and
+# `responsive_image` and the settings of `rupal_installer::rupal_profile_additions()`):
+# the content types `article` (picture, tags, notes, comments; a teaser display; promoted by
+# default) and `page` (Drupal 12.0.0-rc1's standard profile ships none), the `tags` vocabulary
+# of the article's tags field, the comment type, the image and responsive image styles of the
+# article picture, and the content types' permissions for the content editor role. Config
+# names and keys are Drupal's.
+install:
+  automated_cron.settings:
+    interval: 10800
+  block.block.default_admin_login:
+    langcode: en
+    status: true
+    dependencies:
+      module:
+        - system
+        - user
+      theme:
+        - default_admin
+    id: default_admin_login
+    theme: default_admin
+    region: content
+    weight: 10
+    provider: null
+    plugin: user_login_block
+    settings:
+      id: user_login_block
+      label: 'User login'
+      label_display: '0'
+      provider: user
+    visibility:
+      request_path:
+        id: request_path
+        negate: true
+        context_mapping: {}
+        pages: "/user\r\n/user/*"
+  block_content.type.basic:
+    langcode: en
+    status: true
+    dependencies: {}
+    id: basic
+    label: 'Basic block'
+    revision: false
+    description: 'A basic block contains a title and a body.'
+  core.entity_form_display.block_content.basic.default:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - block_content.type.basic
+        - field.field.block_content.basic.body
+      module:
+        - text
+    id: block_content.basic.default
+    targetEntityType: block_content
+    bundle: basic
+    mode: default
+    content:
+      body:
+        type: text_textarea
+        weight: -4
+        region: content
+        settings:
+          rows: 5
+          placeholder: ''
+        third_party_settings: {}
+      info:
+        type: string_textfield
+        weight: -5
+        region: content
+        settings:
+          size: 60
+          placeholder: ''
+        third_party_settings: {}
+    hidden: {}
+  core.entity_form_display.user.user.default:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - field.field.user.user.user_picture
+        - image.style.thumbnail
+      module:
+        - image
+        - user
+    id: user.user.default
+    targetEntityType: user
+    bundle: user
+    mode: default
+    content:
+      account:
+        weight: -10
+        region: content
+      language:
+        weight: 0
+        region: content
+      timezone:
+        weight: 6
+        region: content
+      user_picture:
+        type: image_image
+        weight: -1
+        region: content
+        settings:
+          progress_indicator: throbber
+          preview_image_style: thumbnail
+        third_party_settings: {}
+    hidden: {}
+  core.entity_view_display.block_content.basic.default:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - block_content.type.basic
+        - field.field.block_content.basic.body
+      module:
+        - text
+    id: block_content.basic.default
+    targetEntityType: block_content
+    bundle: basic
+    mode: default
+    content:
+      body:
+        type: text_default
+        label: hidden
+        settings: {}
+        third_party_settings: {}
+        weight: 0
+        region: content
+    hidden: {}
+  core.entity_view_display.user.user.compact:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - core.entity_view_mode.user.compact
+        - field.field.user.user.user_picture
+        - image.style.thumbnail
+      module:
+        - image
+        - user
+    id: user.user.compact
+    targetEntityType: user
+    bundle: user
+    mode: compact
+    content:
+      user_picture:
+        type: image
+        label: hidden
+        settings:
+          image_link: content
+          image_style: thumbnail
+          image_loading:
+            attribute: lazy
+        third_party_settings: {}
+        weight: 0
+        region: content
+    hidden:
+      created: true
+      member_for: true
+  core.entity_view_display.user.user.default:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - field.field.user.user.user_picture
+        - image.style.thumbnail
+      module:
+        - image
+        - user
+    id: user.user.default
+    targetEntityType: user
+    bundle: user
+    mode: default
+    content:
+      user_picture:
+        type: image
+        label: hidden
+        settings:
+          image_link: content
+          image_style: thumbnail
+          image_loading:
+            attribute: lazy
+        third_party_settings: {}
+        weight: 0
+        region: content
+    hidden:
+      created: true
+      member_for: true
+  core.menu.static_menu_link_overrides:
+    definitions: {}
+  editor.editor.basic_html:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - filter.format.basic_html
+      module:
+        - ckeditor5
+    format: basic_html
+    editor: ckeditor5
+    settings:
+      toolbar:
+        items:
+          - bold
+          - italic
+          - '|'
+          - link
+          - '|'
+          - bulletedList
+          - numberedList
+          - '|'
+          - blockQuote
+          - drupalInsertImage
+          - '|'
+          - heading
+          - code
+          - '|'
+          - sourceEditing
+      plugins:
+        ckeditor5_heading:
+          enabled_headings:
+            - heading2
+            - heading3
+            - heading4
+            - heading5
+            - heading6
+        ckeditor5_imageResize:
+          allow_resize: true
+        ckeditor5_list:
+          properties:
+            reversed: false
+            startIndex: true
+            styles: true
+          multiBlock: true
+        ckeditor5_sourceEditing:
+          allowed_tags:
+            - '<a hreflang>'
+            - '<blockquote cite>'
+            - '<cite>'
+            - '<dd>'
+            - '<dl>'
+            - '<dt>'
+            - '<h2 id>'
+            - '<h3 id>'
+            - '<h4 id>'
+            - '<h5 id>'
+            - '<h6 id>'
+    image_upload:
+      status: true
+      scheme: public
+      directory: inline-images
+      max_size: null
+      max_dimensions:
+        width: null
+        height: null
+  editor.editor.full_html:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - filter.format.full_html
+      module:
+        - ckeditor5
+    format: full_html
+    editor: ckeditor5
+    settings:
+      toolbar:
+        items:
+          - bold
+          - italic
+          - strikethrough
+          - superscript
+          - subscript
+          - removeFormat
+          - '|'
+          - link
+          - '|'
+          - bulletedList
+          - numberedList
+          - '|'
+          - blockQuote
+          - drupalInsertImage
+          - insertTable
+          - horizontalLine
+          - '|'
+          - heading
+          - codeBlock
+          - '|'
+          - sourceEditing
+      plugins:
+        ckeditor5_codeBlock:
+          languages:
+            -
+              label: 'Plain text'
+              language: plaintext
+            -
+              label: C
+              language: c
+            -
+              label: 'C#'
+              language: cs
+            -
+              label: C++
+              language: cpp
+            -
+              label: CSS
+              language: css
+            -
+              label: Diff
+              language: diff
+            -
+              label: HTML
+              language: html
+            -
+              label: Java
+              language: java
+            -
+              label: JavaScript
+              language: javascript
+            -
+              label: PHP
+              language: php
+            -
+              label: Python
+              language: python
+            -
+              label: Ruby
+              language: ruby
+            -
+              label: TypeScript
+              language: typescript
+            -
+              label: XML
+              language: xml
+        ckeditor5_heading:
+          enabled_headings:
+            - heading2
+            - heading3
+            - heading4
+            - heading5
+            - heading6
+        ckeditor5_imageResize:
+          allow_resize: true
+        ckeditor5_list:
+          properties:
+            reversed: true
+            startIndex: true
+            styles: true
+          multiBlock: true
+        ckeditor5_sourceEditing:
+          allowed_tags: {}
+    image_upload:
+      status: true
+      scheme: public
+      directory: inline-images
+      max_size: null
+      max_dimensions:
+        width: null
+        height: null
+  field.field.block_content.basic.body:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - block_content.type.basic
+        - field.storage.block_content.body
+      module:
+        - text
+    id: block_content.basic.body
+    field_name: body
+    entity_type: block_content
+    bundle: basic
+    label: Body
+    description: ''
+    required: false
+    translatable: true
+    default_value: {}
+    default_value_callback: ''
+    settings:
+      allowed_formats: {}
+    field_type: text_long
+  field.field.user.user.user_picture:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - field.storage.user.user_picture
+      module:
+        - image
+        - user
+    id: user.user.user_picture
+    field_name: user_picture
+    entity_type: user
+    bundle: user
+    label: Picture
+    description: 'Your virtual face or picture.'
+    required: false
+    translatable: true
+    default_value: {}
+    default_value_callback: ''
+    settings:
+      handler: 'default:file'
+      handler_settings: {}
+      file_directory: 'pictures/[date:custom:Y]-[date:custom:m]'
+      file_extensions: 'png gif jpg jpeg webp'
+      max_filesize: ''
+      max_resolution: ''
+      min_resolution: ''
+      alt_field: false
+      alt_field_required: false
+      title_field: false
+      title_field_required: false
+      default_image:
+        uuid: null
+        alt: ''
+        title: ''
+        width: null
+        height: null
+    field_type: image
+  field.storage.block_content.body:
+    langcode: en
+    status: true
+    dependencies:
+      module:
+        - block_content
+        - text
+    id: block_content.body
+    field_name: body
+    entity_type: block_content
+    type: text_long
+    settings: {}
+    module: text
+    locked: false
+    cardinality: 1
+    translatable: true
+    indexes: {}
+    persist_with_no_fields: true
+    custom_storage: false
+  field.storage.user.user_picture:
+    langcode: en
+    status: true
+    dependencies:
+      module:
+        - file
+        - image
+        - user
+    id: user.user_picture
+    field_name: user_picture
+    entity_type: user
+    type: image
+    settings:
+      target_type: file
+      display_field: false
+      display_default: false
+      uri_scheme: public
+      default_image:
+        uuid: null
+        alt: ''
+        title: ''
+        width: null
+        height: null
+    module: image
+    locked: false
+    cardinality: 1
+    translatable: true
+    indexes:
+      target_id:
+        - target_id
+    persist_with_no_fields: false
+    custom_storage: false
+  filter.format.basic_html:
+    langcode: en
+    status: true
+    dependencies:
+      module:
+        - editor
+    name: 'Basic HTML'
+    format: basic_html
+    weight: 0
+    roles:
+      - authenticated
+    filters:
+      editor_file_reference:
+        id: editor_file_reference
+        provider: editor
+        status: true
+        weight: 11
+        settings: {}
+      filter_align:
+        id: filter_align
+        provider: filter
+        status: true
+        weight: 7
+        settings: {}
+      filter_caption:
+        id: filter_caption
+        provider: filter
+        status: true
+        weight: 8
+        settings: {}
+      filter_html:
+        id: filter_html
+        provider: filter
+        status: true
+        weight: -10
+        settings:
+          allowed_html: '<a hreflang href> <blockquote cite> <br> <cite> <code> <dd> <dl> <dt> <em> <h2 id> <h3 id> <h4 id> <h5 id> <h6 id> <img src alt data-entity-uuid data-entity-type height width data-caption data-align> <li> <ol start type> <p> <strong> <ul type>'
+          filter_html_help: false
+          filter_html_nofollow: false
+      filter_html_image_secure:
+        id: filter_html_image_secure
+        provider: filter
+        status: true
+        weight: 9
+        settings: {}
+      filter_image_lazy_load:
+        id: filter_image_lazy_load
+        provider: filter
+        status: true
+        weight: 15
+        settings: {}
+  filter.format.full_html:
+    langcode: en
+    status: true
+    dependencies:
+      module:
+        - editor
+    name: 'Full HTML'
+    format: full_html
+    weight: 2
+    roles:
+      - administrator
+    filters:
+      editor_file_reference:
+        id: editor_file_reference
+        provider: editor
+        status: true
+        weight: 11
+        settings: {}
+      filter_align:
+        id: filter_align
+        provider: filter
+        status: true
+        weight: 8
+        settings: {}
+      filter_caption:
+        id: filter_caption
+        provider: filter
+        status: true
+        weight: 9
+        settings: {}
+      filter_htmlcorrector:
+        id: filter_htmlcorrector
+        provider: filter
+        status: true
+        weight: 10
+        settings: {}
+      filter_image_lazy_load:
+        id: filter_image_lazy_load
+        provider: filter
+        status: true
+        weight: 15
+        settings: {}
+  filter.format.restricted_html:
+    langcode: en
+    status: true
+    dependencies: {}
+    name: 'Restricted HTML'
+    format: restricted_html
+    weight: 1
+    roles:
+      - anonymous
+    filters:
+      filter_autop:
+        id: filter_autop
+        provider: filter
+        status: true
+        weight: 0
+        settings: {}
+      filter_html:
+        id: filter_html
+        provider: filter
+        status: true
+        weight: -10
+        settings:
+          allowed_html: '<a href hreflang> <blockquote cite> <cite> <code> <dd> <dl> <dt> <em> <h2 id> <h3 id> <h4 id> <h5 id> <h6 id> <li> <ol start type> <strong> <ul type>'
+          filter_html_help: true
+          filter_html_nofollow: false
+      filter_url:
+        id: filter_url
+        provider: filter
+        status: true
+        weight: 0
+        settings:
+          filter_url_length: 72
+  node.settings:
+    use_admin_theme: true
+  system.action.user_add_role_action.administrator:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - user.role.administrator
+      module:
+        - user
+    id: user_add_role_action.administrator
+    label: 'Add the Administrator role to the selected user(s)'
+    type: user
+    plugin: user_add_role_action
+    configuration:
+      rid: administrator
+  system.action.user_add_role_action.content_editor:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - user.role.content_editor
+      module:
+        - user
+    id: user_add_role_action.content_editor
+    label: 'Add the Content editor role to the selected user(s)'
+    type: user
+    plugin: user_add_role_action
+    configuration:
+      rid: content_editor
+  system.action.user_remove_role_action.administrator:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - user.role.administrator
+      module:
+        - user
+    id: user_remove_role_action.administrator
+    label: 'Remove the Administrator role from the selected user(s)'
+    type: user
+    plugin: user_remove_role_action
+    configuration:
+      rid: administrator
+  system.action.user_remove_role_action.content_editor:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - user.role.content_editor
+      module:
+        - user
+    id: user_remove_role_action.content_editor
+    label: 'Remove the Content editor role from the selected user(s)'
+    type: user
+    plugin: user_remove_role_action
+    configuration:
+      rid: content_editor
+  system.cron:
+    threshold:
+      requirements_warning: 172800
+      requirements_error: 1209600
+    logging: true
+  system.site:
+    langcode: en
+    uuid: ''
+    name: ''
+    mail: ''
+    slogan: ''
+    page:
+      403: ''
+      404: ''
+      front: /admin/welcome
+    weight_select_max: 100
+    default_langcode: en
+    mail_notification: null
+  system.theme:
+    admin: default_admin
+    default: default_admin
+  user.role.administrator:
+    langcode: en
+    status: true
+    dependencies: {}
+    id: administrator
+    label: Administrator
+    weight: 3
+    is_admin: true
+    permissions: {}
+  user.role.anonymous:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - filter.format.restricted_html
+      module:
+        - filter
+        - system
+    id: anonymous
+    label: 'Anonymous user'
+    weight: 0
+    is_admin: false
+    permissions:
+      - 'access content'
+      - 'use text format restricted_html'
+  user.role.authenticated:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - filter.format.basic_html
+      module:
+        - file
+        - filter
+        - system
+    id: authenticated
+    label: 'Authenticated user'
+    weight: 1
+    is_admin: false
+    permissions:
+      - 'access content'
+      - 'delete own files'
+      - 'use text format basic_html'
+  user.role.content_editor:
+    langcode: en
+    status: true
+    dependencies:
+      module:
+        - contextual
+        - file
+        - navigation
+        - node
+        - path
+        - system
+    id: content_editor
+    label: 'Content editor'
+    weight: 2
+    is_admin: false
+    permissions:
+      - 'access administration pages'
+      - 'access content overview'
+      - 'access contextual links'
+      - 'access files overview'
+      - 'access navigation'
+      - 'administer url aliases'
+      - 'create url aliases'
+      - 'delete own files'
+      - 'revert all revisions'
+      - 'view all revisions'
+      - 'view own unpublished content'
+      - 'view the administration theme'
+  user.settings:
+    langcode: en
+    anonymous: Anonymous
+    verify_mail: true
+    notify:
+      cancel_confirm: true
+      password_reset: true
+      status_activated: true
+      status_blocked: false
+      status_canceled: false
+      register_admin_created: true
+      register_no_approval_required: true
+      register_pending_approval: true
+    register: admin_only
+    cancel_method: user_cancel_block
+    password_reset_timeout: 86400
+    password_strength: true
+optional:
+  core.entity_form_display.media.audio.default:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - field.field.media.audio.field_media_audio_file
+        - media.type.audio
+      module:
+        - file
+        - path
+    id: media.audio.default
+    targetEntityType: media
+    bundle: audio
+    mode: default
+    content:
+      created:
+        type: datetime_timestamp
+        weight: 10
+        region: content
+        settings: {}
+        third_party_settings: {}
+      field_media_audio_file:
+        type: file_generic
+        weight: 0
+        region: content
+        settings:
+          progress_indicator: throbber
+        third_party_settings: {}
+      path:
+        type: path
+        weight: 30
+        region: content
+        settings: {}
+        third_party_settings: {}
+      status:
+        type: boolean_checkbox
+        weight: 100
+        region: content
+        settings:
+          display_label: true
+        third_party_settings: {}
+      uid:
+        type: entity_reference_autocomplete
+        weight: 5
+        region: content
+        settings:
+          match_operator: CONTAINS
+          match_limit: 10
+          size: 60
+          placeholder: ''
+        third_party_settings: {}
+    hidden:
+      name: true
+  core.entity_form_display.media.audio.media_library:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - core.entity_form_mode.media.media_library
+        - field.field.media.audio.field_media_audio_file
+        - media.type.audio
+    id: media.audio.media_library
+    targetEntityType: media
+    bundle: audio
+    mode: media_library
+    content: {}
+    hidden:
+      created: true
+      field_media_audio_file: true
+      name: true
+      path: true
+      status: true
+      uid: true
+  core.entity_form_display.media.document.default:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - field.field.media.document.field_media_document
+        - media.type.document
+      module:
+        - file
+    id: media.document.default
+    targetEntityType: media
+    bundle: document
+    mode: default
+    content:
+      created:
+        type: datetime_timestamp
+        weight: 10
+        region: content
+        settings: {}
+        third_party_settings: {}
+      field_media_document:
+        type: file_generic
+        weight: 0
+        region: content
+        settings:
+          progress_indicator: throbber
+        third_party_settings: {}
+      status:
+        type: boolean_checkbox
+        weight: 100
+        region: content
+        settings:
+          display_label: true
+        third_party_settings: {}
+      uid:
+        type: entity_reference_autocomplete
+        weight: 5
+        region: content
+        settings:
+          match_operator: CONTAINS
+          match_limit: 10
+          size: 60
+          placeholder: ''
+        third_party_settings: {}
+    hidden:
+      name: true
+  core.entity_form_display.media.document.media_library:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - core.entity_form_mode.media.media_library
+        - field.field.media.document.field_media_document
+        - media.type.document
+    id: media.document.media_library
+    targetEntityType: media
+    bundle: document
+    mode: media_library
+    content: {}
+    hidden:
+      created: true
+      field_media_document: true
+      name: true
+      path: true
+      status: true
+      uid: true
+  core.entity_form_display.media.image.default:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - field.field.media.image.field_media_image
+        - image.style.thumbnail
+        - media.type.image
+      module:
+        - image
+    id: media.image.default
+    targetEntityType: media
+    bundle: image
+    mode: default
+    content:
+      created:
+        type: datetime_timestamp
+        weight: 10
+        region: content
+        settings: {}
+        third_party_settings: {}
+      field_media_image:
+        type: image_image
+        weight: 0
+        region: content
+        settings:
+          progress_indicator: throbber
+          preview_image_style: thumbnail
+        third_party_settings: {}
+      status:
+        type: boolean_checkbox
+        weight: 100
+        region: content
+        settings:
+          display_label: true
+        third_party_settings: {}
+      uid:
+        type: entity_reference_autocomplete
+        weight: 5
+        region: content
+        settings:
+          match_operator: CONTAINS
+          match_limit: 10
+          size: 60
+          placeholder: ''
+        third_party_settings: {}
+    hidden:
+      name: true
+  core.entity_form_display.media.image.media_library:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - core.entity_form_mode.media.media_library
+        - field.field.media.image.field_media_image
+        - image.style.thumbnail
+        - media.type.image
+      module:
+        - image
+    id: media.image.media_library
+    targetEntityType: media
+    bundle: image
+    mode: media_library
+    content:
+      field_media_image:
+        type: image_image
+        weight: 1
+        region: content
+        settings:
+          progress_indicator: throbber
+          preview_image_style: thumbnail
+        third_party_settings: {}
+    hidden:
+      created: true
+      name: true
+      path: true
+      status: true
+      uid: true
+  core.entity_form_display.media.remote_video.default:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - field.field.media.remote_video.field_media_oembed_video
+        - media.type.remote_video
+      module:
+        - media
+        - path
+    id: media.remote_video.default
+    targetEntityType: media
+    bundle: remote_video
+    mode: default
+    content:
+      created:
+        type: datetime_timestamp
+        weight: 10
+        region: content
+        settings: {}
+        third_party_settings: {}
+      field_media_oembed_video:
+        type: oembed_textfield
+        weight: 0
+        region: content
+        settings:
+          size: 60
+          placeholder: ''
+        third_party_settings: {}
+      path:
+        type: path
+        weight: 30
+        region: content
+        settings: {}
+        third_party_settings: {}
+      status:
+        type: boolean_checkbox
+        weight: 100
+        region: content
+        settings:
+          display_label: true
+        third_party_settings: {}
+      uid:
+        type: entity_reference_autocomplete
+        weight: 5
+        region: content
+        settings:
+          match_operator: CONTAINS
+          match_limit: 10
+          size: 60
+          placeholder: ''
+        third_party_settings: {}
+    hidden:
+      name: true
+  core.entity_form_display.media.remote_video.media_library:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - core.entity_form_mode.media.media_library
+        - field.field.media.remote_video.field_media_oembed_video
+        - media.type.remote_video
+    id: media.remote_video.media_library
+    targetEntityType: media
+    bundle: remote_video
+    mode: media_library
+    content: {}
+    hidden:
+      created: true
+      field_media_oembed_video: true
+      name: true
+      path: true
+      status: true
+      uid: true
+  core.entity_form_display.media.video.default:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - field.field.media.video.field_media_video_file
+        - media.type.video
+      module:
+        - file
+        - path
+    id: media.video.default
+    targetEntityType: media
+    bundle: video
+    mode: default
+    content:
+      created:
+        type: datetime_timestamp
+        weight: 10
+        region: content
+        settings: {}
+        third_party_settings: {}
+      field_media_video_file:
+        type: file_generic
+        weight: 0
+        region: content
+        settings:
+          progress_indicator: throbber
+        third_party_settings: {}
+      path:
+        type: path
+        weight: 30
+        region: content
+        settings: {}
+        third_party_settings: {}
+      status:
+        type: boolean_checkbox
+        weight: 100
+        region: content
+        settings:
+          display_label: true
+        third_party_settings: {}
+      uid:
+        type: entity_reference_autocomplete
+        weight: 5
+        region: content
+        settings:
+          match_operator: CONTAINS
+          match_limit: 10
+          size: 60
+          placeholder: ''
+        third_party_settings: {}
+    hidden:
+      name: true
+  core.entity_form_display.media.video.media_library:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - core.entity_form_mode.media.media_library
+        - field.field.media.video.field_media_video_file
+        - media.type.video
+    id: media.video.media_library
+    targetEntityType: media
+    bundle: video
+    mode: media_library
+    content: {}
+    hidden:
+      created: true
+      field_media_video_file: true
+      name: true
+      path: true
+      status: true
+      uid: true
+  core.entity_view_display.media.audio.default:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - field.field.media.audio.field_media_audio_file
+        - media.type.audio
+      module:
+        - file
+    id: media.audio.default
+    targetEntityType: media
+    bundle: audio
+    mode: default
+    content:
+      field_media_audio_file:
+        type: file_audio
+        label: visually_hidden
+        settings:
+          controls: true
+          autoplay: false
+          loop: false
+          multiple_file_display_type: tags
+        third_party_settings: {}
+        weight: 0
+        region: content
+    hidden:
+      created: true
+      name: true
+      thumbnail: true
+      uid: true
+  core.entity_view_display.media.audio.media_library:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - core.entity_view_mode.media.media_library
+        - field.field.media.audio.field_media_audio_file
+        - image.style.thumbnail
+        - media.type.audio
+      module:
+        - image
+    id: media.audio.media_library
+    targetEntityType: media
+    bundle: audio
+    mode: media_library
+    content:
+      thumbnail:
+        type: image
+        label: hidden
+        settings:
+          image_style: thumbnail
+          image_link: ''
+          image_loading:
+            attribute: lazy
+        third_party_settings: {}
+        weight: 0
+        region: content
+    hidden:
+      created: true
+      field_media_audio_file: true
+      name: true
+      uid: true
+  core.entity_view_display.media.document.default:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - field.field.media.document.field_media_document
+        - media.type.document
+      module:
+        - file
+    id: media.document.default
+    targetEntityType: media
+    bundle: document
+    mode: default
+    content:
+      field_media_document:
+        type: file_default
+        label: visually_hidden
+        settings: {}
+        third_party_settings: {}
+        weight: 1
+        region: content
+    hidden:
+      created: true
+      thumbnail: true
+      uid: true
+      name: true
+  core.entity_view_display.media.document.media_library:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - core.entity_view_mode.media.media_library
+        - field.field.media.document.field_media_document
+        - image.style.thumbnail
+        - media.type.document
+      module:
+        - image
+    id: media.document.media_library
+    targetEntityType: media
+    bundle: document
+    mode: media_library
+    content:
+      thumbnail:
+        type: image
+        label: hidden
+        settings:
+          image_style: thumbnail
+          image_link: ''
+          image_loading:
+            attribute: lazy
+        third_party_settings: {}
+        weight: 0
+        region: content
+    hidden:
+      created: true
+      field_media_document: true
+      name: true
+      uid: true
+  core.entity_view_display.media.image.default:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - field.field.media.image.field_media_image
+        - image.style.large
+        - media.type.image
+      module:
+        - image
+    id: media.image.default
+    targetEntityType: media
+    bundle: image
+    mode: default
+    content:
+      field_media_image:
+        type: image
+        label: visually_hidden
+        settings:
+          image_style: large
+          image_link: ''
+          image_loading:
+            attribute: lazy
+        third_party_settings: {}
+        weight: 1
+        region: content
+    hidden:
+      created: true
+      thumbnail: true
+      uid: true
+      name: true
+  core.entity_view_display.media.image.media_library:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - core.entity_view_mode.media.media_library
+        - field.field.media.image.field_media_image
+        - image.style.medium
+        - media.type.image
+      module:
+        - image
+    id: media.image.media_library
+    targetEntityType: media
+    bundle: image
+    mode: media_library
+    content:
+      thumbnail:
+        type: image
+        label: hidden
+        settings:
+          image_style: medium
+          image_link: ''
+          image_loading:
+            attribute: lazy
+        third_party_settings: {}
+        weight: 0
+        region: content
+    hidden:
+      created: true
+      field_media_image: true
+      name: true
+      uid: true
+  core.entity_view_display.media.remote_video.default:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - field.field.media.remote_video.field_media_oembed_video
+        - media.type.remote_video
+      module:
+        - media
+    id: media.remote_video.default
+    targetEntityType: media
+    bundle: remote_video
+    mode: default
+    content:
+      field_media_oembed_video:
+        type: oembed
+        label: hidden
+        settings:
+          max_width: 0
+          max_height: 0
+          loading:
+            attribute: lazy
+        third_party_settings: {}
+        weight: 0
+        region: content
+    hidden:
+      created: true
+      name: true
+      thumbnail: true
+      uid: true
+  core.entity_view_display.media.remote_video.media_library:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - core.entity_view_mode.media.media_library
+        - field.field.media.remote_video.field_media_oembed_video
+        - image.style.medium
+        - media.type.remote_video
+      module:
+        - image
+    id: media.remote_video.media_library
+    targetEntityType: media
+    bundle: remote_video
+    mode: media_library
+    content:
+      thumbnail:
+        type: image
+        label: hidden
+        settings:
+          image_style: medium
+          image_link: ''
+          image_loading:
+            attribute: lazy
+        third_party_settings: {}
+        weight: 0
+        region: content
+    hidden:
+      created: true
+      field_media_oembed_video: true
+      name: true
+      uid: true
+  core.entity_view_display.media.video.default:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - field.field.media.video.field_media_video_file
+        - media.type.video
+      module:
+        - file
+    id: media.video.default
+    targetEntityType: media
+    bundle: video
+    mode: default
+    content:
+      field_media_video_file:
+        type: file_video
+        label: visually_hidden
+        settings:
+          controls: true
+          autoplay: false
+          loop: false
+          multiple_file_display_type: tags
+          muted: false
+          playsinline: false
+          width: 640
+          height: 480
+        third_party_settings: {}
+        weight: 0
+        region: content
+    hidden:
+      created: true
+      name: true
+      thumbnail: true
+      uid: true
+  core.entity_view_display.media.video.media_library:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - core.entity_view_mode.media.media_library
+        - field.field.media.video.field_media_video_file
+        - image.style.thumbnail
+        - media.type.video
+      module:
+        - image
+    id: media.video.media_library
+    targetEntityType: media
+    bundle: video
+    mode: media_library
+    content:
+      thumbnail:
+        type: image
+        label: hidden
+        settings:
+          image_style: thumbnail
+          image_link: ''
+          image_loading:
+            attribute: lazy
+        third_party_settings: {}
+        weight: 0
+        region: content
+    hidden:
+      created: true
+      field_media_video_file: true
+      name: true
+      uid: true
+  field.field.media.audio.field_media_audio_file:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - field.storage.media.field_media_audio_file
+        - media.type.audio
+      module:
+        - file
+    id: media.audio.field_media_audio_file
+    field_name: field_media_audio_file
+    entity_type: media
+    bundle: audio
+    label: 'Audio file'
+    description: ''
+    required: true
+    translatable: true
+    default_value: {}
+    default_value_callback: ''
+    settings:
+      handler: 'default:file'
+      handler_settings: {}
+      file_directory: '[date:custom:Y]-[date:custom:m]'
+      file_extensions: 'mp3 wav aac'
+      max_filesize: ''
+      description_field: false
+    field_type: file
+  field.field.media.document.field_media_document:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - field.storage.media.field_media_document
+        - media.type.document
+      module:
+        - file
+      enforced:
+        module:
+          - media
+    id: media.document.field_media_document
+    field_name: field_media_document
+    entity_type: media
+    bundle: document
+    label: Document
+    description: ''
+    required: true
+    translatable: true
+    default_value: {}
+    default_value_callback: ''
+    settings:
+      handler: 'default:file'
+      handler_settings: {}
+      file_directory: '[date:custom:Y]-[date:custom:m]'
+      file_extensions: 'txt rtf doc docx ppt pptx xls xlsx pdf odf odg odp ods odt fodt fods fodp fodg key numbers pages'
+      max_filesize: ''
+      description_field: false
+    field_type: file
+  field.field.media.image.field_media_image:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - field.storage.media.field_media_image
+        - media.type.image
+      module:
+        - image
+      enforced:
+        module:
+          - media
+    id: media.image.field_media_image
+    field_name: field_media_image
+    entity_type: media
+    bundle: image
+    label: Image
+    description: ''
+    required: true
+    translatable: true
+    default_value: {}
+    default_value_callback: ''
+    settings:
+      handler: 'default:file'
+      handler_settings: {}
+      file_directory: '[date:custom:Y]-[date:custom:m]'
+      file_extensions: 'png gif jpg jpeg webp'
+      max_filesize: ''
+      max_resolution: ''
+      min_resolution: ''
+      alt_field: true
+      alt_field_required: true
+      title_field: false
+      title_field_required: false
+      default_image:
+        uuid: null
+        alt: ''
+        title: ''
+        width: null
+        height: null
+    field_type: image
+  field.field.media.remote_video.field_media_oembed_video:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - field.storage.media.field_media_oembed_video
+        - media.type.remote_video
+    id: media.remote_video.field_media_oembed_video
+    field_name: field_media_oembed_video
+    entity_type: media
+    bundle: remote_video
+    label: 'Video URL'
+    description: ''
+    required: true
+    translatable: true
+    default_value: {}
+    default_value_callback: ''
+    settings: {}
+    field_type: string
+  field.field.media.video.field_media_video_file:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - field.storage.media.field_media_video_file
+        - media.type.video
+      module:
+        - file
+    id: media.video.field_media_video_file
+    field_name: field_media_video_file
+    entity_type: media
+    bundle: video
+    label: 'Video file'
+    description: ''
+    required: true
+    translatable: true
+    default_value: {}
+    default_value_callback: ''
+    settings:
+      handler: 'default:file'
+      handler_settings: {}
+      file_directory: '[date:custom:Y]-[date:custom:m]'
+      file_extensions: mp4
+      max_filesize: ''
+      description_field: false
+    field_type: file
+  field.storage.media.field_media_audio_file:
+    langcode: en
+    status: true
+    dependencies:
+      module:
+        - file
+        - media
+    id: media.field_media_audio_file
+    field_name: field_media_audio_file
+    entity_type: media
+    type: file
+    settings:
+      target_type: file
+      display_field: false
+      display_default: false
+      uri_scheme: public
+    module: file
+    locked: false
+    cardinality: 1
+    translatable: true
+    indexes: {}
+    persist_with_no_fields: false
+    custom_storage: false
+  field.storage.media.field_media_document:
+    langcode: en
+    status: true
+    dependencies:
+      module:
+        - file
+        - media
+      enforced:
+        module:
+          - media
+    id: media.field_media_document
+    field_name: field_media_document
+    entity_type: media
+    type: file
+    settings:
+      target_type: file
+      display_field: false
+      display_default: false
+      uri_scheme: public
+    module: file
+    locked: false
+    cardinality: 1
+    translatable: true
+    indexes: {}
+    persist_with_no_fields: false
+    custom_storage: false
+  field.storage.media.field_media_image:
+    langcode: en
+    status: true
+    dependencies:
+      module:
+        - file
+        - image
+        - media
+      enforced:
+        module:
+          - media
+    id: media.field_media_image
+    field_name: field_media_image
+    entity_type: media
+    type: image
+    settings:
+      target_type: file
+      display_field: false
+      display_default: false
+      uri_scheme: public
+      default_image:
+        uuid: null
+        alt: ''
+        title: ''
+        width: null
+        height: null
+    module: image
+    locked: false
+    cardinality: 1
+    translatable: true
+    indexes: {}
+    persist_with_no_fields: false
+    custom_storage: false
+  field.storage.media.field_media_oembed_video:
+    langcode: en
+    status: true
+    dependencies:
+      module:
+        - media
+    id: media.field_media_oembed_video
+    field_name: field_media_oembed_video
+    entity_type: media
+    type: string
+    settings:
+      max_length: 255
+      case_sensitive: false
+      is_ascii: false
+    module: core
+    locked: false
+    cardinality: 1
+    translatable: true
+    indexes: {}
+    persist_with_no_fields: false
+    custom_storage: false
+  field.storage.media.field_media_video_file:
+    langcode: en
+    status: true
+    dependencies:
+      module:
+        - file
+        - media
+    id: media.field_media_video_file
+    field_name: field_media_video_file
+    entity_type: media
+    type: file
+    settings:
+      target_type: file
+      display_field: false
+      display_default: false
+      uri_scheme: public
+    module: file
+    locked: false
+    cardinality: 1
+    translatable: true
+    indexes: {}
+    persist_with_no_fields: false
+    custom_storage: false
+  image.style.max_1300x1300:
+    langcode: en
+    dependencies:
+      module:
+        - responsive_image
+      enforced:
+        module:
+          - responsive_image
+    name: max_1300x1300
+    label: 'Max 1300x1300'
+    effects:
+      04caae9a-fa3e-4ea6-ae09-9c26aec7d308:
+        uuid: 04caae9a-fa3e-4ea6-ae09-9c26aec7d308
+        id: image_scale
+        weight: 1
+        data:
+          width: 1300
+          height: 1300
+          upscale: false
+      e8c9d6ba-a017-4a87-9999-7ce52e138e1d:
+        uuid: e8c9d6ba-a017-4a87-9999-7ce52e138e1d
+        id: image_convert_avif
+        weight: 2
+        data:
+          extension: webp
+  image.style.max_2600x2600:
+    langcode: en
+    dependencies:
+      module:
+        - responsive_image
+      enforced:
+        module:
+          - responsive_image
+    name: max_2600x2600
+    label: 'Max 2600x2600'
+    effects:
+      9b311dd1-0351-45a1-9500-cd069e4670cb:
+        uuid: 9b311dd1-0351-45a1-9500-cd069e4670cb
+        id: image_scale
+        weight: 1
+        data:
+          width: 2600
+          height: 2600
+          upscale: false
+      3c42f186-7beb-4dbf-b720-bff9dfeaa677:
+        uuid: 3c42f186-7beb-4dbf-b720-bff9dfeaa677
+        id: image_convert_avif
+        weight: 2
+        data:
+          extension: webp
+  image.style.max_325x325:
+    langcode: en
+    dependencies:
+      module:
+        - responsive_image
+      enforced:
+        module:
+          - responsive_image
+    name: max_325x325
+    label: 'Max 325x325'
+    effects:
+      cb842cc8-682f-42a6-bd05-5a1ac726f0d8:
+        uuid: cb842cc8-682f-42a6-bd05-5a1ac726f0d8
+        id: image_scale
+        weight: 1
+        data:
+          width: 325
+          height: 325
+          upscale: false
+      f2b6c795-26ae-4130-aa18-aa120ea3ba98:
+        uuid: f2b6c795-26ae-4130-aa18-aa120ea3ba98
+        id: image_convert_avif
+        weight: 2
+        data:
+          extension: webp
+  image.style.max_650x650:
+    langcode: en
+    dependencies:
+      module:
+        - responsive_image
+      enforced:
+        module:
+          - responsive_image
+    name: max_650x650
+    label: 'Max 650x650'
+    effects:
+      949c201a-77f5-48f6-ba00-be91eb1aad47:
+        uuid: 949c201a-77f5-48f6-ba00-be91eb1aad47
+        id: image_scale
+        weight: 1
+        data:
+          width: 650
+          height: 650
+          upscale: false
+      4a2a7af8-8ea3-419d-b5f8-256d57016102:
+        uuid: 4a2a7af8-8ea3-419d-b5f8-256d57016102
+        id: image_convert_avif
+        weight: 2
+        data:
+          extension: webp
+  media.type.audio:
+    langcode: en
+    status: true
+    dependencies: {}
+    id: audio
+    label: Audio
+    description: 'A locally hosted audio file.'
+    source: audio_file
+    queue_thumbnail_downloads: false
+    new_revision: true
+    source_configuration:
+      source_field: field_media_audio_file
+    field_map:
+      name: name
+  media.type.document:
+    langcode: en
+    status: true
+    dependencies: {}
+    id: document
+    label: Document
+    description: 'A locally hosted document, such as a PDF file.'
+    source: file
+    queue_thumbnail_downloads: false
+    new_revision: true
+    source_configuration:
+      source_field: field_media_document
+    field_map:
+      name: name
+  media.type.image:
+    langcode: en
+    status: true
+    dependencies: {}
+    id: image
+    label: Image
+    description: 'A locally hosted image file.'
+    source: image
+    queue_thumbnail_downloads: false
+    new_revision: true
+    source_configuration:
+      source_field: field_media_image
+    field_map:
+      name: name
+  media.type.remote_video:
+    langcode: en
+    status: true
+    dependencies: {}
+    id: remote_video
+    label: 'Remote video'
+    description: 'A video hosted on an external site (for example, YouTube or Vimeo).'
+    source: 'oembed:video'
+    queue_thumbnail_downloads: false
+    new_revision: true
+    source_configuration:
+      source_field: field_media_oembed_video
+      thumbnails_directory: 'public://oembed_thumbnails/[date:custom:Y-m]'
+      providers:
+        - YouTube
+        - Vimeo
+    field_map:
+      title: name
+  media.type.video:
+    langcode: en
+    status: true
+    dependencies: {}
+    id: video
+    label: Video
+    description: 'A locally hosted video file.'
+    source: video_file
+    queue_thumbnail_downloads: false
+    new_revision: true
+    source_configuration:
+      source_field: field_media_video_file
+    field_map:
+      name: name
+  responsive_image.styles.narrow:
+    uuid: 8eb79e19-da57-4bd3-8304-4e0b5a147276
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - image.style.max_1300x1300
+        - image.style.max_650x650
+        - image.style.max_325x325
+    id: narrow
+    label: Narrow
+    image_style_mappings:
+      -
+        image_mapping_type: sizes
+        image_mapping:
+          sizes: '(min-width: 1290px) 325px, (min-width: 851px) 25vw, (min-width: 560px) 50vw, 100vw'
+          sizes_image_styles:
+            - max_1300x1300
+            - max_650x650
+            - max_325x325
+        breakpoint_id: responsive_image.viewport_sizing
+        multiplier: 1x
+    breakpoint_group: responsive_image
+    fallback_image_style: max_325x325
+  responsive_image.styles.wide:
+    uuid: 5cffd3ef-5656-4446-b200-b771d8076568
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - image.style.max_2600x2600
+        - image.style.max_1300x1300
+        - image.style.max_650x650
+        - image.style.max_325x325
+    id: wide
+    label: Wide
+    image_style_mappings:
+      -
+        image_mapping_type: sizes
+        image_mapping:
+          sizes: '(min-width: 1290px) 1290px, 100vw'
+          sizes_image_styles:
+            - max_2600x2600
+            - max_1300x1300
+            - max_650x650
+            - max_325x325
+        breakpoint_id: responsive_image.viewport_sizing
+        multiplier: 1x
+    breakpoint_group: responsive_image
+    fallback_image_style: max_325x325
+  workflows.workflow.editorial:
+    langcode: en
+    status: true
+    dependencies:
+      module:
+        - content_moderation
+    id: editorial
+    label: Editorial
+    type: content_moderation
+    type_settings:
+      states:
+        archived:
+          label: Archived
+          weight: 5
+          published: false
+          default_revision: true
+        draft:
+          label: Draft
+          weight: -5
+          published: false
+          default_revision: false
+        published:
+          label: Published
+          weight: 0
+          published: true
+          default_revision: true
+      transitions:
+        archive:
+          label: Archive
+          from:
+            - published
+          to: archived
+          weight: 2
+        archived_draft:
+          label: 'Restore to Draft'
+          from:
+            - archived
+          to: draft
+          weight: 3
+        archived_published:
+          label: Restore
+          from:
+            - archived
+          to: published
+          weight: 4
+        create_new_draft:
+          label: 'Create New Draft'
+          from:
+            - draft
+            - published
+          to: draft
+          weight: 0
+        publish:
+          label: Publish
+          from:
+            - draft
+            - published
+          to: published
+          weight: 1
+      entity_types: {}
+      default_moderation_state: draft
+rupal:
+  node.type.article:
+    langcode: en
+    status: true
+    dependencies: {}
+    name: Article
+    type: article
+    description: 'Use <em>articles</em> for time-sensitive content like news, press releases or blog posts.'
+    help: null
+    new_revision: true
+    preview_mode: 1
+    display_submitted: true
+  node.type.page:
+    langcode: en
+    status: true
+    dependencies: {}
+    name: 'Basic page'
+    type: page
+    description: 'Use <em>basic pages</em> for your static content, such as an ''About us'' page.'
+    help: null
+    new_revision: true
+    preview_mode: 1
+    display_submitted: false
+  taxonomy.vocabulary.tags:
+    langcode: en
+    status: true
+    dependencies: {}
+    name: Tags
+    vid: tags
+    description: 'Use tags to group articles on similar topics into categories.'
+    weight: 0
+    new_revision: false
+  field.storage.node.body:
+    langcode: en
+    status: true
+    dependencies:
+      module:
+        - node
+        - text
+    id: node.body
+    field_name: body
+    entity_type: node
+    type: text_long
+    settings: {}
+    module: text
+    locked: false
+    cardinality: 1
+    translatable: true
+    indexes: {}
+    persist_with_no_fields: true
+    custom_storage: false
+  field.storage.node.field_category:
+    langcode: en
+    status: true
+    dependencies:
+      module:
+        - node
+        - options
+    id: node.field_category
+    field_name: field_category
+    entity_type: node
+    type: list_string
+    settings:
+      allowed_values:
+        -
+          value: news
+          label: News
+        -
+          value: guide
+          label: Guide
+        -
+          value: release
+          label: 'Release notes'
+      allowed_values_function: ''
+    module: options
+    locked: false
+    cardinality: 1
+    translatable: true
+    indexes: {}
+    persist_with_no_fields: false
+    custom_storage: false
+  field.storage.node.field_topics:
+    langcode: en
+    status: true
+    dependencies:
+      module:
+        - node
+        - options
+    id: node.field_topics
+    field_name: field_topics
+    entity_type: node
+    type: list_string
+    settings:
+      allowed_values:
+        -
+          value: rust
+          label: Rust
+        -
+          value: web
+          label: Web
+        -
+          value: accessibility
+          label: Accessibility
+        -
+          value: performance
+          label: Performance
+      allowed_values_function: ''
+    module: options
+    locked: false
+    cardinality: -1
+    translatable: true
+    indexes: {}
+    persist_with_no_fields: false
+    custom_storage: false
+  field.storage.node.field_image:
+    langcode: en
+    status: true
+    dependencies:
+      module:
+        - file
+        - image
+        - node
+    id: node.field_image
+    field_name: field_image
+    entity_type: node
+    type: image
+    settings:
+      target_type: file
+      display_field: false
+      display_default: false
+      uri_scheme: public
+      default_image:
+        uuid: null
+        alt: ''
+        title: ''
+        width: null
+        height: null
+    module: image
+    locked: false
+    cardinality: 1
+    translatable: true
+    indexes:
+      target_id:
+        - target_id
+    persist_with_no_fields: false
+    custom_storage: false
+  field.storage.node.field_notes:
+    langcode: en
+    status: true
+    dependencies:
+      module:
+        - node
+    id: node.field_notes
+    field_name: field_notes
+    entity_type: node
+    type: string
+    settings:
+      max_length: 255
+      case_sensitive: false
+      is_ascii: false
+    module: core
+    locked: false
+    cardinality: -1
+    translatable: true
+    indexes: {}
+    persist_with_no_fields: false
+    custom_storage: false
+  field.storage.node.field_tags:
+    langcode: en
+    status: true
+    dependencies:
+      module:
+        - node
+        - taxonomy
+    id: node.field_tags
+    field_name: field_tags
+    entity_type: node
+    type: entity_reference
+    settings:
+      target_type: taxonomy_term
+    module: core
+    locked: false
+    cardinality: -1
+    translatable: true
+    indexes: {}
+    persist_with_no_fields: false
+    custom_storage: false
+  field.field.node.article.body:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - field.storage.node.body
+        - node.type.article
+      module:
+        - text
+    id: node.article.body
+    field_name: body
+    entity_type: node
+    bundle: article
+    label: Body
+    description: ''
+    required: false
+    translatable: true
+    default_value: {}
+    default_value_callback: ''
+    settings:
+      allowed_formats: {}
+    field_type: text_long
+  field.field.node.article.field_category:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - field.storage.node.field_category
+        - node.type.article
+      module:
+        - options
+    id: node.article.field_category
+    field_name: field_category
+    entity_type: node
+    bundle: article
+    label: Category
+    description: 'The kind of article.'
+    required: true
+    translatable: true
+    default_value: {}
+    default_value_callback: ''
+    settings: {}
+    field_type: list_string
+  field.field.node.article.field_topics:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - field.storage.node.field_topics
+        - node.type.article
+      module:
+        - options
+    id: node.article.field_topics
+    field_name: field_topics
+    entity_type: node
+    bundle: article
+    label: Topics
+    description: 'Check all that apply.'
+    required: false
+    translatable: true
+    default_value: {}
+    default_value_callback: ''
+    settings: {}
+    field_type: list_string
+  field.field.node.article.field_image:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - field.storage.node.field_image
+        - node.type.article
+      module:
+        - image
+    id: node.article.field_image
+    field_name: field_image
+    entity_type: node
+    bundle: article
+    label: Image
+    description: ''
+    required: false
+    translatable: true
+    default_value: {}
+    default_value_callback: ''
+    settings:
+      handler: 'default:file'
+      handler_settings: {}
+      file_directory: 'articles/[date:custom:Y]-[date:custom:m]'
+      file_extensions: 'png gif jpg jpeg webp'
+      max_filesize: ''
+      max_resolution: ''
+      min_resolution: ''
+      alt_field: true
+      alt_field_required: true
+      title_field: false
+      title_field_required: false
+      default_image:
+        uuid: null
+        alt: ''
+        title: ''
+        width: null
+        height: null
+    field_type: image
+  field.field.node.article.field_notes:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - field.storage.node.field_notes
+        - node.type.article
+    id: node.article.field_notes
+    field_name: field_notes
+    entity_type: node
+    bundle: article
+    label: Notes
+    description: 'Short notes; add as many as needed.'
+    required: false
+    translatable: true
+    default_value: {}
+    default_value_callback: ''
+    settings: {}
+    field_type: string
+  field.field.node.article.field_tags:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - field.storage.node.field_tags
+        - node.type.article
+        - taxonomy.vocabulary.tags
+    id: node.article.field_tags
+    field_name: field_tags
+    entity_type: node
+    bundle: article
+    label: Tags
+    description: 'One tag per field; start typing to pick an existing tag.'
+    required: false
+    translatable: false
+    default_value: {}
+    default_value_callback: ''
+    settings:
+      handler: 'default:taxonomy_term'
+      handler_settings:
+        target_bundles:
+          tags: tags
+        sort:
+          field: _none
+        auto_create: true
+    field_type: entity_reference
+  field.field.node.page.body:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - field.storage.node.body
+        - node.type.page
+      module:
+        - text
+    id: node.page.body
+    field_name: body
+    entity_type: node
+    bundle: page
+    label: Body
+    description: ''
+    required: false
+    translatable: true
+    default_value: {}
+    default_value_callback: ''
+    settings:
+      allowed_formats: {}
+    field_type: text_long
+  core.entity_form_display.node.article.default:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - field.field.node.article.body
+        - field.field.node.article.comment
+        - field.field.node.article.field_category
+        - field.field.node.article.field_image
+        - field.field.node.article.field_notes
+        - field.field.node.article.field_tags
+        - field.field.node.article.field_topics
+        - image.style.thumbnail
+        - node.type.article
+      module:
+        - comment
+        - image
+        - options
+        - path
+        - text
+    id: node.article.default
+    targetEntityType: node
+    bundle: article
+    mode: default
+    content:
+      comment:
+        type: comment_default
+        weight: 20
+        region: content
+        settings: {}
+        third_party_settings: {}
+      body:
+        type: text_textarea
+        weight: 1
+        region: content
+        settings:
+          rows: 9
+          placeholder: ''
+        third_party_settings: {}
+      created:
+        type: datetime_timestamp
+        weight: 10
+        region: content
+        settings: {}
+        third_party_settings: {}
+      field_category:
+        type: options_select
+        weight: 2
+        region: content
+        settings: {}
+        third_party_settings: {}
+      field_image:
+        type: image_image
+        weight: 4
+        region: content
+        settings:
+          progress_indicator: throbber
+          preview_image_style: thumbnail
+        third_party_settings: {}
+      field_notes:
+        type: string_textfield
+        weight: 6
+        region: content
+        settings:
+          size: 60
+          placeholder: ''
+        third_party_settings: {}
+      field_tags:
+        type: entity_reference_autocomplete
+        weight: 5
+        region: content
+        settings:
+          match_operator: CONTAINS
+          match_limit: 10
+          size: 60
+          placeholder: ''
+        third_party_settings: {}
+      field_topics:
+        type: options_buttons
+        weight: 3
+        region: content
+        settings: {}
+        third_party_settings: {}
+      path:
+        type: path
+        weight: 30
+        region: content
+        settings: {}
+        third_party_settings: {}
+      promote:
+        type: boolean_checkbox
+        weight: 15
+        region: content
+        settings:
+          display_label: true
+        third_party_settings: {}
+      status:
+        type: boolean_checkbox
+        weight: 120
+        region: content
+        settings:
+          display_label: true
+        third_party_settings: {}
+      sticky:
+        type: boolean_checkbox
+        weight: 16
+        region: content
+        settings:
+          display_label: true
+        third_party_settings: {}
+      title:
+        type: string_textfield
+        weight: -5
+        region: content
+        settings:
+          size: 60
+          placeholder: ''
+        third_party_settings: {}
+      uid:
+        type: entity_reference_autocomplete
+        weight: 5
+        region: content
+        settings:
+          match_operator: CONTAINS
+          match_limit: 10
+          size: 60
+          placeholder: ''
+        third_party_settings: {}
+    hidden: {}
+  core.entity_form_display.node.page.default:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - field.field.node.page.body
+        - node.type.page
+      module:
+        - path
+        - text
+    id: node.page.default
+    targetEntityType: node
+    bundle: page
+    mode: default
+    content:
+      body:
+        type: text_textarea
+        weight: 1
+        region: content
+        settings:
+          rows: 9
+          placeholder: ''
+        third_party_settings: {}
+      created:
+        type: datetime_timestamp
+        weight: 10
+        region: content
+        settings: {}
+        third_party_settings: {}
+      path:
+        type: path
+        weight: 30
+        region: content
+        settings: {}
+        third_party_settings: {}
+      promote:
+        type: boolean_checkbox
+        weight: 15
+        region: content
+        settings:
+          display_label: true
+        third_party_settings: {}
+      status:
+        type: boolean_checkbox
+        weight: 120
+        region: content
+        settings:
+          display_label: true
+        third_party_settings: {}
+      sticky:
+        type: boolean_checkbox
+        weight: 16
+        region: content
+        settings:
+          display_label: true
+        third_party_settings: {}
+      title:
+        type: string_textfield
+        weight: -5
+        region: content
+        settings:
+          size: 60
+          placeholder: ''
+        third_party_settings: {}
+      uid:
+        type: entity_reference_autocomplete
+        weight: 5
+        region: content
+        settings:
+          match_operator: CONTAINS
+          match_limit: 10
+          size: 60
+          placeholder: ''
+        third_party_settings: {}
+    hidden: {}
+  core.entity_view_display.node.article.default:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - field.field.node.article.body
+        - field.field.node.article.comment
+        - field.field.node.article.field_category
+        - field.field.node.article.field_image
+        - field.field.node.article.field_notes
+        - field.field.node.article.field_tags
+        - field.field.node.article.field_topics
+        - node.type.article
+        - responsive_image.styles.wide
+      module:
+        - comment
+        - options
+        - responsive_image
+        - text
+        - user
+    id: node.article.default
+    targetEntityType: node
+    bundle: article
+    mode: default
+    content:
+      body:
+        type: text_default
+        label: hidden
+        settings: {}
+        third_party_settings: {}
+        weight: 0
+        region: content
+      comment:
+        type: comment_default
+        label: above
+        settings:
+          view_mode: default
+          pager_id: 0
+        third_party_settings: {}
+        weight: 110
+        region: content
+      field_category:
+        type: list_default
+        label: inline
+        settings: {}
+        third_party_settings: {}
+        weight: -1
+        region: content
+      field_image:
+        type: responsive_image
+        label: hidden
+        settings:
+          responsive_image_style: wide
+          image_link: ''
+          image_loading:
+            attribute: eager
+        third_party_settings: {}
+        weight: -2
+        region: content
+      field_notes:
+        type: string
+        label: above
+        settings:
+          link_to_entity: false
+        third_party_settings: {}
+        weight: 5
+        region: content
+      field_tags:
+        type: entity_reference_label
+        label: above
+        settings:
+          link: true
+        third_party_settings: {}
+        weight: 10
+        region: content
+      field_topics:
+        type: list_default
+        label: above
+        settings: {}
+        third_party_settings: {}
+        weight: 1
+        region: content
+      links:
+        settings: {}
+        third_party_settings: {}
+        weight: 100
+        region: content
+    hidden: {}
+  core.entity_view_display.node.page.default:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - field.field.node.page.body
+        - node.type.page
+      module:
+        - text
+        - user
+    id: node.page.default
+    targetEntityType: node
+    bundle: page
+    mode: default
+    content:
+      body:
+        type: text_default
+        label: hidden
+        settings: {}
+        third_party_settings: {}
+        weight: 100
+        region: content
+      links:
+        settings: {}
+        third_party_settings: {}
+        weight: 101
+        region: content
+    hidden: {}
+  core.base_field_override.node.article.promote:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - node.type.article
+    id: node.article.promote
+    field_name: promote
+    entity_type: node
+    bundle: article
+    label: 'Promoted to front page'
+    description: ''
+    required: false
+    translatable: true
+    default_value:
+      -
+        value: 1
+    default_value_callback: ''
+    settings:
+      on_label: 'On'
+      off_label: 'Off'
+    field_type: boolean
+  comment.type.comment:
+    langcode: en
+    status: true
+    dependencies: {}
+    id: comment
+    label: 'Default comments'
+    target_entity_type_id: node
+    description: 'Allows commenting on content'
+  field.storage.node.comment:
+    langcode: en
+    status: true
+    dependencies:
+      module:
+        - comment
+        - node
+    id: node.comment
+    field_name: comment
+    entity_type: node
+    type: comment
+    settings:
+      comment_type: comment
+    module: comment
+    locked: false
+    cardinality: 1
+    translatable: true
+    indexes: {}
+    persist_with_no_fields: false
+    custom_storage: false
+  field.field.node.article.comment:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - field.storage.node.comment
+        - node.type.article
+      module:
+        - comment
+    id: node.article.comment
+    field_name: comment
+    entity_type: node
+    bundle: article
+    label: Comments
+    description: ''
+    required: true
+    translatable: true
+    default_value:
+      -
+        status: 2
+        cid: 0
+        last_comment_timestamp: 0
+        last_comment_name: null
+        last_comment_uid: 0
+        comment_count: 0
+    default_value_callback: ''
+    settings:
+      default_mode: 1
+      per_page: 50
+      anonymous: 0
+      form_location: true
+      preview: 1
+    field_type: comment
+  field.field.comment.comment.comment_body:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - comment.type.comment
+        - field.storage.comment.comment_body
+      module:
+        - text
+    id: comment.comment.comment_body
+    field_name: comment_body
+    entity_type: comment
+    bundle: comment
+    label: Comment
+    description: ''
+    required: true
+    translatable: true
+    default_value: {}
+    default_value_callback: ''
+    settings:
+      allowed_formats: {}
+    field_type: text_long
+  core.entity_form_display.comment.comment.default:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - comment.type.comment
+        - field.field.comment.comment.comment_body
+      module:
+        - text
+    id: comment.comment.default
+    targetEntityType: comment
+    bundle: comment
+    mode: default
+    content:
+      author:
+        weight: -2
+        region: content
+      comment_body:
+        type: text_textarea
+        weight: 11
+        region: content
+        settings:
+          rows: 5
+          placeholder: ''
+        third_party_settings: {}
+      subject:
+        type: string_textfield
+        weight: 10
+        region: content
+        settings:
+          size: 60
+          placeholder: ''
+        third_party_settings: {}
+    hidden: {}
+  core.entity_view_display.comment.comment.default:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - comment.type.comment
+        - field.field.comment.comment.comment_body
+      module:
+        - text
+    id: comment.comment.default
+    targetEntityType: comment
+    bundle: comment
+    mode: default
+    content:
+      comment_body:
+        type: text_default
+        label: hidden
+        settings: {}
+        third_party_settings: {}
+        weight: 0
+        region: content
+      links:
+        weight: 100
+        region: content
+    hidden: {}
+  image.style.max_325x325:
+    langcode: en
+    status: true
+    dependencies: {}
+    name: max_325x325
+    label: 'Max 325x325'
+    effects:
+      3b2f6c1e-8d0a-4f51-9a37-1c5e2b7d4a01:
+        uuid: 3b2f6c1e-8d0a-4f51-9a37-1c5e2b7d4a01
+        id: image_scale
+        weight: 1
+        data:
+          width: 325
+          height: 325
+          upscale: false
+      7c1d2e3f-4a5b-4c6d-8e7f-9a0b1c2d3e01:
+        uuid: 7c1d2e3f-4a5b-4c6d-8e7f-9a0b1c2d3e01
+        id: image_convert
+        weight: 2
+        data:
+          extension: webp
+  image.style.max_650x650:
+    langcode: en
+    status: true
+    dependencies: {}
+    name: max_650x650
+    label: 'Max 650x650'
+    effects:
+      3b2f6c1e-8d0a-4f51-9a37-1c5e2b7d4a02:
+        uuid: 3b2f6c1e-8d0a-4f51-9a37-1c5e2b7d4a02
+        id: image_scale
+        weight: 1
+        data:
+          width: 650
+          height: 650
+          upscale: false
+      7c1d2e3f-4a5b-4c6d-8e7f-9a0b1c2d3e02:
+        uuid: 7c1d2e3f-4a5b-4c6d-8e7f-9a0b1c2d3e02
+        id: image_convert
+        weight: 2
+        data:
+          extension: webp
+  image.style.max_1300x1300:
+    langcode: en
+    status: true
+    dependencies: {}
+    name: max_1300x1300
+    label: 'Max 1300x1300'
+    effects:
+      3b2f6c1e-8d0a-4f51-9a37-1c5e2b7d4a03:
+        uuid: 3b2f6c1e-8d0a-4f51-9a37-1c5e2b7d4a03
+        id: image_scale
+        weight: 1
+        data:
+          width: 1300
+          height: 1300
+          upscale: false
+      7c1d2e3f-4a5b-4c6d-8e7f-9a0b1c2d3e03:
+        uuid: 7c1d2e3f-4a5b-4c6d-8e7f-9a0b1c2d3e03
+        id: image_convert
+        weight: 2
+        data:
+          extension: webp
+  image.style.max_2600x2600:
+    langcode: en
+    status: true
+    dependencies: {}
+    name: max_2600x2600
+    label: 'Max 2600x2600'
+    effects:
+      3b2f6c1e-8d0a-4f51-9a37-1c5e2b7d4a04:
+        uuid: 3b2f6c1e-8d0a-4f51-9a37-1c5e2b7d4a04
+        id: image_scale
+        weight: 1
+        data:
+          width: 2600
+          height: 2600
+          upscale: false
+      7c1d2e3f-4a5b-4c6d-8e7f-9a0b1c2d3e04:
+        uuid: 7c1d2e3f-4a5b-4c6d-8e7f-9a0b1c2d3e04
+        id: image_convert
+        weight: 2
+        data:
+          extension: webp
+  responsive_image.styles.wide:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - image.style.max_1300x1300
+        - image.style.max_2600x2600
+        - image.style.max_325x325
+        - image.style.max_650x650
+    id: wide
+    label: Wide
+    image_style_mappings:
+      -
+        image_mapping_type: sizes
+        image_mapping:
+          sizes: '(min-width: 44rem) 44rem, 100vw'
+          sizes_image_styles:
+            - max_2600x2600
+            - max_1300x1300
+            - max_650x650
+            - max_325x325
+        breakpoint_id: responsive_image.viewport_sizing
+        multiplier: 1x
+    breakpoint_group: responsive_image
+    fallback_image_style: max_650x650
+  core.entity_view_display.node.article.teaser:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - core.entity_view_mode.node.teaser
+        - field.field.node.article.body
+        - field.field.node.article.comment
+        - field.field.node.article.field_category
+        - field.field.node.article.field_image
+        - field.field.node.article.field_notes
+        - field.field.node.article.field_tags
+        - field.field.node.article.field_topics
+        - image.style.max_650x650
+        - node.type.article
+      module:
+        - image
+        - text
+        - user
+    id: node.article.teaser
+    targetEntityType: node
+    bundle: article
+    mode: teaser
+    content:
+      body:
+        type: text_trimmed
+        label: hidden
+        settings:
+          trim_length: 300
+        third_party_settings: {}
+        weight: 0
+        region: content
+      field_image:
+        type: image
+        label: hidden
+        settings:
+          image_link: content
+          image_style: max_650x650
+          image_loading:
+            attribute: lazy
+        third_party_settings: {}
+        weight: -1
+        region: content
+      field_tags:
+        type: entity_reference_label
+        label: above
+        settings:
+          link: true
+        third_party_settings: {}
+        weight: 10
+        region: content
+      links:
+        settings: {}
+        third_party_settings: {}
+        weight: 100
+        region: content
+    hidden:
+      comment: true
+      field_category: true
+      field_notes: true
+      field_topics: true
+  core.entity_view_display.node.page.teaser:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - core.entity_view_mode.node.teaser
+        - field.field.node.page.body
+        - node.type.page
+      module:
+        - text
+        - user
+    id: node.page.teaser
+    targetEntityType: node
+    bundle: page
+    mode: teaser
+    content:
+      body:
+        type: text_trimmed
+        label: hidden
+        settings:
+          trim_length: 300
+        third_party_settings: {}
+        weight: 100
+        region: content
+      links:
+        settings: {}
+        third_party_settings: {}
+        weight: 101
+        region: content
+    hidden: {}
+  user.role.content_editor:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - node.type.article
+        - node.type.page
+      module:
+        - contextual
+        - file
+        - navigation
+        - node
+        - path
+        - system
+    id: content_editor
+    label: 'Content editor'
+    weight: 2
+    is_admin: false
+    permissions:
+      - 'access administration pages'
+      - 'access content overview'
+      - 'access contextual links'
+      - 'access files overview'
+      - 'access navigation'
+      - 'administer url aliases'
+      - 'create article content'
+      - 'create page content'
+      - 'create url aliases'
+      - 'delete article revisions'
+      - 'delete own article content'
+      - 'delete own files'
+      - 'delete own page content'
+      - 'delete page revisions'
+      - 'edit own article content'
+      - 'edit own page content'
+      - 'revert all revisions'
+      - 'view all revisions'
+      - 'view own unpublished content'
+      - 'view the administration theme'

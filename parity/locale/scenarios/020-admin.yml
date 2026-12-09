@@ -1,0 +1,11 @@
+# Interface translation as admin.
+name: locale-admin
+user: admin
+requests:
+  - GET /de/node/1
+  - GET /de/admin/content
+  - GET /pl/admin/content
+  - GET /admin/content
+  - GET /admin/config/regional/translate
+  - GET /de/admin/config/regional/translate
+  - GET /admin/reports/translations

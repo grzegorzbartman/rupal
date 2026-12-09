@@ -1,0 +1,11 @@
+# Content translation with a German translation, admin full pages: the
+# overview with two translations, the edit forms of the translation and of
+# the original (Translation details, "(all languages)" clues, the delete
+# translation link), the delete translation confirm form.
+name: ct-translated-admin
+user: admin
+requests:
+  - GET /node/1/translations
+  - GET /de/node/1/edit
+  - GET /node/1/edit
+  - GET /de/node/1/delete

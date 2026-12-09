@@ -1,0 +1,125 @@
+_meta:
+  version: '1.0'
+  entity_type: 'node'
+  uuid: '6b348332-9cc1-5c02-b8c2-53c7947342c8'
+  bundle: 'recipe'
+  default_langcode: 'en'
+  depends:
+    404a0c33-dbde-5fe1-be79-e81174fa45c7: 'media'
+    bd696196-4898-58a5-a3a9-572f19e79075: 'taxonomy_term'
+    c7d7a402-b4bf-55d1-9489-c699afa9d74e: 'taxonomy_term'
+    efb87211-e3c5-55da-8c24-0b742be41908: 'taxonomy_term'
+default:
+  title:
+    -
+      value: 'Lemon and herb chicken traybake'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  created:
+    -
+      value: 1793606400
+  changed:
+    -
+      value: 1793606400
+  promote:
+    -
+      value: true
+  sticky:
+    -
+      value: false
+  moderation_state:
+    -
+      value: 'published'
+  path:
+    -
+      alias: '/recipes/lemon-herb-chicken-traybake'
+      langcode: 'en'
+  field_summary:
+    -
+      value: '<p>One tray, ten minutes of work: chicken thighs, potatoes and lemon roast together while you set the table.</p>'
+      format: 'basic_html'
+  field_ingredients:
+    -
+      value: '8 chicken thighs'
+    -
+      value: '600 g small potatoes'
+    -
+      value: '2 lemons'
+    -
+      value: '1 bunch of thyme'
+    -
+      value: '4 cloves garlic'
+    -
+      value: '3 tbsp olive oil'
+    -
+      value: '1 tsp smoked paprika'
+    -
+      value: 'Salt'
+  field_recipe_instruction:
+    -
+      value: '<ol><li>Heat the oven to 210 °C.</li><li>Halve the potatoes and spread them on a large tray with the chicken.</li><li>Squeeze one lemon over everything and cut the other into slices.</li><li>Add the garlic, thyme, paprika, oil and salt and mix with your hands.</li><li>Roast for 35 minutes, until the chicken is golden and cooked through.</li></ol>'
+      format: 'basic_html'
+  field_media_image:
+    -
+      entity: '404a0c33-dbde-5fe1-be79-e81174fa45c7'
+  field_recipe_category:
+    -
+      entity: 'bd696196-4898-58a5-a3a9-572f19e79075'
+  field_tags:
+    -
+      entity: 'c7d7a402-b4bf-55d1-9489-c699afa9d74e'
+    -
+      entity: 'efb87211-e3c5-55da-8c24-0b742be41908'
+  field_difficulty:
+    -
+      value: 'easy'
+  field_preparation_time:
+    -
+      value: 10
+  field_cooking_time:
+    -
+      value: 35
+  field_number_of_servings:
+    -
+      value: 4
+translations:
+  es:
+    title:
+      -
+        value: 'Pollo al limón y hierbas en una bandeja'
+    moderation_state:
+      -
+        value: 'published'
+    path:
+      -
+        alias: '/recetas/pollo-al-limon-y-hierbas'
+        langcode: 'es'
+    field_summary:
+      -
+        value: '<p>Una bandeja y diez minutos de trabajo: los muslos de pollo, las patatas y el limón se asan juntos mientras pones la mesa.</p>'
+        format: 'basic_html'
+    field_ingredients:
+      -
+        value: '8 muslos de pollo'
+      -
+        value: '600 g de patatas pequeñas'
+      -
+        value: '2 limones'
+      -
+        value: '1 manojo de tomillo'
+      -
+        value: '4 dientes de ajo'
+      -
+        value: '3 cucharadas de aceite de oliva'
+      -
+        value: '1 cucharadita de pimentón ahumado'
+      -
+        value: 'Sal'
+    field_recipe_instruction:
+      -
+        value: '<ol><li>Calienta el horno a 210 °C.</li><li>Corta las patatas por la mitad y repártelas en una bandeja grande con el pollo.</li><li>Exprime un limón por encima y corta el otro en rodajas.</li><li>Añade el ajo, el tomillo, el pimentón, el aceite y la sal y mezcla con las manos.</li><li>Asa 35 minutos, hasta que el pollo esté dorado y hecho por dentro.</li></ol>'
+        format: 'basic_html'

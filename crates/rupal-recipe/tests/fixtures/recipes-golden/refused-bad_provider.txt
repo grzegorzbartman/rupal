@@ -1,0 +1,14 @@
+
+In RecipeFileException.php line 56:
+                                                                               
+  Validation errors were found in                                              
+  /var/www/html/web/sites/rcp-php/recipes/bad_provider/recipe.yml:             
+  - [config][strict]: This value must be a boolean, or a list of config        
+  names.                                                                       
+  - [config][actions][nonexistent_module.settings]: Config actions cannot be   
+  applied to nonexistent_module.settings because the nonexistent_module        
+  extension is not installed, and is not installed by this recipe or any of    
+  the recipes it depends on.                                                   
+                                                                               
+
+Failed to run drush --uri=http://rcp-php recipe /var/www/html/web/sites/rcp-php/recipes/bad_provider: exit status 1

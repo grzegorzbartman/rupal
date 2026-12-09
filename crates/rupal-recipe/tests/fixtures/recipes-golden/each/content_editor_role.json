@@ -1,0 +1,98 @@
+{
+ "config_added": {
+  "system.action.user_add_role_action.content_editor": "a:10:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:2:{s:6:\"config\";a:1:{i:0;s:24:\"user.role.content_editor\";}s:6:\"module\";a:1:{i:0;s:4:\"user\";}}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"8NHYBPczOfDXdAXX1CFFrmRaT8g5GAw12UMda3Pj3yM\";}s:2:\"id\";s:35:\"user_add_role_action.content_editor\";s:5:\"label\";s:51:\"Add the Content editor role to the selected user(s)\";s:4:\"type\";s:4:\"user\";s:6:\"plugin\";s:20:\"user_add_role_action\";s:13:\"configuration\";a:1:{s:3:\"rid\";s:14:\"content_editor\";}}",
+  "system.action.user_remove_role_action.content_editor": "a:10:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:2:{s:6:\"config\";a:1:{i:0;s:24:\"user.role.content_editor\";}s:6:\"module\";a:1:{i:0;s:4:\"user\";}}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"g10qF8bsZVn52GZAUyz8st5rm3IKN639d-yia8kzHGw\";}s:2:\"id\";s:38:\"user_remove_role_action.content_editor\";s:5:\"label\";s:56:\"Remove the Content editor role from the selected user(s)\";s:4:\"type\";s:4:\"user\";s:6:\"plugin\";s:23:\"user_remove_role_action\";s:13:\"configuration\";a:1:{s:3:\"rid\";s:14:\"content_editor\";}}",
+  "user.role.content_editor": "a:10:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:1:{s:6:\"module\";a:2:{i:0;s:4:\"node\";i:1;s:6:\"system\";}}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"g-zSnaBXJnH7VoimReFb6KcLjIgHCU-hisiShtZ9hjQ\";}s:2:\"id\";s:14:\"content_editor\";s:5:\"label\";s:14:\"Content editor\";s:6:\"weight\";i:2;s:8:\"is_admin\";b:0;s:11:\"permissions\";a:2:{i:0;s:27:\"access administration pages\";i:1;s:28:\"view own unpublished content\";}}"
+ },
+ "config_changed": {},
+ "config_removed": [],
+ "content_rows": {},
+ "key_value": {
+  "config.checkpoint.#0": {
+   "system.action.user_add_role_action.content_editor": false,
+   "system.action.user_remove_role_action.content_editor": false,
+   "user.role.content_editor": false
+  },
+  "config.entity.key_store.action": {
+   "uuid:<[\"system.action.user_add_role_action.content_editor\"]>": [
+    "system.action.user_add_role_action.content_editor"
+   ],
+   "uuid:<[\"system.action.user_remove_role_action.content_editor\"]>": [
+    "system.action.user_remove_role_action.content_editor"
+   ]
+  },
+  "config.entity.key_store.user_role": {
+   "uuid:<[\"user.role.content_editor\"]>": [
+    "user.role.content_editor"
+   ]
+  },
+  "state": {
+   "config.checkpoints": {
+    "#0": {
+     "__class": "Drupal\\Core\\Config\\Checkpoint\\Checkpoint",
+     "id": "#0",
+     "label": "Backup before the 'Content editor role' recipe.",
+     "parent": null,
+     "timestamp": "<time>"
+    }
+   }
+  }
+ },
+ "menu_tree_added": [],
+ "menu_tree_removed": [],
+ "menu_tree_rows": {},
+ "runtime_counts": {
+  "cache_bootstrap": [
+   null,
+   5
+  ],
+  "cache_config": [
+   null,
+   9
+  ],
+  "cache_container": [
+   null,
+   1
+  ],
+  "cache_default": [
+   null,
+   3
+  ],
+  "cache_discovery": [
+   null,
+   6
+  ],
+  "cachetags": [
+   null,
+   3
+  ],
+  "menu_tree": [
+   41,
+   41
+  ],
+  "router": [
+   176,
+   176
+  ],
+  "semaphore": [
+   null,
+   0
+  ],
+  "watchdog": [
+   15,
+   15
+  ]
+ },
+ "runtime_key_value": {
+  "hook_data": [
+   "preprocess_for_suggestions",
+   "theme_hook_list"
+  ],
+  "state": [
+   "twig_extension_hash_prefix"
+  ]
+ },
+ "tables_added": {},
+ "tables_changed": {},
+ "tables_removed": []
+}

@@ -1,0 +1,13 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "text": "If you have some <strong>HTML</strong>\nit will be escaped."
+            },
+            "config": {},
+            "objects": [],
+            "skip": null
+        }
+    ]
+}

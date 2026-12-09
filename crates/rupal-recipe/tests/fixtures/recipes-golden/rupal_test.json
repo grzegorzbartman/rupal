@@ -1,0 +1,986 @@
+{
+ "config_added": {
+  "core.entity_view_display.node.article.default": "a:11:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:2:{s:6:\"config\";a:2:{i:0;s:35:\"field.field.node.article.field_tags\";i:1;s:17:\"node.type.article\";}s:6:\"module\";a:1:{i:0;s:4:\"user\";}}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"idfpqQGVoCp5yGlbLX-UHZ_E-HcA5RE59jM8qnkhA-g\";}s:2:\"id\";s:20:\"node.article.default\";s:16:\"targetEntityType\";s:4:\"node\";s:6:\"bundle\";s:7:\"article\";s:4:\"mode\";s:7:\"default\";s:7:\"content\";a:1:{s:10:\"field_tags\";a:6:{s:4:\"type\";s:22:\"entity_reference_label\";s:5:\"label\";s:5:\"above\";s:8:\"settings\";a:1:{s:4:\"link\";b:1;}s:20:\"third_party_settings\";a:0:{}s:6:\"weight\";i:10;s:6:\"region\";s:7:\"content\";}}s:6:\"hidden\";a:1:{s:5:\"links\";b:1;}}",
+  "core.entity_view_mode.taxonomy_term.full": "a:10:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:1:{s:6:\"module\";a:1:{i:0;s:8:\"taxonomy\";}}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"iukUENpf8CFvjZbGGacKX_Ges0-lU9z6zvsd32P6kbo\";}s:2:\"id\";s:18:\"taxonomy_term.full\";s:5:\"label\";s:18:\"Taxonomy term page\";s:11:\"description\";s:0:\"\";s:16:\"targetEntityType\";s:13:\"taxonomy_term\";s:5:\"cache\";b:1;}",
+  "field.field.node.article.field_tags": "a:17:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:1:{s:6:\"config\";a:3:{i:0;s:29:\"field.storage.node.field_tags\";i:1;s:17:\"node.type.article\";i:2;s:24:\"taxonomy.vocabulary.tags\";}}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"dKm0rumWBoZd9RU53o9-z7upot24mqBuvXUDCZk1DNM\";}s:2:\"id\";s:23:\"node.article.field_tags\";s:10:\"field_name\";s:10:\"field_tags\";s:11:\"entity_type\";s:4:\"node\";s:6:\"bundle\";s:7:\"article\";s:5:\"label\";s:6:\"Topics\";s:11:\"description\";s:12:\"Pick topics.\";s:8:\"required\";b:1;s:12:\"translatable\";b:0;s:13:\"default_value\";a:0:{}s:22:\"default_value_callback\";s:0:\"\";s:8:\"settings\";a:2:{s:7:\"handler\";s:21:\"default:taxonomy_term\";s:16:\"handler_settings\";a:3:{s:14:\"target_bundles\";a:1:{s:4:\"tags\";s:4:\"tags\";}s:4:\"sort\";a:1:{s:5:\"field\";s:5:\"_none\";}s:11:\"auto_create\";b:1;}}s:10:\"field_type\";s:16:\"entity_reference\";}",
+  "field.storage.node.field_tags": "a:17:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:1:{s:6:\"module\";a:2:{i:0;s:4:\"node\";i:1;s:8:\"taxonomy\";}}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"WpOE_bs8Bs_HY2ns7n2r__de-xno0-Bxkqep5-MsHAs\";}s:2:\"id\";s:15:\"node.field_tags\";s:10:\"field_name\";s:10:\"field_tags\";s:11:\"entity_type\";s:4:\"node\";s:4:\"type\";s:16:\"entity_reference\";s:8:\"settings\";a:1:{s:11:\"target_type\";s:13:\"taxonomy_term\";}s:6:\"module\";s:4:\"core\";s:6:\"locked\";b:0;s:11:\"cardinality\";i:-1;s:12:\"translatable\";b:1;s:7:\"indexes\";a:0:{}s:22:\"persist_with_no_fields\";b:0;s:14:\"custom_storage\";b:0;}",
+  "menu_ui.settings": "a:2:{s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"SqMarzIjxC3F8dZo9FEOxfqDKD_sdW1tbcFTV1BA2zU\";}s:24:\"override_parent_selector\";b:0;}",
+  "node.type.article": "a:13:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:1:{s:6:\"module\";a:1:{i:0;s:7:\"menu_ui\";}}s:20:\"third_party_settings\";a:1:{s:7:\"menu_ui\";a:1:{s:15:\"available_menus\";a:1:{i:0;s:4:\"main\";}}}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"Fe3N1uqaAyyKJbVkqT-btXy3t98puW8GCRD822xjl10\";}s:4:\"name\";s:7:\"Article\";s:4:\"type\";s:7:\"article\";s:11:\"description\";s:89:\"Use <em>articles</em> for time-sensitive content like news, press releases or blog posts.\";s:4:\"help\";N;s:12:\"new_revision\";b:0;s:12:\"preview_mode\";i:1;s:17:\"display_submitted\";b:0;}",
+  "system.action.taxonomy_term_publish_action": "a:10:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:1:{s:6:\"module\";a:1:{i:0;s:8:\"taxonomy\";}}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"DoVt_VGgVLcDD4XmVbSFzr0K17SJy9imFiYusKkJBgY\";}s:2:\"id\";s:28:\"taxonomy_term_publish_action\";s:5:\"label\";s:21:\"Publish taxonomy term\";s:4:\"type\";s:13:\"taxonomy_term\";s:6:\"plugin\";s:35:\"entity:publish_action:taxonomy_term\";s:13:\"configuration\";a:0:{}}",
+  "system.action.taxonomy_term_unpublish_action": "a:10:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:1:{s:6:\"module\";a:1:{i:0;s:8:\"taxonomy\";}}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"z2sNRM3ECa7FPCGnSNje_9SmZJQgwhD_6fG_L4Mr8zI\";}s:2:\"id\";s:30:\"taxonomy_term_unpublish_action\";s:5:\"label\";s:23:\"Unpublish taxonomy term\";s:4:\"type\";s:13:\"taxonomy_term\";s:6:\"plugin\";s:37:\"entity:unpublish_action:taxonomy_term\";s:13:\"configuration\";a:0:{}}",
+  "system.action.user_add_role_action.content_editor": "a:10:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:2:{s:6:\"config\";a:1:{i:0;s:24:\"user.role.content_editor\";}s:6:\"module\";a:1:{i:0;s:4:\"user\";}}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"8NHYBPczOfDXdAXX1CFFrmRaT8g5GAw12UMda3Pj3yM\";}s:2:\"id\";s:35:\"user_add_role_action.content_editor\";s:5:\"label\";s:51:\"Add the Content editor role to the selected user(s)\";s:4:\"type\";s:4:\"user\";s:6:\"plugin\";s:20:\"user_add_role_action\";s:13:\"configuration\";a:1:{s:3:\"rid\";s:14:\"content_editor\";}}",
+  "system.action.user_remove_role_action.content_editor": "a:10:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:2:{s:6:\"config\";a:1:{i:0;s:24:\"user.role.content_editor\";}s:6:\"module\";a:1:{i:0;s:4:\"user\";}}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"g10qF8bsZVn52GZAUyz8st5rm3IKN639d-yia8kzHGw\";}s:2:\"id\";s:38:\"user_remove_role_action.content_editor\";s:5:\"label\";s:56:\"Remove the Content editor role from the selected user(s)\";s:4:\"type\";s:4:\"user\";s:6:\"plugin\";s:23:\"user_remove_role_action\";s:13:\"configuration\";a:1:{s:3:\"rid\";s:14:\"content_editor\";}}",
+  "taxonomy.settings": "a:4:{s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"zKpaWT6cJc1tVQQaTqatGELaCqU_oyRym6zTl27Yias\";}s:20:\"maintain_index_table\";b:1;s:17:\"override_selector\";b:0;s:20:\"terms_per_page_admin\";i:100;}",
+  "taxonomy.vocabulary.tags": "a:10:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:0:{}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"iTEzwrEQ_4JIb-OYGiqzyF2TmMgWyWayresXcWgwGWM\";}s:4:\"name\";s:4:\"Tags\";s:3:\"vid\";s:4:\"tags\";s:11:\"description\";s:9:\"Tag words\";s:6:\"weight\";i:3;s:12:\"new_revision\";b:0;}",
+  "user.role.content_editor": "a:10:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:2:{s:6:\"config\";a:1:{i:0;s:17:\"node.type.article\";}s:6:\"module\";a:2:{i:0;s:4:\"node\";i:1;s:6:\"system\";}}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"g-zSnaBXJnH7VoimReFb6KcLjIgHCU-hisiShtZ9hjQ\";}s:2:\"id\";s:14:\"content_editor\";s:5:\"label\";s:14:\"Content editor\";s:6:\"weight\";i:2;s:8:\"is_admin\";b:0;s:11:\"permissions\";a:4:{i:0;s:27:\"access administration pages\";i:1;s:22:\"create article content\";i:2;s:24:\"edit own article content\";i:3;s:28:\"view own unpublished content\";}}",
+  "views.settings": "a:5:{s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"_XeIJp8HLFXacGTv7BbJQAA0otRUXl0XxnqovpotgYQ\";}s:17:\"display_extenders\";a:0:{}s:13:\"sql_signature\";b:0;s:2:\"ui\";a:3:{s:4:\"show\";a:6:{s:18:\"additional_queries\";b:0;s:15:\"default_display\";b:0;s:22:\"performance_statistics\";b:0;s:19:\"preview_information\";b:1;s:9:\"sql_query\";a:2:{s:7:\"enabled\";b:0;s:5:\"where\";s:5:\"above\";}s:13:\"display_embed\";b:0;}s:19:\"always_live_preview\";b:1;s:24:\"exposed_filter_any_label\";s:7:\"old_any\";}s:22:\"field_rewrite_elements\";a:29:{s:3:\"div\";s:3:\"DIV\";s:4:\"span\";s:4:\"SPAN\";s:2:\"h1\";s:2:\"H1\";s:2:\"h2\";s:2:\"H2\";s:2:\"h3\";s:2:\"H3\";s:2:\"h4\";s:2:\"H4\";s:2:\"h5\";s:2:\"H5\";s:2:\"h6\";s:2:\"H6\";s:1:\"p\";s:1:\"P\";s:6:\"header\";s:6:\"HEADER\";s:6:\"footer\";s:6:\"FOOTER\";s:7:\"article\";s:7:\"ARTICLE\";s:7:\"section\";s:7:\"SECTION\";s:5:\"aside\";s:5:\"ASIDE\";s:7:\"details\";s:7:\"DETAILS\";s:10:\"blockquote\";s:10:\"BLOCKQUOTE\";s:6:\"figure\";s:6:\"FIGURE\";s:7:\"address\";s:7:\"ADDRESS\";s:4:\"code\";s:4:\"CODE\";s:3:\"pre\";s:3:\"PRE\";s:3:\"var\";s:3:\"VAR\";s:4:\"samp\";s:4:\"SAMP\";s:3:\"kbd\";s:3:\"KBD\";s:6:\"strong\";s:6:\"STRONG\";s:2:\"em\";s:2:\"EM\";s:3:\"del\";s:3:\"DEL\";s:3:\"ins\";s:3:\"INS\";s:1:\"q\";s:1:\"Q\";s:1:\"s\";s:1:\"S\";}}",
+  "views.view.taxonomy_term": "a:13:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:2:{s:6:\"config\";a:2:{i:0;s:30:\"core.entity_view_mode.node.rss\";i:1;s:33:\"core.entity_view_mode.node.teaser\";}s:6:\"module\";a:3:{i:0;s:4:\"node\";i:1;s:8:\"taxonomy\";i:2;s:4:\"user\";}}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"3o-ZjKjvMBpgaHiS3k8RvejhwJB4yX81fbjQjWc-tC8\";}s:2:\"id\";s:13:\"taxonomy_term\";s:5:\"label\";s:13:\"Taxonomy term\";s:6:\"module\";s:8:\"taxonomy\";s:11:\"description\";s:45:\"Content belonging to a certain taxonomy term.\";s:3:\"tag\";s:7:\"default\";s:10:\"base_table\";s:15:\"node_field_data\";s:10:\"base_field\";s:3:\"nid\";s:7:\"display\";a:3:{s:7:\"default\";a:6:{s:2:\"id\";s:7:\"default\";s:13:\"display_title\";s:7:\"Default\";s:14:\"display_plugin\";s:7:\"default\";s:8:\"position\";i:0;s:15:\"display_options\";a:18:{s:6:\"fields\";a:0:{}s:5:\"pager\";a:2:{s:4:\"type\";s:4:\"mini\";s:7:\"options\";a:7:{s:6:\"offset\";i:0;s:24:\"pagination_heading_level\";s:2:\"h4\";s:14:\"items_per_page\";i:10;s:11:\"total_pages\";i:0;s:2:\"id\";i:0;s:4:\"tags\";a:2:{s:4:\"next\";s:6:\"\u203a\u203a\";s:8:\"previous\";s:6:\"\u2039\u2039\";}s:6:\"expose\";a:7:{s:14:\"items_per_page\";b:0;s:20:\"items_per_page_label\";s:14:\"Items per page\";s:22:\"items_per_page_options\";s:13:\"5, 10, 25, 50\";s:26:\"items_per_page_options_all\";b:0;s:32:\"items_per_page_options_all_label\";s:7:\"- All -\";s:6:\"offset\";b:0;s:12:\"offset_label\";s:6:\"Offset\";}}}s:12:\"exposed_form\";a:2:{s:4:\"type\";s:5:\"basic\";s:7:\"options\";a:7:{s:13:\"submit_button\";s:5:\"Apply\";s:12:\"reset_button\";b:0;s:18:\"reset_button_label\";s:5:\"Reset\";s:19:\"exposed_sorts_label\";s:7:\"Sort by\";s:17:\"expose_sort_order\";b:1;s:14:\"sort_asc_label\";s:3:\"Asc\";s:15:\"sort_desc_label\";s:4:\"Desc\";}}s:6:\"access\";a:2:{s:4:\"type\";s:4:\"perm\";s:7:\"options\";a:1:{s:4:\"perm\";s:14:\"access content\";}}s:5:\"cache\";a:2:{s:4:\"type\";s:3:\"tag\";s:7:\"options\";a:0:{}}s:5:\"empty\";a:0:{}s:5:\"sorts\";a:2:{s:6:\"sticky\";a:10:{s:2:\"id\";s:6:\"sticky\";s:5:\"table\";s:14:\"taxonomy_index\";s:5:\"field\";s:6:\"sticky\";s:12:\"relationship\";s:4:\"none\";s:10:\"group_type\";s:5:\"group\";s:11:\"admin_label\";s:0:\"\";s:9:\"plugin_id\";s:8:\"standard\";s:5:\"order\";s:4:\"DESC\";s:6:\"expose\";a:2:{s:5:\"label\";s:0:\"\";s:16:\"field_identifier\";s:6:\"sticky\";}s:7:\"exposed\";b:0;}s:7:\"created\";a:11:{s:2:\"id\";s:7:\"created\";s:5:\"table\";s:14:\"taxonomy_index\";s:5:\"field\";s:7:\"created\";s:12:\"relationship\";s:4:\"none\";s:10:\"group_type\";s:5:\"group\";s:11:\"admin_label\";s:0:\"\";s:9:\"plugin_id\";s:4:\"date\";s:5:\"order\";s:4:\"DESC\";s:6:\"expose\";a:2:{s:5:\"label\";s:0:\"\";s:16:\"field_identifier\";s:7:\"created\";}s:7:\"exposed\";b:0;s:11:\"granularity\";s:6:\"second\";}}s:9:\"arguments\";a:1:{s:3:\"tid\";a:22:{s:2:\"id\";s:3:\"tid\";s:5:\"table\";s:14:\"taxonomy_index\";s:5:\"field\";s:3:\"tid\";s:12:\"relationship\";s:4:\"none\";s:10:\"group_type\";s:5:\"group\";s:11:\"admin_label\";s:0:\"\";s:9:\"plugin_id\";s:18:\"taxonomy_index_tid\";s:14:\"default_action\";s:9:\"not found\";s:9:\"exception\";a:3:{s:5:\"value\";s:0:\"\";s:12:\"title_enable\";b:0;s:5:\"title\";s:3:\"All\";}s:12:\"title_enable\";b:1;s:5:\"title\";s:19:\"{{ arguments.tid }}\";s:21:\"default_argument_type\";s:5:\"fixed\";s:24:\"default_argument_options\";a:1:{s:8:\"argument\";s:0:\"\";}s:15:\"summary_options\";a:4:{s:9:\"base_path\";s:0:\"\";s:5:\"count\";b:1;s:8:\"override\";b:0;s:14:\"items_per_page\";i:25;}s:7:\"summary\";a:3:{s:10:\"sort_order\";s:3:\"asc\";s:17:\"number_of_records\";i:0;s:6:\"format\";s:15:\"default_summary\";}s:18:\"specify_validation\";b:1;s:8:\"validate\";a:2:{s:4:\"type\";s:20:\"entity:taxonomy_term\";s:4:\"fail\";s:9:\"not found\";}s:16:\"validate_options\";a:4:{s:7:\"bundles\";a:0:{}s:6:\"access\";b:1;s:9:\"operation\";s:4:\"view\";s:8:\"multiple\";i:0;}s:12:\"break_phrase\";b:0;s:9:\"add_table\";b:0;s:13:\"require_value\";b:0;s:17:\"reduce_duplicates\";b:0;}}s:7:\"filters\";a:2:{s:8:\"langcode\";a:16:{s:2:\"id\";s:8:\"langcode\";s:5:\"table\";s:15:\"node_field_data\";s:5:\"field\";s:8:\"langcode\";s:12:\"relationship\";s:4:\"none\";s:10:\"group_type\";s:5:\"group\";s:11:\"admin_label\";s:0:\"\";s:11:\"entity_type\";s:4:\"node\";s:12:\"entity_field\";s:8:\"langcode\";s:9:\"plugin_id\";s:8:\"language\";s:8:\"operator\";s:2:\"in\";s:5:\"value\";a:1:{s:31:\"***LANGUAGE_language_content***\";s:31:\"***LANGUAGE_language_content***\";}s:5:\"group\";i:1;s:7:\"exposed\";b:0;s:6:\"expose\";a:13:{s:11:\"operator_id\";s:0:\"\";s:5:\"label\";s:0:\"\";s:11:\"description\";s:0:\"\";s:12:\"use_operator\";b:0;s:8:\"operator\";s:0:\"\";s:24:\"operator_limit_selection\";b:0;s:13:\"operator_list\";a:0:{}s:10:\"identifier\";s:0:\"\";s:8:\"required\";b:0;s:8:\"remember\";b:0;s:8:\"multiple\";b:0;s:14:\"remember_roles\";a:1:{s:13:\"authenticated\";s:13:\"authenticated\";}s:6:\"reduce\";b:0;}s:10:\"is_grouped\";b:0;s:10:\"group_info\";a:10:{s:5:\"label\";s:0:\"\";s:11:\"description\";s:0:\"\";s:10:\"identifier\";s:0:\"\";s:8:\"optional\";b:1;s:6:\"widget\";s:6:\"select\";s:8:\"multiple\";b:0;s:8:\"remember\";b:0;s:13:\"default_group\";s:3:\"All\";s:22:\"default_group_multiple\";a:0:{}s:11:\"group_items\";a:0:{}}}s:6:\"status\";a:14:{s:2:\"id\";s:6:\"status\";s:5:\"table\";s:14:\"taxonomy_index\";s:5:\"field\";s:6:\"status\";s:12:\"relationship\";s:4:\"none\";s:10:\"group_type\";s:5:\"group\";s:11:\"admin_label\";s:0:\"\";s:9:\"plugin_id\";s:7:\"boolean\";s:8:\"operator\";s:1:\"=\";s:5:\"value\";s:1:\"1\";s:5:\"group\";i:1;s:7:\"exposed\";b:0;s:6:\"expose\";a:12:{s:11:\"operator_id\";s:0:\"\";s:5:\"label\";s:0:\"\";s:11:\"description\";s:0:\"\";s:12:\"use_operator\";b:0;s:8:\"operator\";s:0:\"\";s:24:\"operator_limit_selection\";b:0;s:13:\"operator_list\";a:0:{}s:10:\"identifier\";s:0:\"\";s:8:\"required\";b:0;s:8:\"remember\";b:0;s:8:\"multiple\";b:0;s:14:\"remember_roles\";a:1:{s:13:\"authenticated\";s:13:\"authenticated\";}}s:10:\"is_grouped\";b:0;s:10:\"group_info\";a:10:{s:5:\"label\";s:0:\"\";s:11:\"description\";s:0:\"\";s:10:\"identifier\";s:0:\"\";s:8:\"optional\";b:1;s:6:\"widget\";s:6:\"select\";s:8:\"multiple\";b:0;s:8:\"remember\";b:0;s:13:\"default_group\";s:3:\"All\";s:22:\"default_group_multiple\";a:0:{}s:11:\"group_items\";a:0:{}}}}s:5:\"style\";a:2:{s:4:\"type\";s:7:\"default\";s:7:\"options\";a:4:{s:8:\"grouping\";a:0:{}s:9:\"row_class\";s:0:\"\";s:17:\"default_row_class\";b:1;s:11:\"uses_fields\";b:0;}}s:3:\"row\";a:2:{s:4:\"type\";s:11:\"entity:node\";s:7:\"options\";a:1:{s:9:\"view_mode\";s:6:\"teaser\";}}s:5:\"query\";a:2:{s:4:\"type\";s:11:\"views_query\";s:7:\"options\";a:5:{s:13:\"query_comment\";s:0:\"\";s:19:\"disable_sql_rewrite\";b:0;s:8:\"distinct\";b:0;s:7:\"replica\";b:0;s:10:\"query_tags\";a:0:{}}}s:13:\"relationships\";a:0:{}s:12:\"link_display\";s:6:\"page_1\";s:8:\"link_url\";s:0:\"\";s:6:\"header\";a:1:{s:20:\"entity_taxonomy_term\";a:12:{s:2:\"id\";s:20:\"entity_taxonomy_term\";s:5:\"table\";s:5:\"views\";s:5:\"field\";s:20:\"entity_taxonomy_term\";s:12:\"relationship\";s:4:\"none\";s:10:\"group_type\";s:5:\"group\";s:11:\"admin_label\";s:0:\"\";s:9:\"plugin_id\";s:6:\"entity\";s:5:\"empty\";b:1;s:6:\"target\";s:23:\"{{ raw_arguments.tid }}\";s:9:\"view_mode\";s:4:\"full\";s:8:\"tokenize\";b:1;s:13:\"bypass_access\";b:0;}}s:6:\"footer\";a:0:{}s:17:\"display_extenders\";a:0:{}}s:14:\"cache_metadata\";a:3:{s:7:\"max-age\";i:-1;s:8:\"contexts\";a:5:{i:0;s:28:\"languages:language_interface\";i:1;s:3:\"url\";i:2;s:14:\"url.query_args\";i:3;s:21:\"user.node_grants:view\";i:4;s:16:\"user.permissions\";}s:4:\"tags\";a:0:{}}}s:6:\"feed_1\";a:6:{s:2:\"id\";s:6:\"feed_1\";s:13:\"display_title\";s:4:\"Feed\";s:14:\"display_plugin\";s:4:\"feed\";s:8:\"position\";i:2;s:15:\"display_options\";a:7:{s:5:\"pager\";a:2:{s:4:\"type\";s:4:\"some\";s:7:\"options\";a:2:{s:6:\"offset\";i:0;s:14:\"items_per_page\";i:10;}}s:5:\"style\";a:2:{s:4:\"type\";s:3:\"rss\";s:7:\"options\";a:3:{s:8:\"grouping\";a:0:{}s:11:\"uses_fields\";b:0;s:11:\"description\";s:0:\"\";}}s:3:\"row\";a:2:{s:4:\"type\";s:8:\"node_rss\";s:7:\"options\";a:2:{s:12:\"relationship\";s:4:\"none\";s:9:\"view_mode\";s:3:\"rss\";}}s:5:\"query\";a:2:{s:4:\"type\";s:11:\"views_query\";s:7:\"options\";a:0:{}}s:17:\"display_extenders\";a:0:{}s:4:\"path\";s:20:\"taxonomy/term/%/feed\";s:8:\"displays\";a:2:{s:6:\"page_1\";s:6:\"page_1\";s:7:\"default\";s:1:\"0\";}}s:14:\"cache_metadata\";a:3:{s:7:\"max-age\";i:-1;s:8:\"contexts\";a:4:{i:0;s:28:\"languages:language_interface\";i:1;s:3:\"url\";i:2;s:21:\"user.node_grants:view\";i:3;s:16:\"user.permissions\";}s:4:\"tags\";a:0:{}}}s:6:\"page_1\";a:6:{s:2:\"id\";s:6:\"page_1\";s:13:\"display_title\";s:4:\"Page\";s:14:\"display_plugin\";s:4:\"page\";s:8:\"position\";i:1;s:15:\"display_options\";a:3:{s:5:\"query\";a:2:{s:4:\"type\";s:11:\"views_query\";s:7:\"options\";a:0:{}}s:17:\"display_extenders\";a:0:{}s:4:\"path\";s:15:\"taxonomy/term/%\";}s:14:\"cache_metadata\";a:3:{s:7:\"max-age\";i:-1;s:8:\"contexts\";a:5:{i:0;s:28:\"languages:language_interface\";i:1;s:3:\"url\";i:2;s:14:\"url.query_args\";i:3;s:21:\"user.node_grants:view\";i:4;s:16:\"user.permissions\";}s:4:\"tags\";a:0:{}}}}}"
+ },
+ "config_changed": {
+  "core.extension": "a:4:{s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"4GIX5Esnc_umpXUBj4IIocRX7Mt5fPhm4AgXfE3E56E\";}s:6:\"module\";a:23:{s:5:\"block\";i:0;s:9:\"ckeditor5\";i:0;s:5:\"dblog\";i:0;s:18:\"dynamic_page_cache\";i:0;s:6:\"editor\";i:0;s:5:\"field\";i:0;s:4:\"file\";i:0;s:6:\"filter\";i:0;s:4:\"link\";i:0;s:17:\"menu_link_content\";i:0;s:7:\"menu_ui\";i:0;s:5:\"mysql\";i:0;s:4:\"node\";i:0;s:10:\"page_cache\";i:0;s:4:\"path\";i:0;s:10:\"path_alias\";i:0;s:6:\"system\";i:0;s:8:\"taxonomy\";i:0;s:4:\"text\";i:0;s:6:\"update\";i:0;s:4:\"user\";i:0;s:5:\"views\";i:10;s:7:\"minimal\";i:1000;}s:5:\"theme\";a:1:{s:5:\"stark\";i:0;}s:7:\"profile\";s:7:\"minimal\";}",
+  "text.settings": "a:2:{s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"Bkewb77RBOK3_aXMPsp8p87gbc03NvmC5gBLzPl7hVA\";}s:22:\"default_summary_length\";i:500;}",
+  "user.role.authenticated": "a:10:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:2:{s:6:\"config\";a:2:{i:0;s:24:\"filter.format.basic_html\";i:1;s:24:\"taxonomy.vocabulary.tags\";}s:6:\"module\";a:3:{i:0;s:6:\"filter\";i:1;s:6:\"system\";i:2;s:8:\"taxonomy\";}}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"dJ0L2DNSj5q6XVZAGsuVDpJTh5UeYkIPwKrUOOpr8YI\";}s:2:\"id\";s:13:\"authenticated\";s:5:\"label\";s:18:\"Authenticated user\";s:6:\"weight\";i:1;s:8:\"is_admin\";b:0;s:11:\"permissions\";a:3:{i:0;s:14:\"access content\";i:1;s:20:\"create terms in tags\";i:2;s:26:\"use text format basic_html\";}}"
+ },
+ "config_removed": [],
+ "content_rows": {
+  "node": {
+   "1": {
+    "langcode": "en",
+    "nid": 1,
+    "type": "article",
+    "uuid": "0b0c1d2e-0000-4000-8000-000000000005",
+    "vid": 1
+   },
+   "2": {
+    "langcode": "en",
+    "nid": 2,
+    "type": "article",
+    "uuid": "0b0c1d2e-0000-4000-8000-000000000004",
+    "vid": 2
+   }
+  },
+  "node__field_tags": {
+   "1|0|0|en": {
+    "bundle": "article",
+    "deleted": 0,
+    "delta": 0,
+    "entity_id": 1,
+    "field_tags_target_id": 2,
+    "langcode": "en",
+    "revision_id": 1
+   },
+   "2|0|0|en": {
+    "bundle": "article",
+    "deleted": 0,
+    "delta": 0,
+    "entity_id": 2,
+    "field_tags_target_id": 1,
+    "langcode": "en",
+    "revision_id": 2
+   }
+  },
+  "node_field_data": {
+   "1|en": {
+    "changed": "<time>",
+    "created": 1700000100,
+    "default_langcode": 1,
+    "langcode": "en",
+    "nid": 1,
+    "promote": 0,
+    "revision_translation_affected": 1,
+    "status": 0,
+    "sticky": 1,
+    "title": "Unpublished article without author",
+    "type": "article",
+    "uid": 1,
+    "vid": 1
+   },
+   "2|en": {
+    "changed": "<time>",
+    "created": 1700000000,
+    "default_langcode": 1,
+    "langcode": "en",
+    "nid": 2,
+    "promote": 1,
+    "revision_translation_affected": 1,
+    "status": 1,
+    "sticky": 0,
+    "title": "Test Article",
+    "type": "article",
+    "uid": 2,
+    "vid": 2
+   }
+  },
+  "node_field_revision": {
+   "1|en": {
+    "changed": "<time>",
+    "created": 1700000100,
+    "default_langcode": 1,
+    "langcode": "en",
+    "nid": 1,
+    "promote": 0,
+    "revision_translation_affected": 1,
+    "status": 0,
+    "sticky": 1,
+    "title": "Unpublished article without author",
+    "uid": 1,
+    "vid": 1
+   },
+   "2|en": {
+    "changed": "<time>",
+    "created": 1700000000,
+    "default_langcode": 1,
+    "langcode": "en",
+    "nid": 2,
+    "promote": 1,
+    "revision_translation_affected": 1,
+    "status": 1,
+    "sticky": 0,
+    "title": "Test Article",
+    "uid": 2,
+    "vid": 2
+   }
+  },
+  "node_revision": {
+   "1": {
+    "langcode": "en",
+    "nid": 1,
+    "revision_default": 1,
+    "revision_log": null,
+    "revision_timestamp": "<time>",
+    "revision_uid": 1,
+    "vid": 1
+   },
+   "2": {
+    "langcode": "en",
+    "nid": 2,
+    "revision_default": 1,
+    "revision_log": null,
+    "revision_timestamp": "<time>",
+    "revision_uid": 1,
+    "vid": 2
+   }
+  },
+  "node_revision__field_tags": {
+   "1|1|0|0|en": {
+    "bundle": "article",
+    "deleted": 0,
+    "delta": 0,
+    "entity_id": 1,
+    "field_tags_target_id": 2,
+    "langcode": "en",
+    "revision_id": 1
+   },
+   "2|2|0|0|en": {
+    "bundle": "article",
+    "deleted": 0,
+    "delta": 0,
+    "entity_id": 2,
+    "field_tags_target_id": 1,
+    "langcode": "en",
+    "revision_id": 2
+   }
+  },
+  "path_alias": {
+   "1": {
+    "alias": "/test-article",
+    "id": 1,
+    "langcode": "en",
+    "path": "/node/2",
+    "revision_id": 1,
+    "status": 1,
+    "uuid": "<uuid>"
+   }
+  },
+  "path_alias_revision": {
+   "1": {
+    "alias": "/test-article",
+    "id": 1,
+    "langcode": "en",
+    "path": "/node/2",
+    "revision_default": 1,
+    "revision_id": 1,
+    "status": 1
+   }
+  },
+  "taxonomy_index": {
+   "2|1": {
+    "created": 1700000000,
+    "nid": 2,
+    "status": 1,
+    "sticky": 0,
+    "tid": 1
+   }
+  },
+  "taxonomy_term__parent": {
+   "1|0|0|en": {
+    "bundle": "tags",
+    "deleted": 0,
+    "delta": 0,
+    "entity_id": 1,
+    "langcode": "en",
+    "parent_target_id": 0,
+    "revision_id": 1
+   },
+   "2|0|0|en": {
+    "bundle": "tags",
+    "deleted": 0,
+    "delta": 0,
+    "entity_id": 2,
+    "langcode": "en",
+    "parent_target_id": 1,
+    "revision_id": 2
+   }
+  },
+  "taxonomy_term_data": {
+   "1": {
+    "langcode": "en",
+    "revision_id": 1,
+    "tid": 1,
+    "uuid": "0b0c1d2e-0000-4000-8000-000000000002",
+    "vid": "tags"
+   },
+   "2": {
+    "langcode": "en",
+    "revision_id": 2,
+    "tid": 2,
+    "uuid": "0b0c1d2e-0000-4000-8000-000000000003",
+    "vid": "tags"
+   }
+  },
+  "taxonomy_term_field_data": {
+   "1|en": {
+    "changed": "<time>",
+    "default_langcode": 1,
+    "description__format": null,
+    "description__value": null,
+    "langcode": "en",
+    "name": "Default Content",
+    "revision_id": 1,
+    "revision_translation_affected": 1,
+    "status": 1,
+    "tid": 1,
+    "vid": "tags",
+    "weight": 0
+   },
+   "2|en": {
+    "changed": "<time>",
+    "default_langcode": 1,
+    "description__format": "plain_text",
+    "description__value": "<p>A child.</p>",
+    "langcode": "en",
+    "name": "Child term",
+    "revision_id": 2,
+    "revision_translation_affected": 1,
+    "status": 1,
+    "tid": 2,
+    "vid": "tags",
+    "weight": 2
+   }
+  },
+  "taxonomy_term_field_revision": {
+   "1|en": {
+    "changed": "<time>",
+    "default_langcode": 1,
+    "description__format": null,
+    "description__value": null,
+    "langcode": "en",
+    "name": "Default Content",
+    "revision_id": 1,
+    "revision_translation_affected": 1,
+    "status": 1,
+    "tid": 1
+   },
+   "2|en": {
+    "changed": "<time>",
+    "default_langcode": 1,
+    "description__format": "plain_text",
+    "description__value": "<p>A child.</p>",
+    "langcode": "en",
+    "name": "Child term",
+    "revision_id": 2,
+    "revision_translation_affected": 1,
+    "status": 1,
+    "tid": 2
+   }
+  },
+  "taxonomy_term_revision": {
+   "1": {
+    "langcode": "en",
+    "revision_created": "<time>",
+    "revision_default": 1,
+    "revision_id": 1,
+    "revision_log_message": null,
+    "revision_user": null,
+    "tid": 1
+   },
+   "2": {
+    "langcode": "en",
+    "revision_created": "<time>",
+    "revision_default": 1,
+    "revision_id": 2,
+    "revision_log_message": null,
+    "revision_user": null,
+    "tid": 2
+   }
+  },
+  "taxonomy_term_revision__parent": {
+   "1|1|0|0|en": {
+    "bundle": "tags",
+    "deleted": 0,
+    "delta": 0,
+    "entity_id": 1,
+    "langcode": "en",
+    "parent_target_id": 0,
+    "revision_id": 1
+   },
+   "2|2|0|0|en": {
+    "bundle": "tags",
+    "deleted": 0,
+    "delta": 0,
+    "entity_id": 2,
+    "langcode": "en",
+    "parent_target_id": 1,
+    "revision_id": 2
+   }
+  },
+  "users": {
+   "2": {
+    "langcode": "en",
+    "uid": 2,
+    "uuid": "0b0c1d2e-0000-4000-8000-000000000001"
+   }
+  },
+  "users_field_data": {
+   "2|en": {
+    "access": 0,
+    "changed": "<time>",
+    "created": "<now>",
+    "default_langcode": 1,
+    "init": "author@example.com",
+    "langcode": "en",
+    "login": 0,
+    "mail": "author@example.com",
+    "name": "Naomi Malone",
+    "pass": "$2y$10$3GlpQmjbJ9raJNQ.JZmg/OVS7avJ7KPQxucunwovUtOvpKbe3k8lK",
+    "preferred_admin_langcode": "en",
+    "preferred_langcode": "en",
+    "status": 1,
+    "timezone": "UTC",
+    "uid": 2
+   }
+  }
+ },
+ "key_value": {
+  "config.checkpoint.#4": {
+   "core.entity_view_display.node.article.default": false,
+   "core.entity_view_mode.taxonomy_term.full": false,
+   "core.extension": {
+    "_core": {
+     "default_config_hash": "4GIX5Esnc_umpXUBj4IIocRX7Mt5fPhm4AgXfE3E56E"
+    },
+    "module": {
+     "block": 0,
+     "ckeditor5": 0,
+     "dblog": 0,
+     "dynamic_page_cache": 0,
+     "editor": 0,
+     "field": 0,
+     "file": 0,
+     "filter": 0,
+     "minimal": 1000,
+     "mysql": 0,
+     "node": 0,
+     "page_cache": 0,
+     "path_alias": 0,
+     "system": 0,
+     "text": 0,
+     "update": 0,
+     "user": 0
+    },
+    "profile": "minimal",
+    "theme": {
+     "stark": 0
+    }
+   },
+   "field.field.node.article.field_tags": false,
+   "field.storage.node.field_tags": false,
+   "menu_ui.settings": false,
+   "node.type.article": false,
+   "system.action.taxonomy_term_publish_action": false,
+   "system.action.taxonomy_term_unpublish_action": false,
+   "system.action.user_add_role_action.content_editor": false,
+   "system.action.user_remove_role_action.content_editor": false,
+   "taxonomy.settings": false,
+   "taxonomy.vocabulary.tags": false,
+   "text.settings": {
+    "_core": {
+     "default_config_hash": "Bkewb77RBOK3_aXMPsp8p87gbc03NvmC5gBLzPl7hVA"
+    },
+    "default_summary_length": 600
+   },
+   "user.role.authenticated": {
+    "_core": {
+     "default_config_hash": "dJ0L2DNSj5q6XVZAGsuVDpJTh5UeYkIPwKrUOOpr8YI"
+    },
+    "dependencies": {
+     "config": [
+      "filter.format.basic_html"
+     ],
+     "module": [
+      "filter",
+      "system"
+     ]
+    },
+    "id": "authenticated",
+    "is_admin": false,
+    "label": "Authenticated user",
+    "langcode": "en",
+    "permissions": [
+     "access content",
+     "use text format basic_html"
+    ],
+    "status": true,
+    "uuid": "d058dcbb-0529-4efb-84f9-845f540d98ee",
+    "weight": 1
+   },
+   "user.role.content_editor": false,
+   "views.settings": false,
+   "views.view.taxonomy_term": false
+  },
+  "config.entity.key_store.action": {
+   "uuid:<[\"system.action.taxonomy_term_publish_action\"]>": [
+    "system.action.taxonomy_term_publish_action"
+   ],
+   "uuid:<[\"system.action.taxonomy_term_unpublish_action\"]>": [
+    "system.action.taxonomy_term_unpublish_action"
+   ],
+   "uuid:<[\"system.action.user_add_role_action.content_editor\"]>": [
+    "system.action.user_add_role_action.content_editor"
+   ],
+   "uuid:<[\"system.action.user_remove_role_action.content_editor\"]>": [
+    "system.action.user_remove_role_action.content_editor"
+   ]
+  },
+  "config.entity.key_store.entity_view_display": {
+   "uuid:<[\"core.entity_view_display.node.article.default\"]>": [
+    "core.entity_view_display.node.article.default"
+   ]
+  },
+  "config.entity.key_store.entity_view_mode": {
+   "uuid:<[\"core.entity_view_mode.taxonomy_term.full\"]>": [
+    "core.entity_view_mode.taxonomy_term.full"
+   ]
+  },
+  "config.entity.key_store.field_config": {
+   "uuid:<[\"field.field.node.article.field_tags\"]>": [
+    "field.field.node.article.field_tags"
+   ]
+  },
+  "config.entity.key_store.field_storage_config": {
+   "uuid:<[\"field.storage.node.field_tags\"]>": [
+    "field.storage.node.field_tags"
+   ]
+  },
+  "config.entity.key_store.node_type": {
+   "uuid:<[\"node.type.article\"]>": [
+    "node.type.article"
+   ]
+  },
+  "config.entity.key_store.taxonomy_vocabulary": {
+   "uuid:<[\"taxonomy.vocabulary.tags\"]>": [
+    "taxonomy.vocabulary.tags"
+   ]
+  },
+  "config.entity.key_store.user_role": {
+   "uuid:<[\"user.role.content_editor\"]>": [
+    "user.role.content_editor"
+   ]
+  },
+  "config.entity.key_store.view": {
+   "uuid:<[\"views.view.taxonomy_term\"]>": [
+    "views.view.taxonomy_term"
+   ]
+  },
+  "entity.definitions.bundle_field_map": {
+   "node": {
+    "field_tags": {
+     "bundles": {
+      "article": "article"
+     },
+     "type": "entity_reference"
+    }
+   }
+  },
+  "post_update": {
+   "existing_updates": [
+    "block_post_update_remove_syndicate_blocks",
+    "block_post_update_disable_blocks_with_missing_contexts",
+    "block_post_update_disabled_region_update",
+    "block_post_update_fix_negate_in_conditions",
+    "block_post_update_replace_node_type_condition",
+    "block_post_update_make_weight_integer",
+    "block_post_update_set_menu_block_depth_to_null_if_zero",
+    "dblog_post_update_convert_recent_messages_to_view",
+    "field_post_update_clear_purge_batch_size",
+    "field_post_update_save_custom_storage_property",
+    "field_post_update_entity_reference_handler_setting",
+    "field_post_update_email_widget_size_setting",
+    "field_post_update_remove_handler_submit_setting",
+    "filter_post_update_sort_allowed_html",
+    "filter_post_update_sort_filters",
+    "filter_post_update_consolidate_filter_config",
+    "node_post_update_configure_status_field_widget",
+    "node_post_update_node_revision_views_data",
+    "node_post_update_glossary_view_published",
+    "node_post_update_rebuild_node_revision_routes",
+    "node_post_update_modify_base_field_author_override",
+    "node_post_update_set_node_type_description_and_help_to_null",
+    "node_post_update_create_promote_base_field_overrides",
+    "node_post_update_add_rebuild_permission_to_roles",
+    "path_alias_post_update_drop_path_alias_status_index",
+    "path_alias_post_update_update_path_alias_revision_indexes",
+    "system_post_update_clear_admin_compact_mode_config",
+    "system_post_update_mark_installation_finished",
+    "system_post_update_migrate_compress_setting",
+    "system_post_update_remove_non_admin_routes_state",
+    "system_post_update_recalculate_configuration_entity_dependencies",
+    "system_post_update_add_region_to_entity_displays",
+    "system_post_update_hashes_clear_cache",
+    "system_post_update_timestamp_plugins",
+    "system_post_update_classy_message_library",
+    "system_post_update_field_type_plugins",
+    "system_post_update_field_formatter_entity_schema",
+    "system_post_update_fix_jquery_extend",
+    "system_post_update_change_action_plugins",
+    "system_post_update_change_delete_action_plugins",
+    "system_post_update_language_item_callback",
+    "system_post_update_extra_fields",
+    "system_post_update_states_clear_cache",
+    "system_post_update_add_expand_all_items_key_in_system_menu_block",
+    "system_post_update_clear_menu_cache",
+    "system_post_update_layout_plugin_schema_change",
+    "system_post_update_entity_reference_autocomplete_match_limit",
+    "system_post_update_extra_fields_form_display",
+    "system_post_update_uninstall_simpletest",
+    "system_post_update_uninstall_entity_reference_module",
+    "system_post_update_entity_revision_metadata_bc_cleanup",
+    "system_post_update_uninstall_classy",
+    "system_post_update_uninstall_stable",
+    "system_post_update_claro_dropbutton_variants",
+    "system_post_update_schema_version_int",
+    "system_post_update_delete_rss_settings",
+    "system_post_update_remove_key_value_expire_all_index",
+    "system_post_update_service_advisory_settings",
+    "system_post_update_delete_authorize_settings",
+    "system_post_update_sort_all_config",
+    "system_post_update_enable_provider_database_driver",
+    "system_post_update_linkset_settings",
+    "system_post_update_enable_password_compatibility",
+    "system_post_update_remove_asset_entries",
+    "system_post_update_remove_asset_query_string",
+    "system_post_update_add_description_to_entity_view_mode",
+    "system_post_update_add_description_to_entity_form_mode",
+    "system_post_update_set_blank_log_url_to_null",
+    "system_post_update_mailer_dsn_settings",
+    "system_post_update_mailer_structured_dsn_settings",
+    "system_post_update_amend_config_sync_readme_url",
+    "system_post_update_mail_notification_setting",
+    "system_post_update_set_cron_logging_setting_to_boolean",
+    "system_post_update_move_development_settings_to_keyvalue",
+    "system_post_update_add_langcode_to_all_translatable_config",
+    "system_post_update_convert_empty_country_and_timezone_settings_to_null",
+    "system_post_update_sdc_uninstall",
+    "system_post_update_remove_rss_cdata_subscriber",
+    "system_post_update_remove_path_key",
+    "system_post_update_convert_empty_description_entity_form_modes_to_null",
+    "system_post_update_delete_rss_config",
+    "text_post_update_update_field_dependencies",
+    "text_post_update_update_field_storage_dependencies",
+    "text_post_update_update_form_display_dependencies",
+    "text_post_update_update_view_dependencies",
+    "text_post_update_update_view_display_dependencies",
+    "text_post_update_add_required_summary_flag",
+    "text_post_update_add_required_summary_flag_form_display",
+    "text_post_update_allowed_formats",
+    "user_post_update_add_created_to_display",
+    "user_post_update_enforce_order_of_permissions",
+    "user_post_update_update_roles",
+    "user_post_update_sort_permissions",
+    "user_post_update_sort_permissions_again",
+    "update_post_update_clear_disk_cache_again",
+    "ckeditor5_post_update_alignment_buttons",
+    "ckeditor5_post_update_image_toolbar_item",
+    "ckeditor5_post_update_plugins_settings_export_order",
+    "ckeditor5_post_update_code_block",
+    "ckeditor5_post_update_list_multiblock",
+    "ckeditor5_post_update_list_start_reversed",
+    "ckeditor5_post_update_list_type",
+    "ckeditor5_post_update_list_type_again",
+    "editor_post_update_clear_cache_for_file_reference_filter",
+    "editor_post_update_image_lazy_load",
+    "editor_post_update_sanitize_image_upload_settings",
+    "file_post_update_add_txt_if_allows_insecure_extensions",
+    "file_post_update_add_permissions_to_roles",
+    "file_post_update_add_default_filename_sanitization_configuration",
+    "file_post_update_add_playsinline",
+    "taxonomy_post_update_clear_views_data_cache",
+    "taxonomy_post_update_clear_entity_bundle_field_definitions_cache",
+    "taxonomy_post_update_handle_publishing_status_addition_in_views",
+    "taxonomy_post_update_remove_hierarchy_from_vocabularies",
+    "taxonomy_post_update_make_taxonomy_term_revisionable",
+    "taxonomy_post_update_configure_status_field_widget",
+    "taxonomy_post_update_clear_views_argument_validator_plugins_cache",
+    "taxonomy_post_update_set_new_revision",
+    "taxonomy_post_update_set_vocabulary_description_to_null",
+    "views_post_update_counter_field_not_sortable",
+    "views_post_update_filter_min_max_labels",
+    "views_post_update_update_cacheability_metadata",
+    "views_post_update_cleanup_duplicate_views_data",
+    "views_post_update_field_formatter_dependencies",
+    "views_post_update_taxonomy_index_tid",
+    "views_post_update_serializer_dependencies",
+    "views_post_update_boolean_filter_values",
+    "views_post_update_grouped_filters",
+    "views_post_update_revision_metadata_fields",
+    "views_post_update_entity_link_url",
+    "views_post_update_bulk_field_moved",
+    "views_post_update_filter_placeholder_text",
+    "views_post_update_views_data_table_dependencies",
+    "views_post_update_table_display_cache_max_age",
+    "views_post_update_exposed_filter_blocks_label_display",
+    "views_post_update_make_placeholders_translatable",
+    "views_post_update_limit_operator_defaults",
+    "views_post_update_remove_core_key",
+    "views_post_update_field_names_for_multivalue_fields",
+    "views_post_update_configuration_entity_relationships",
+    "views_post_update_rename_default_display_setting",
+    "views_post_update_remove_sorting_global_text_field",
+    "views_post_update_title_translations",
+    "views_post_update_sort_identifier",
+    "views_post_update_provide_revision_table_relationship",
+    "views_post_update_image_lazy_load",
+    "views_post_update_boolean_custom_titles",
+    "views_post_update_oembed_eager_load",
+    "views_post_update_responsive_image_lazy_load",
+    "views_post_update_timestamp_formatter",
+    "views_post_update_fix_revision_id_part",
+    "views_post_update_add_missing_labels",
+    "views_post_update_remove_skip_cache_setting",
+    "views_post_update_remove_default_argument_skip_url",
+    "views_post_update_taxonomy_filter_user_context",
+    "views_post_update_pager_heading",
+    "views_post_update_rendered_entity_field_cache_metadata",
+    "views_post_update_views_data_argument_plugin_id",
+    "views_post_update_format_plural",
+    "views_post_update_update_remember_role_empty",
+    "views_post_update_table_css_class",
+    "views_post_update_block_items_per_page",
+    "views_post_update_add_date_default_arguments",
+    "menu_link_content_post_update_make_menu_link_content_revisionable",
+    "path_post_update_create_language_content_settings"
+   ]
+  },
+  "state": {
+   "config.checkpoints": {
+    "#0": {
+     "__class": "Drupal\\Core\\Config\\Checkpoint\\Checkpoint",
+     "id": "#0",
+     "label": "Backup before the 'Restricted HTML' recipe.",
+     "parent": null,
+     "timestamp": "<time>"
+    },
+    "#1": {
+     "__class": "Drupal\\Core\\Config\\Checkpoint\\Checkpoint",
+     "id": "#1",
+     "label": "Backup before the 'Basic HTML editor' recipe.",
+     "parent": "#0",
+     "timestamp": "<time>"
+    },
+    "#2": {
+     "__class": "Drupal\\Core\\Config\\Checkpoint\\Checkpoint",
+     "id": "#2",
+     "label": "Backup before the 'Full HTML editor' recipe.",
+     "parent": "#1",
+     "timestamp": "<time>"
+    },
+    "#3": {
+     "__class": "Drupal\\Core\\Config\\Checkpoint\\Checkpoint",
+     "id": "#3",
+     "label": "Backup before the 'Administrator role' recipe.",
+     "parent": "#2",
+     "timestamp": "<time>"
+    },
+    "#4": {
+     "__class": "Drupal\\Core\\Config\\Checkpoint\\Checkpoint",
+     "id": "#4",
+     "label": "Backup before the 'Rupal test' recipe.",
+     "parent": "#3",
+     "timestamp": "<time>"
+    }
+   }
+  },
+  "system.schema": {
+   "link": 8000,
+   "menu_link_content": 8601,
+   "menu_ui": 8000,
+   "path": 8200,
+   "taxonomy": 10100,
+   "views": 11201
+  }
+ },
+ "menu_tree_added": [
+  "entity.menu.collection",
+  "entity.path_alias.collection",
+  "entity.taxonomy_vocabulary.collection"
+ ],
+ "menu_tree_removed": [],
+ "menu_tree_rows": {
+  "entity.menu.collection": {
+   "class": "Drupal\\Core\\Menu\\MenuLinkDefault",
+   "depth": 3,
+   "description": "O:48:\"Drupal\\Core\\StringTranslation\\TranslatableMarkup\":3:{s:9:\"\u0000*\u0000string\";s:28:\"Manage menus and menu links.\";s:12:\"\u0000*\u0000arguments\";a:0:{}s:10:\"\u0000*\u0000options\";a:0:{}}",
+   "discovered": 1,
+   "enabled": 1,
+   "expanded": 0,
+   "form_class": "Drupal\\Core\\Menu\\Form\\MenuLinkDefaultForm",
+   "has_children": 0,
+   "id": "entity.menu.collection",
+   "menu_name": "admin",
+   "metadata": "a:0:{}",
+   "mlid": 43,
+   "options": "a:0:{}",
+   "p1": 2,
+   "p2": 4,
+   "p3": 43,
+   "p4": 0,
+   "p5": 0,
+   "p6": 0,
+   "p7": 0,
+   "p8": 0,
+   "p9": 0,
+   "parent": "system.admin_structure",
+   "provider": "menu_ui",
+   "route_name": "entity.menu.collection",
+   "route_param_key": "",
+   "route_parameters": "a:0:{}",
+   "title": "O:48:\"Drupal\\Core\\StringTranslation\\TranslatableMarkup\":3:{s:9:\"\u0000*\u0000string\";s:5:\"Menus\";s:12:\"\u0000*\u0000arguments\";a:0:{}s:10:\"\u0000*\u0000options\";a:0:{}}",
+   "url": "",
+   "weight": 0
+  },
+  "entity.path_alias.collection": {
+   "class": "Drupal\\Core\\Menu\\MenuLinkDefault",
+   "depth": 4,
+   "description": "O:48:\"Drupal\\Core\\StringTranslation\\TranslatableMarkup\":3:{s:9:\"\u0000*\u0000string\";s:34:\"Add custom URLs to existing paths.\";s:12:\"\u0000*\u0000arguments\";a:0:{}s:10:\"\u0000*\u0000options\";a:0:{}}",
+   "discovered": 1,
+   "enabled": 1,
+   "expanded": 0,
+   "form_class": "Drupal\\Core\\Menu\\Form\\MenuLinkDefaultForm",
+   "has_children": 0,
+   "id": "entity.path_alias.collection",
+   "menu_name": "admin",
+   "metadata": "a:0:{}",
+   "mlid": 44,
+   "options": "a:0:{}",
+   "p1": 2,
+   "p2": 9,
+   "p3": 23,
+   "p4": 44,
+   "p5": 0,
+   "p6": 0,
+   "p7": 0,
+   "p8": 0,
+   "p9": 0,
+   "parent": "system.admin_config_search",
+   "provider": "path",
+   "route_name": "entity.path_alias.collection",
+   "route_param_key": "",
+   "route_parameters": "a:0:{}",
+   "title": "O:48:\"Drupal\\Core\\StringTranslation\\TranslatableMarkup\":3:{s:9:\"\u0000*\u0000string\";s:11:\"URL aliases\";s:12:\"\u0000*\u0000arguments\";a:0:{}s:10:\"\u0000*\u0000options\";a:0:{}}",
+   "url": "",
+   "weight": -5
+  },
+  "entity.taxonomy_vocabulary.collection": {
+   "class": "Drupal\\Core\\Menu\\MenuLinkDefault",
+   "depth": 3,
+   "description": "O:48:\"Drupal\\Core\\StringTranslation\\TranslatableMarkup\":3:{s:9:\"\u0000*\u0000string\";s:67:\"Manage tagging, categorization, and classification of your content.\";s:12:\"\u0000*\u0000arguments\";a:0:{}s:10:\"\u0000*\u0000options\";a:0:{}}",
+   "discovered": 1,
+   "enabled": 1,
+   "expanded": 0,
+   "form_class": "Drupal\\Core\\Menu\\Form\\MenuLinkDefaultForm",
+   "has_children": 0,
+   "id": "entity.taxonomy_vocabulary.collection",
+   "menu_name": "admin",
+   "metadata": "a:0:{}",
+   "mlid": 42,
+   "options": "a:0:{}",
+   "p1": 2,
+   "p2": 4,
+   "p3": 42,
+   "p4": 0,
+   "p5": 0,
+   "p6": 0,
+   "p7": 0,
+   "p8": 0,
+   "p9": 0,
+   "parent": "system.admin_structure",
+   "provider": "taxonomy",
+   "route_name": "entity.taxonomy_vocabulary.collection",
+   "route_param_key": "",
+   "route_parameters": "a:0:{}",
+   "title": "O:48:\"Drupal\\Core\\StringTranslation\\TranslatableMarkup\":3:{s:9:\"\u0000*\u0000string\";s:8:\"Taxonomy\";s:12:\"\u0000*\u0000arguments\";a:0:{}s:10:\"\u0000*\u0000options\";a:0:{}}",
+   "url": "",
+   "weight": 0
+  },
+  "system.admin_config_search": {
+   "class": "Drupal\\Core\\Menu\\MenuLinkDefault",
+   "depth": 3,
+   "description": "O:48:\"Drupal\\Core\\StringTranslation\\TranslatableMarkup\":3:{s:9:\"\u0000*\u0000string\";s:64:\"Configure site search, metadata, and search engine optimization.\";s:12:\"\u0000*\u0000arguments\";a:0:{}s:10:\"\u0000*\u0000options\";a:0:{}}",
+   "discovered": 1,
+   "enabled": 1,
+   "expanded": 0,
+   "form_class": "Drupal\\Core\\Menu\\Form\\MenuLinkDefaultForm",
+   "has_children": 1,
+   "id": "system.admin_config_search",
+   "menu_name": "admin",
+   "metadata": "a:0:{}",
+   "mlid": 23,
+   "options": "a:0:{}",
+   "p1": 2,
+   "p2": 9,
+   "p3": 23,
+   "p4": 0,
+   "p5": 0,
+   "p6": 0,
+   "p7": 0,
+   "p8": 0,
+   "p9": 0,
+   "parent": "system.admin_config",
+   "provider": "system",
+   "route_name": "system.admin_config_search",
+   "route_param_key": "",
+   "route_parameters": "a:0:{}",
+   "title": "O:48:\"Drupal\\Core\\StringTranslation\\TranslatableMarkup\":3:{s:9:\"\u0000*\u0000string\";s:19:\"Search and metadata\";s:12:\"\u0000*\u0000arguments\";a:0:{}s:10:\"\u0000*\u0000options\";a:0:{}}",
+   "url": "",
+   "weight": -10
+  }
+ },
+ "runtime_counts": {
+  "cache_bootstrap": [
+   7,
+   6
+  ],
+  "cache_config": [
+   22,
+   49
+  ],
+  "cache_container": [
+   1,
+   1
+  ],
+  "cache_default": [
+   3,
+   4
+  ],
+  "cache_discovery": [
+   42,
+   69
+  ],
+  "cache_entity": [
+   null,
+   4
+  ],
+  "cache_file_parsing": [
+   3,
+   3
+  ],
+  "cache_menu": [
+   0,
+   0
+  ],
+  "cache_routes": [
+   null,
+   2
+  ],
+  "cachetags": [
+   21,
+   46
+  ],
+  "menu_tree": [
+   41,
+   44
+  ],
+  "router": [
+   182,
+   216
+  ],
+  "semaphore": [
+   0,
+   0
+  ],
+  "watchdog": [
+   18,
+   24
+  ]
+ },
+ "runtime_key_value": {
+  "entity.definitions.installed": [
+   "menu_link_content.entity_type",
+   "menu_link_content.field_storage_definitions",
+   "node.field_storage_definitions",
+   "taxonomy_term.entity_type",
+   "taxonomy_term.field_storage_definitions",
+   "taxonomy_vocabulary.entity_type",
+   "view.entity_type"
+  ],
+  "entity.storage_schema.sql": [
+   "menu_link_content.entity_schema_data",
+   "menu_link_content.field_schema_data.bundle",
+   "menu_link_content.field_schema_data.changed",
+   "menu_link_content.field_schema_data.default_langcode",
+   "menu_link_content.field_schema_data.description",
+   "menu_link_content.field_schema_data.enabled",
+   "menu_link_content.field_schema_data.expanded",
+   "menu_link_content.field_schema_data.external",
+   "menu_link_content.field_schema_data.id",
+   "menu_link_content.field_schema_data.langcode",
+   "menu_link_content.field_schema_data.link",
+   "menu_link_content.field_schema_data.menu_name",
+   "menu_link_content.field_schema_data.parent",
+   "menu_link_content.field_schema_data.rediscover",
+   "menu_link_content.field_schema_data.revision_created",
+   "menu_link_content.field_schema_data.revision_default",
+   "menu_link_content.field_schema_data.revision_id",
+   "menu_link_content.field_schema_data.revision_log_message",
+   "menu_link_content.field_schema_data.revision_translation_affected",
+   "menu_link_content.field_schema_data.revision_user",
+   "menu_link_content.field_schema_data.title",
+   "menu_link_content.field_schema_data.uuid",
+   "menu_link_content.field_schema_data.weight",
+   "node.field_schema_data.field_tags",
+   "taxonomy_term.entity_schema_data",
+   "taxonomy_term.field_schema_data.changed",
+   "taxonomy_term.field_schema_data.default_langcode",
+   "taxonomy_term.field_schema_data.description",
+   "taxonomy_term.field_schema_data.langcode",
+   "taxonomy_term.field_schema_data.name",
+   "taxonomy_term.field_schema_data.parent",
+   "taxonomy_term.field_schema_data.revision_created",
+   "taxonomy_term.field_schema_data.revision_default",
+   "taxonomy_term.field_schema_data.revision_id",
+   "taxonomy_term.field_schema_data.revision_log_message",
+   "taxonomy_term.field_schema_data.revision_translation_affected",
+   "taxonomy_term.field_schema_data.revision_user",
+   "taxonomy_term.field_schema_data.status",
+   "taxonomy_term.field_schema_data.tid",
+   "taxonomy_term.field_schema_data.uuid",
+   "taxonomy_term.field_schema_data.vid",
+   "taxonomy_term.field_schema_data.weight"
+  ],
+  "hook_data": [
+   "hook_list"
+  ],
+  "state": [
+   "router.path_roots",
+   "routing.menu_masks.router",
+   "views.view_route_names"
+  ]
+ },
+ "tables_added": {
+  "menu_link_content": "CREATE TABLE `menu_link_content` (\n  `id` int unsigned NOT NULL AUTO_INCREMENT,\n  `revision_id` int unsigned DEFAULT NULL,\n  `bundle` varchar(32) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL,\n  `uuid` varchar(128) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL,\n  `langcode` varchar(12) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL,\n  PRIMARY KEY (`id`),\n  UNIQUE KEY `menu_link_content_field__uuid__value` (`uuid`),\n  UNIQUE KEY `menu_link_content__revision_id` (`revision_id`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='The base table for menu_link_content entities.'",
+  "menu_link_content_data": "CREATE TABLE `menu_link_content_data` (\n  `id` int unsigned NOT NULL,\n  `revision_id` int unsigned NOT NULL,\n  `bundle` varchar(32) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL,\n  `langcode` varchar(12) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL,\n  `enabled` tinyint NOT NULL,\n  `title` varchar(255) DEFAULT NULL,\n  `description` varchar(255) DEFAULT NULL,\n  `menu_name` varchar(255) CHARACTER SET ascii COLLATE ascii_general_ci DEFAULT NULL,\n  `link__uri` varchar(2048) DEFAULT NULL COMMENT 'The URI of the link.',\n  `link__title` varchar(255) DEFAULT NULL COMMENT 'The link text.',\n  `link__options` longblob COMMENT 'Serialized array of options for the link.',\n  `external` tinyint DEFAULT NULL,\n  `rediscover` tinyint DEFAULT NULL,\n  `weight` int DEFAULT NULL,\n  `expanded` tinyint DEFAULT NULL,\n  `parent` varchar(255) DEFAULT NULL,\n  `changed` int DEFAULT NULL,\n  `default_langcode` tinyint NOT NULL,\n  `revision_translation_affected` tinyint DEFAULT NULL,\n  PRIMARY KEY (`id`,`langcode`),\n  KEY `menu_link_content__id__default_langcode__langcode` (`id`,`default_langcode`,`langcode`),\n  KEY `menu_link_content__revision_id` (`revision_id`),\n  KEY `menu_link_content_field__link__uri` (`link__uri`(30)),\n  KEY `menu_link_content__enabled_bundle` (`enabled`,`bundle`,`id`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='The data table for menu_link_content entities.'",
+  "menu_link_content_field_revision": "CREATE TABLE `menu_link_content_field_revision` (\n  `id` int unsigned NOT NULL,\n  `revision_id` int unsigned NOT NULL,\n  `langcode` varchar(12) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL,\n  `enabled` tinyint NOT NULL,\n  `title` varchar(255) DEFAULT NULL,\n  `description` varchar(255) DEFAULT NULL,\n  `link__uri` varchar(2048) DEFAULT NULL COMMENT 'The URI of the link.',\n  `link__title` varchar(255) DEFAULT NULL COMMENT 'The link text.',\n  `link__options` longblob COMMENT 'Serialized array of options for the link.',\n  `external` tinyint DEFAULT NULL,\n  `changed` int DEFAULT NULL,\n  `default_langcode` tinyint NOT NULL,\n  `revision_translation_affected` tinyint DEFAULT NULL,\n  PRIMARY KEY (`revision_id`,`langcode`),\n  KEY `menu_link_content__id__default_langcode__langcode` (`id`,`default_langcode`,`langcode`),\n  KEY `menu_link_content_field__link__uri` (`link__uri`(30))\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='The revision data table for menu_link_content entities.'",
+  "menu_link_content_revision": "CREATE TABLE `menu_link_content_revision` (\n  `id` int unsigned NOT NULL,\n  `revision_id` int unsigned NOT NULL AUTO_INCREMENT,\n  `langcode` varchar(12) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL,\n  `revision_user` int unsigned DEFAULT NULL COMMENT 'The ID of the target entity.',\n  `revision_created` int DEFAULT NULL,\n  `revision_log_message` longtext,\n  `revision_default` tinyint DEFAULT NULL,\n  PRIMARY KEY (`revision_id`),\n  KEY `menu_link_content__id` (`id`),\n  KEY `menu_link_content__ef029a1897` (`revision_user`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='The revision table for menu_link_content entities.'",
+  "node__field_tags": "CREATE TABLE `node__field_tags` (\n  `bundle` varchar(128) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL DEFAULT '' COMMENT 'The field instance bundle to which this row belongs, used when deleting a field instance',\n  `deleted` tinyint NOT NULL DEFAULT '0' COMMENT 'A boolean indicating whether this data item has been deleted',\n  `entity_id` int unsigned NOT NULL COMMENT 'The entity id this data is attached to',\n  `revision_id` int unsigned NOT NULL COMMENT 'The entity revision id this data is attached to',\n  `langcode` varchar(32) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL DEFAULT '' COMMENT 'The language code for this data item.',\n  `delta` int unsigned NOT NULL COMMENT 'The sequence number for this data item, used for multi-value fields',\n  `field_tags_target_id` int unsigned NOT NULL COMMENT 'The ID of the target entity.',\n  PRIMARY KEY (`entity_id`,`deleted`,`delta`,`langcode`),\n  KEY `bundle` (`bundle`),\n  KEY `revision_id` (`revision_id`),\n  KEY `field_tags_target_id` (`field_tags_target_id`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Data storage for node field field_tags.'",
+  "node_revision__field_tags": "CREATE TABLE `node_revision__field_tags` (\n  `bundle` varchar(128) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL DEFAULT '' COMMENT 'The field instance bundle to which this row belongs, used when deleting a field instance',\n  `deleted` tinyint NOT NULL DEFAULT '0' COMMENT 'A boolean indicating whether this data item has been deleted',\n  `entity_id` int unsigned NOT NULL COMMENT 'The entity id this data is attached to',\n  `revision_id` int unsigned NOT NULL COMMENT 'The entity revision id this data is attached to',\n  `langcode` varchar(32) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL DEFAULT '' COMMENT 'The language code for this data item.',\n  `delta` int unsigned NOT NULL COMMENT 'The sequence number for this data item, used for multi-value fields',\n  `field_tags_target_id` int unsigned NOT NULL COMMENT 'The ID of the target entity.',\n  PRIMARY KEY (`entity_id`,`revision_id`,`deleted`,`delta`,`langcode`),\n  KEY `bundle` (`bundle`),\n  KEY `revision_id` (`revision_id`),\n  KEY `field_tags_target_id` (`field_tags_target_id`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Revision archive storage for node field field_tags.'",
+  "taxonomy_index": "CREATE TABLE `taxonomy_index` (\n  `nid` int unsigned NOT NULL DEFAULT '0' COMMENT 'The \"node\".nid this record tracks.',\n  `tid` int unsigned NOT NULL DEFAULT '0' COMMENT 'The term ID.',\n  `status` int NOT NULL DEFAULT '1' COMMENT 'Boolean indicating whether the node is published (visible to non-administrators).',\n  `sticky` tinyint DEFAULT '0' COMMENT 'Boolean indicating whether the node is sticky.',\n  `created` int NOT NULL DEFAULT '0' COMMENT 'The Unix timestamp when the node was created.',\n  PRIMARY KEY (`nid`,`tid`),\n  KEY `term_node` (`tid`,`status`,`sticky`,`created`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Maintains denormalized information about node/term\u2026'",
+  "taxonomy_term__parent": "CREATE TABLE `taxonomy_term__parent` (\n  `bundle` varchar(128) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL DEFAULT '' COMMENT 'The field instance bundle to which this row belongs, used when deleting a field instance',\n  `deleted` tinyint NOT NULL DEFAULT '0' COMMENT 'A boolean indicating whether this data item has been deleted',\n  `entity_id` int unsigned NOT NULL COMMENT 'The entity id this data is attached to',\n  `revision_id` int unsigned NOT NULL COMMENT 'The entity revision id this data is attached to',\n  `langcode` varchar(32) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL DEFAULT '' COMMENT 'The language code for this data item.',\n  `delta` int unsigned NOT NULL COMMENT 'The sequence number for this data item, used for multi-value fields',\n  `parent_target_id` int unsigned NOT NULL COMMENT 'The ID of the target entity.',\n  PRIMARY KEY (`entity_id`,`deleted`,`delta`,`langcode`),\n  KEY `revision_id` (`revision_id`),\n  KEY `parent_target_id` (`parent_target_id`),\n  KEY `bundle_delta_target_id` (`bundle`,`delta`,`parent_target_id`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Data storage for taxonomy_term field parent.'",
+  "taxonomy_term_data": "CREATE TABLE `taxonomy_term_data` (\n  `tid` int unsigned NOT NULL AUTO_INCREMENT,\n  `revision_id` int unsigned DEFAULT NULL,\n  `vid` varchar(32) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL COMMENT 'The ID of the target entity.',\n  `uuid` varchar(128) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL,\n  `langcode` varchar(12) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL,\n  PRIMARY KEY (`tid`),\n  UNIQUE KEY `taxonomy_term_field__uuid__value` (`uuid`),\n  UNIQUE KEY `taxonomy_term__revision_id` (`revision_id`),\n  KEY `taxonomy_term_field__vid__target_id` (`vid`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='The base table for taxonomy_term entities.'",
+  "taxonomy_term_field_data": "CREATE TABLE `taxonomy_term_field_data` (\n  `tid` int unsigned NOT NULL,\n  `revision_id` int unsigned NOT NULL,\n  `vid` varchar(32) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL COMMENT 'The ID of the target entity.',\n  `langcode` varchar(12) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL,\n  `status` tinyint NOT NULL,\n  `name` varchar(255) NOT NULL,\n  `description__value` longtext,\n  `description__format` varchar(255) CHARACTER SET ascii COLLATE ascii_general_ci DEFAULT NULL,\n  `weight` int NOT NULL,\n  `changed` int DEFAULT NULL,\n  `default_langcode` tinyint NOT NULL,\n  `revision_translation_affected` tinyint DEFAULT NULL,\n  PRIMARY KEY (`tid`,`langcode`),\n  KEY `taxonomy_term__id__default_langcode__langcode` (`tid`,`default_langcode`,`langcode`),\n  KEY `taxonomy_term__revision_id` (`revision_id`),\n  KEY `taxonomy_term_field__name` (`name`(191)),\n  KEY `taxonomy_term__status_vid` (`status`,`vid`,`tid`),\n  KEY `taxonomy_term__tree` (`vid`,`weight`,`name`(191)),\n  KEY `taxonomy_term__vid_name` (`vid`,`name`(191))\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='The data table for taxonomy_term entities.'",
+  "taxonomy_term_field_revision": "CREATE TABLE `taxonomy_term_field_revision` (\n  `tid` int unsigned NOT NULL,\n  `revision_id` int unsigned NOT NULL,\n  `langcode` varchar(12) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL,\n  `status` tinyint NOT NULL,\n  `name` varchar(255) DEFAULT NULL,\n  `description__value` longtext,\n  `description__format` varchar(255) CHARACTER SET ascii COLLATE ascii_general_ci DEFAULT NULL,\n  `changed` int DEFAULT NULL,\n  `default_langcode` tinyint NOT NULL,\n  `revision_translation_affected` tinyint DEFAULT NULL,\n  PRIMARY KEY (`revision_id`,`langcode`),\n  KEY `taxonomy_term__id__default_langcode__langcode` (`tid`,`default_langcode`,`langcode`),\n  KEY `taxonomy_term_field__description__format` (`description__format`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='The revision data table for taxonomy_term entities.'",
+  "taxonomy_term_revision": "CREATE TABLE `taxonomy_term_revision` (\n  `tid` int unsigned NOT NULL,\n  `revision_id` int unsigned NOT NULL AUTO_INCREMENT,\n  `langcode` varchar(12) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL,\n  `revision_user` int unsigned DEFAULT NULL COMMENT 'The ID of the target entity.',\n  `revision_created` int DEFAULT NULL,\n  `revision_log_message` longtext,\n  `revision_default` tinyint DEFAULT NULL,\n  PRIMARY KEY (`revision_id`),\n  KEY `taxonomy_term__tid` (`tid`),\n  KEY `taxonomy_term_field__revision_user__target_id` (`revision_user`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='The revision table for taxonomy_term entities.'",
+  "taxonomy_term_revision__parent": "CREATE TABLE `taxonomy_term_revision__parent` (\n  `bundle` varchar(128) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL DEFAULT '' COMMENT 'The field instance bundle to which this row belongs, used when deleting a field instance',\n  `deleted` tinyint NOT NULL DEFAULT '0' COMMENT 'A boolean indicating whether this data item has been deleted',\n  `entity_id` int unsigned NOT NULL COMMENT 'The entity id this data is attached to',\n  `revision_id` int unsigned NOT NULL COMMENT 'The entity revision id this data is attached to',\n  `langcode` varchar(32) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL DEFAULT '' COMMENT 'The language code for this data item.',\n  `delta` int unsigned NOT NULL COMMENT 'The sequence number for this data item, used for multi-value fields',\n  `parent_target_id` int unsigned NOT NULL COMMENT 'The ID of the target entity.',\n  PRIMARY KEY (`entity_id`,`revision_id`,`deleted`,`delta`,`langcode`),\n  KEY `bundle` (`bundle`),\n  KEY `revision_id` (`revision_id`),\n  KEY `parent_target_id` (`parent_target_id`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Revision archive storage for taxonomy_term field parent.'"
+ },
+ "tables_changed": {},
+ "tables_removed": []
+}

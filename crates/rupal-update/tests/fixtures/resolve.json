@@ -1,0 +1,88 @@
+[
+    {
+        "function": "system_update_12003",
+        "allowed": true,
+        "missing_dependencies": [],
+        "depends_on": []
+    },
+    {
+        "function": "dynamic_page_cache_update_8001",
+        "allowed": true,
+        "missing_dependencies": [],
+        "depends_on": [
+            "system_update_12003"
+        ]
+    },
+    {
+        "function": "system_update_12004",
+        "allowed": true,
+        "missing_dependencies": [],
+        "depends_on": [
+            "dynamic_page_cache_update_8001",
+            "system_update_12003"
+        ]
+    },
+    {
+        "function": "dynamic_page_cache_update_8002",
+        "allowed": true,
+        "missing_dependencies": [],
+        "depends_on": [
+            "system_update_12004",
+            "dynamic_page_cache_update_8001",
+            "system_update_12003"
+        ]
+    },
+    {
+        "function": "page_cache_update_8001",
+        "allowed": false,
+        "missing_dependencies": [
+            "update_update_8005"
+        ],
+        "depends_on": [
+            "update_update_8005",
+            "system_update_12004",
+            "dynamic_page_cache_update_8001",
+            "system_update_12003"
+        ]
+    },
+    {
+        "function": "page_cache_update_8002",
+        "allowed": false,
+        "missing_dependencies": [
+            "update_update_8005"
+        ],
+        "depends_on": [
+            "page_cache_update_8001",
+            "update_update_8005",
+            "system_update_12004",
+            "dynamic_page_cache_update_8001",
+            "system_update_12003"
+        ]
+    },
+    {
+        "function": "dblog_update_10200",
+        "allowed": true,
+        "missing_dependencies": [],
+        "depends_on": [
+            "system_update_12004",
+            "dynamic_page_cache_update_8001",
+            "system_update_12003"
+        ]
+    },
+    {
+        "function": "dblog_update_10201",
+        "allowed": false,
+        "missing_dependencies": [
+            "update_update_8005"
+        ],
+        "depends_on": [
+            "dblog_update_10200",
+            "page_cache_update_8002",
+            "page_cache_update_8001",
+            "update_update_8005",
+            "system_update_12004",
+            "dynamic_page_cache_update_8001",
+            "system_update_12003"
+        ]
+    }
+]

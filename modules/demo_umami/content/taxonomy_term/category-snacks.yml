@@ -1,0 +1,21 @@
+_meta:
+  version: '1.0'
+  entity_type: 'taxonomy_term'
+  uuid: 'cf24fa10-d0f9-5803-b1d8-d0a5e4034a44'
+  bundle: 'recipe_category'
+  default_langcode: 'en'
+default:
+  name:
+    -
+      value: 'Snacks'
+  weight:
+    -
+      value: 3
+  status:
+    -
+      value: true
+translations:
+  es:
+    name:
+      -
+        value: 'Aperitivos'

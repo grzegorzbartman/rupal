@@ -1,0 +1,35 @@
+[package]
+name = "rupal-module-workflows"
+description = "Rupal port of the Drupal core module `workflows`: the `workflow` config entity (states, transitions) and the workflows admin UI (list, add, edit, state and transition forms)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+# Rupal's library map: the names of the attached core libraries.
+rupal-template = { path = "../../crates/rupal-template" }
+rupal-config = { path = "../../crates/rupal-config" }
+inventory = "0.3"
+rupal-hook = { path = "../../crates/rupal-hook" }
+async-trait = "0.1"
+rupal-component.workspace = true
+rupal-field = { path = "../../crates/rupal-field" }
+rupal-entity-form = { path = "../../crates/rupal-entity-form" }
+rupal-database = { path = "../../crates/rupal-database" }
+rupal-typed-data = { path = "../../crates/rupal-typed-data" }
+rupal-form = { path = "../../crates/rupal-form" }
+rupal-page = { path = "../../crates/rupal-page" }
+rupal-php-compat = { path = "../../crates/rupal-php-compat" }
+rupal-plugin = { path = "../../crates/rupal-plugin" }
+rupal-render = { path = "../../crates/rupal-render" }
+rupal-routing = { path = "../../crates/rupal-routing" }
+rupal-theme = { path = "../../crates/rupal-theme" }
+
+[dev-dependencies]
+rupal-yaml = { path = "../../crates/rupal-yaml" }

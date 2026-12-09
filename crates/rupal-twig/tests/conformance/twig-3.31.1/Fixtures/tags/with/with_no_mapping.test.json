@@ -1,0 +1,13 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "vars": "no-mapping"
+            },
+            "config": {},
+            "objects": [],
+            "skip": null
+        }
+    ]
+}

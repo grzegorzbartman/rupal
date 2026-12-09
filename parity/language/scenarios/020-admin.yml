@@ -1,0 +1,15 @@
+# Multilingual full pages as admin: the navigation
+# sidebar, local tasks and admin views with the language prefix.
+name: language-admin
+user: admin
+requests:
+  - GET /de/node/1
+  - GET /de/user/1
+  - GET /de/admin/content
+  - GET /pl/admin/structure/block
+  - GET /de/admin/structure/block/library/default_admin
+  - GET /admin/config/regional/language
+  - GET /admin/config/regional/language/edit/de
+  - GET /admin/config/regional/language/delete/pl
+  - GET /admin/config/regional/language/add
+  - GET /admin/config/regional/language/detection

@@ -1,0 +1,872 @@
+{
+    "form": {
+        "core": {
+            "#method": "post",
+            "#theme_wrappers": [
+                "form"
+            ],
+            "#type": "form",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#method": "post",
+            "#theme_wrappers": [
+                "form"
+            ],
+            "#type": "form",
+            "#defaults_loaded": true
+        }
+    },
+    "textfield": {
+        "core": {
+            "#input": true,
+            "#size": 60,
+            "#maxlength": 128,
+            "#autocomplete_route_name": false,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Textfield::processAutocomplete",
+                "Drupal\\Core\\Render\\Element\\Textfield::processAjaxForm",
+                "Drupal\\Core\\Render\\Element\\Textfield::processPattern",
+                "Drupal\\Core\\Render\\Element\\Textfield::processGroup"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Textfield::preRenderTextfield",
+                "Drupal\\Core\\Render\\Element\\Textfield::preRenderGroup"
+            ],
+            "#theme": "input__textfield",
+            "#theme_wrappers": [
+                "form_element"
+            ],
+            "#type": "textfield",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#input": true,
+            "#size": 60,
+            "#maxlength": 128,
+            "#autocomplete_route_name": false,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Textfield::processAutocomplete",
+                "Drupal\\Core\\Render\\Element\\Textfield::processAjaxForm",
+                "Drupal\\Core\\Render\\Element\\Textfield::processPattern",
+                "Drupal\\Core\\Render\\Element\\Textfield::processGroup"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Textfield::preRenderTextfield",
+                "Drupal\\Core\\Render\\Element\\Textfield::preRenderGroup"
+            ],
+            "#theme": "input__textfield",
+            "#theme_wrappers": [
+                "form_element"
+            ],
+            "#value_callback": "Drupal\\Core\\Render\\Element\\Textfield::valueCallback",
+            "#type": "textfield",
+            "#defaults_loaded": true
+        }
+    },
+    "textarea": {
+        "core": {
+            "#input": true,
+            "#cols": 60,
+            "#rows": 5,
+            "#resizable": "vertical",
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Textarea::processAjaxForm",
+                "Drupal\\Core\\Render\\Element\\Textarea::processGroup"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Textarea::preRenderGroup",
+                "Drupal\\Core\\Render\\Element\\Textarea::preRenderAttachments"
+            ],
+            "#theme": "textarea",
+            "#theme_wrappers": [
+                "form_element"
+            ],
+            "#type": "textarea",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#input": true,
+            "#cols": 60,
+            "#rows": 5,
+            "#resizable": "vertical",
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Textarea::processAjaxForm",
+                "Drupal\\Core\\Render\\Element\\Textarea::processGroup"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Textarea::preRenderGroup",
+                "Drupal\\Core\\Render\\Element\\Textarea::preRenderAttachments"
+            ],
+            "#theme": "textarea",
+            "#theme_wrappers": [
+                "form_element"
+            ],
+            "#value_callback": "Drupal\\Core\\Render\\Element\\Textarea::valueCallback",
+            "#type": "textarea",
+            "#defaults_loaded": true
+        }
+    },
+    "password": {
+        "core": {
+            "#input": true,
+            "#size": 60,
+            "#maxlength": 128,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Password::processAjaxForm",
+                "Drupal\\Core\\Render\\Element\\Password::processPattern"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Password::preRenderPassword"
+            ],
+            "#theme": "input__password",
+            "#theme_wrappers": [
+                "form_element"
+            ],
+            "#type": "password",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#input": true,
+            "#size": 60,
+            "#maxlength": 128,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Password::processAjaxForm",
+                "Drupal\\Core\\Render\\Element\\Password::processPattern"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Password::preRenderPassword"
+            ],
+            "#theme": "input__password",
+            "#theme_wrappers": [
+                "form_element"
+            ],
+            "#value_callback": "Drupal\\Core\\Render\\Element\\Password::valueCallback",
+            "#type": "password",
+            "#defaults_loaded": true
+        }
+    },
+    "password_confirm": {
+        "core": {
+            "#input": true,
+            "#markup": "",
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\PasswordConfirm::processPasswordConfirm"
+            ],
+            "#theme_wrappers": [
+                "form_element"
+            ],
+            "#type": "password_confirm",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#input": true,
+            "#markup": "",
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\PasswordConfirm::processPasswordConfirm",
+                "Drupal\\user\\Hook\\UserThemeHooks:processPasswordConfirm"
+            ],
+            "#theme_wrappers": [
+                "form_element"
+            ],
+            "#value_callback": "Drupal\\Core\\Render\\Element\\PasswordConfirm::valueCallback",
+            "#type": "password_confirm",
+            "#defaults_loaded": true
+        }
+    },
+    "email": {
+        "core": {
+            "#input": true,
+            "#size": 60,
+            "#maxlength": 254,
+            "#autocomplete_route_name": false,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Email::processAutocomplete",
+                "Drupal\\Core\\Render\\Element\\Email::processAjaxForm",
+                "Drupal\\Core\\Render\\Element\\Email::processPattern"
+            ],
+            "#element_validate": [
+                "Drupal\\Core\\Render\\Element\\Email::validateEmail"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Email::preRenderEmail"
+            ],
+            "#theme": "input__email",
+            "#theme_wrappers": [
+                "form_element"
+            ],
+            "#type": "email",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#input": true,
+            "#size": 60,
+            "#maxlength": 254,
+            "#autocomplete_route_name": false,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Email::processAutocomplete",
+                "Drupal\\Core\\Render\\Element\\Email::processAjaxForm",
+                "Drupal\\Core\\Render\\Element\\Email::processPattern"
+            ],
+            "#element_validate": [
+                "Drupal\\Core\\Render\\Element\\Email::validateEmail"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Email::preRenderEmail"
+            ],
+            "#theme": "input__email",
+            "#theme_wrappers": [
+                "form_element"
+            ],
+            "#value_callback": "Drupal\\Core\\Render\\Element\\Email::valueCallback",
+            "#type": "email",
+            "#defaults_loaded": true
+        }
+    },
+    "number": {
+        "core": {
+            "#input": true,
+            "#step": 1,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Number::processAjaxForm"
+            ],
+            "#element_validate": [
+                "Drupal\\Core\\Render\\Element\\Number::validateNumber"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Number::preRenderNumber"
+            ],
+            "#theme": "input__number",
+            "#theme_wrappers": [
+                "form_element"
+            ],
+            "#type": "number",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#input": true,
+            "#step": 1,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Number::processAjaxForm"
+            ],
+            "#element_validate": [
+                "Drupal\\Core\\Render\\Element\\Number::validateNumber"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Number::preRenderNumber"
+            ],
+            "#theme": "input__number",
+            "#theme_wrappers": [
+                "form_element"
+            ],
+            "#value_callback": "Drupal\\Core\\Render\\Element\\Number::valueCallback",
+            "#type": "number",
+            "#defaults_loaded": true
+        }
+    },
+    "select": {
+        "core": {
+            "#input": true,
+            "#multiple": false,
+            "#sort_options": false,
+            "#sort_start": null,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Select::processSelect",
+                "Drupal\\Core\\Render\\Element\\Select::processAjaxForm"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Select::preRenderSelect"
+            ],
+            "#theme": "select",
+            "#theme_wrappers": [
+                "form_element"
+            ],
+            "#options": [],
+            "#type": "select",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#input": true,
+            "#multiple": false,
+            "#sort_options": false,
+            "#sort_start": null,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Select::processSelect",
+                "Drupal\\Core\\Render\\Element\\Select::processAjaxForm"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Select::preRenderSelect"
+            ],
+            "#theme": "select",
+            "#theme_wrappers": [
+                "form_element"
+            ],
+            "#options": [],
+            "#value_callback": "Drupal\\Core\\Render\\Element\\Select::valueCallback",
+            "#type": "select",
+            "#defaults_loaded": true
+        }
+    },
+    "checkbox": {
+        "core": {
+            "#input": true,
+            "#return_value": 1,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Checkbox::processCheckbox",
+                "Drupal\\Core\\Render\\Element\\Checkbox::processAjaxForm",
+                "Drupal\\Core\\Render\\Element\\Checkbox::processGroup"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Checkbox::preRenderCheckbox",
+                "Drupal\\Core\\Render\\Element\\Checkbox::preRenderGroup"
+            ],
+            "#theme": "input__checkbox",
+            "#theme_wrappers": [
+                "form_element"
+            ],
+            "#title_display": "after",
+            "#type": "checkbox",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#input": true,
+            "#return_value": 1,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Checkbox::processCheckbox",
+                "Drupal\\Core\\Render\\Element\\Checkbox::processAjaxForm",
+                "Drupal\\Core\\Render\\Element\\Checkbox::processGroup"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Checkbox::preRenderCheckbox",
+                "Drupal\\Core\\Render\\Element\\Checkbox::preRenderGroup"
+            ],
+            "#theme": "input__checkbox",
+            "#theme_wrappers": [
+                "form_element"
+            ],
+            "#title_display": "after",
+            "#value_callback": "Drupal\\Core\\Render\\Element\\Checkbox::valueCallback",
+            "#type": "checkbox",
+            "#defaults_loaded": true
+        }
+    },
+    "checkboxes": {
+        "core": {
+            "#input": true,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Checkboxes::processCheckboxes"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Checkboxes::preRenderCompositeFormElement"
+            ],
+            "#theme_wrappers": [
+                "checkboxes"
+            ],
+            "#type": "checkboxes",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#input": true,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Checkboxes::processCheckboxes"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Checkboxes::preRenderCompositeFormElement"
+            ],
+            "#theme_wrappers": [
+                "checkboxes"
+            ],
+            "#value_callback": "Drupal\\Core\\Render\\Element\\Checkboxes::valueCallback",
+            "#type": "checkboxes",
+            "#defaults_loaded": true
+        }
+    },
+    "radio": {
+        "core": {
+            "#input": true,
+            "#default_value": null,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Radio::processAjaxForm"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Radio::preRenderRadio"
+            ],
+            "#theme": "input__radio",
+            "#theme_wrappers": [
+                "form_element"
+            ],
+            "#title_display": "after",
+            "#type": "radio",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#input": true,
+            "#default_value": null,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Radio::processAjaxForm"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Radio::preRenderRadio"
+            ],
+            "#theme": "input__radio",
+            "#theme_wrappers": [
+                "form_element"
+            ],
+            "#title_display": "after",
+            "#value_callback": "Drupal\\Core\\Render\\Element\\Radio::valueCallback",
+            "#type": "radio",
+            "#defaults_loaded": true
+        }
+    },
+    "radios": {
+        "core": {
+            "#input": true,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Radios::processRadios"
+            ],
+            "#theme_wrappers": [
+                "radios"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Radios::preRenderCompositeFormElement"
+            ],
+            "#type": "radios",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#input": true,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Radios::processRadios"
+            ],
+            "#theme_wrappers": [
+                "radios"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Radios::preRenderCompositeFormElement"
+            ],
+            "#value_callback": "Drupal\\Core\\Render\\Element\\Radios::valueCallback",
+            "#type": "radios",
+            "#defaults_loaded": true
+        }
+    },
+    "hidden": {
+        "core": {
+            "#input": true,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Hidden::processAjaxForm"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Hidden::preRenderHidden"
+            ],
+            "#theme": "input__hidden",
+            "#type": "hidden",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#input": true,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Hidden::processAjaxForm"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Hidden::preRenderHidden"
+            ],
+            "#theme": "input__hidden",
+            "#value_callback": "Drupal\\Core\\Render\\Element\\Hidden::valueCallback",
+            "#type": "hidden",
+            "#defaults_loaded": true
+        }
+    },
+    "value": {
+        "core": {
+            "#input": true,
+            "#type": "value",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#input": true,
+            "#value_callback": "Drupal\\Core\\Render\\Element\\Value::valueCallback",
+            "#type": "value",
+            "#defaults_loaded": true
+        }
+    },
+    "token": {
+        "core": {
+            "#input": true,
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Token::preRenderHidden"
+            ],
+            "#theme": "input__hidden",
+            "#type": "token",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#input": true,
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Token::preRenderHidden"
+            ],
+            "#theme": "input__hidden",
+            "#value_callback": "Drupal\\Core\\Render\\Element\\Token::valueCallback",
+            "#type": "token",
+            "#defaults_loaded": true
+        }
+    },
+    "submit": {
+        "core": {
+            "#executes_submit_callback": true,
+            "#input": true,
+            "#name": "op",
+            "#is_button": true,
+            "#submit_button": true,
+            "#limit_validation_errors": false,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Submit::processButton",
+                "Drupal\\Core\\Render\\Element\\Submit::processAjaxForm"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Submit::preRenderButton"
+            ],
+            "#theme_wrappers": [
+                "input__submit"
+            ],
+            "#type": "submit",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#executes_submit_callback": true,
+            "#input": true,
+            "#name": "op",
+            "#is_button": true,
+            "#submit_button": true,
+            "#limit_validation_errors": false,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Submit::processButton",
+                "Drupal\\Core\\Render\\Element\\Submit::processAjaxForm"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Submit::preRenderButton"
+            ],
+            "#theme_wrappers": [
+                "input__submit"
+            ],
+            "#value_callback": "Drupal\\Core\\Render\\Element\\Submit::valueCallback",
+            "#type": "submit",
+            "#defaults_loaded": true
+        }
+    },
+    "button": {
+        "core": {
+            "#input": true,
+            "#name": "op",
+            "#is_button": true,
+            "#submit_button": true,
+            "#executes_submit_callback": false,
+            "#limit_validation_errors": false,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Button::processButton",
+                "Drupal\\Core\\Render\\Element\\Button::processAjaxForm"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Button::preRenderButton"
+            ],
+            "#theme_wrappers": [
+                "input__submit"
+            ],
+            "#type": "button",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#input": true,
+            "#name": "op",
+            "#is_button": true,
+            "#submit_button": true,
+            "#executes_submit_callback": false,
+            "#limit_validation_errors": false,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Button::processButton",
+                "Drupal\\Core\\Render\\Element\\Button::processAjaxForm"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Button::preRenderButton"
+            ],
+            "#theme_wrappers": [
+                "input__submit"
+            ],
+            "#value_callback": "Drupal\\Core\\Render\\Element\\Button::valueCallback",
+            "#type": "button",
+            "#defaults_loaded": true
+        }
+    },
+    "actions": {
+        "core": {
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Actions::preRenderActionsDropbutton",
+                "Drupal\\Core\\Render\\Element\\Actions::processActions",
+                "Drupal\\Core\\Render\\Element\\Actions::processContainer"
+            ],
+            "#weight": 100,
+            "#theme_wrappers": [
+                "container"
+            ],
+            "#type": "actions",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Actions::preRenderActionsDropbutton",
+                "Drupal\\Core\\Render\\Element\\Actions::processActions",
+                "Drupal\\Core\\Render\\Element\\Actions::processContainer"
+            ],
+            "#weight": 100,
+            "#theme_wrappers": [
+                "container"
+            ],
+            "#type": "actions",
+            "#defaults_loaded": true
+        }
+    },
+    "fieldset": {
+        "core": {
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Fieldset::processGroup",
+                "Drupal\\Core\\Render\\Element\\Fieldset::processAjaxForm"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Fieldset::preRenderGroup"
+            ],
+            "#value": null,
+            "#theme_wrappers": [
+                "fieldset"
+            ],
+            "#type": "fieldset",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Fieldset::processGroup",
+                "Drupal\\Core\\Render\\Element\\Fieldset::processAjaxForm"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Fieldset::preRenderGroup"
+            ],
+            "#value": null,
+            "#theme_wrappers": [
+                "fieldset"
+            ],
+            "#type": "fieldset",
+            "#defaults_loaded": true
+        }
+    },
+    "details": {
+        "core": {
+            "#open": false,
+            "#summary_attributes": [],
+            "#value": null,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Details::processGroup",
+                "Drupal\\Core\\Render\\Element\\Details::processAjaxForm"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Details::preRenderDetails",
+                "Drupal\\Core\\Render\\Element\\Details::preRenderGroup"
+            ],
+            "#theme_wrappers": [
+                "details"
+            ],
+            "#type": "details",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#open": false,
+            "#summary_attributes": [],
+            "#value": null,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Details::processGroup",
+                "Drupal\\Core\\Render\\Element\\Details::processAjaxForm"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Details::preRenderDetails",
+                "Drupal\\Core\\Render\\Element\\Details::preRenderGroup"
+            ],
+            "#theme_wrappers": [
+                "details"
+            ],
+            "#type": "details",
+            "#defaults_loaded": true
+        }
+    },
+    "container": {
+        "core": {
+            "#optional": false,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Container::processGroup",
+                "Drupal\\Core\\Render\\Element\\Container::processContainer"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Container::preRenderGroup",
+                "Drupal\\Core\\Render\\Element\\Container::preRenderContainer"
+            ],
+            "#theme_wrappers": [
+                "container"
+            ],
+            "#type": "container",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#optional": false,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Container::processGroup",
+                "Drupal\\Core\\Render\\Element\\Container::processContainer"
+            ],
+            "#pre_render": [
+                "Drupal\\default_admin\\Hook\\ThemeHooks::container",
+                "Drupal\\Core\\Render\\Element\\Container::preRenderGroup",
+                "Drupal\\Core\\Render\\Element\\Container::preRenderContainer"
+            ],
+            "#theme_wrappers": [
+                "container"
+            ],
+            "#type": "container",
+            "#defaults_loaded": true
+        }
+    },
+    "item": {
+        "core": {
+            "#input": true,
+            "#markup": "",
+            "#theme_wrappers": [
+                "form_element"
+            ],
+            "#type": "item",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#input": true,
+            "#markup": "",
+            "#theme_wrappers": [
+                "form_element"
+            ],
+            "#value_callback": "Drupal\\Core\\Render\\Element\\Item::valueCallback",
+            "#type": "item",
+            "#defaults_loaded": true
+        }
+    },
+    "machine_name": {
+        "core": {
+            "#input": true,
+            "#default_value": null,
+            "#required": true,
+            "#maxlength": 64,
+            "#size": 60,
+            "#autocomplete_route_name": false,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\MachineName::processMachineName",
+                "Drupal\\Core\\Render\\Element\\MachineName::processAutocomplete",
+                "Drupal\\Core\\Render\\Element\\MachineName::processAjaxForm"
+            ],
+            "#element_validate": [
+                "Drupal\\Core\\Render\\Element\\MachineName::validateMachineName"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\MachineName::preRenderTextfield"
+            ],
+            "#theme": "input__textfield",
+            "#theme_wrappers": [
+                "form_element"
+            ],
+            "#type": "machine_name",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#input": true,
+            "#default_value": null,
+            "#required": true,
+            "#maxlength": 64,
+            "#size": 60,
+            "#autocomplete_route_name": false,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\MachineName::processMachineName",
+                "Drupal\\Core\\Render\\Element\\MachineName::processAutocomplete",
+                "Drupal\\Core\\Render\\Element\\MachineName::processAjaxForm"
+            ],
+            "#element_validate": [
+                "Drupal\\Core\\Render\\Element\\MachineName::validateMachineName"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\MachineName::preRenderTextfield"
+            ],
+            "#theme": "input__textfield",
+            "#theme_wrappers": [
+                "form_element"
+            ],
+            "#value_callback": "Drupal\\Core\\Render\\Element\\MachineName::valueCallback",
+            "#type": "machine_name",
+            "#defaults_loaded": true
+        }
+    },
+    "weight": {
+        "core": {
+            "#input": true,
+            "#delta": 10,
+            "#default_value": 0,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Weight::processWeight",
+                "Drupal\\Core\\Render\\Element\\Weight::processAjaxForm"
+            ],
+            "#type": "weight",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#input": true,
+            "#delta": 10,
+            "#default_value": 0,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Weight::processWeight",
+                "Drupal\\Core\\Render\\Element\\Weight::processAjaxForm"
+            ],
+            "#value_callback": "Drupal\\Core\\Render\\Element\\Weight::valueCallback",
+            "#type": "weight",
+            "#defaults_loaded": true
+        }
+    },
+    "date": {
+        "core": {
+            "#input": true,
+            "#theme": "input__date",
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Date::processAjaxForm"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Date::preRenderDate"
+            ],
+            "#theme_wrappers": [
+                "form_element"
+            ],
+            "#attributes": {
+                "type": "date"
+            },
+            "#date_date_format": "Y-m-d",
+            "#type": "date",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#input": true,
+            "#theme": "input__date",
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Date::processAjaxForm"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Date::preRenderDate"
+            ],
+            "#theme_wrappers": [
+                "form_element"
+            ],
+            "#attributes": {
+                "type": "date"
+            },
+            "#date_date_format": "Y-m-d",
+            "#value_callback": "Drupal\\Core\\Render\\Element\\Date::valueCallback",
+            "#type": "date",
+            "#defaults_loaded": true
+        }
+    }
+}

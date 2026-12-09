@@ -1,0 +1,152 @@
+{
+ "config": {},
+ "key_value": {
+  "migrate_last_imported": {
+   "rmt_users": "<time>"
+  },
+  "migrate_status": {
+   "rmt_users": 0
+  }
+ },
+ "rows": {
+  "migrate_map_rmt_users": {
+   "added": [
+    {
+     "destid1": 2,
+     "hash": "",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "7ad742edb7e866caa78ced1e4455d2e9cbd8adb2074e7c323d21b4e67732e755",
+     "source_row_status": 0,
+     "sourceid1": 1
+    },
+    {
+     "destid1": 3,
+     "hash": "",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "2d3ec2b0c547e819346e6ae03f881fd9f5c978ff3cbe29dfb807d40735e53703",
+     "source_row_status": 0,
+     "sourceid1": 2
+    },
+    {
+     "destid1": null,
+     "hash": "",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "12a042f72cad9a2a8c7715df0c7695d762975f0687d87f5d480725dae1432a6f",
+     "source_row_status": 2,
+     "sourceid1": 3
+    }
+   ],
+   "removed": []
+  },
+  "migrate_message_rmt_users": {
+   "added": [
+    {
+     "level": 4,
+     "message": "rmt_users:roles: No static mapping found for ''unknown'' and no default value provided for destination 'roles'.",
+     "msgid": 1,
+     "source_ids_hash": "12a042f72cad9a2a8c7715df0c7695d762975f0687d87f5d480725dae1432a6f"
+    }
+   ],
+   "removed": []
+  },
+  "user__roles": {
+   "added": [
+    {
+     "bundle": "user",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 2,
+     "langcode": "en",
+     "revision_id": 2,
+     "roles_target_id": "content_editor"
+    },
+    {
+     "bundle": "user",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 3,
+     "langcode": "en",
+     "revision_id": 3,
+     "roles_target_id": "content_editor"
+    },
+    {
+     "bundle": "user",
+     "deleted": 0,
+     "delta": 1,
+     "entity_id": 3,
+     "langcode": "en",
+     "revision_id": 3,
+     "roles_target_id": "administrator"
+    }
+   ],
+   "removed": []
+  },
+  "users": {
+   "added": [
+    {
+     "langcode": "en",
+     "uid": 2,
+     "uuid": "<uuid>"
+    },
+    {
+     "langcode": "en",
+     "uid": 3,
+     "uuid": "<uuid>"
+    }
+   ],
+   "removed": []
+  },
+  "users_field_data": {
+   "added": [
+    {
+     "access": 0,
+     "changed": 1767225600,
+     "created": 1740823200,
+     "default_langcode": 1,
+     "init": "alice@example.com",
+     "langcode": "en",
+     "login": 0,
+     "mail": "alice@example.com",
+     "name": "alice",
+     "pass": "$2y$10$abcdefghijklmnopqrstuuJ8Y1c0YQxAq0Ll2a0O7JdQ3u7e0pE1y",
+     "preferred_admin_langcode": null,
+     "preferred_langcode": "en",
+     "status": 1,
+     "timezone": "Europe/Berlin",
+     "uid": 2
+    },
+    {
+     "access": 0,
+     "changed": 1767225600,
+     "created": 1740915000,
+     "default_langcode": 1,
+     "init": "bob@example.com",
+     "langcode": "en",
+     "login": 0,
+     "mail": "bob@example.com",
+     "name": "bob",
+     "pass": "$2y$10$zyxwvutsrqponmlkjihgfeuJ8Y1c0YQxAq0Ll2a0O7JdQ3u7e0pE1y",
+     "preferred_admin_langcode": null,
+     "preferred_langcode": "en",
+     "status": 0,
+     "timezone": "UTC",
+     "uid": 3
+    }
+   ],
+   "removed": []
+  }
+ },
+ "tables": {
+  "migrate_map_rmt_users": {
+   "after": "CREATE TABLE `migrate_map_rmt_users` (\n  `source_ids_hash` varchar(64) NOT NULL COMMENT 'Hash of source ids. Used as primary key',\n  `sourceid1` int NOT NULL,\n  `destid1` int unsigned DEFAULT NULL,\n  `source_row_status` tinyint unsigned NOT NULL DEFAULT '0' COMMENT 'Indicates current status of the source row',\n  `rollback_action` tinyint unsigned NOT NULL DEFAULT '0' COMMENT 'Flag indicating what to do for this item on rollback',\n  `last_imported` bigint unsigned NOT NULL DEFAULT '0' COMMENT 'UNIX timestamp of the last time this row was imported',\n  `hash` varchar(64) DEFAULT NULL COMMENT 'Hash of source row data, for detecting changes',\n  PRIMARY KEY (`source_ids_hash`),\n  KEY `source` (`sourceid1`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Mappings from source identifier value(s) to destination…'",
+   "before": null
+  },
+  "migrate_message_rmt_users": {
+   "after": "CREATE TABLE `migrate_message_rmt_users` (\n  `msgid` int unsigned NOT NULL AUTO_INCREMENT,\n  `source_ids_hash` varchar(64) NOT NULL COMMENT 'Hash of source ids. Used as primary key',\n  `level` int unsigned NOT NULL DEFAULT '1',\n  `message` mediumtext NOT NULL,\n  PRIMARY KEY (`msgid`),\n  KEY `source_ids_hash` (`source_ids_hash`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Messages generated during a migration process'",
+   "before": null
+  }
+ }
+}

@@ -1,0 +1,4 @@
+{#- Rupal Front: a user (the account page, and the author picture of nodes
+    and comments in the `compact` view mode). Nothing for an empty view. -#}
+{% set body = content|render %}
+{% if body|trim %}<article{{ attributes.addClass('r-profile', 'r-profile--' ~ elements['#view_mode']|default('full')|clean_class) }}>{{ body }}</article>{% endif %}

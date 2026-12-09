@@ -1,0 +1,15 @@
+{#- Rupal Admin: the node form in two columns. The main column has the
+    fields and the actions; the side column has `advanced` (last saved,
+    author, revision log, the published toggle, then the menu, path,
+    authoring and promotion details), which the node form alter of the theme
+    makes a container (crates/rupal-page/src/theme_form_alters.rs). On wide
+    screens the side column is fixed at the right edge (css/content.css). -#}
+<div class="r-node-form">
+  <div class="r-node-form__main">
+    {{ form|without('advanced', 'footer', 'actions', 'gin_actions', 'default_admin_sidebar', 'default_admin_sidebar_overlay') }}
+    {{ form.actions }}
+  </div>
+  <div class="r-node-form__side">
+    {{ form.advanced }}
+  </div>
+</div>

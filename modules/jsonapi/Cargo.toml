@@ -1,0 +1,39 @@
+[package]
+name = "rupal-module-jsonapi"
+description = "Rupal port of the Drupal core module `jsonapi`, read side: resource types, routes, individual/collection/related/relationship GET responses, sparse fieldsets, filters, sorts, pagination, includes and JSON:API errors."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+rupal-update = { path = "../../crates/rupal-update" }
+inventory = "0.3"
+rupal-access = { path = "../../crates/rupal-access" }
+rupal-cache = { path = "../../crates/rupal-cache", default-features = false }
+rupal-component.workspace = true
+rupal-config = { path = "../../crates/rupal-config" }
+rupal-database = { path = "../../crates/rupal-database" }
+rupal-entity = { path = "../../crates/rupal-entity" }
+rupal-entity-form = { path = "../../crates/rupal-entity-form" }
+rupal-file = { path = "../../crates/rupal-file" }
+rupal-form = { path = "../../crates/rupal-form" }
+rupal-hook = { path = "../../crates/rupal-hook" }
+rupal-kernel = { path = "../../crates/rupal-kernel" }
+rupal-module-file = { path = "../file" }
+rupal-module-filter = { path = "../filter" }
+rupal-module-node = { path = "../node" }
+rupal-module-user = { path = "../user" }
+rupal-module-serialization = { path = "../serialization" }
+rupal-page = { path = "../../crates/rupal-page" }
+rupal-php-compat = { path = "../../crates/rupal-php-compat" }
+rupal-plugin = { path = "../../crates/rupal-plugin" }
+rupal-routing = { path = "../../crates/rupal-routing" }
+rupal-session = { path = "../../crates/rupal-session" }
+rupal-typed-data = { path = "../../crates/rupal-typed-data" }
+serde_json.workspace = true

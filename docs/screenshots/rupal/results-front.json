@@ -1,0 +1,296 @@
+[
+  {
+    "id": "50",
+    "name": "front-page",
+    "path": "/node",
+    "notes": "Front page: the promoted_content view (10 teasers, pager, feed link), login block in the sidebar.",
+    "file": "50-front-page",
+    "coreRequests": [],
+    "missingTemplates": [],
+    "jsErrors": [],
+    "status": 200,
+    "axe": {
+      "violations": [],
+      "passes": 28
+    },
+    "axeMobile": {
+      "violations": [],
+      "passes": 29
+    },
+    "axeDark": {
+      "violations": [],
+      "passes": 28
+    }
+  },
+  {
+    "id": "51",
+    "name": "front-page-2",
+    "path": "/node?page=1",
+    "notes": "Second page of the front page (pager).",
+    "file": "51-front-page-2",
+    "coreRequests": [],
+    "missingTemplates": [],
+    "jsErrors": [],
+    "status": 200,
+    "axe": {
+      "violations": [],
+      "passes": 28
+    },
+    "axeMobile": {
+      "violations": [],
+      "passes": 29
+    },
+    "axeDark": {
+      "violations": [],
+      "passes": 28
+    }
+  },
+  {
+    "id": "--",
+    "name": "rss",
+    "path": "/rss.xml",
+    "status": 200,
+    "notes": "RSS feed of the front page view: application/rss+xml; charset=utf-8, 10 items (not a theme page; no screenshot).",
+    "file": null,
+    "coreRequests": [],
+    "missingTemplates": []
+  },
+  {
+    "id": "52",
+    "name": "article-anonymous",
+    "path": "/node/15",
+    "notes": "Article as an anonymous visitor: responsive picture, body, category, topics, tags, the comment thread; no comment form (standard lets only authenticated users post).",
+    "file": "52-article-anonymous",
+    "coreRequests": [],
+    "missingTemplates": [],
+    "jsErrors": [],
+    "status": 200,
+    "axe": {
+      "violations": [],
+      "passes": 28
+    },
+    "axeMobile": {
+      "violations": [],
+      "passes": 29
+    },
+    "axeDark": {
+      "violations": [],
+      "passes": 28
+    }
+  },
+  {
+    "id": "53",
+    "name": "tag-page",
+    "path": "/taxonomy/term/1",
+    "notes": "Taxonomy term page: the taxonomy_term view (teasers of the tag, feed link).",
+    "file": "53-tag-page",
+    "coreRequests": [],
+    "missingTemplates": [],
+    "jsErrors": [],
+    "status": 200,
+    "axe": {
+      "violations": [],
+      "passes": 28
+    },
+    "axeMobile": {
+      "violations": [],
+      "passes": 29
+    },
+    "axeDark": {
+      "violations": [],
+      "passes": 28
+    }
+  },
+  {
+    "id": "54",
+    "name": "basic-page",
+    "path": "/node/16",
+    "notes": "Basic page (no author line), linked from the main menu (\"About\").",
+    "file": "54-basic-page",
+    "coreRequests": [],
+    "missingTemplates": [],
+    "jsErrors": [],
+    "status": 200,
+    "axe": {
+      "violations": [],
+      "passes": 26
+    },
+    "axeMobile": {
+      "violations": [],
+      "passes": 27
+    },
+    "axeDark": {
+      "violations": [],
+      "passes": 26
+    }
+  },
+  {
+    "id": "55",
+    "name": "not-found",
+    "path": "/this-page-does-not-exist",
+    "notes": "404 page in rupal_front.",
+    "file": "55-not-found",
+    "coreRequests": [],
+    "missingTemplates": [],
+    "jsErrors": [
+      "light: Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "mobile: Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "dark: Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "status": 404,
+    "axe": {
+      "violations": [],
+      "passes": 26
+    },
+    "axeMobile": {
+      "violations": [],
+      "passes": 27
+    },
+    "axeDark": {
+      "violations": [],
+      "passes": 26
+    }
+  },
+  {
+    "id": "56",
+    "name": "access-denied",
+    "path": "/admin",
+    "notes": "403 page in rupal_front for an anonymous visitor.",
+    "file": "56-access-denied",
+    "coreRequests": [],
+    "missingTemplates": [],
+    "jsErrors": [
+      "light: Failed to load resource: the server responded with a status of 403 (Forbidden)",
+      "mobile: Failed to load resource: the server responded with a status of 403 (Forbidden)",
+      "dark: Failed to load resource: the server responded with a status of 403 (Forbidden)"
+    ],
+    "status": 403,
+    "axe": {
+      "violations": [],
+      "passes": 26
+    },
+    "axeMobile": {
+      "violations": [],
+      "passes": 27
+    },
+    "axeDark": {
+      "violations": [],
+      "passes": 26
+    }
+  },
+  {
+    "id": "57",
+    "name": "mobile-menu-open",
+    "path": "/node",
+    "notes": "The mobile menu opened through the \"Menu\" button (mobile screenshot); the desktop and dark ones show the header.",
+    "file": "57-mobile-menu-open",
+    "coreRequests": [],
+    "missingTemplates": [],
+    "jsErrors": [],
+    "status": 200,
+    "axe": {
+      "violations": [],
+      "passes": 28
+    },
+    "axeMobile": {
+      "violations": [],
+      "passes": 29
+    },
+    "axeDark": {
+      "violations": [],
+      "passes": 28
+    }
+  },
+  {
+    "id": "58",
+    "name": "front-page-reader",
+    "path": "/node",
+    "notes": "Front page after logging in through the login block (account menu: My account, Log out; no login block); viewport screenshots.",
+    "file": "58-front-page-reader",
+    "coreRequests": [],
+    "missingTemplates": [],
+    "jsErrors": [],
+    "status": 200,
+    "axe": {
+      "violations": [],
+      "passes": 24
+    },
+    "axeMobile": {
+      "violations": [],
+      "passes": 25
+    },
+    "axeDark": {
+      "violations": [],
+      "passes": 24
+    }
+  },
+  {
+    "id": "59",
+    "name": "article-comment-form",
+    "path": "/node/15",
+    "notes": "Article for an authenticated user: the comment thread and the \"Add new comment\" form.",
+    "file": "59-article-comment-form",
+    "coreRequests": [],
+    "missingTemplates": [],
+    "jsErrors": [],
+    "status": 200,
+    "axe": {
+      "violations": [],
+      "passes": 30
+    },
+    "axeMobile": {
+      "violations": [],
+      "passes": 30
+    },
+    "axeDark": {
+      "violations": [],
+      "passes": 30
+    }
+  },
+  {
+    "id": "60",
+    "name": "comment-reply-form",
+    "path": "/comment/reply/node/15/comment/1",
+    "notes": "The reply page: the comment being answered and the reply form.",
+    "file": "60-comment-reply-form",
+    "coreRequests": [],
+    "missingTemplates": [],
+    "jsErrors": [],
+    "status": 200,
+    "axe": {
+      "violations": [],
+      "passes": 29
+    },
+    "axeMobile": {
+      "violations": [],
+      "passes": 29
+    },
+    "axeDark": {
+      "violations": [],
+      "passes": 29
+    }
+  },
+  {
+    "id": "61",
+    "name": "article-thread",
+    "path": "/node/15",
+    "notes": "The article after the comment and the reply: threaded comments (1 indented).",
+    "file": "61-article-thread",
+    "coreRequests": [],
+    "missingTemplates": [],
+    "jsErrors": [],
+    "status": 200,
+    "axe": {
+      "violations": [],
+      "passes": 30
+    },
+    "axeMobile": {
+      "violations": [],
+      "passes": 30
+    },
+    "axeDark": {
+      "violations": [],
+      "passes": 30
+    }
+  }
+]

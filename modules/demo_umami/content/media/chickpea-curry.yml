@@ -1,0 +1,34 @@
+_meta:
+  version: '1.0'
+  entity_type: 'media'
+  uuid: '8ca026a8-2907-5bf0-803d-2e3e8c7b1667'
+  bundle: 'image'
+  default_langcode: 'en'
+  depends:
+    7e27c099-ef71-5f6d-8534-6daf825ab181: 'file'
+default:
+  name:
+    -
+      value: 'A plate of chickpea curry in a red tomato sauce with a bowl of rice'
+  status:
+    -
+      value: true
+  field_media_image:
+    -
+      entity: '7e27c099-ef71-5f6d-8534-6daf825ab181'
+      alt: 'A plate of chickpea curry in a red tomato sauce with a bowl of rice'
+      title: ''
+      width: 1200
+      height: 800
+translations:
+  es:
+    name:
+      -
+        value: 'Un plato de curry de garbanzos en salsa de tomate con un cuenco de arroz'
+    field_media_image:
+      -
+        entity: '7e27c099-ef71-5f6d-8534-6daf825ab181'
+        alt: 'Un plato de curry de garbanzos en salsa de tomate con un cuenco de arroz'
+        title: ''
+        width: 1200
+        height: 800

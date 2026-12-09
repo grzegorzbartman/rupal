@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<project xmlns:dc="http://purl.org/dc/elements/1.1/">
+<title>Rupal</title>
+<short_name>rupal</short_name>
+<dc:creator>Rupal</dc:creator>
+<type>project_core</type>
+<supported_branches>0.0.,0.1.</supported_branches>
+<project_status>published</project_status>
+<link>https://rupal.example/project/rupal</link>
+<terms><term><name>Projects</name><value>Rupal</value></term><term><name>Maintenance status</name><value>Actively maintained</value></term></terms>
+<releases>
+<release><name>rupal 0.1.0</name><version>0.1.0</version><tag>0.1.0</tag><status>published</status><release_link>https://rupal.example/project/rupal/releases/0.1.0</release_link><download_link>https://rupal.example/files/rupal-0.1.0.tar.gz</download_link><date>1796400000</date><files><file><url>https://rupal.example/files/rupal-0.1.0.tar.gz</url><archive_type>tar.gz</archive_type><size>1</size><filedate>1796400000</filedate></file></files><terms><term><name>Release type</name><value>New features</value></term></terms></release>
+<release><name>rupal 0.0.1</name><version>0.0.1</version><tag>0.0.1</tag><status>published</status><release_link>https://rupal.example/project/rupal/releases/0.0.1</release_link><download_link>https://rupal.example/files/rupal-0.0.1.tar.gz</download_link><date>1767225600</date><files><file><url>https://rupal.example/files/rupal-0.0.1.tar.gz</url><archive_type>tar.gz</archive_type><size>1</size><filedate>1767225600</filedate></file></files><terms><term><name>Release type</name><value>New features</value></term></terms></release>
+</releases>
+</project>

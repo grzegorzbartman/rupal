@@ -1,0 +1,14 @@
+# The workspaces UI on the workspaces scratch site
+# (parity/journeys/workspaces/scratch.sh), in Live.
+name: workspaces-admin
+user: admin
+requests:
+  - GET /admin/config/workflow/workspaces
+  - GET /admin/config/workflow/workspaces/add
+  - GET /admin/config/workflow/workspaces/manage/stage
+  - GET /admin/config/workflow/workspaces/manage/stage/edit
+  - GET /admin/config/workflow/workspaces/manage/stage/activate
+  - GET /admin/config/workflow/workspaces/manage/stage/publish
+  - GET /admin/config/workflow/workspaces/switch-to-live
+  - GET /admin/config/workflow
+  - GET /admin/content

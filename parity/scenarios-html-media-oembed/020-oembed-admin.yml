@@ -1,0 +1,5 @@
+# As 010-oembed-anonymous.yml, logged in as admin (contextual links).
+name: oembed-admin
+user: admin
+requests:
+  - GET /oembed-node

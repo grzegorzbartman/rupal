@@ -1,0 +1,21 @@
+# The `content` view as admin (docs/guides/modules/views.md).
+# Compare the <main> element (`parity/journeys/node/capture.py` with the
+# real login form; mask `js-view-dom-id-<64 hex>`): exposed filters, the
+# table with click sort, the bulk form, the empty table.
+name: views-admin
+user: admin
+requests:
+  - GET /admin/content
+  - GET /admin/content?title=PHP&type=All&status=All
+  - GET /admin/content?order=title&sort=asc
+  - GET /admin/content?order=status&sort=desc&status=1
+  - GET /admin/content?type=article&order=changed&sort=asc
+  - GET /admin/content?status=2
+# The `user_admin_people` view: exposed filters
+# (combine, grouped status, roles, permissions with one optgroup per module),
+# the user fields, the bulk form with the user actions. Relative times
+# ("Member for", "Last access") are masked by the harness.
+  - GET /admin/people
+  - GET /admin/people?user=adm&status=1&role=administrator&permission=administer+nodes
+  - GET /admin/people?user=zzz&status=All&role=All&permission=All
+  - GET /admin/people?order=name&sort=asc&permission=access+content

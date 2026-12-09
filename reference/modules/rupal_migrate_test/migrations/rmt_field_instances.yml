@@ -1,0 +1,50 @@
+id: rmt_field_instances
+label: 'RMT fields'
+migration_tags:
+  - rmt_structure
+source:
+  plugin: embedded_data
+  data_rows:
+    -
+      bundle: rmt_recipe
+      name: field_rmt_note
+      label: Note
+      required: true
+      description: 'A short note.'
+    -
+      bundle: rmt_event
+      name: field_rmt_note
+      label: 'Event note'
+    -
+      bundle: rmt_recipe
+      name: field_rmt_count
+      label: Servings
+      settings:
+        min: 1
+        max: 12
+        suffix: ' servings'
+    -
+      bundle: rmt_event
+      name: field_rmt_missing
+      label: Missing
+  ids:
+    bundle:
+      type: string
+    name:
+      type: string
+  constants:
+    entity_type: node
+process:
+  entity_type: constants/entity_type
+  bundle: bundle
+  field_name: name
+  label: label
+  required: required
+  description: description
+  settings: settings
+destination:
+  plugin: 'entity:field_config'
+migration_dependencies:
+  required:
+    - rmt_node_types
+    - rmt_field_storages

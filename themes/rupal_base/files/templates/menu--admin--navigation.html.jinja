@@ -1,0 +1,20 @@
+{#- The administration menu in the Navigation sidebar. `items` holds the top item ("Administration"); its children are
+    the sidebar items, "Help" goes to the end group at the bottom. When the
+    `content` menu block comes first in the region (the navigation module is
+    installed), css/sidebar.css hides "Content" here: that block has it.
+    Macros: navigation-macros.html.jinja; behavior: js/sidebar.js. -#}
+{% import "navigation-macros.html.jinja" as nav %}
+{% set ns = namespace(children={}) %}
+{% for key, top in items|items %}
+  {% set ns.children = top.below if top.below else {key: top} %}
+{% endfor %}
+<ul class="r-nav__list r-nav__list--admin">
+  {% for key, item in ns.children|items %}
+    {% if key != 'help.main' %}{{ nav.entry(key, item) }}{% endif %}
+  {% endfor %}
+</ul>
+{% if 'help.main' in ns.children %}
+  <ul class="r-nav__list r-nav__list--end">
+    {{ nav.entry('help.main', ns.children['help.main']) }}
+  </ul>
+{% endif %}

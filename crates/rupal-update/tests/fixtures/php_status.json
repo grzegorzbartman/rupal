@@ -1,0 +1,92 @@
+{
+    "system_update_12000": {
+        "module": "system",
+        "update_id": 12000,
+        "description": "12000 - Remove the deprecated sequences table.",
+        "type": "hook_update_n"
+    },
+    "system_update_12001": {
+        "module": "system",
+        "update_id": 12001,
+        "description": "12001 - Equivalent update to 11102.",
+        "type": "hook_update_n"
+    },
+    "system_update_12002": {
+        "module": "system",
+        "update_id": 12002,
+        "description": "12002 - Install new design token entity type.",
+        "type": "hook_update_n"
+    },
+    "text_update_11001": {
+        "module": "text",
+        "update_id": 11001,
+        "description": "11001 - Install text_with_summary module.",
+        "type": "hook_update_n"
+    },
+    "block-post-remove_syndicate_blocks": {
+        "module": "block",
+        "update_id": "remove_syndicate_blocks",
+        "description": "Delete blocks placed using the removed Syndicate block plugin.",
+        "type": "post-update"
+    },
+    "field-post-clear_purge_batch_size": {
+        "module": "field",
+        "update_id": "clear_purge_batch_size",
+        "description": "Removes the purge_batch_size config.",
+        "type": "post-update"
+    },
+    "filter-post-sort_allowed_html": {
+        "module": "filter",
+        "update_id": "sort_allowed_html",
+        "description": "Sort allowed_html config in filter formats.",
+        "type": "post-update"
+    },
+    "system-post-clear_admin_compact_mode_config": {
+        "module": "system",
+        "update_id": "clear_admin_compact_mode_config",
+        "description": "Remove the admin_compact_mode config.",
+        "type": "post-update"
+    },
+    "system-post-mark_installation_finished": {
+        "module": "system",
+        "update_id": "mark_installation_finished",
+        "description": "Mark the installation as finished on sites with incomplete install state.",
+        "type": "post-update"
+    },
+    "system-post-migrate_compress_setting": {
+        "module": "system",
+        "update_id": "migrate_compress_setting",
+        "description": "Migrate to new compress setting.",
+        "type": "post-update"
+    },
+    "system-post-remove_non_admin_routes_state": {
+        "module": "system",
+        "update_id": "remove_non_admin_routes_state",
+        "description": "Remove non-admin routes state key.",
+        "type": "post-update"
+    },
+    "text-post-update_field_storage_dependencies": {
+        "module": "text",
+        "update_id": "update_field_storage_dependencies",
+        "description": "Update field storage dependencies after text_with_summary install.",
+        "type": "post-update"
+    },
+    "text-post-update_view_dependencies": {
+        "module": "text",
+        "update_id": "update_view_dependencies",
+        "description": "Update view dependencies after text_with_summary install.",
+        "type": "post-update"
+    },
+    "update-post-clear_disk_cache_again": {
+        "module": "update",
+        "update_id": "clear_disk_cache_again",
+        "description": "Removes the legacy 'Update Manager' disk cache (again).",
+        "type": "post-update"
+    },
+    "user-post-add_created_to_display": {
+        "module": "user",
+        "update_id": "add_created_to_display",
+        "description": "Add hidden 'created' field to user entity view displays.",
+        "type": "post-update"
+    }
+}

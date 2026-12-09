@@ -1,0 +1,27 @@
+[package]
+name = "rupal-module-basic-auth"
+description = "Rupal port of the Drupal core module `basic_auth`: the HTTP Basic authentication provider with its flood control and challenge."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+base64 = "0.22"
+inventory = "0.3"
+rupal-component.workspace = true
+rupal-database = { path = "../../crates/rupal-database" }
+rupal-hook = { path = "../../crates/rupal-hook" }
+rupal-keyvalue = { path = "../../crates/rupal-keyvalue" }
+rupal-php-compat = { path = "../../crates/rupal-php-compat" }
+rupal-page = { path = "../../crates/rupal-page" }
+rupal-password = { path = "../../crates/rupal-password" }
+rupal-session = { path = "../../crates/rupal-session" }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }

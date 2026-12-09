@@ -1,0 +1,9 @@
+{#- Rupal Admin: the status of the people list as a marker ("Active" green,
+    "Blocked" grey). The content list's status uses this template too.
+    `field.is_published` is the row's status (modules/views). -#}
+{%- if field.is_published is defined -%}
+  {%- set on = field.is_published -%}
+{%- else -%}
+  {%- set on = output|striptags|trim in ['Active'|t, 'Published'|t] -%}
+{%- endif -%}
+<span class="r-marker{{ ' r-marker--on' if on }}">{{ output }}</span>

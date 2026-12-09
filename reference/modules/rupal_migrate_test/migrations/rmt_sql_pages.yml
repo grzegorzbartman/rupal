@@ -1,0 +1,29 @@
+id: rmt_sql_pages
+label: 'RMT pages from SQL (high water)'
+migration_tags:
+  - rmt
+source:
+  plugin: rmt_sql
+  key: default
+  kind: page
+  high_water_property:
+    name: changed
+    alias: s
+  constants:
+    type: page
+process:
+  type: constants/type
+  title: title
+  body/value: body
+  body/format:
+    plugin: default_value
+    default_value: plain_text
+  changed: changed
+  sticky:
+    plugin: static_map
+    source: title_length
+    map:
+      5: 1
+    default_value: 0
+destination:
+  plugin: 'entity:node'

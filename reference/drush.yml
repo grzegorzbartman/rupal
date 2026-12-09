@@ -1,0 +1,13 @@
+# Drush config for the PHP reference site.
+# scripts/env-up.sh copies this file to /home/dev/rupal-ref/drush/drush.yml.
+#
+# The MariaDB 11 client in the DDEV web container verifies the TLS certificate
+# of the MySQL 8.0 server, which is self-signed: `drush sql:query` fails with
+# "ERROR 2026 (HY000): TLS/SSL error: self-signed certificate in certificate chain".
+# Drush passes --defaults-file to the client, so the [client-mariadb] setting in
+# ~/.my.cnf is not read. Skip the check for all sql:* commands.
+command:
+  sql:
+    options:
+      extra: '--skip-ssl-verify-server-cert'
+      extra-dump: '--skip-ssl-verify-server-cert --no-tablespaces'

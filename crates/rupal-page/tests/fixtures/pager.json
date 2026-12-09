@@ -1,0 +1,640 @@
+[
+    {
+        "total": 100,
+        "limit": 10,
+        "query": "",
+        "quantity": 9,
+        "element": 0,
+        "current_page": 0,
+        "total_pages": 10,
+        "items": {
+            "pages": {
+                "1": {
+                    "href": "?page=0",
+                    "attributes": " aria-current=\"page\""
+                },
+                "2": {
+                    "href": "?page=1",
+                    "attributes": ""
+                },
+                "3": {
+                    "href": "?page=2",
+                    "attributes": ""
+                },
+                "4": {
+                    "href": "?page=3",
+                    "attributes": ""
+                },
+                "5": {
+                    "href": "?page=4",
+                    "attributes": ""
+                },
+                "6": {
+                    "href": "?page=5",
+                    "attributes": ""
+                },
+                "7": {
+                    "href": "?page=6",
+                    "attributes": ""
+                },
+                "8": {
+                    "href": "?page=7",
+                    "attributes": ""
+                },
+                "9": {
+                    "href": "?page=8",
+                    "attributes": ""
+                }
+            },
+            "next": {
+                "href": "?page=1"
+            },
+            "last": {
+                "href": "?page=9"
+            }
+        },
+        "current": 1,
+        "ellipses": {
+            "next": true
+        }
+    },
+    {
+        "total": 100,
+        "limit": 10,
+        "query": "page=3",
+        "quantity": 9,
+        "element": 0,
+        "current_page": 3,
+        "total_pages": 10,
+        "items": {
+            "first": {
+                "href": "?page=0"
+            },
+            "previous": {
+                "href": "?page=2"
+            },
+            "pages": {
+                "1": {
+                    "href": "?page=0",
+                    "attributes": ""
+                },
+                "2": {
+                    "href": "?page=1",
+                    "attributes": ""
+                },
+                "3": {
+                    "href": "?page=2",
+                    "attributes": ""
+                },
+                "4": {
+                    "href": "?page=3",
+                    "attributes": " aria-current=\"page\""
+                },
+                "5": {
+                    "href": "?page=4",
+                    "attributes": ""
+                },
+                "6": {
+                    "href": "?page=5",
+                    "attributes": ""
+                },
+                "7": {
+                    "href": "?page=6",
+                    "attributes": ""
+                },
+                "8": {
+                    "href": "?page=7",
+                    "attributes": ""
+                },
+                "9": {
+                    "href": "?page=8",
+                    "attributes": ""
+                }
+            },
+            "next": {
+                "href": "?page=4"
+            },
+            "last": {
+                "href": "?page=9"
+            }
+        },
+        "current": 4,
+        "ellipses": {
+            "next": true
+        }
+    },
+    {
+        "total": 100,
+        "limit": 10,
+        "query": "page=9",
+        "quantity": 9,
+        "element": 0,
+        "current_page": 9,
+        "total_pages": 10,
+        "items": {
+            "first": {
+                "href": "?page=0"
+            },
+            "previous": {
+                "href": "?page=8"
+            },
+            "pages": {
+                "2": {
+                    "href": "?page=1",
+                    "attributes": ""
+                },
+                "3": {
+                    "href": "?page=2",
+                    "attributes": ""
+                },
+                "4": {
+                    "href": "?page=3",
+                    "attributes": ""
+                },
+                "5": {
+                    "href": "?page=4",
+                    "attributes": ""
+                },
+                "6": {
+                    "href": "?page=5",
+                    "attributes": ""
+                },
+                "7": {
+                    "href": "?page=6",
+                    "attributes": ""
+                },
+                "8": {
+                    "href": "?page=7",
+                    "attributes": ""
+                },
+                "9": {
+                    "href": "?page=8",
+                    "attributes": ""
+                },
+                "10": {
+                    "href": "?page=9",
+                    "attributes": " aria-current=\"page\""
+                }
+            }
+        },
+        "current": 10,
+        "ellipses": {
+            "previous": true
+        }
+    },
+    {
+        "total": 100,
+        "limit": 10,
+        "query": "page=99",
+        "quantity": 9,
+        "element": 0,
+        "current_page": 9,
+        "total_pages": 10,
+        "items": {
+            "first": {
+                "href": "?page=0"
+            },
+            "previous": {
+                "href": "?page=8"
+            },
+            "pages": {
+                "2": {
+                    "href": "?page=1",
+                    "attributes": ""
+                },
+                "3": {
+                    "href": "?page=2",
+                    "attributes": ""
+                },
+                "4": {
+                    "href": "?page=3",
+                    "attributes": ""
+                },
+                "5": {
+                    "href": "?page=4",
+                    "attributes": ""
+                },
+                "6": {
+                    "href": "?page=5",
+                    "attributes": ""
+                },
+                "7": {
+                    "href": "?page=6",
+                    "attributes": ""
+                },
+                "8": {
+                    "href": "?page=7",
+                    "attributes": ""
+                },
+                "9": {
+                    "href": "?page=8",
+                    "attributes": ""
+                },
+                "10": {
+                    "href": "?page=9",
+                    "attributes": " aria-current=\"page\""
+                }
+            }
+        },
+        "current": 10,
+        "ellipses": {
+            "previous": true
+        }
+    },
+    {
+        "total": 100,
+        "limit": 10,
+        "query": "page=-2",
+        "quantity": 9,
+        "element": 0,
+        "current_page": 0,
+        "total_pages": 10,
+        "items": {
+            "pages": {
+                "1": {
+                    "href": "?page=0",
+                    "attributes": " aria-current=\"page\""
+                },
+                "2": {
+                    "href": "?page=1",
+                    "attributes": ""
+                },
+                "3": {
+                    "href": "?page=2",
+                    "attributes": ""
+                },
+                "4": {
+                    "href": "?page=3",
+                    "attributes": ""
+                },
+                "5": {
+                    "href": "?page=4",
+                    "attributes": ""
+                },
+                "6": {
+                    "href": "?page=5",
+                    "attributes": ""
+                },
+                "7": {
+                    "href": "?page=6",
+                    "attributes": ""
+                },
+                "8": {
+                    "href": "?page=7",
+                    "attributes": ""
+                },
+                "9": {
+                    "href": "?page=8",
+                    "attributes": ""
+                }
+            },
+            "next": {
+                "href": "?page=1"
+            },
+            "last": {
+                "href": "?page=9"
+            }
+        },
+        "current": 1,
+        "ellipses": {
+            "next": true
+        }
+    },
+    {
+        "total": 5,
+        "limit": 10,
+        "query": "",
+        "quantity": 9,
+        "element": 0,
+        "current_page": 0,
+        "total_pages": 1,
+        "items": [],
+        "current": null,
+        "ellipses": []
+    },
+    {
+        "total": 1000,
+        "limit": 10,
+        "query": "page=50",
+        "quantity": 9,
+        "element": 0,
+        "current_page": 50,
+        "total_pages": 100,
+        "items": {
+            "first": {
+                "href": "?page=0"
+            },
+            "previous": {
+                "href": "?page=49"
+            },
+            "pages": {
+                "47": {
+                    "href": "?page=46",
+                    "attributes": ""
+                },
+                "48": {
+                    "href": "?page=47",
+                    "attributes": ""
+                },
+                "49": {
+                    "href": "?page=48",
+                    "attributes": ""
+                },
+                "50": {
+                    "href": "?page=49",
+                    "attributes": ""
+                },
+                "51": {
+                    "href": "?page=50",
+                    "attributes": " aria-current=\"page\""
+                },
+                "52": {
+                    "href": "?page=51",
+                    "attributes": ""
+                },
+                "53": {
+                    "href": "?page=52",
+                    "attributes": ""
+                },
+                "54": {
+                    "href": "?page=53",
+                    "attributes": ""
+                },
+                "55": {
+                    "href": "?page=54",
+                    "attributes": ""
+                }
+            },
+            "next": {
+                "href": "?page=51"
+            },
+            "last": {
+                "href": "?page=99"
+            }
+        },
+        "current": 51,
+        "ellipses": {
+            "previous": true,
+            "next": true
+        }
+    },
+    {
+        "total": 1000,
+        "limit": 10,
+        "query": "page=50",
+        "quantity": 5,
+        "element": 0,
+        "current_page": 50,
+        "total_pages": 100,
+        "items": {
+            "first": {
+                "href": "?page=0"
+            },
+            "previous": {
+                "href": "?page=49"
+            },
+            "pages": {
+                "49": {
+                    "href": "?page=48",
+                    "attributes": ""
+                },
+                "50": {
+                    "href": "?page=49",
+                    "attributes": ""
+                },
+                "51": {
+                    "href": "?page=50",
+                    "attributes": " aria-current=\"page\""
+                },
+                "52": {
+                    "href": "?page=51",
+                    "attributes": ""
+                },
+                "53": {
+                    "href": "?page=52",
+                    "attributes": ""
+                }
+            },
+            "next": {
+                "href": "?page=51"
+            },
+            "last": {
+                "href": "?page=99"
+            }
+        },
+        "current": 51,
+        "ellipses": {
+            "previous": true,
+            "next": true
+        }
+    },
+    {
+        "total": 1000,
+        "limit": 10,
+        "query": "page=50&x=y",
+        "quantity": 9,
+        "element": 0,
+        "current_page": 50,
+        "total_pages": 100,
+        "items": {
+            "first": {
+                "href": "?x=y&page=0"
+            },
+            "previous": {
+                "href": "?x=y&page=49"
+            },
+            "pages": {
+                "47": {
+                    "href": "?x=y&page=46",
+                    "attributes": ""
+                },
+                "48": {
+                    "href": "?x=y&page=47",
+                    "attributes": ""
+                },
+                "49": {
+                    "href": "?x=y&page=48",
+                    "attributes": ""
+                },
+                "50": {
+                    "href": "?x=y&page=49",
+                    "attributes": ""
+                },
+                "51": {
+                    "href": "?x=y&page=50",
+                    "attributes": " aria-current=\"page\""
+                },
+                "52": {
+                    "href": "?x=y&page=51",
+                    "attributes": ""
+                },
+                "53": {
+                    "href": "?x=y&page=52",
+                    "attributes": ""
+                },
+                "54": {
+                    "href": "?x=y&page=53",
+                    "attributes": ""
+                },
+                "55": {
+                    "href": "?x=y&page=54",
+                    "attributes": ""
+                }
+            },
+            "next": {
+                "href": "?x=y&page=51"
+            },
+            "last": {
+                "href": "?x=y&page=99"
+            }
+        },
+        "current": 51,
+        "ellipses": {
+            "previous": true,
+            "next": true
+        }
+    },
+    {
+        "total": 30,
+        "limit": 10,
+        "query": "page=1,2",
+        "quantity": 9,
+        "element": 1,
+        "current_page": 2,
+        "total_pages": 3,
+        "items": {
+            "first": {
+                "href": "?page=1%2C0"
+            },
+            "previous": {
+                "href": "?page=1%2C1"
+            },
+            "pages": {
+                "1": {
+                    "href": "?page=1%2C0",
+                    "attributes": ""
+                },
+                "2": {
+                    "href": "?page=1%2C1",
+                    "attributes": ""
+                },
+                "3": {
+                    "href": "?page=1%2C2",
+                    "attributes": " aria-current=\"page\""
+                }
+            }
+        },
+        "current": 3,
+        "ellipses": []
+    },
+    {
+        "total": 30,
+        "limit": 7,
+        "query": "page=2",
+        "quantity": 4,
+        "element": 0,
+        "current_page": 2,
+        "total_pages": 5,
+        "items": {
+            "first": {
+                "href": "?page=0"
+            },
+            "previous": {
+                "href": "?page=1"
+            },
+            "pages": {
+                "2": {
+                    "href": "?page=1",
+                    "attributes": ""
+                },
+                "3": {
+                    "href": "?page=2",
+                    "attributes": " aria-current=\"page\""
+                },
+                "4": {
+                    "href": "?page=3",
+                    "attributes": ""
+                },
+                "5": {
+                    "href": "?page=4",
+                    "attributes": ""
+                }
+            },
+            "next": {
+                "href": "?page=3"
+            },
+            "last": {
+                "href": "?page=4"
+            }
+        },
+        "current": 3,
+        "ellipses": {
+            "previous": true
+        }
+    },
+    {
+        "total": 95,
+        "limit": 10,
+        "query": "page=8&sort=asc",
+        "quantity": 9,
+        "element": 0,
+        "current_page": 8,
+        "total_pages": 10,
+        "items": {
+            "first": {
+                "href": "?sort=asc&page=0"
+            },
+            "previous": {
+                "href": "?sort=asc&page=7"
+            },
+            "pages": {
+                "2": {
+                    "href": "?sort=asc&page=1",
+                    "attributes": ""
+                },
+                "3": {
+                    "href": "?sort=asc&page=2",
+                    "attributes": ""
+                },
+                "4": {
+                    "href": "?sort=asc&page=3",
+                    "attributes": ""
+                },
+                "5": {
+                    "href": "?sort=asc&page=4",
+                    "attributes": ""
+                },
+                "6": {
+                    "href": "?sort=asc&page=5",
+                    "attributes": ""
+                },
+                "7": {
+                    "href": "?sort=asc&page=6",
+                    "attributes": ""
+                },
+                "8": {
+                    "href": "?sort=asc&page=7",
+                    "attributes": ""
+                },
+                "9": {
+                    "href": "?sort=asc&page=8",
+                    "attributes": " aria-current=\"page\""
+                },
+                "10": {
+                    "href": "?sort=asc&page=9",
+                    "attributes": ""
+                }
+            },
+            "next": {
+                "href": "?sort=asc&page=9"
+            },
+            "last": {
+                "href": "?sort=asc&page=9"
+            }
+        },
+        "current": 9,
+        "ellipses": {
+            "previous": true
+        }
+    }
+]

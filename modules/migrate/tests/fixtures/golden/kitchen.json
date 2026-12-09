@@ -1,0 +1,247 @@
+{
+ "config": {
+  "taxonomy.vocabulary.rmt_colors": "a:9:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:0:{}s:4:\"name\";s:6:\"Colors\";s:3:\"vid\";s:10:\"rmt_colors\";s:11:\"description\";s:39:\"Altered by hook_migration_plugins_alter\";s:6:\"weight\";i:5;s:12:\"new_revision\";b:0;}"
+ },
+ "key_value": {
+  "config.entity.key_store.taxonomy_vocabulary": {
+   "uuid:<uuid>": [
+    "taxonomy.vocabulary.rmt_colors"
+   ]
+  },
+  "migrate_last_imported": {
+   "rmt_kitchen": "<time>",
+   "rmt_vocabulary": "<time>"
+  },
+  "migrate_status": {
+   "rmt_kitchen": 0,
+   "rmt_vocabulary": 0
+  }
+ },
+ "rows": {
+  "migrate_map_rmt_kitchen": {
+   "added": [
+    {
+     "destid1": 1,
+     "hash": "",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "22aec0707e0110b3fba1e3680785820b220926a7fda41e07619b875344c7a261",
+     "source_row_status": 0,
+     "sourceid1": "k1"
+    },
+    {
+     "destid1": 2,
+     "hash": "",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "dedcf59dbeff794f6df3d93df69d88b25a536deedd19cf4882c036bd8482263b",
+     "source_row_status": 0,
+     "sourceid1": "k2"
+    },
+    {
+     "destid1": null,
+     "hash": "",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "d1a76652a131502195b4c5504abe7fa28c4924a669106e68af134b7ba1afa0b6",
+     "source_row_status": 2,
+     "sourceid1": "k3"
+    }
+   ],
+   "removed": []
+  },
+  "migrate_map_rmt_vocabulary": {
+   "added": [
+    {
+     "destid1": "rmt_colors",
+     "hash": "",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "9056fcb3bdff6bde746eaa7c1eed51b9d91c2b08a392bae36b1b770d6c96a7b5",
+     "source_row_status": 0,
+     "sourceid1": "rmt_colors"
+    }
+   ],
+   "removed": []
+  },
+  "migrate_message_rmt_kitchen": {
+   "added": [
+    {
+     "level": 4,
+     "message": "rmt_kitchen:pseudo_opt: The row has no opt.",
+     "msgid": 1,
+     "source_ids_hash": "d1a76652a131502195b4c5504abe7fa28c4924a669106e68af134b7ba1afa0b6"
+    }
+   ],
+   "removed": []
+  },
+  "taxonomy_term__parent": {
+   "added": [
+    {
+     "bundle": "rmt_colors",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 1,
+     "langcode": "en",
+     "parent_target_id": 0,
+     "revision_id": 1
+    },
+    {
+     "bundle": "rmt_colors",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 2,
+     "langcode": "en",
+     "parent_target_id": 0,
+     "revision_id": 2
+    }
+   ],
+   "removed": []
+  },
+  "taxonomy_term_data": {
+   "added": [
+    {
+     "langcode": "en",
+     "revision_id": 1,
+     "tid": 1,
+     "uuid": "<uuid>",
+     "vid": "rmt_colors"
+    },
+    {
+     "langcode": "en",
+     "revision_id": 2,
+     "tid": 2,
+     "uuid": "<uuid>",
+     "vid": "rmt_colors"
+    }
+   ],
+   "removed": []
+  },
+  "taxonomy_term_field_data": {
+   "added": [
+    {
+     "changed": 1767225600,
+     "default_langcode": 1,
+     "description__format": "plain_text",
+     "description__value": "ONE | 5 | First | no-scheme value | [] | CRèME BRûLéE & CO | crème brûlée & co | -- | y | creme_brulee_1",
+     "langcode": "en",
+     "name": "creme_brulee_1",
+     "revision_id": 2,
+     "revision_translation_affected": 1,
+     "status": 1,
+     "tid": 2,
+     "vid": "rmt_colors",
+     "weight": 9
+    },
+    {
+     "changed": 1767225600,
+     "default_langcode": 1,
+     "description__format": "plain_text",
+     "description__value": "RED, GREEN|BLUE | 1-2-3-4 |  | http://example.com/a%20path/%C3%BC?x%3Da%20b&y%3D1#frag%20ment | {\"one\":1,\"two\":2} | CRèME BRûLéE & CO | crème brûlée & co | ababab | x | creme_brulee",
+     "langcode": "en",
+     "name": "creme_brulee",
+     "revision_id": 1,
+     "revision_translation_affected": 1,
+     "status": 1,
+     "tid": 1,
+     "vid": "rmt_colors",
+     "weight": 4
+    }
+   ],
+   "removed": []
+  },
+  "taxonomy_term_field_revision": {
+   "added": [
+    {
+     "changed": 1767225600,
+     "default_langcode": 1,
+     "description__format": "plain_text",
+     "description__value": "ONE | 5 | First | no-scheme value | [] | CRèME BRûLéE & CO | crème brûlée & co | -- | y | creme_brulee_1",
+     "langcode": "en",
+     "name": "creme_brulee_1",
+     "revision_id": 2,
+     "revision_translation_affected": 1,
+     "status": 1,
+     "tid": 2
+    },
+    {
+     "changed": 1767225600,
+     "default_langcode": 1,
+     "description__format": "plain_text",
+     "description__value": "RED, GREEN|BLUE | 1-2-3-4 |  | http://example.com/a%20path/%C3%BC?x%3Da%20b&y%3D1#frag%20ment | {\"one\":1,\"two\":2} | CRèME BRûLéE & CO | crème brûlée & co | ababab | x | creme_brulee",
+     "langcode": "en",
+     "name": "creme_brulee",
+     "revision_id": 1,
+     "revision_translation_affected": 1,
+     "status": 1,
+     "tid": 1
+    }
+   ],
+   "removed": []
+  },
+  "taxonomy_term_revision": {
+   "added": [
+    {
+     "langcode": "en",
+     "revision_created": 1767225600,
+     "revision_default": 1,
+     "revision_id": 1,
+     "revision_log_message": null,
+     "revision_user": null,
+     "tid": 1
+    },
+    {
+     "langcode": "en",
+     "revision_created": 1767225600,
+     "revision_default": 1,
+     "revision_id": 2,
+     "revision_log_message": null,
+     "revision_user": null,
+     "tid": 2
+    }
+   ],
+   "removed": []
+  },
+  "taxonomy_term_revision__parent": {
+   "added": [
+    {
+     "bundle": "rmt_colors",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 1,
+     "langcode": "en",
+     "parent_target_id": 0,
+     "revision_id": 1
+    },
+    {
+     "bundle": "rmt_colors",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 2,
+     "langcode": "en",
+     "parent_target_id": 0,
+     "revision_id": 2
+    }
+   ],
+   "removed": []
+  }
+ },
+ "tables": {
+  "migrate_map_rmt_kitchen": {
+   "after": "CREATE TABLE `migrate_map_rmt_kitchen` (\n  `source_ids_hash` varchar(64) NOT NULL COMMENT 'Hash of source ids. Used as primary key',\n  `sourceid1` varchar(255) NOT NULL,\n  `destid1` int unsigned DEFAULT NULL,\n  `source_row_status` tinyint unsigned NOT NULL DEFAULT '0' COMMENT 'Indicates current status of the source row',\n  `rollback_action` tinyint unsigned NOT NULL DEFAULT '0' COMMENT 'Flag indicating what to do for this item on rollback',\n  `last_imported` bigint unsigned NOT NULL DEFAULT '0' COMMENT 'UNIX timestamp of the last time this row was imported',\n  `hash` varchar(64) DEFAULT NULL COMMENT 'Hash of source row data, for detecting changes',\n  PRIMARY KEY (`source_ids_hash`),\n  KEY `source` (`sourceid1`(191))\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Mappings from source identifier value(s) to destination…'",
+   "before": null
+  },
+  "migrate_map_rmt_vocabulary": {
+   "after": "CREATE TABLE `migrate_map_rmt_vocabulary` (\n  `source_ids_hash` varchar(64) NOT NULL COMMENT 'Hash of source ids. Used as primary key',\n  `sourceid1` varchar(255) NOT NULL,\n  `destid1` varchar(255) DEFAULT NULL,\n  `source_row_status` tinyint unsigned NOT NULL DEFAULT '0' COMMENT 'Indicates current status of the source row',\n  `rollback_action` tinyint unsigned NOT NULL DEFAULT '0' COMMENT 'Flag indicating what to do for this item on rollback',\n  `last_imported` bigint unsigned NOT NULL DEFAULT '0' COMMENT 'UNIX timestamp of the last time this row was imported',\n  `hash` varchar(64) DEFAULT NULL COMMENT 'Hash of source row data, for detecting changes',\n  PRIMARY KEY (`source_ids_hash`),\n  KEY `source` (`sourceid1`(191))\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Mappings from source identifier value(s) to destination…'",
+   "before": null
+  },
+  "migrate_message_rmt_kitchen": {
+   "after": "CREATE TABLE `migrate_message_rmt_kitchen` (\n  `msgid` int unsigned NOT NULL AUTO_INCREMENT,\n  `source_ids_hash` varchar(64) NOT NULL COMMENT 'Hash of source ids. Used as primary key',\n  `level` int unsigned NOT NULL DEFAULT '1',\n  `message` mediumtext NOT NULL,\n  PRIMARY KEY (`msgid`),\n  KEY `source_ids_hash` (`source_ids_hash`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Messages generated during a migration process'",
+   "before": null
+  },
+  "migrate_message_rmt_vocabulary": {
+   "after": "CREATE TABLE `migrate_message_rmt_vocabulary` (\n  `msgid` int unsigned NOT NULL AUTO_INCREMENT,\n  `source_ids_hash` varchar(64) NOT NULL COMMENT 'Hash of source ids. Used as primary key',\n  `level` int unsigned NOT NULL DEFAULT '1',\n  `message` mediumtext NOT NULL,\n  PRIMARY KEY (`msgid`),\n  KEY `source_ids_hash` (`source_ids_hash`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Messages generated during a migration process'",
+   "before": null
+  }
+ }
+}

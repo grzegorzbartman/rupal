@@ -1,0 +1,34 @@
+_meta:
+  version: '1.0'
+  entity_type: 'media'
+  uuid: 'c5a52fff-4ada-5302-80b4-89eebd16dcc4'
+  bundle: 'image'
+  default_langcode: 'en'
+  depends:
+    536e1e14-8a63-5695-a2c8-a0269f9b20d5: 'file'
+default:
+  name:
+    -
+      value: 'Five jars of grains, lentils, spices and oats seen from above'
+  status:
+    -
+      value: true
+  field_media_image:
+    -
+      entity: '536e1e14-8a63-5695-a2c8-a0269f9b20d5'
+      alt: 'Five jars of grains, lentils, spices and oats seen from above'
+      title: ''
+      width: 1200
+      height: 800
+translations:
+  es:
+    name:
+      -
+        value: 'Cinco tarros de cereales, lentejas, especias y avena vistos desde arriba'
+    field_media_image:
+      -
+        entity: '536e1e14-8a63-5695-a2c8-a0269f9b20d5'
+        alt: 'Cinco tarros de cereales, lentejas, especias y avena vistos desde arriba'
+        title: ''
+        width: 1200
+        height: 800

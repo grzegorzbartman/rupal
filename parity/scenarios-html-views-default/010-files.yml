@@ -1,0 +1,29 @@
+# Default views of Phase 6.4: the `files` view of the file
+# module (page_1 /admin/content/files, page_2 the usage page) with its
+# exposed filters (`word` string operator, `file_status`) and the mini
+# pager; the click sorts are in 011-files-sorted.yml. Only on the scratch
+# site of parity/default-views/scratch.sh (13 files with usage, temporary
+# files, an HTML-ish file name):
+#   PHP_URL=http://127.0.0.1:<web port> SITE_URI=http://vd-scratch
+#   RUPAL_PARITY_HOST=vd-scratch RUPAL_DB=vd_scratch
+#   SCENARIOS=parity/scenarios-html-views-default scripts/parity-html-admin.sh
+# Two files, not one: the pages with a click sort or
+# `status=0` bubble the `url` cache context, the others `route` and
+# `timezone`. PHP's render cache item of the view element then gets a
+# redirect that the other pages miss, and PHP prints the
+# `views-element-container` wrapper twice on those (warm-up of all pages
+# first, snapshots after). Each file keeps one redirect.
+name: views-default-files
+user: admin
+requests:
+  - GET /admin/content/files
+  - GET /admin/content/files?filename=file&filemime=&status=All
+  - GET /admin/content/files?filename=file+png&filemime=&status=All
+  - GET /admin/content/files?filename=Report&filemime=image&status=1
+  - GET /admin/content/files?filename=&filemime=text&status=All
+  - GET /admin/content/files/usage/1
+  - GET /admin/content/files/usage/2
+  - GET /admin/content/files/usage/5
+  - GET /admin/content/files/usage/13
+  - GET /admin/content/files/usage/1?order=entity_label&sort=desc
+  - GET /admin/content/files/usage/1?order=count&sort=asc

@@ -1,0 +1,13 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {},
+            "config": {
+                "strict_variables": true
+            },
+            "objects": [],
+            "skip": null
+        }
+    ]
+}

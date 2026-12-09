@@ -1,0 +1,21 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "date1": {
+                    "__php_object": "DateInterval"
+                },
+                "timezone1": {
+                    "__php_object": "DateTimeZone"
+                }
+            },
+            "config": {},
+            "objects": [
+                "DateInterval",
+                "DateTimeZone"
+            ],
+            "skip": "php-object: DateInterval"
+        }
+    ]
+}

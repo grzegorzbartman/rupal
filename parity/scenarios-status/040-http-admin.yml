@@ -1,0 +1,20 @@
+# HTTP layer requests as `admin` for the status-only compare.
+name: http-admin
+user: admin
+requests:
+  - GET /
+  - GET /user/login
+  - GET /user/register
+  - GET /user
+  - GET /user/1
+  - GET /user/999999
+  - GET /node/1
+  - GET /node/add/nonexistent
+  - GET /admin/config
+  - GET /admin/config/system/site-information
+  - GET /admin/structure/types/manage/article
+  - GET /admin/structure/types/manage/nonexistent
+  - GET /admin/people/permissions
+  - DELETE /admin
+  - OPTIONS /admin
+  - GET /core/misc/drupal.js

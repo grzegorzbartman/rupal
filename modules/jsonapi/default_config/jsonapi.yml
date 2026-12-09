@@ -1,0 +1,9 @@
+# Default config of `jsonapi` (Rupal): `install` is
+# installed with the extension, `optional` when its dependencies are met.
+# Config names and keys are Drupal's.
+install:
+  jsonapi.settings:
+    read_only: true
+    maintenance_header_retry_seconds:
+      min: 5
+      max: 10

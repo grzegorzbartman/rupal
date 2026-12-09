@@ -1,0 +1,10 @@
+# Layout Builder pages as admin: the node pages with
+# the navigation sidebar, the "Layout" local task and contextual links.
+name: layout-builder-admin
+user: admin
+requests:
+  - GET /node/1
+  - GET /node/2
+  - GET /node/3
+  - GET /node/4
+  - GET /node/5

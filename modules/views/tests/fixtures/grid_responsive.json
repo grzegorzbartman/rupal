@@ -1,0 +1,18 @@
+{
+    "options": {
+        "grouping": [],
+        "uses_fields": false,
+        "columns": 4,
+        "cell_min_width": 240,
+        "grid_gutter": 14,
+        "alignment": "horizontal"
+    },
+    "html": "\n\n\n\n\n<div class=\"views-view-responsive-grid views-view-responsive-grid--horizontal\" style=\"--views-responsive-grid--column-count:4;--views-responsive-grid--cell-min-width:240px;--views-responsive-grid--layout-gap:14px;\">\n      <div class=\"views-view-responsive-grid__item\">\n      <div class=\"views-view-responsive-grid__item-inner\"><p>One</p></div>\n    </div>\n      <div class=\"views-view-responsive-grid__item\">\n      <div class=\"views-view-responsive-grid__item-inner\"><p>Two</p></div>\n    </div>\n  </div>\n",
+    "text_area": {
+        "#type": "processed_text",
+        "#text": "<p class=\"text-align-center\">Explore recipes across every type of occasion, ingredient, and skill level</p>",
+        "#format": "full_html"
+    },
+    "text_area_html": "<p class=\"text-align-center\">Explore recipes across every type of occasion, ingredient, and skill level</p>",
+    "text_area_empty": []
+}

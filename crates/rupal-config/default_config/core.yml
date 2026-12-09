@@ -1,0 +1,10 @@
+# Default config of `core` (Rupal): `install` is
+# installed with the extension, `optional` when its dependencies are met.
+# Config names and keys are Drupal's.
+install:
+  core.extension:
+    module: {}
+    theme: {}
+    profile: null
+  core.menu.static_menu_link_overrides:
+    definitions: {}

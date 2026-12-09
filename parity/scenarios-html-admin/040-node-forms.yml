@@ -1,0 +1,10 @@
+# Node forms as admin. Compare the <main> element: the
+# page outside it differs (navigation, BigPipe; see 030-user-pages.yml).
+name: node-forms-admin
+user: admin
+requests:
+  - GET /node/add
+  - GET /node/add/article
+  - GET /node/add/page
+  - GET /node/1/edit
+  - GET /node/1/delete

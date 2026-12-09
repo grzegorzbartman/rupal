@@ -1,0 +1,31 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "bar": "bar",
+                "foo": {
+                    "bar": "bar",
+                    "not": "not"
+                },
+                "dir_object": {
+                    "__php_object": "SplFileInfo"
+                },
+                "object": {},
+                "resource": {
+                    "__php_object": "resource"
+                },
+                "safe": {
+                    "__markup": "foo"
+                }
+            },
+            "config": {},
+            "objects": [
+                "SplFileInfo",
+                "stdClass",
+                "resource"
+            ],
+            "skip": "php-object: SplFileInfo"
+        }
+    ]
+}

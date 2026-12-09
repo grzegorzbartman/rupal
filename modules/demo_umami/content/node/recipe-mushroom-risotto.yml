@@ -1,0 +1,125 @@
+_meta:
+  version: '1.0'
+  entity_type: 'node'
+  uuid: '7e8124c1-1972-5a29-b43e-9dfcfa72129e'
+  bundle: 'recipe'
+  default_langcode: 'en'
+  depends:
+    aaba634b-324d-588f-ad5d-0b2423dc0136: 'media'
+    bd696196-4898-58a5-a3a9-572f19e79075: 'taxonomy_term'
+    2580be8e-b400-5f80-ae43-bdfeb50c23ea: 'taxonomy_term'
+    efb87211-e3c5-55da-8c24-0b742be41908: 'taxonomy_term'
+default:
+  title:
+    -
+      value: 'Mushroom and spinach risotto'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  created:
+    -
+      value: 1793692800
+  changed:
+    -
+      value: 1793692800
+  promote:
+    -
+      value: true
+  sticky:
+    -
+      value: false
+  moderation_state:
+    -
+      value: 'published'
+  path:
+    -
+      alias: '/recipes/mushroom-spinach-risotto'
+      langcode: 'en'
+  field_summary:
+    -
+      value: '<p>Patience is the only secret: add the stock a ladle at a time and the rice turns creamy on its own.</p>'
+      format: 'basic_html'
+  field_ingredients:
+    -
+      value: '300 g risotto rice'
+    -
+      value: '250 g mushrooms'
+    -
+      value: '100 g baby spinach'
+    -
+      value: '1 shallot'
+    -
+      value: '1 litre hot vegetable stock'
+    -
+      value: '100 ml dry white wine'
+    -
+      value: '40 g butter'
+    -
+      value: '50 g grated hard cheese'
+  field_recipe_instruction:
+    -
+      value: '<ol><li>Slice the mushrooms and fry them in half the butter until brown. Set aside.</li><li>Soften the chopped shallot in the rest of the butter, add the rice and stir for a minute.</li><li>Pour in the wine and let it bubble away.</li><li>Add the stock one ladle at a time, stirring, until the rice is tender (about 20 minutes).</li><li>Stir in the spinach, the mushrooms and the cheese. Rest for two minutes and serve.</li></ol>'
+      format: 'basic_html'
+  field_media_image:
+    -
+      entity: 'aaba634b-324d-588f-ad5d-0b2423dc0136'
+  field_recipe_category:
+    -
+      entity: 'bd696196-4898-58a5-a3a9-572f19e79075'
+  field_tags:
+    -
+      entity: '2580be8e-b400-5f80-ae43-bdfeb50c23ea'
+    -
+      entity: 'efb87211-e3c5-55da-8c24-0b742be41908'
+  field_difficulty:
+    -
+      value: 'medium'
+  field_preparation_time:
+    -
+      value: 10
+  field_cooking_time:
+    -
+      value: 30
+  field_number_of_servings:
+    -
+      value: 3
+translations:
+  es:
+    title:
+      -
+        value: 'Risotto de setas y espinacas'
+    moderation_state:
+      -
+        value: 'published'
+    path:
+      -
+        alias: '/recetas/risotto-de-setas-y-espinacas'
+        langcode: 'es'
+    field_summary:
+      -
+        value: '<p>El único secreto es la paciencia: añade el caldo cucharón a cucharón y el arroz se vuelve cremoso solo.</p>'
+        format: 'basic_html'
+    field_ingredients:
+      -
+        value: '300 g de arroz para risotto'
+      -
+        value: '250 g de setas'
+      -
+        value: '100 g de espinacas tiernas'
+      -
+        value: '1 chalota'
+      -
+        value: '1 litro de caldo de verduras caliente'
+      -
+        value: '100 ml de vino blanco seco'
+      -
+        value: '40 g de mantequilla'
+      -
+        value: '50 g de queso curado rallado'
+    field_recipe_instruction:
+      -
+        value: '<ol><li>Corta las setas y dóralas en la mitad de la mantequilla. Resérvalas.</li><li>Rehoga la chalota picada en el resto de la mantequilla, añade el arroz y remueve un minuto.</li><li>Vierte el vino y deja que se evapore.</li><li>Añade el caldo cucharón a cucharón, removiendo, hasta que el arroz esté tierno (unos 20 minutos).</li><li>Incorpora las espinacas, las setas y el queso. Deja reposar dos minutos y sirve.</li></ol>'
+        format: 'basic_html'

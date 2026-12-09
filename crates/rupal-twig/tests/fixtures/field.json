@@ -1,0 +1,48 @@
+{
+ "source": "core/modules/system/templates/field.html.twig",
+ "vars": {
+  "attributes": {
+   "__attribute": {
+    "class": [
+     "field",
+     "field--name-body"
+    ]
+   }
+  },
+  "title_attributes": {
+   "__attribute": {
+    "class": [
+     "field__label"
+    ]
+   }
+  },
+  "label_hidden": false,
+  "label_display": "visually_hidden",
+  "label": "Body",
+  "multiple": true,
+  "items": [
+   {
+    "attributes": {
+     "__attribute": {
+      "class": [
+       "field__item"
+      ]
+     }
+    },
+    "content": {
+     "__markup": "<p>One</p>"
+    }
+   },
+   {
+    "attributes": {
+     "__attribute": {
+      "class": [
+       "field__item"
+      ]
+     }
+    },
+    "content": "Two & three"
+   }
+  ]
+ }
+}

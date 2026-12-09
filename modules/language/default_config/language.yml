@@ -1,0 +1,71 @@
+# Default config of `language` (Rupal): `install` is
+# installed with the extension, `optional` when its dependencies are met.
+# Config names and keys are Drupal's.
+install:
+  language.entity.en:
+    langcode: en
+    status: true
+    dependencies: {}
+    id: en
+    label: English
+    direction: ltr
+    weight: 0
+    locked: false
+  language.entity.und:
+    langcode: en
+    status: true
+    dependencies: {}
+    id: und
+    label: 'Not specified'
+    direction: ltr
+    weight: 2
+    locked: true
+  language.entity.zxx:
+    langcode: en
+    status: true
+    dependencies: {}
+    id: zxx
+    label: 'Not applicable'
+    direction: ltr
+    weight: 3
+    locked: true
+  language.mappings:
+    map:
+      'no': nb
+      pt: pt-pt
+      zh: zh-hans
+      zh-tw: zh-hant
+      zh-hk: zh-hant
+      zh-mo: zh-hant
+      zh-cht: zh-hant
+      zh-cn: zh-hans
+      zh-sg: zh-hans
+      zh-chs: zh-hans
+  language.negotiation:
+    session:
+      parameter: language
+    url:
+      source: path_prefix
+      prefixes:
+        en: ''
+      domains:
+        en: ''
+    selected_langcode: site_default
+  language.types:
+    all:
+      - language_interface
+      - language_content
+      - language_url
+    configurable:
+      - language_interface
+    negotiation:
+      language_content:
+        enabled:
+          language-interface: 0
+      language_url:
+        enabled:
+          language-url: 0
+          language-url-fallback: 1
+      language_interface:
+        enabled:
+          language-url: 0

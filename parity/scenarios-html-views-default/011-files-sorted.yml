@@ -1,0 +1,12 @@
+# The `files` view page_1 with `status=0` and the table click sorts (the
+# aggregated `count` field, `numeric` filesize, dates). See 010-files.yml
+# for the command and why these pages are a scenario of their own.
+name: views-default-files-sorted
+user: admin
+requests:
+  - GET /admin/content/files?filename=&filemime=&status=0
+  - GET /admin/content/files?filename=&filemime=&status=1&order=filename&sort=asc
+  - GET /admin/content/files?order=filesize&sort=desc
+  - GET /admin/content/files?order=count&sort=desc
+  - GET /admin/content/files?order=created&sort=asc
+  - GET /admin/content/files?order=changed&sort=desc

@@ -1,0 +1,34 @@
+_meta:
+  version: '1.0'
+  entity_type: 'media'
+  uuid: '386ae5a1-26b6-5896-bfc5-8867ecbd642e'
+  bundle: 'image'
+  default_langcode: 'en'
+  depends:
+    c3b31a3d-7efb-5c17-899d-b7ee2683fb2a: 'file'
+default:
+  name:
+    -
+      value: 'Bread, lemons, herbs, jars and a cup on a wooden board'
+  status:
+    -
+      value: true
+  field_media_image:
+    -
+      entity: 'c3b31a3d-7efb-5c17-899d-b7ee2683fb2a'
+      alt: 'Bread, lemons, herbs, jars and a cup on a wooden board'
+      title: ''
+      width: 2100
+      height: 900
+translations:
+  es:
+    name:
+      -
+        value: 'Pan, limones, hierbas, tarros y una taza sobre una tabla de madera'
+    field_media_image:
+      -
+        entity: 'c3b31a3d-7efb-5c17-899d-b7ee2683fb2a'
+        alt: 'Pan, limones, hierbas, tarros y una taza sobre una tabla de madera'
+        title: ''
+        width: 2100
+        height: 900

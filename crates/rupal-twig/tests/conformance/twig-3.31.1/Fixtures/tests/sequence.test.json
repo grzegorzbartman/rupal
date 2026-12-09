@@ -1,0 +1,35 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "empty": [],
+                "sequence": [
+                    "foo",
+                    "bar",
+                    "baz"
+                ],
+                "empty_array_obj": [],
+                "sequence_array_obj": [
+                    "foo",
+                    "bar"
+                ],
+                "mapping_array_obj": {
+                    "foo": "bar"
+                },
+                "obj": {},
+                "mapping": {
+                    "foo": "bar",
+                    "bar": "foo"
+                },
+                "string": "test"
+            },
+            "config": {},
+            "objects": [
+                "ArrayObject (as array)",
+                "stdClass"
+            ],
+            "skip": null
+        }
+    ]
+}

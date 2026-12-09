@@ -1,0 +1,121 @@
+{
+ "admin-people": [
+  "page",
+  "topbar",
+  "back",
+  "crumb",
+  "action",
+  "title",
+  "tab",
+  "tabActive",
+  "filters",
+  "label",
+  "input",
+  "select",
+  "button",
+  "card",
+  "th",
+  "thActive",
+  "td",
+  "row",
+  "marker",
+  "dropbutton",
+  "dropLink",
+  "bulk",
+  "bulkButton",
+  "checkbox"
+ ],
+ "admin-content": [
+  "filters",
+  "card",
+  "thActive",
+  "row",
+  "marker",
+  "bulk"
+ ],
+ "admin-index": [
+  "title",
+  "list",
+  "item",
+  "itemTitle",
+  "itemDesc"
+ ],
+ "admin-config": [
+  "panel",
+  "panelTitle",
+  "item",
+  "itemTitle",
+  "itemDesc"
+ ],
+ "node-add-article": [
+  "main",
+  "meta",
+  "metaItem",
+  "metaSummary",
+  "toggle",
+  "primary",
+  "button"
+ ],
+ "manage-fields": [
+  "action",
+  "tabActive",
+  "tableCard",
+  "th",
+  "td",
+  "badge",
+  "dropbutton"
+ ],
+ "site-information": [
+  "form",
+  "details",
+  "summary",
+  "label",
+  "input",
+  "description",
+  "required",
+  "primary"
+ ],
+ "error-message": [
+  "message",
+  "messageTitle",
+  "inputError"
+ ],
+ "table-pager": [
+  "pager",
+  "pagerNext",
+  "card"
+ ],
+ "extend": [
+  "title",
+  "tab",
+  "filterText",
+  "packageSummary",
+  "moduleRow",
+  "moduleName",
+  "moduleDetails",
+  "moduleSummary",
+  "checkbox"
+ ],
+ "uninstall": [
+  "filterText",
+  "th",
+  "moduleRow",
+  "moduleName",
+  "checkbox"
+ ],
+ "views-list": [
+  "action",
+  "viewsCard",
+  "viewsFilter",
+  "th",
+  "viewsName",
+  "td",
+  "dropbutton"
+ ],
+ "views-edit": [
+  "displayTop",
+  "displayTab",
+  "displayAdd",
+  "displayActions"
+ ]
+}

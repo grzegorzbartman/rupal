@@ -1,0 +1,6 @@
+{#- Rupal Front: rows of a view without a style (the front page and term
+    pages list teaser cards). -#}
+{% if title %}<h2 class="r-view__group-title">{{ title }}</h2>{% endif %}
+<div class="r-view__rows">
+  {% for key, row in rows|items %}<div{{ row.attributes.addClass('r-view__row') }}>{{ row.content }}</div>{% endfor %}
+</div>

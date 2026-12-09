@@ -1,0 +1,886 @@
+{
+    "required_cache_contexts": [
+        "languages:language_interface",
+        "theme",
+        "user.permissions"
+    ],
+    "context_values": {
+        "url.query_args": "",
+        "user.roles": "anonymous",
+        "url.path": "/",
+        "user": "0",
+        "languages:language_interface": "en",
+        "theme": "default_admin",
+        "user.permissions": "518d6aa0b5842a2d15fd45f0aea541203fed6a889ffac34e9513d071d91e114e"
+    },
+    "request_time": 1767225600,
+    "cases": [
+        {
+            "name": "keys_only",
+            "input": {
+                "#markup": "first",
+                "#cache": {
+                    "keys": [
+                        "rupal_render_fixture",
+                        "keys_only"
+                    ]
+                }
+            },
+            "output_first": "first",
+            "output_second": "first",
+            "initial_cid": "rupal_render_fixture:keys_only:[languages:language_interface]=en:[theme]=default_admin:[user.permissions]=518d6aa0b5842a2d15fd45f0aea541203fed6a889ffac34e9513d071d91e114e",
+            "final_cid": "rupal_render_fixture:keys_only:[languages:language_interface]=en:[theme]=default_admin:[user.permissions]=518d6aa0b5842a2d15fd45f0aea541203fed6a889ffac34e9513d071d91e114e",
+            "initial_item": {
+                "data": {
+                    "#markup": {
+                        "__markup": "first"
+                    },
+                    "#attached": [],
+                    "#cache": {
+                        "contexts": [
+                            "languages:language_interface",
+                            "theme",
+                            "user.permissions"
+                        ],
+                        "tags": [],
+                        "max-age": -1
+                    }
+                },
+                "tags": [
+                    "rendered"
+                ],
+                "expire": "-1"
+            },
+            "final_item": {
+                "data": {
+                    "#markup": {
+                        "__markup": "first"
+                    },
+                    "#attached": [],
+                    "#cache": {
+                        "contexts": [
+                            "languages:language_interface",
+                            "theme",
+                            "user.permissions"
+                        ],
+                        "tags": [],
+                        "max-age": -1
+                    }
+                },
+                "tags": [
+                    "rendered"
+                ],
+                "expire": "-1"
+            },
+            "cache_first": {
+                "keys": [
+                    "rupal_render_fixture",
+                    "keys_only"
+                ],
+                "contexts": [
+                    "languages:language_interface",
+                    "theme",
+                    "user.permissions"
+                ],
+                "tags": [],
+                "max-age": -1
+            },
+            "cache_second": {
+                "contexts": [
+                    "languages:language_interface",
+                    "theme",
+                    "user.permissions"
+                ],
+                "tags": [],
+                "max-age": -1
+            }
+        },
+        {
+            "name": "with_contexts",
+            "input": {
+                "#markup": "first",
+                "#cache": {
+                    "keys": [
+                        "rupal_render_fixture",
+                        "ctx"
+                    ],
+                    "contexts": [
+                        "url.query_args",
+                        "user.roles"
+                    ],
+                    "tags": [
+                        "t1"
+                    ]
+                }
+            },
+            "output_first": "first",
+            "output_second": "first",
+            "initial_cid": "rupal_render_fixture:ctx:[languages:language_interface]=en:[theme]=default_admin:[url.query_args]=:[user.permissions]=518d6aa0b5842a2d15fd45f0aea541203fed6a889ffac34e9513d071d91e114e:[user.roles]=anonymous",
+            "final_cid": "rupal_render_fixture:ctx:[languages:language_interface]=en:[theme]=default_admin:[url.query_args]=:[user.permissions]=518d6aa0b5842a2d15fd45f0aea541203fed6a889ffac34e9513d071d91e114e:[user.roles]=anonymous",
+            "initial_item": {
+                "data": {
+                    "#markup": {
+                        "__markup": "first"
+                    },
+                    "#attached": [],
+                    "#cache": {
+                        "contexts": [
+                            "url.query_args",
+                            "user.roles",
+                            "languages:language_interface",
+                            "theme",
+                            "user.permissions"
+                        ],
+                        "tags": [
+                            "t1"
+                        ],
+                        "max-age": -1
+                    }
+                },
+                "tags": [
+                    "rendered",
+                    "t1"
+                ],
+                "expire": "-1"
+            },
+            "final_item": {
+                "data": {
+                    "#markup": {
+                        "__markup": "first"
+                    },
+                    "#attached": [],
+                    "#cache": {
+                        "contexts": [
+                            "url.query_args",
+                            "user.roles",
+                            "languages:language_interface",
+                            "theme",
+                            "user.permissions"
+                        ],
+                        "tags": [
+                            "t1"
+                        ],
+                        "max-age": -1
+                    }
+                },
+                "tags": [
+                    "rendered",
+                    "t1"
+                ],
+                "expire": "-1"
+            },
+            "cache_first": {
+                "keys": [
+                    "rupal_render_fixture",
+                    "ctx"
+                ],
+                "contexts": [
+                    "url.query_args",
+                    "user.roles",
+                    "languages:language_interface",
+                    "theme",
+                    "user.permissions"
+                ],
+                "tags": [
+                    "t1"
+                ],
+                "max-age": -1
+            },
+            "cache_second": {
+                "contexts": [
+                    "url.query_args",
+                    "user.roles",
+                    "languages:language_interface",
+                    "theme",
+                    "user.permissions"
+                ],
+                "tags": [
+                    "t1"
+                ],
+                "max-age": -1
+            }
+        },
+        {
+            "name": "bubbled_context",
+            "input": {
+                "#cache": {
+                    "keys": [
+                        "rupal_render_fixture",
+                        "bubbled"
+                    ]
+                },
+                "a": {
+                    "#markup": "first",
+                    "#cache": {
+                        "contexts": [
+                            "url.path"
+                        ],
+                        "tags": [
+                            "child"
+                        ]
+                    }
+                }
+            },
+            "output_first": "first",
+            "output_second": "first",
+            "initial_cid": "rupal_render_fixture:bubbled:[languages:language_interface]=en:[theme]=default_admin:[user.permissions]=518d6aa0b5842a2d15fd45f0aea541203fed6a889ffac34e9513d071d91e114e",
+            "final_cid": "rupal_render_fixture:bubbled:[languages:language_interface]=en:[theme]=default_admin:[url.path]=/:[user.permissions]=518d6aa0b5842a2d15fd45f0aea541203fed6a889ffac34e9513d071d91e114e",
+            "initial_item": {
+                "redirect": [
+                    "languages:language_interface",
+                    "theme",
+                    "user.permissions",
+                    "url.path"
+                ]
+            },
+            "final_item": {
+                "data": {
+                    "#markup": {
+                        "__markup": "first"
+                    },
+                    "#attached": [],
+                    "#cache": {
+                        "contexts": [
+                            "languages:language_interface",
+                            "theme",
+                            "user.permissions",
+                            "url.path"
+                        ],
+                        "tags": [
+                            "child"
+                        ],
+                        "max-age": -1
+                    }
+                },
+                "tags": [
+                    "child",
+                    "rendered"
+                ],
+                "expire": "-1"
+            },
+            "cache_first": {
+                "keys": [
+                    "rupal_render_fixture",
+                    "bubbled"
+                ],
+                "contexts": [
+                    "languages:language_interface",
+                    "theme",
+                    "user.permissions",
+                    "url.path"
+                ],
+                "tags": [
+                    "child"
+                ],
+                "max-age": -1
+            },
+            "cache_second": {
+                "contexts": [
+                    "languages:language_interface",
+                    "theme",
+                    "user.permissions",
+                    "url.path"
+                ],
+                "tags": [
+                    "child"
+                ],
+                "max-age": -1
+            }
+        },
+        {
+            "name": "max_age",
+            "input": {
+                "#markup": "first",
+                "#cache": {
+                    "keys": [
+                        "rupal_render_fixture",
+                        "max_age"
+                    ],
+                    "max-age": 300
+                }
+            },
+            "output_first": "first",
+            "output_second": "first",
+            "initial_cid": "rupal_render_fixture:max_age:[languages:language_interface]=en:[theme]=default_admin:[user.permissions]=518d6aa0b5842a2d15fd45f0aea541203fed6a889ffac34e9513d071d91e114e",
+            "final_cid": "rupal_render_fixture:max_age:[languages:language_interface]=en:[theme]=default_admin:[user.permissions]=518d6aa0b5842a2d15fd45f0aea541203fed6a889ffac34e9513d071d91e114e",
+            "initial_item": {
+                "data": {
+                    "#markup": {
+                        "__markup": "first"
+                    },
+                    "#attached": [],
+                    "#cache": {
+                        "contexts": [
+                            "languages:language_interface",
+                            "theme",
+                            "user.permissions"
+                        ],
+                        "tags": [],
+                        "max-age": 300
+                    }
+                },
+                "tags": [
+                    "rendered"
+                ],
+                "expire": "1796194340"
+            },
+            "final_item": {
+                "data": {
+                    "#markup": {
+                        "__markup": "first"
+                    },
+                    "#attached": [],
+                    "#cache": {
+                        "contexts": [
+                            "languages:language_interface",
+                            "theme",
+                            "user.permissions"
+                        ],
+                        "tags": [],
+                        "max-age": 300
+                    }
+                },
+                "tags": [
+                    "rendered"
+                ],
+                "expire": "1796194340"
+            },
+            "cache_first": {
+                "keys": [
+                    "rupal_render_fixture",
+                    "max_age"
+                ],
+                "max-age": 300,
+                "contexts": [
+                    "languages:language_interface",
+                    "theme",
+                    "user.permissions"
+                ],
+                "tags": []
+            },
+            "cache_second": {
+                "contexts": [
+                    "languages:language_interface",
+                    "theme",
+                    "user.permissions"
+                ],
+                "tags": [],
+                "max-age": 300
+            }
+        },
+        {
+            "name": "max_age_0",
+            "input": {
+                "#markup": "first",
+                "#cache": {
+                    "keys": [
+                        "rupal_render_fixture",
+                        "max_age_0"
+                    ],
+                    "max-age": 0
+                }
+            },
+            "output_first": "first",
+            "output_second": "second",
+            "initial_cid": "rupal_render_fixture:max_age_0:[languages:language_interface]=en:[theme]=default_admin:[user.permissions]=518d6aa0b5842a2d15fd45f0aea541203fed6a889ffac34e9513d071d91e114e",
+            "final_cid": "rupal_render_fixture:max_age_0:[languages:language_interface]=en:[theme]=default_admin:[user.permissions]=518d6aa0b5842a2d15fd45f0aea541203fed6a889ffac34e9513d071d91e114e",
+            "initial_item": null,
+            "final_item": null,
+            "cache_first": {
+                "keys": [
+                    "rupal_render_fixture",
+                    "max_age_0"
+                ],
+                "max-age": 0,
+                "contexts": [
+                    "languages:language_interface",
+                    "theme",
+                    "user.permissions"
+                ],
+                "tags": []
+            },
+            "cache_second": {
+                "keys": [
+                    "rupal_render_fixture",
+                    "max_age_0"
+                ],
+                "max-age": 0,
+                "contexts": [
+                    "languages:language_interface",
+                    "theme",
+                    "user.permissions"
+                ],
+                "tags": []
+            }
+        },
+        {
+            "name": "attached",
+            "input": {
+                "#markup": "first",
+                "#attached": {
+                    "library": [
+                        "core/drupal"
+                    ]
+                },
+                "#cache": {
+                    "keys": [
+                        "rupal_render_fixture",
+                        "attached"
+                    ]
+                }
+            },
+            "output_first": "first",
+            "output_second": "first",
+            "initial_cid": "rupal_render_fixture:attached:[languages:language_interface]=en:[theme]=default_admin:[user.permissions]=518d6aa0b5842a2d15fd45f0aea541203fed6a889ffac34e9513d071d91e114e",
+            "final_cid": "rupal_render_fixture:attached:[languages:language_interface]=en:[theme]=default_admin:[user.permissions]=518d6aa0b5842a2d15fd45f0aea541203fed6a889ffac34e9513d071d91e114e",
+            "initial_item": {
+                "data": {
+                    "#markup": {
+                        "__markup": "first"
+                    },
+                    "#attached": {
+                        "library": [
+                            "core/drupal"
+                        ]
+                    },
+                    "#cache": {
+                        "contexts": [
+                            "languages:language_interface",
+                            "theme",
+                            "user.permissions"
+                        ],
+                        "tags": [],
+                        "max-age": -1
+                    }
+                },
+                "tags": [
+                    "rendered"
+                ],
+                "expire": "-1"
+            },
+            "final_item": {
+                "data": {
+                    "#markup": {
+                        "__markup": "first"
+                    },
+                    "#attached": {
+                        "library": [
+                            "core/drupal"
+                        ]
+                    },
+                    "#cache": {
+                        "contexts": [
+                            "languages:language_interface",
+                            "theme",
+                            "user.permissions"
+                        ],
+                        "tags": [],
+                        "max-age": -1
+                    }
+                },
+                "tags": [
+                    "rendered"
+                ],
+                "expire": "-1"
+            },
+            "cache_first": {
+                "keys": [
+                    "rupal_render_fixture",
+                    "attached"
+                ],
+                "contexts": [
+                    "languages:language_interface",
+                    "theme",
+                    "user.permissions"
+                ],
+                "tags": [],
+                "max-age": -1
+            },
+            "cache_second": {
+                "contexts": [
+                    "languages:language_interface",
+                    "theme",
+                    "user.permissions"
+                ],
+                "tags": [],
+                "max-age": -1
+            }
+        },
+        {
+            "name": "child_keys",
+            "input": {
+                "outer": {
+                    "#markup": "first",
+                    "#cache": {
+                        "keys": [
+                            "rupal_render_fixture",
+                            "child_keys"
+                        ]
+                    }
+                },
+                "other": {
+                    "#markup": "-x"
+                }
+            },
+            "output_first": "first-x",
+            "output_second": "first-x",
+            "initial_cid": "rupal_render_fixture:child_keys:[languages:language_interface]=en:[theme]=default_admin:[user.permissions]=518d6aa0b5842a2d15fd45f0aea541203fed6a889ffac34e9513d071d91e114e",
+            "final_cid": "rupal_render_fixture:child_keys:[languages:language_interface]=en:[theme]=default_admin:[user.permissions]=518d6aa0b5842a2d15fd45f0aea541203fed6a889ffac34e9513d071d91e114e",
+            "initial_item": {
+                "data": {
+                    "#markup": {
+                        "__markup": "first"
+                    },
+                    "#attached": [],
+                    "#cache": {
+                        "contexts": [
+                            "languages:language_interface",
+                            "theme",
+                            "user.permissions"
+                        ],
+                        "tags": [],
+                        "max-age": -1
+                    }
+                },
+                "tags": [
+                    "rendered"
+                ],
+                "expire": "-1"
+            },
+            "final_item": {
+                "data": {
+                    "#markup": {
+                        "__markup": "first"
+                    },
+                    "#attached": [],
+                    "#cache": {
+                        "contexts": [
+                            "languages:language_interface",
+                            "theme",
+                            "user.permissions"
+                        ],
+                        "tags": [],
+                        "max-age": -1
+                    }
+                },
+                "tags": [
+                    "rendered"
+                ],
+                "expire": "-1"
+            },
+            "cache_first": {
+                "contexts": [
+                    "languages:language_interface",
+                    "theme",
+                    "user.permissions"
+                ],
+                "tags": [],
+                "max-age": -1
+            },
+            "cache_second": {
+                "contexts": [
+                    "languages:language_interface",
+                    "theme",
+                    "user.permissions"
+                ],
+                "tags": [],
+                "max-age": -1
+            }
+        },
+        {
+            "name": "optimized",
+            "input": {
+                "#markup": "first",
+                "#cache": {
+                    "keys": [
+                        "rupal_render_fixture",
+                        "optimized"
+                    ],
+                    "contexts": [
+                        "user.roles",
+                        "user"
+                    ]
+                }
+            },
+            "output_first": "first",
+            "output_second": "first",
+            "initial_cid": "rupal_render_fixture:optimized:[languages:language_interface]=en:[theme]=default_admin:[user]=0",
+            "final_cid": "rupal_render_fixture:optimized:[languages:language_interface]=en:[theme]=default_admin:[user]=0",
+            "initial_item": {
+                "data": {
+                    "#markup": {
+                        "__markup": "first"
+                    },
+                    "#attached": [],
+                    "#cache": {
+                        "contexts": [
+                            "user.roles",
+                            "user",
+                            "languages:language_interface",
+                            "theme",
+                            "user.permissions"
+                        ],
+                        "tags": [],
+                        "max-age": -1
+                    }
+                },
+                "tags": [
+                    "access_policies",
+                    "config:user.role.anonymous",
+                    "rendered"
+                ],
+                "expire": "-1"
+            },
+            "final_item": {
+                "data": {
+                    "#markup": {
+                        "__markup": "first"
+                    },
+                    "#attached": [],
+                    "#cache": {
+                        "contexts": [
+                            "user.roles",
+                            "user",
+                            "languages:language_interface",
+                            "theme",
+                            "user.permissions"
+                        ],
+                        "tags": [],
+                        "max-age": -1
+                    }
+                },
+                "tags": [
+                    "access_policies",
+                    "config:user.role.anonymous",
+                    "rendered"
+                ],
+                "expire": "-1"
+            },
+            "cache_first": {
+                "keys": [
+                    "rupal_render_fixture",
+                    "optimized"
+                ],
+                "contexts": [
+                    "user.roles",
+                    "user",
+                    "languages:language_interface",
+                    "theme",
+                    "user.permissions"
+                ],
+                "tags": [],
+                "max-age": -1
+            },
+            "cache_second": {
+                "contexts": [
+                    "user.roles",
+                    "user",
+                    "languages:language_interface",
+                    "theme",
+                    "user.permissions"
+                ],
+                "tags": [],
+                "max-age": -1
+            }
+        },
+        {
+            "name": "lazy_keyed_user",
+            "input": {
+                "outer": {
+                    "#lazy_builder": [
+                        "RupalRenderTest::lazyUser",
+                        []
+                    ],
+                    "#cache": {
+                        "keys": [
+                            "rupal_render_fixture",
+                            "lazy_keyed_user"
+                        ]
+                    }
+                },
+                "other": {
+                    "#markup": "-x"
+                }
+            },
+            "output_first": "user-specific-x",
+            "output_second": "user-specific-x",
+            "initial_cid": "rupal_render_fixture:lazy_keyed_user:[languages:language_interface]=en:[theme]=default_admin:[user.permissions]=518d6aa0b5842a2d15fd45f0aea541203fed6a889ffac34e9513d071d91e114e",
+            "final_cid": "rupal_render_fixture:lazy_keyed_user",
+            "initial_item": {
+                "redirect": [
+                    "languages:language_interface",
+                    "theme",
+                    "user.permissions",
+                    "user"
+                ]
+            },
+            "final_item": null,
+            "cache_first": {
+                "contexts": [
+                    "languages:language_interface",
+                    "theme",
+                    "user.permissions",
+                    "user"
+                ],
+                "tags": [],
+                "max-age": -1
+            },
+            "cache_second": {
+                "contexts": [
+                    "languages:language_interface",
+                    "theme",
+                    "user.permissions",
+                    "user"
+                ],
+                "tags": [],
+                "max-age": -1
+            }
+        },
+        {
+            "name": "lazy_keyed_meta",
+            "input": {
+                "outer": {
+                    "#lazy_builder": [
+                        "RupalRenderTest::lazyMeta",
+                        [
+                            "k"
+                        ]
+                    ],
+                    "#cache": {
+                        "keys": [
+                            "rupal_render_fixture",
+                            "lazy_keyed_meta"
+                        ]
+                    }
+                },
+                "other": {
+                    "#markup": "-x"
+                }
+            },
+            "output_first": "<b>meta k</b>-x",
+            "output_second": "<b>meta k</b>-x",
+            "initial_cid": "rupal_render_fixture:lazy_keyed_meta:[languages:language_interface]=en:[theme]=default_admin:[user.permissions]=518d6aa0b5842a2d15fd45f0aea541203fed6a889ffac34e9513d071d91e114e",
+            "final_cid": "rupal_render_fixture:lazy_keyed_meta:[languages:language_interface]=en:[theme]=default_admin:[url.query_args]=:[user.permissions]=518d6aa0b5842a2d15fd45f0aea541203fed6a889ffac34e9513d071d91e114e",
+            "initial_item": {
+                "redirect": [
+                    "languages:language_interface",
+                    "theme",
+                    "user.permissions",
+                    "url.query_args"
+                ]
+            },
+            "final_item": {
+                "data": {
+                    "#markup": {
+                        "__markup": "<b>meta k</b>"
+                    },
+                    "#attached": {
+                        "library": [
+                            "core/once"
+                        ],
+                        "drupalSettings": {
+                            "lazy": {
+                                "k": true
+                            }
+                        }
+                    },
+                    "#cache": {
+                        "contexts": [
+                            "languages:language_interface",
+                            "theme",
+                            "user.permissions",
+                            "url.query_args"
+                        ],
+                        "tags": [
+                            "k",
+                            "lazy"
+                        ],
+                        "max-age": -1
+                    }
+                },
+                "tags": [
+                    "k",
+                    "lazy",
+                    "rendered"
+                ],
+                "expire": "-1"
+            },
+            "cache_first": {
+                "contexts": [
+                    "languages:language_interface",
+                    "theme",
+                    "user.permissions",
+                    "url.query_args"
+                ],
+                "tags": [
+                    "k",
+                    "lazy"
+                ],
+                "max-age": -1
+            },
+            "cache_second": {
+                "contexts": [
+                    "languages:language_interface",
+                    "theme",
+                    "user.permissions",
+                    "url.query_args"
+                ],
+                "tags": [
+                    "k",
+                    "lazy"
+                ],
+                "max-age": -1
+            }
+        },
+        {
+            "name": "lazy_keyed_max_age_0",
+            "input": {
+                "outer": {
+                    "#lazy_builder": [
+                        "RupalRenderTest::lazyMaxAge0",
+                        [
+                            "k0"
+                        ]
+                    ],
+                    "#cache": {
+                        "keys": [
+                            "rupal_render_fixture",
+                            "lazy_keyed_max_age_0"
+                        ]
+                    }
+                },
+                "other": {
+                    "#markup": "-x"
+                }
+            },
+            "output_first": "now:k0-x",
+            "output_second": "now:k0-x",
+            "initial_cid": "rupal_render_fixture:lazy_keyed_max_age_0:[languages:language_interface]=en:[theme]=default_admin:[user.permissions]=518d6aa0b5842a2d15fd45f0aea541203fed6a889ffac34e9513d071d91e114e",
+            "final_cid": "rupal_render_fixture:lazy_keyed_max_age_0",
+            "initial_item": null,
+            "final_item": null,
+            "cache_first": {
+                "contexts": [
+                    "languages:language_interface",
+                    "theme",
+                    "user.permissions"
+                ],
+                "tags": [
+                    "t:k0"
+                ],
+                "max-age": 0
+            },
+            "cache_second": {
+                "contexts": [
+                    "languages:language_interface",
+                    "theme",
+                    "user.permissions"
+                ],
+                "tags": [
+                    "t:k0"
+                ],
+                "max-age": 0
+            }
+        }
+    ]
+}

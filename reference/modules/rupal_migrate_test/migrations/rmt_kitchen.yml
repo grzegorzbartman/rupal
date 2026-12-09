@@ -1,0 +1,180 @@
+id: rmt_kitchen
+label: 'RMT process plugins'
+migration_tags:
+  - rmt
+source:
+  plugin: embedded_data
+  data_rows:
+    -
+      id: k1
+      label: 'Crème Brûlée & Co'
+      parts: 'red|green|blue'
+      nested:
+        -
+          - 1
+          -
+            - 2
+            - 3
+        -
+          - 4
+      first: null
+      second: ''
+      third: Third
+      url: 'http://example.com/a path/ü?x=a b&y=1#frag ment'
+      pairs:
+        -
+          k: one
+          v: 1
+        -
+          k: two
+          v: 2
+      weight_text: '42'
+      repeat:
+        - ab
+        - 3
+      opts:
+        opt: x
+    -
+      id: k2
+      label: 'crème brûlée & co'
+      parts: one
+      nested:
+        - 5
+      first: First
+      second: null
+      third: null
+      url: 'no-scheme value'
+      pairs: {  }
+      weight_text: 7x
+      repeat:
+        - '-'
+        - 2
+      opts:
+        opt: 'y'
+    -
+      id: k3
+      label: 'Skipped'
+      parts: ''
+      nested: {  }
+      first: null
+      second: null
+      third: null
+      url: ''
+      pairs: {  }
+      weight_text: '0'
+      repeat:
+        - x
+        - 1
+      opts: {  }
+  ids:
+    id:
+      type: string
+process:
+  vid:
+    plugin: default_value
+    default_value: rmt_colors
+  pseudo_opt:
+    plugin: skip_row_if_not_set
+    source: opts
+    index: opt
+    message: 'The row has no opt.'
+  name:
+    -
+      plugin: machine_name
+      source: label
+    -
+      plugin: substr
+      start: 0
+      length: 12
+    -
+      plugin: make_unique_entity_field
+      entity_type: taxonomy_term
+      field: name
+      postfix: _
+  pseudo_parts:
+    -
+      plugin: explode
+      source: parts
+      delimiter: '|'
+      limit: 2
+    -
+      plugin: callback
+      callable: strtoupper
+    -
+      plugin: concat
+      delimiter: ', '
+  pseudo_flat:
+    -
+      plugin: flatten
+      source: nested
+    -
+      plugin: concat
+      delimiter: '-'
+  pseudo_null:
+    -
+      plugin: get
+      source:
+        - first
+        - second
+        - third
+    -
+      plugin: null_coalesce
+  pseudo_url:
+    plugin: urlencode
+    source: url
+  pseudo_pairs:
+    -
+      plugin: array_build
+      source: pairs
+      key: k
+      value: v
+    -
+      plugin: callback
+      callable: json_encode
+  pseudo_upper:
+    plugin: callback
+    callable: strtoupper
+    source: label
+  pseudo_lower:
+    plugin: callback
+    callable: mb_strtolower
+    source: label
+  pseudo_repeat:
+    plugin: callback
+    callable: str_repeat
+    unpack_source: true
+    source:
+      - repeat/0
+      - repeat/1
+  description/value:
+    plugin: concat
+    delimiter: ' | '
+    source:
+      - '@pseudo_parts'
+      - '@pseudo_flat'
+      - '@pseudo_null'
+      - '@pseudo_url'
+      - '@pseudo_pairs'
+      - '@pseudo_upper'
+      - '@pseudo_lower'
+      - '@pseudo_repeat'
+      - '@pseudo_opt'
+      - '@name'
+  description/format:
+    plugin: default_value
+    default_value: plain_text
+  weight:
+    -
+      plugin: callback
+      callable: intval
+      source: weight_text
+    -
+      plugin: static_map
+      map:
+        42: 4
+      default_value: 9
+destination:
+  plugin: 'entity:taxonomy_term'
+migration_dependencies:
+  required:
+    - rmt_vocabulary

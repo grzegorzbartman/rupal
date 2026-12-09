@@ -1,0 +1,21 @@
+_meta:
+  version: '1.0'
+  entity_type: 'file'
+  uuid: 'fd4dc319-54ab-5cfe-9bac-9d2d2ba62a00'
+  default_langcode: 'en'
+default:
+  filename:
+    -
+      value: 'mushroom-risotto.jpg'
+  uri:
+    -
+      value: 'public://demo/mushroom-risotto.jpg'
+  status:
+    -
+      value: true
+  filemime:
+    -
+      value: 'image/jpeg'
+  filesize:
+    -
+      value: 42552

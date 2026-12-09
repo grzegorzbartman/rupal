@@ -1,0 +1,9 @@
+{% if multiple %}
+  <div class="r-multiple-values">
+    {{ table }}
+    {% if description.content %}<div{{ description.attributes.addClass('r-description') }}>{{ description.content }}</div>{% endif %}
+    {% if button %}<div class="r-form-actions">{{ button }}</div>{% endif %}
+  </div>
+{% else %}
+  {% for key, element in elements|items %}{{ element }}{% endfor %}
+{% endif %}

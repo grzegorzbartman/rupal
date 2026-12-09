@@ -1,0 +1,292 @@
+{
+    "source": "drush php:script formatter_cases.php on a Drupal 12.0.0-rc1 scratch site (standard + responsive_image, theme stark installed for its breakpoints): renderInIsolation() of #type responsive_image",
+    "config": {
+        "image.style.large": {
+            "uuid": "6e08cf51-7a22-48f2-a2c7-cfbc6c5d9b41",
+            "langcode": "en",
+            "status": true,
+            "dependencies": [],
+            "_core": {
+                "default_config_hash": "yrvYt4IlFH9AKX1vx-_N6OfeG_6HgylGP7hhB9AMH3k"
+            },
+            "name": "large",
+            "label": "Large (480×480)",
+            "effects": {
+                "ddd73aa7-4bd6-4c85-b600-bdf2b1628d1d": {
+                    "uuid": "ddd73aa7-4bd6-4c85-b600-bdf2b1628d1d",
+                    "id": "image_scale",
+                    "weight": 0,
+                    "data": {
+                        "width": 480,
+                        "height": 480,
+                        "upscale": false
+                    }
+                },
+                "6e8fe467-84c1-4ef0-a73b-7eccf1cc20e8": {
+                    "uuid": "6e8fe467-84c1-4ef0-a73b-7eccf1cc20e8",
+                    "id": "image_convert_avif",
+                    "weight": 2,
+                    "data": {
+                        "extension": "webp"
+                    }
+                }
+            }
+        },
+        "image.style.medium": {
+            "uuid": "af2bb900-f0a0-4dbe-8a91-e62514d68b1a",
+            "langcode": "en",
+            "status": true,
+            "dependencies": [],
+            "_core": {
+                "default_config_hash": "aUG-EM9kKTKhcsdttoYmG5tug7pU2mNOQzcpp91jfFQ"
+            },
+            "name": "medium",
+            "label": "Medium (220×220)",
+            "effects": {
+                "bddf0d06-42f9-4c75-a700-a33cafa25ea0": {
+                    "uuid": "bddf0d06-42f9-4c75-a700-a33cafa25ea0",
+                    "id": "image_scale",
+                    "weight": 0,
+                    "data": {
+                        "width": 220,
+                        "height": 220,
+                        "upscale": false
+                    }
+                },
+                "c410ed2f-aa30-4d9c-a224-d2865d9188cd": {
+                    "uuid": "c410ed2f-aa30-4d9c-a224-d2865d9188cd",
+                    "id": "image_convert_avif",
+                    "weight": 2,
+                    "data": {
+                        "extension": "webp"
+                    }
+                }
+            }
+        },
+        "image.style.thumbnail": {
+            "uuid": "9dc27b40-c18d-4913-a61f-99add32d3a20",
+            "langcode": "en",
+            "status": true,
+            "dependencies": [],
+            "_core": {
+                "default_config_hash": "JXYDC3SLZUXSwnTjR9rBo6uZF3vDSZd8S7EA5ZOH7kM"
+            },
+            "name": "thumbnail",
+            "label": "Thumbnail (100×100)",
+            "effects": {
+                "1cfec298-8620-4749-b100-ccb6c4500779": {
+                    "uuid": "1cfec298-8620-4749-b100-ccb6c4500779",
+                    "id": "image_scale",
+                    "weight": 0,
+                    "data": {
+                        "width": 100,
+                        "height": 100,
+                        "upscale": false
+                    }
+                },
+                "c4eb9942-2c9e-4a81-949f-6161a44b6559": {
+                    "uuid": "c4eb9942-2c9e-4a81-949f-6161a44b6559",
+                    "id": "image_convert_avif",
+                    "weight": 2,
+                    "data": {
+                        "extension": "webp"
+                    }
+                }
+            }
+        },
+        "responsive_image.styles.drf_stark": {
+            "uuid": "2491b27d-7c86-4495-904e-10546a36690f",
+            "langcode": "en",
+            "status": true,
+            "dependencies": {
+                "config": [
+                    "image.style.large",
+                    "image.style.medium",
+                    "image.style.thumbnail"
+                ],
+                "theme": [
+                    "stark"
+                ]
+            },
+            "id": "drf_stark",
+            "label": "drf stark",
+            "image_style_mappings": [
+                {
+                    "image_mapping_type": "image_style",
+                    "image_mapping": "large",
+                    "breakpoint_id": "stark.wide",
+                    "multiplier": "1x"
+                },
+                {
+                    "image_mapping_type": "image_style",
+                    "image_mapping": "medium",
+                    "breakpoint_id": "stark.narrow",
+                    "multiplier": "1x"
+                }
+            ],
+            "breakpoint_group": "stark",
+            "fallback_image_style": "thumbnail"
+        },
+        "responsive_image.styles.drf_original": {
+            "uuid": "ee076ba7-b41d-4e73-b8ae-a9e2985bdacc",
+            "langcode": "en",
+            "status": true,
+            "dependencies": {
+                "theme": [
+                    "stark"
+                ]
+            },
+            "id": "drf_original",
+            "label": "drf original",
+            "image_style_mappings": [
+                {
+                    "image_mapping_type": "image_style",
+                    "image_mapping": "_original image_",
+                    "breakpoint_id": "stark.wide",
+                    "multiplier": "1x"
+                },
+                {
+                    "image_mapping_type": "image_style",
+                    "image_mapping": "_empty image_",
+                    "breakpoint_id": "stark.mobile",
+                    "multiplier": "1x"
+                }
+            ],
+            "breakpoint_group": "stark",
+            "fallback_image_style": "_original image_"
+        },
+        "responsive_image.styles.drf_sizes": {
+            "uuid": "72b79967-fed9-457d-9bb6-649bd5f878f8",
+            "langcode": "en",
+            "status": true,
+            "dependencies": {
+                "config": [
+                    "image.style.large",
+                    "image.style.medium"
+                ]
+            },
+            "id": "drf_sizes",
+            "label": "drf sizes",
+            "image_style_mappings": [
+                {
+                    "image_mapping_type": "sizes",
+                    "image_mapping": {
+                        "sizes": "(min-width: 500px) 50vw, 100vw",
+                        "sizes_image_styles": [
+                            "medium",
+                            "large"
+                        ]
+                    },
+                    "breakpoint_id": "responsive_image.viewport_sizing",
+                    "multiplier": "1x"
+                }
+            ],
+            "breakpoint_group": "responsive_image",
+            "fallback_image_style": "medium"
+        }
+    },
+    "cases": [
+        {
+            "style": "drf_stark",
+            "uri": "public://drf-a.png",
+            "width": null,
+            "height": null,
+            "html": "  <picture>\n                  <source srcset=\"/sites/default/files/styles/large/public/drf-a.png.avif?itok=DwQtqp11 1x\" media=\"all and (min-width: 960px)\" type=\"image/avif\" width=\"480\" height=\"360\"/>\n              <source srcset=\"/sites/default/files/styles/medium/public/drf-a.png.avif?itok=cxWbzDp6 1x\" media=\"all and (min-width: 480px) and (max-width: 959px)\" type=\"image/avif\" width=\"220\" height=\"165\"/>\n                  <img loading=\"lazy\" src=\"/sites/default/files/styles/thumbnail/public/drf-a.png.avif?itok=pEzhPSKs\" alt=\"A test\" />\n\n  </picture>\n"
+        },
+        {
+            "style": "drf_sizes",
+            "uri": "public://drf-a.png",
+            "width": null,
+            "height": null,
+            "html": "  <img loading=\"lazy\" srcset=\"/sites/default/files/styles/medium/public/drf-a.png.avif?itok=cxWbzDp6 220w, /sites/default/files/styles/large/public/drf-a.png.avif?itok=DwQtqp11 480w\" sizes=\"(min-width: 500px) 50vw, 100vw\" width=\"480\" height=\"360\" src=\"/sites/default/files/styles/medium/public/drf-a.png.avif?itok=cxWbzDp6\" alt=\"A test\" />\n\n"
+        },
+        {
+            "style": "drf_sizes",
+            "uri": "public://drf-b.gif",
+            "width": 0,
+            "height": 0,
+            "html": "  <img loading=\"lazy\" srcset=\"/sites/default/files/styles/medium/public/drf-b.gif.avif?itok=cz9EvxhI 220w, /sites/default/files/styles/large/public/drf-b.gif.avif?itok=0NK1_uBG 300w\" sizes=\"(min-width: 500px) 50vw, 100vw\" width=\"300\" height=\"200\" src=\"/sites/default/files/styles/medium/public/drf-b.gif.avif?itok=cz9EvxhI\" alt=\"A test\" />\n\n"
+        },
+        {
+            "style": "drf_stark",
+            "uri": "public://drf-missing.png",
+            "width": null,
+            "height": null,
+            "html": "  <picture>\n                  <source srcset=\"/sites/default/files/styles/large/public/drf-missing.png.avif?itok=5pehzGrJ 1x\" media=\"all and (min-width: 960px)\" type=\"image/avif\"/>\n              <source srcset=\"/sites/default/files/styles/medium/public/drf-missing.png.avif?itok=alCiaMjB 1x\" media=\"all and (min-width: 480px) and (max-width: 959px)\" type=\"image/avif\"/>\n                  <img loading=\"lazy\" src=\"/sites/default/files/styles/thumbnail/public/drf-missing.png.avif?itok=oU7Cvbn6\" alt=\"A test\" />\n\n  </picture>\n"
+        },
+        {
+            "style": "drf_missing",
+            "uri": "public://drf-a.png",
+            "width": 640,
+            "height": 480,
+            "html": "  <picture>\n            \n  </picture>\n"
+        },
+        {
+            "style": "drf_stark",
+            "uri": "public://drf-c.bmp",
+            "width": 640,
+            "height": 480,
+            "html": "  <picture>\n                  <source srcset=\"/sites/default/files/styles/large/public/drf-c.bmp.avif?itok=06tlUPPf 1x\" media=\"all and (min-width: 960px)\" type=\"image/avif\" width=\"480\" height=\"360\"/>\n              <source srcset=\"/sites/default/files/styles/medium/public/drf-c.bmp.avif?itok=MlshmCna 1x\" media=\"all and (min-width: 480px) and (max-width: 959px)\" type=\"image/avif\" width=\"220\" height=\"165\"/>\n                  <img loading=\"lazy\" width=\"100\" height=\"75\" src=\"/sites/default/files/styles/thumbnail/public/drf-c.bmp.avif?itok=BXS3K-dW\" alt=\"A test\" />\n\n  </picture>\n"
+        },
+        {
+            "style": "drf_original",
+            "uri": "public://drf-c.bmp",
+            "width": 640,
+            "height": 480,
+            "html": "  <picture>\n                  <source srcset=\"/sites/default/files/drf-c.bmp 1x\" media=\"all and (min-width: 960px)\" type=\"image/x-ms-bmp\" width=\"640\" height=\"480\"/>\n              <source srcset=\"data:image/gif;base64,R0lGODlhAQABAIABAP///wAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw== 1x\" media=\"(min-width: 0px)\" type=\"image/gif\" width=\"1\" height=\"1\"/>\n                  <img loading=\"lazy\" width=\"640\" height=\"480\" src=\"/sites/default/files/drf-c.bmp\" alt=\"A test\" />\n\n  </picture>\n"
+        },
+        {
+            "style": "drf_original",
+            "uri": "public://drf-c.xyz",
+            "width": 640,
+            "height": 480,
+            "html": "  <picture>\n                  <source srcset=\"/sites/default/files/drf-c.xyz 1x\" media=\"all and (min-width: 960px)\" type=\"chemical/x-xyz\" width=\"640\" height=\"480\"/>\n              <source srcset=\"data:image/gif;base64,R0lGODlhAQABAIABAP///wAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw== 1x\" media=\"(min-width: 0px)\" type=\"image/gif\" width=\"1\" height=\"1\"/>\n                  <img loading=\"lazy\" width=\"640\" height=\"480\" src=\"/sites/default/files/drf-c.xyz\" alt=\"A test\" />\n\n  </picture>\n"
+        },
+        {
+            "style": "drf_original",
+            "uri": "public://drf-c.TIF",
+            "width": 1200,
+            "height": 900,
+            "html": "  <picture>\n                  <source srcset=\"/sites/default/files/drf-c.TIF 1x\" media=\"all and (min-width: 960px)\" type=\"image/tiff\" width=\"1200\" height=\"900\"/>\n              <source srcset=\"data:image/gif;base64,R0lGODlhAQABAIABAP///wAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw== 1x\" media=\"(min-width: 0px)\" type=\"image/gif\" width=\"1\" height=\"1\"/>\n                  <img loading=\"lazy\" width=\"1200\" height=\"900\" src=\"/sites/default/files/drf-c.TIF\" alt=\"A test\" />\n\n  </picture>\n"
+        },
+        {
+            "style": "drf_original",
+            "uri": "public://drf-a.png",
+            "width": null,
+            "height": null,
+            "html": "  <picture>\n                  <source srcset=\"/sites/default/files/drf-a.png 1x\" media=\"all and (min-width: 960px)\" type=\"image/png\" width=\"640\" height=\"480\"/>\n              <source srcset=\"data:image/gif;base64,R0lGODlhAQABAIABAP///wAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw== 1x\" media=\"(min-width: 0px)\" type=\"image/gif\" width=\"1\" height=\"1\"/>\n                  <img loading=\"lazy\" src=\"/sites/default/files/drf-a.png\" alt=\"A test\" />\n\n  </picture>\n"
+        },
+        {
+            "style": "drf_sizes",
+            "uri": "public://drf-c.tif",
+            "width": 1200,
+            "height": 900,
+            "html": "  <img loading=\"lazy\" srcset=\"/sites/default/files/styles/medium/public/drf-c.tif.avif?itok=aO_Fa518 220w, /sites/default/files/styles/large/public/drf-c.tif.avif?itok=sotC4MJU 480w\" sizes=\"(min-width: 500px) 50vw, 100vw\" width=\"220\" height=\"165\" src=\"/sites/default/files/styles/medium/public/drf-c.tif.avif?itok=aO_Fa518\" alt=\"A test\" />\n\n"
+        }
+    ],
+    "links": {
+        "uid": 2,
+        "cases": [
+            {
+                "style": "drf_stark",
+                "image_link": "content",
+                "html": "  <a href=\"/user/2\" hreflang=\"en\">  <picture>\n                  <source srcset=\"/sites/default/files/styles/large/public/drf-a.png.avif?itok=DwQtqp11 1x\" media=\"all and (min-width: 960px)\" type=\"image/avif\" width=\"480\" height=\"360\"/>\n              <source srcset=\"/sites/default/files/styles/medium/public/drf-a.png.avif?itok=cxWbzDp6 1x\" media=\"all and (min-width: 480px) and (max-width: 959px)\" type=\"image/avif\" width=\"220\" height=\"165\"/>\n                  <img loading=\"lazy\" width=\"100\" height=\"75\" src=\"/sites/default/files/styles/thumbnail/public/drf-a.png.avif?itok=pEzhPSKs\" alt=\"A test\" />\n\n  </picture>\n</a>\n"
+            },
+            {
+                "style": "drf_stark",
+                "image_link": "file",
+                "html": "  <a href=\"/sites/default/files/drf-a.png\">  <picture>\n                  <source srcset=\"/sites/default/files/styles/large/public/drf-a.png.avif?itok=DwQtqp11 1x\" media=\"all and (min-width: 960px)\" type=\"image/avif\" width=\"480\" height=\"360\"/>\n              <source srcset=\"/sites/default/files/styles/medium/public/drf-a.png.avif?itok=cxWbzDp6 1x\" media=\"all and (min-width: 480px) and (max-width: 959px)\" type=\"image/avif\" width=\"220\" height=\"165\"/>\n                  <img loading=\"lazy\" width=\"100\" height=\"75\" src=\"/sites/default/files/styles/thumbnail/public/drf-a.png.avif?itok=pEzhPSKs\" alt=\"A test\" />\n\n  </picture>\n</a>\n"
+            },
+            {
+                "style": "drf_sizes",
+                "image_link": "content",
+                "html": "  <a href=\"/user/2\" hreflang=\"en\">  <img loading=\"lazy\" srcset=\"/sites/default/files/styles/medium/public/drf-a.png.avif?itok=cxWbzDp6 220w, /sites/default/files/styles/large/public/drf-a.png.avif?itok=DwQtqp11 480w\" sizes=\"(min-width: 500px) 50vw, 100vw\" width=\"220\" height=\"165\" src=\"/sites/default/files/styles/medium/public/drf-a.png.avif?itok=cxWbzDp6\" alt=\"A test\" />\n\n</a>\n"
+            },
+            {
+                "style": "drf_sizes",
+                "image_link": "file",
+                "html": "  <a href=\"/sites/default/files/drf-a.png\">  <img loading=\"lazy\" srcset=\"/sites/default/files/styles/medium/public/drf-a.png.avif?itok=cxWbzDp6 220w, /sites/default/files/styles/large/public/drf-a.png.avif?itok=DwQtqp11 480w\" sizes=\"(min-width: 500px) 50vw, 100vw\" width=\"220\" height=\"165\" src=\"/sites/default/files/styles/medium/public/drf-a.png.avif?itok=cxWbzDp6\" alt=\"A test\" />\n\n</a>\n"
+            }
+        ]
+    }
+}

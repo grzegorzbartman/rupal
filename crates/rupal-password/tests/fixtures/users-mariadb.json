@@ -1,0 +1,21 @@
+{
+  "site": "mysql",
+  "users": [
+    {
+      "uid": 0,
+      "name": "",
+      "pass": null,
+      "status": 0,
+      "check_admin": false,
+      "needs_rehash": null
+    },
+    {
+      "uid": 1,
+      "name": "admin",
+      "pass": "$argon2id$v=19$m=65536,t=4,p=1$bjFaaDMyZEI3VzhHbE5KOQ$azTTZ8IMyfQ9d/G0YynKpCdoBO1Q719Ws412WilsXiY",
+      "status": 1,
+      "check_admin": true,
+      "needs_rehash": false
+    }
+  ]
+}

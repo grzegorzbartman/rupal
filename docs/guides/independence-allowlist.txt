@@ -1,0 +1,89 @@
+# Allowlist of the guard test crates/rupal/tests/no_drupal_files.rs (docs/guides/independence.md).
+#
+# One line per file and kind: <count of matching lines> <kind> <path>. The guard fails when a
+# file or kind is not listed or its count is higher, and also when a count is lower (a ratchet:
+# the list must follow every removal). Never raise a count by hand. After a removal run
+#   RUPAL_INDEPENDENCE_UPDATE=1 cargo test -p rupal --test no_drupal_files
+# and commit this file. Phase 13 ends when no count line is left.
+#
+# Kinds: docroot (docroot/drupal_root/core_dir/RUPAL_DRUPAL_ROOT/tmp/drupal), core-path
+# (core/modules|themes|profiles|misc|assets|lib|config|help_topics/...), core-library (attached
+# "core/<library>" names), twig, libraries, routing, info, links, services, permissions,
+# breakpoints, ckeditor5, icons, sdc (*.component.yml), config-dir (config/schema|install|
+# optional), php-source (*.install, *.post_update.php, *.module, PHP class files), po
+# (translations://, ".po"), embed (include_str!/include_bytes!), generator (scripts
+# outside tests/ that read the Drupal source), copied (Drupal file names inside a crate).
+#
+# `own <name>`: an embedded file that is not derived from Drupal; include_str!/include_bytes!
+# lines naming it do not count as `embed`.
+own timezones.txt
+# Rupal's string catalog: generated from Rupal's code by the test
+# `catalog` of rupal-cli; built into the binary for `rupal locale:extract`.
+own rupal.pot
+# Rupal's default config documents of the crates: config data
+# format, not Drupal definition files. Their first content equals Drupal 12.0.0-rc1's default
+# config (needed for config export parity); Rupal owns and changes them from now on.
+own default_config/
+# Rupal theme files (themes/*/files: templates, CSS, JS, images).
+own ../files/
+# Rupal's demo content (modules/demo_umami/content: default content documents and the pictures
+# drawn by scripts/rupal-ui/demo-images.py).
+own ../content/
+
+# total: 196
+12	docroot	crates/rupal-asset/src/aggregate.rs
+2	core-library	crates/rupal-asset/src/components.rs
+9	docroot	crates/rupal-asset/src/css_optimizer.rs
+2	docroot	crates/rupal-asset/src/lib.rs
+1	libraries	crates/rupal-asset/src/parser.rs
+3	core-library	crates/rupal-asset/src/resolver.rs
+14	docroot	crates/rupal-cli/src/main.rs
+24	core-library	crates/rupal-extension/src/defs/default_admin.rs
+6	core-library	crates/rupal-extension/src/defs/starterkit_theme.rs
+7	core-library	crates/rupal-extension/src/defs/umami.rs
+1	info	crates/rupal-extension/src/lib.rs
+1	docroot	crates/rupal-http/src/page.rs
+2	core-path	crates/rupal-import/src/scan.rs
+2	php-source	crates/rupal-import/src/scan.rs
+2	docroot	crates/rupal-page/src/legacy_theme/ajax_assets.rs
+5	core-library	crates/rupal-page/src/legacy_theme/asset_hooks.rs
+3	core-path	crates/rupal-page/src/legacy_theme/asset_hooks.rs
+11	docroot	crates/rupal-page/src/legacy_theme/asset_hooks.rs
+1	docroot	crates/rupal-page/src/legacy_theme/assets.rs
+10	docroot	crates/rupal-page/src/legacy_theme/mod.rs
+1	config-dir	crates/rupal-recipe/src/recipe.rs
+21	core-library	crates/rupal-template/src/library_map.rs
+1	core-library	crates/rupal-theme/src/component.rs
+2	twig	crates/rupal-theme/src/component.rs
+8	docroot	crates/rupal-theme/src/manager.rs
+1	twig	crates/rupal-theme/src/manager.rs
+1	core-path	crates/rupal-theme/src/registry.rs
+4	twig	crates/rupal-theme/src/registry.rs
+1	core-path	crates/rupal-twig/src/engine.rs
+1	twig	crates/rupal-twig/src/engine.rs
+1	php-source	crates/rupal-update/src/updatedb.rs
+1	core-library	modules/ckeditor5/src/lib.rs
+1	core-path	modules/content_translation/src/help.rs
+2	core-path	modules/contextual/src/help.rs
+1	core-path	modules/field_ui/src/display.rs
+1	core-path	modules/field_ui/src/help.rs
+2	core-path	modules/help/src/legacy.rs
+3	docroot	modules/help/src/legacy.rs
+2	twig	modules/help/src/legacy.rs
+1	core-path	modules/inline_form_errors/src/lib.rs
+1	core-path	modules/jsonapi/src/help.rs
+2	core-path	modules/layout_builder/src/help.rs
+1	po	modules/locale/src/export.rs
+2	po	modules/locale/src/import_form.rs
+1	po	modules/locale/src/language_delete.rs
+1	po	modules/locale/src/status.rs
+1	core-path	modules/media/src/help.rs
+1	core-path	modules/media_library/src/help.rs
+1	twig	modules/navigation/src/top_bar.rs
+2	core-path	modules/rest/src/help.rs
+1	core-path	modules/system/src/lib.rs
+2	docroot	modules/system/src/lib.rs
+1	core-path	modules/taxonomy/src/help.rs
+3	core-path	modules/update/src/report.rs
+1	core-path	modules/workspaces/src/help.rs
+1	core-path	modules/workspaces_ui/src/help.rs

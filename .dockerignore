@@ -1,0 +1,15 @@
+# Build context of docker/Dockerfile: the workspace sources only.
+# Prebuilt binaries come in through the named build context `dist`. No Drupal files.
+*
+!Cargo.toml
+!Cargo.lock
+!rust-toolchain.toml
+!.cargo/
+!crates/
+!modules/
+!themes/
+!translations/
+!README.md
+!CHANGELOG.md
+**/target
+**/__pycache__

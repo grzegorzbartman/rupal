@@ -1,0 +1,62 @@
+[package]
+name = "rupal-page"
+description = "Rupal page assembly: main content renderer for HTML (HtmlRenderer), page display variants, block plugins, page attachments, HTML response attachments (head, CSS, JS, drupalSettings)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[features]
+# The legacy Drupal-theme path: sites whose theme is a
+# Drupal theme (Twig templates, `*.libraries.yml`, CSS/JS of a Drupal docroot).
+# Off in the `rupal` binary; on for parity work (`scripts/check.sh` runs both).
+drupal-themes = [
+    "dep:rupal-asset",
+    "rupal-asset/drupal-themes",
+    "rupal-config/drupal-themes",
+    "rupal-extension/drupal-themes",
+    "rupal-theme/drupal-themes",
+]
+
+[dependencies]
+async-trait = "0.1"
+futures = "0.3"
+indexmap = "2"
+inventory = "0.3"
+rupal-asset = { path = "../rupal-asset", optional = true }
+rupal-cache = { path = "../rupal-cache", default-features = false }
+rupal-component.workspace = true
+rupal-file = { path = "../rupal-file" }
+rupal-yaml = { path = "../rupal-yaml" }
+rupal-config = { path = "../rupal-config" }
+rupal-database = { path = "../rupal-database" }
+# The active workspace of the alias repository.
+rupal-entity = { path = "../rupal-entity" }
+rupal-logger = { path = "../rupal-logger" }
+rupal-extension = { path = "../rupal-extension" }
+rupal-string-translation = { path = "../rupal-string-translation" }
+rupal-form = { path = "../rupal-form" }
+rupal-hook = { path = "../rupal-hook" }
+rupal-kernel = { path = "../rupal-kernel" }
+rupal-keyvalue = { path = "../rupal-keyvalue" }
+rupal-session = { path = "../rupal-session" }
+rupal-menu = { path = "../rupal-menu" }
+rupal-php-compat = { path = "../rupal-php-compat" }
+rupal-plugin = { path = "../rupal-plugin" }
+rupal-render = { path = "../rupal-render" }
+rupal-routing = { path = "../rupal-routing" }
+rupal-theme = { path = "../rupal-theme" }
+rupal-update = { path = "../rupal-update" }
+# Rupal themes: templates, regions, assets.
+rupal-template = { path = "../rupal-template" }
+serde_json = { workspace = true, features = ["preserve_order"] }
+thiserror.workspace = true
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+rupal-test-support = { path = "../rupal-test-support" }

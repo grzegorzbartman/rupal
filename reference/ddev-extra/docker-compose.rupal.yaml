@@ -1,0 +1,8 @@
+# Mount the Rupal repository into the web container at /mnt/rupal (read-only).
+services:
+  web:
+    volumes:
+      - type: bind
+        source: ${RUPAL_REPO:?set RUPAL_REPO to the Rupal checkout (scripts/env-up.sh does)}
+        target: /mnt/rupal
+        read_only: true

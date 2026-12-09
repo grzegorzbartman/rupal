@@ -1,0 +1,128 @@
+_meta:
+  version: '1.0'
+  entity_type: 'node'
+  uuid: '062b6391-cdfe-579f-9a0a-ace470cc92fd'
+  bundle: 'recipe'
+  default_langcode: 'en'
+  depends:
+    3033cd60-1122-5836-a2c8-838d42a5abbd: 'media'
+    7333816b-05b4-5927-b7b9-359c89673114: 'taxonomy_term'
+    2580be8e-b400-5f80-ae43-bdfeb50c23ea: 'taxonomy_term'
+    e7895602-8b55-5faf-86eb-d6128fca41ae: 'taxonomy_term'
+    efb87211-e3c5-55da-8c24-0b742be41908: 'taxonomy_term'
+default:
+  title:
+    -
+      value: 'Roasted squash soup with toasted seeds'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  created:
+    -
+      value: 1793520000
+  changed:
+    -
+      value: 1793520000
+  promote:
+    -
+      value: true
+  sticky:
+    -
+      value: false
+  moderation_state:
+    -
+      value: 'published'
+  path:
+    -
+      alias: '/recipes/roasted-squash-soup'
+      langcode: 'en'
+  field_summary:
+    -
+      value: '<p>A velvety autumn soup: the squash roasts until sweet, then meets stock, a little ginger and a crunchy topping of its own seeds.</p>'
+      format: 'basic_html'
+  field_ingredients:
+    -
+      value: '1 medium butternut squash'
+    -
+      value: '1 onion'
+    -
+      value: '2 cloves garlic'
+    -
+      value: '1 thumb of fresh ginger'
+    -
+      value: '1 litre vegetable stock'
+    -
+      value: '2 tbsp olive oil'
+    -
+      value: '100 ml single cream'
+    -
+      value: 'Salt and black pepper'
+  field_recipe_instruction:
+    -
+      value: '<ol><li>Heat the oven to 200 °C. Halve the squash, scoop out the seeds and keep them.</li><li>Cut the squash into chunks, toss with half the oil and roast for 30 minutes.</li><li>Soften the chopped onion, garlic and ginger in the rest of the oil.</li><li>Add the roasted squash and the stock, simmer for 10 minutes, then blend until smooth.</li><li>Rinse and dry the seeds, toast them in a dry pan until they pop.</li><li>Serve with a swirl of cream and the seeds on top.</li></ol>'
+      format: 'basic_html'
+  field_media_image:
+    -
+      entity: '3033cd60-1122-5836-a2c8-838d42a5abbd'
+  field_recipe_category:
+    -
+      entity: '7333816b-05b4-5927-b7b9-359c89673114'
+  field_tags:
+    -
+      entity: '2580be8e-b400-5f80-ae43-bdfeb50c23ea'
+    -
+      entity: 'e7895602-8b55-5faf-86eb-d6128fca41ae'
+    -
+      entity: 'efb87211-e3c5-55da-8c24-0b742be41908'
+  field_difficulty:
+    -
+      value: 'easy'
+  field_preparation_time:
+    -
+      value: 15
+  field_cooking_time:
+    -
+      value: 40
+  field_number_of_servings:
+    -
+      value: 4
+translations:
+  es:
+    title:
+      -
+        value: 'Sopa de calabaza asada con semillas tostadas'
+    moderation_state:
+      -
+        value: 'published'
+    path:
+      -
+        alias: '/recetas/sopa-de-calabaza-asada'
+        langcode: 'es'
+    field_summary:
+      -
+        value: '<p>Una sopa de otoño muy suave: la calabaza se asa hasta quedar dulce y se mezcla con caldo, un poco de jengibre y sus propias semillas crujientes.</p>'
+        format: 'basic_html'
+    field_ingredients:
+      -
+        value: '1 calabaza mediana'
+      -
+        value: '1 cebolla'
+      -
+        value: '2 dientes de ajo'
+      -
+        value: '1 trozo de jengibre fresco'
+      -
+        value: '1 litro de caldo de verduras'
+      -
+        value: '2 cucharadas de aceite de oliva'
+      -
+        value: '100 ml de nata líquida'
+      -
+        value: 'Sal y pimienta negra'
+    field_recipe_instruction:
+      -
+        value: '<ol><li>Calienta el horno a 200 °C. Corta la calabaza por la mitad, saca las semillas y guárdalas.</li><li>Corta la calabaza en trozos, mézclala con la mitad del aceite y ásala 30 minutos.</li><li>Sofríe la cebolla, el ajo y el jengibre picados con el resto del aceite.</li><li>Añade la calabaza asada y el caldo, cuece 10 minutos y tritura hasta que quede fina.</li><li>Lava y seca las semillas y tuéstalas en una sartén sin aceite hasta que salten.</li><li>Sirve con un poco de nata y las semillas por encima.</li></ol>'
+        format: 'basic_html'

@@ -1,0 +1,3 @@
+{% extends 's1-part.html.twig' %}
+{% set ignored = 'top-level' %}
+{% block extra %}<child>{{ parent() }}|{{ label }}|{{ attributes.addClass('c1').setAttribute('data-x', 'y') }}|{{ attributes.hasClass('c1') ? 'has' }}|{{ attributes|without('id') }}|{{ attributes.removeClass('c1') }}</child>{% endblock %}

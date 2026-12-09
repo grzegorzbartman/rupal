@@ -1,0 +1,36 @@
+ [info] Drush bootstrap phase: bootstrapDrupalRoot()
+ [info] Change working directory to /var/www/html/web
+ [info] Initialized Drupal 12.0.0-rc1 root directory at /var/www/html/web
+ [info] Drush bootstrap phase: bootstrapDrupalSite()
+ [info] Initialized Drupal site rcp-php at sites/rcp-php
+ [info] Drush bootstrap phase: bootstrapDrupalConfiguration()
+ [info] Drush bootstrap phase: bootstrapDrupalDatabase()
+ [info] Successfully connected to the Drupal database.
+ [info] Drush bootstrap phase: bootstrapDrupalFull()
+0/2 [░░░░░░░░░░░░░░░░░░░░░░░░░░░░]
+Applying recipe
+
+In ConfigActionManager.php line 170:
+                                                                
+  [Drupal\Core\Recipe\InvalidConfigException]                   
+  There were validation errors in system.logging:               
+  - error_level: The value you selected is not a valid choice.  
+                                                                
+
+Exception trace:
+  at /var/www/html/web/core/lib/Drupal/Core/Config/Action/ConfigActionManager.php:170
+ Drupal\Core\Config\Action\ConfigActionManager->applyAction() at /var/www/html/web/core/lib/Drupal/Core/Recipe/RecipeRunner.php:157
+ Drupal\Core\Recipe\RecipeRunner::processConfiguration() at /var/www/html/web/core/lib/Drupal/Core/Recipe/RecipeRunner.php:405
+ Drupal\Core\Recipe\RecipeRunner::installConfig() at n/a:n/a
+ call_user_func_array() at /var/www/html/web/core/lib/Drupal/Core/Recipe/Command/RecipeCommand.php:98
+ Drupal\Core\Recipe\Command\RecipeCommand->execute() at /var/www/html/vendor/symfony/console/Command/Command.php:313
+ Symfony\Component\Console\Command\Command->run() at /var/www/html/vendor/symfony/console/Application.php:1203
+ Symfony\Component\Console\Application->doRunCommand() at /var/www/html/vendor/drush/drush/src/Application.php:200
+ Drush\Application->doRunCommand() at /var/www/html/vendor/symfony/console/Application.php:433
+ Symfony\Component\Console\Application->doRun() at /var/www/html/vendor/symfony/console/Application.php:228
+ Symfony\Component\Console\Application->run() at /var/www/html/vendor/drush/drush/src/Runtime/Runtime.php:114
+ Drush\Runtime\Runtime->doRun() at /var/www/html/vendor/drush/drush/src/Runtime/Runtime.php:41
+ Drush\Runtime\Runtime->run() at /var/www/html/vendor/drush/drush/drush.php:140
+ include() at /var/www/html/vendor/bin/drush.php:119
+
+Failed to run drush --uri=http://rcp-php recipe /var/www/html/web/sites/rcp-php/recipes/rupal_rollback -v: exit status 1

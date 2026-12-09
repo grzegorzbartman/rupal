@@ -1,0 +1,21 @@
+_meta:
+  version: '1.0'
+  entity_type: 'taxonomy_term'
+  uuid: 'bd696196-4898-58a5-a3a9-572f19e79075'
+  bundle: 'recipe_category'
+  default_langcode: 'en'
+default:
+  name:
+    -
+      value: 'Main courses'
+  weight:
+    -
+      value: 1
+  status:
+    -
+      value: true
+translations:
+  es:
+    name:
+      -
+        value: 'Platos principales'

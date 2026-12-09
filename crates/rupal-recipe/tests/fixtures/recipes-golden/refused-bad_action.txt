@@ -1,0 +1,14 @@
+0/2 [░░░░░░░░░░░░░░░░░░░░░░░░░░░░]
+Applying recipe
+
+In ConfigActionManager.php line 153:
+                                                                               
+  The "user_role" entity does not support the "revokePermission" config        
+  action. Valid config actions for user_role are: cloneAs, createIfNotExists,  
+  create, setProperties, grantPermissionsForEachMediaType,                     
+  grantPermissionsForEachNodeType, grantPermissionsForEachTaxonomyVocabulary,  
+  grantPermission, grantPermissions, set, setMultiple, enable, disable,        
+  setStatus, setThirdPartySetting, setThirdPartySettings                       
+                                                                               
+
+Failed to run drush --uri=http://rcp-php recipe /var/www/html/web/sites/rcp-php/recipes/bad_action: exit status 1

@@ -1,0 +1,31 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0b0c1d2e-0000-4000-8000-000000000005
+  bundle: article
+  default_langcode: en
+  depends:
+    0b0c1d2e-0000-4000-8000-000000000003: taxonomy_term
+default:
+  status:
+    -
+      value: false
+  title:
+    -
+      value: 'Unpublished article without author'
+  created:
+    -
+      value: 1700000100
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: true
+  field_tags:
+    -
+      entity: 0b0c1d2e-0000-4000-8000-000000000003
+  path:
+    -
+      alias: null
+      langcode: en

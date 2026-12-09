@@ -1,0 +1,34 @@
+[package]
+name = "rupal-module-workspaces-ui"
+description = "Rupal port of the Drupal core module `workspaces_ui`: the workspace list, forms, manage page and switcher."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+# Rupal's library map: the names of the attached core libraries.
+rupal-template = { path = "../../crates/rupal-template" }
+inventory = "0.3"
+rupal-hook = { path = "../../crates/rupal-hook" }
+async-trait = "0.1"
+serde_json = "1"
+rupal-component.workspace = true
+rupal-database = { path = "../../crates/rupal-database" }
+rupal-entity = { path = "../../crates/rupal-entity" }
+rupal-field = { path = "../../crates/rupal-field" }
+rupal-entity-form = { path = "../../crates/rupal-entity-form" }
+rupal-form = { path = "../../crates/rupal-form" }
+rupal-logger = { path = "../../crates/rupal-logger" }
+rupal-page = { path = "../../crates/rupal-page" }
+rupal-php-compat = { path = "../../crates/rupal-php-compat" }
+rupal-plugin = { path = "../../crates/rupal-plugin" }
+rupal-render = { path = "../../crates/rupal-render" }
+rupal-routing = { path = "../../crates/rupal-routing" }
+rupal-string-translation = { path = "../../crates/rupal-string-translation" }
+rupal-theme = { path = "../../crates/rupal-theme" }

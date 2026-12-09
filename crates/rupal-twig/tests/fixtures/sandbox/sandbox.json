@@ -1,0 +1,783 @@
+{
+    "settings": {
+        "default": [],
+        "methods_id_only": {
+            "twig_sandbox_allowed_methods": [
+                "id"
+            ]
+        },
+        "prefixes_get_only": {
+            "twig_sandbox_allowed_prefixes": [
+                "get"
+            ]
+        },
+        "probe_class_allowed": {
+            "twig_sandbox_allowed_classes": [
+                "RupalSandboxProbe"
+            ]
+        },
+        "no_classes": {
+            "twig_sandbox_allowed_classes": []
+        }
+    },
+    "render": [
+        {
+            "template": "{{ probe.id }}",
+            "allowed": true,
+            "output": "7"
+        },
+        {
+            "template": "{{ probe.id() }}",
+            "allowed": true,
+            "output": "7"
+        },
+        {
+            "template": "{{ probe.label }}",
+            "allowed": true,
+            "output": "Probe"
+        },
+        {
+            "template": "{{ probe.Label }}",
+            "allowed": true,
+            "output": "Probe"
+        },
+        {
+            "template": "{{ probe.bundle() }}",
+            "allowed": true,
+            "output": "article"
+        },
+        {
+            "template": "{{ probe.get('body') }}",
+            "allowed": true,
+            "output": "field:body"
+        },
+        {
+            "template": "{{ probe.ownerName }}",
+            "allowed": true,
+            "output": "Owner"
+        },
+        {
+            "template": "{{ probe.owner.label }}",
+            "allowed": true,
+            "output": "Owner"
+        },
+        {
+            "template": "{{ probe.owner() }}",
+            "allowed": true,
+            "output": "Probe Owner"
+        },
+        {
+            "template": "{{ probe.hasField('body') ? 'y' : 'n' }}",
+            "allowed": true,
+            "output": "y"
+        },
+        {
+            "template": "{{ probe.isPublished() ? 'yes' : 'no' }}",
+            "allowed": true,
+            "output": "yes"
+        },
+        {
+            "template": "{{ probe.published }}",
+            "allowed": true,
+            "output": "1"
+        },
+        {
+            "template": "{{ probe.title }}",
+            "allowed": true,
+            "output": "Public title"
+        },
+        {
+            "template": "{{ probe }}",
+            "allowed": true,
+            "output": "Probe Probe"
+        },
+        {
+            "template": "{{ probe.toString() }}",
+            "allowed": true,
+            "output": "probe:Probe"
+        },
+        {
+            "template": "{{ probe.summary }}",
+            "allowed": true,
+            "output": "summary of Probe"
+        },
+        {
+            "template": "{{ probe.missing }}",
+            "allowed": true,
+            "output": ""
+        },
+        {
+            "template": "{{ probe.delete() }}",
+            "allowed": false,
+            "error": "Calling \"delete\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "template": "{{ probe.DELETE() }}",
+            "allowed": false,
+            "error": "Calling \"delete\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "template": "{{ probe.save }}",
+            "allowed": false,
+            "error": "Calling \"save\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "template": "{{ probe.setTitle('x') }}",
+            "allowed": false,
+            "error": "Calling \"setTitle\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "template": "{{ probe.access('view') ? 'y' : 'n' }}",
+            "allowed": false,
+            "error": "Calling \"access\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "template": "{{ probe.owner.delete() }}",
+            "allowed": false,
+            "error": "Calling \"delete\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "template": "{% if probe.isPublished() %}{{ probe.label|upper }}{% endif %}",
+            "allowed": true,
+            "output": "PROBE"
+        },
+        {
+            "template": "{{ attributes.addClass('a').setAttribute('id', 'x') }}",
+            "allowed": true,
+            "output": " class=\"a\" id=\"x\""
+        }
+    ],
+    "policy": [
+        {
+            "settings": "default",
+            "class": "RupalSandboxProbe",
+            "method": "id",
+            "allowed": true
+        },
+        {
+            "settings": "default",
+            "class": "RupalSandboxProbe",
+            "method": "label",
+            "allowed": true
+        },
+        {
+            "settings": "default",
+            "class": "RupalSandboxProbe",
+            "method": "bundle",
+            "allowed": true
+        },
+        {
+            "settings": "default",
+            "class": "RupalSandboxProbe",
+            "method": "get",
+            "allowed": true
+        },
+        {
+            "settings": "default",
+            "class": "RupalSandboxProbe",
+            "method": "__toString",
+            "allowed": true
+        },
+        {
+            "settings": "default",
+            "class": "RupalSandboxProbe",
+            "method": "toString",
+            "allowed": true
+        },
+        {
+            "settings": "default",
+            "class": "RupalSandboxProbe",
+            "method": "getOwner",
+            "allowed": true
+        },
+        {
+            "settings": "default",
+            "class": "RupalSandboxProbe",
+            "method": "hasField",
+            "allowed": true
+        },
+        {
+            "settings": "default",
+            "class": "RupalSandboxProbe",
+            "method": "isPublished",
+            "allowed": true
+        },
+        {
+            "settings": "default",
+            "class": "RupalSandboxProbe",
+            "method": "delete",
+            "allowed": false,
+            "error": "Calling \"delete\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "settings": "default",
+            "class": "RupalSandboxProbe",
+            "method": "save",
+            "allowed": false,
+            "error": "Calling \"save\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "settings": "default",
+            "class": "RupalSandboxProbe",
+            "method": "setTitle",
+            "allowed": false,
+            "error": "Calling \"setTitle\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "settings": "default",
+            "class": "RupalSandboxProbe",
+            "method": "access",
+            "allowed": false,
+            "error": "Calling \"access\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "settings": "default",
+            "class": "RupalSandboxProbe",
+            "method": "summary",
+            "allowed": true
+        },
+        {
+            "settings": "default",
+            "class": "RupalSandboxProbe",
+            "method": "issue",
+            "allowed": true
+        },
+        {
+            "settings": "default",
+            "class": "RupalSandboxProbe",
+            "method": "getter",
+            "allowed": true
+        },
+        {
+            "settings": "default",
+            "class": "RupalSandboxProbe",
+            "method": "Label",
+            "allowed": false,
+            "error": "Calling \"Label\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "settings": "default",
+            "class": "Drupal\\Core\\Template\\Attribute",
+            "method": "id",
+            "allowed": true
+        },
+        {
+            "settings": "default",
+            "class": "Drupal\\Core\\Template\\Attribute",
+            "method": "delete",
+            "allowed": true
+        },
+        {
+            "settings": "default",
+            "class": "Drupal\\Core\\Template\\Attribute",
+            "method": "save",
+            "allowed": true
+        },
+        {
+            "settings": "methods_id_only",
+            "class": "RupalSandboxProbe",
+            "method": "id",
+            "allowed": true
+        },
+        {
+            "settings": "methods_id_only",
+            "class": "RupalSandboxProbe",
+            "method": "label",
+            "allowed": false,
+            "error": "Calling \"label\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "settings": "methods_id_only",
+            "class": "RupalSandboxProbe",
+            "method": "bundle",
+            "allowed": false,
+            "error": "Calling \"bundle\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "settings": "methods_id_only",
+            "class": "RupalSandboxProbe",
+            "method": "get",
+            "allowed": true
+        },
+        {
+            "settings": "methods_id_only",
+            "class": "RupalSandboxProbe",
+            "method": "__toString",
+            "allowed": false,
+            "error": "Calling \"__toString\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "settings": "methods_id_only",
+            "class": "RupalSandboxProbe",
+            "method": "toString",
+            "allowed": false,
+            "error": "Calling \"toString\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "settings": "methods_id_only",
+            "class": "RupalSandboxProbe",
+            "method": "getOwner",
+            "allowed": true
+        },
+        {
+            "settings": "methods_id_only",
+            "class": "RupalSandboxProbe",
+            "method": "hasField",
+            "allowed": true
+        },
+        {
+            "settings": "methods_id_only",
+            "class": "RupalSandboxProbe",
+            "method": "isPublished",
+            "allowed": true
+        },
+        {
+            "settings": "methods_id_only",
+            "class": "RupalSandboxProbe",
+            "method": "delete",
+            "allowed": false,
+            "error": "Calling \"delete\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "settings": "methods_id_only",
+            "class": "RupalSandboxProbe",
+            "method": "save",
+            "allowed": false,
+            "error": "Calling \"save\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "settings": "methods_id_only",
+            "class": "RupalSandboxProbe",
+            "method": "setTitle",
+            "allowed": false,
+            "error": "Calling \"setTitle\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "settings": "methods_id_only",
+            "class": "RupalSandboxProbe",
+            "method": "access",
+            "allowed": false,
+            "error": "Calling \"access\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "settings": "methods_id_only",
+            "class": "RupalSandboxProbe",
+            "method": "summary",
+            "allowed": true
+        },
+        {
+            "settings": "methods_id_only",
+            "class": "RupalSandboxProbe",
+            "method": "issue",
+            "allowed": true
+        },
+        {
+            "settings": "methods_id_only",
+            "class": "RupalSandboxProbe",
+            "method": "getter",
+            "allowed": true
+        },
+        {
+            "settings": "methods_id_only",
+            "class": "RupalSandboxProbe",
+            "method": "Label",
+            "allowed": false,
+            "error": "Calling \"Label\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "settings": "methods_id_only",
+            "class": "Drupal\\Core\\Template\\Attribute",
+            "method": "id",
+            "allowed": true
+        },
+        {
+            "settings": "methods_id_only",
+            "class": "Drupal\\Core\\Template\\Attribute",
+            "method": "delete",
+            "allowed": true
+        },
+        {
+            "settings": "methods_id_only",
+            "class": "Drupal\\Core\\Template\\Attribute",
+            "method": "save",
+            "allowed": true
+        },
+        {
+            "settings": "prefixes_get_only",
+            "class": "RupalSandboxProbe",
+            "method": "id",
+            "allowed": true
+        },
+        {
+            "settings": "prefixes_get_only",
+            "class": "RupalSandboxProbe",
+            "method": "label",
+            "allowed": true
+        },
+        {
+            "settings": "prefixes_get_only",
+            "class": "RupalSandboxProbe",
+            "method": "bundle",
+            "allowed": true
+        },
+        {
+            "settings": "prefixes_get_only",
+            "class": "RupalSandboxProbe",
+            "method": "get",
+            "allowed": true
+        },
+        {
+            "settings": "prefixes_get_only",
+            "class": "RupalSandboxProbe",
+            "method": "__toString",
+            "allowed": true
+        },
+        {
+            "settings": "prefixes_get_only",
+            "class": "RupalSandboxProbe",
+            "method": "toString",
+            "allowed": true
+        },
+        {
+            "settings": "prefixes_get_only",
+            "class": "RupalSandboxProbe",
+            "method": "getOwner",
+            "allowed": true
+        },
+        {
+            "settings": "prefixes_get_only",
+            "class": "RupalSandboxProbe",
+            "method": "hasField",
+            "allowed": false,
+            "error": "Calling \"hasField\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "settings": "prefixes_get_only",
+            "class": "RupalSandboxProbe",
+            "method": "isPublished",
+            "allowed": false,
+            "error": "Calling \"isPublished\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "settings": "prefixes_get_only",
+            "class": "RupalSandboxProbe",
+            "method": "delete",
+            "allowed": false,
+            "error": "Calling \"delete\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "settings": "prefixes_get_only",
+            "class": "RupalSandboxProbe",
+            "method": "save",
+            "allowed": false,
+            "error": "Calling \"save\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "settings": "prefixes_get_only",
+            "class": "RupalSandboxProbe",
+            "method": "setTitle",
+            "allowed": false,
+            "error": "Calling \"setTitle\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "settings": "prefixes_get_only",
+            "class": "RupalSandboxProbe",
+            "method": "access",
+            "allowed": false,
+            "error": "Calling \"access\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "settings": "prefixes_get_only",
+            "class": "RupalSandboxProbe",
+            "method": "summary",
+            "allowed": true
+        },
+        {
+            "settings": "prefixes_get_only",
+            "class": "RupalSandboxProbe",
+            "method": "issue",
+            "allowed": false,
+            "error": "ReflectionException: Method RupalSandboxProbe::issue() does not exist"
+        },
+        {
+            "settings": "prefixes_get_only",
+            "class": "RupalSandboxProbe",
+            "method": "getter",
+            "allowed": true
+        },
+        {
+            "settings": "prefixes_get_only",
+            "class": "RupalSandboxProbe",
+            "method": "Label",
+            "allowed": false,
+            "error": "Calling \"Label\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "settings": "prefixes_get_only",
+            "class": "Drupal\\Core\\Template\\Attribute",
+            "method": "id",
+            "allowed": true
+        },
+        {
+            "settings": "prefixes_get_only",
+            "class": "Drupal\\Core\\Template\\Attribute",
+            "method": "delete",
+            "allowed": true
+        },
+        {
+            "settings": "prefixes_get_only",
+            "class": "Drupal\\Core\\Template\\Attribute",
+            "method": "save",
+            "allowed": true
+        },
+        {
+            "settings": "probe_class_allowed",
+            "class": "RupalSandboxProbe",
+            "method": "id",
+            "allowed": true
+        },
+        {
+            "settings": "probe_class_allowed",
+            "class": "RupalSandboxProbe",
+            "method": "label",
+            "allowed": true
+        },
+        {
+            "settings": "probe_class_allowed",
+            "class": "RupalSandboxProbe",
+            "method": "bundle",
+            "allowed": true
+        },
+        {
+            "settings": "probe_class_allowed",
+            "class": "RupalSandboxProbe",
+            "method": "get",
+            "allowed": true
+        },
+        {
+            "settings": "probe_class_allowed",
+            "class": "RupalSandboxProbe",
+            "method": "__toString",
+            "allowed": true
+        },
+        {
+            "settings": "probe_class_allowed",
+            "class": "RupalSandboxProbe",
+            "method": "toString",
+            "allowed": true
+        },
+        {
+            "settings": "probe_class_allowed",
+            "class": "RupalSandboxProbe",
+            "method": "getOwner",
+            "allowed": true
+        },
+        {
+            "settings": "probe_class_allowed",
+            "class": "RupalSandboxProbe",
+            "method": "hasField",
+            "allowed": true
+        },
+        {
+            "settings": "probe_class_allowed",
+            "class": "RupalSandboxProbe",
+            "method": "isPublished",
+            "allowed": true
+        },
+        {
+            "settings": "probe_class_allowed",
+            "class": "RupalSandboxProbe",
+            "method": "delete",
+            "allowed": true
+        },
+        {
+            "settings": "probe_class_allowed",
+            "class": "RupalSandboxProbe",
+            "method": "save",
+            "allowed": true
+        },
+        {
+            "settings": "probe_class_allowed",
+            "class": "RupalSandboxProbe",
+            "method": "setTitle",
+            "allowed": true
+        },
+        {
+            "settings": "probe_class_allowed",
+            "class": "RupalSandboxProbe",
+            "method": "access",
+            "allowed": true
+        },
+        {
+            "settings": "probe_class_allowed",
+            "class": "RupalSandboxProbe",
+            "method": "summary",
+            "allowed": true
+        },
+        {
+            "settings": "probe_class_allowed",
+            "class": "RupalSandboxProbe",
+            "method": "issue",
+            "allowed": true
+        },
+        {
+            "settings": "probe_class_allowed",
+            "class": "RupalSandboxProbe",
+            "method": "getter",
+            "allowed": true
+        },
+        {
+            "settings": "probe_class_allowed",
+            "class": "RupalSandboxProbe",
+            "method": "Label",
+            "allowed": true
+        },
+        {
+            "settings": "probe_class_allowed",
+            "class": "Drupal\\Core\\Template\\Attribute",
+            "method": "id",
+            "allowed": true
+        },
+        {
+            "settings": "probe_class_allowed",
+            "class": "Drupal\\Core\\Template\\Attribute",
+            "method": "delete",
+            "allowed": false,
+            "error": "ReflectionException: Method Drupal\\Core\\Template\\Attribute::delete() does not exist"
+        },
+        {
+            "settings": "probe_class_allowed",
+            "class": "Drupal\\Core\\Template\\Attribute",
+            "method": "save",
+            "allowed": false,
+            "error": "ReflectionException: Method Drupal\\Core\\Template\\Attribute::save() does not exist"
+        },
+        {
+            "settings": "no_classes",
+            "class": "RupalSandboxProbe",
+            "method": "id",
+            "allowed": true
+        },
+        {
+            "settings": "no_classes",
+            "class": "RupalSandboxProbe",
+            "method": "label",
+            "allowed": true
+        },
+        {
+            "settings": "no_classes",
+            "class": "RupalSandboxProbe",
+            "method": "bundle",
+            "allowed": true
+        },
+        {
+            "settings": "no_classes",
+            "class": "RupalSandboxProbe",
+            "method": "get",
+            "allowed": true
+        },
+        {
+            "settings": "no_classes",
+            "class": "RupalSandboxProbe",
+            "method": "__toString",
+            "allowed": true
+        },
+        {
+            "settings": "no_classes",
+            "class": "RupalSandboxProbe",
+            "method": "toString",
+            "allowed": true
+        },
+        {
+            "settings": "no_classes",
+            "class": "RupalSandboxProbe",
+            "method": "getOwner",
+            "allowed": true
+        },
+        {
+            "settings": "no_classes",
+            "class": "RupalSandboxProbe",
+            "method": "hasField",
+            "allowed": true
+        },
+        {
+            "settings": "no_classes",
+            "class": "RupalSandboxProbe",
+            "method": "isPublished",
+            "allowed": true
+        },
+        {
+            "settings": "no_classes",
+            "class": "RupalSandboxProbe",
+            "method": "delete",
+            "allowed": false,
+            "error": "Calling \"delete\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "settings": "no_classes",
+            "class": "RupalSandboxProbe",
+            "method": "save",
+            "allowed": false,
+            "error": "Calling \"save\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "settings": "no_classes",
+            "class": "RupalSandboxProbe",
+            "method": "setTitle",
+            "allowed": false,
+            "error": "Calling \"setTitle\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "settings": "no_classes",
+            "class": "RupalSandboxProbe",
+            "method": "access",
+            "allowed": false,
+            "error": "Calling \"access\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "settings": "no_classes",
+            "class": "RupalSandboxProbe",
+            "method": "summary",
+            "allowed": true
+        },
+        {
+            "settings": "no_classes",
+            "class": "RupalSandboxProbe",
+            "method": "issue",
+            "allowed": true
+        },
+        {
+            "settings": "no_classes",
+            "class": "RupalSandboxProbe",
+            "method": "getter",
+            "allowed": true
+        },
+        {
+            "settings": "no_classes",
+            "class": "RupalSandboxProbe",
+            "method": "Label",
+            "allowed": false,
+            "error": "Calling \"Label\" method on a \"RupalSandboxProbe\" object is not allowed."
+        },
+        {
+            "settings": "no_classes",
+            "class": "Drupal\\Core\\Template\\Attribute",
+            "method": "id",
+            "allowed": true
+        },
+        {
+            "settings": "no_classes",
+            "class": "Drupal\\Core\\Template\\Attribute",
+            "method": "delete",
+            "allowed": false,
+            "error": "ReflectionException: Method Drupal\\Core\\Template\\Attribute::delete() does not exist"
+        },
+        {
+            "settings": "no_classes",
+            "class": "Drupal\\Core\\Template\\Attribute",
+            "method": "save",
+            "allowed": false,
+            "error": "ReflectionException: Method Drupal\\Core\\Template\\Attribute::save() does not exist"
+        }
+    ]
+}

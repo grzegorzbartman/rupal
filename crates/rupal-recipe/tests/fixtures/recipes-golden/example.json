@@ -1,0 +1,76 @@
+{
+ "config_added": {},
+ "config_changed": {},
+ "config_removed": [],
+ "content_rows": {},
+ "key_value": {
+  "state": {
+   "system.theme.files": "<removed>"
+  }
+ },
+ "menu_tree_added": [],
+ "menu_tree_removed": [],
+ "menu_tree_rows": {},
+ "runtime_counts": {
+  "cache_bootstrap": [
+   6,
+   6
+  ],
+  "cache_config": [
+   172,
+   172
+  ],
+  "cache_container": [
+   1,
+   1
+  ],
+  "cache_default": [
+   5,
+   5
+  ],
+  "cache_discovery": [
+   109,
+   109
+  ],
+  "cache_entity": [
+   6,
+   6
+  ],
+  "cache_file_parsing": [
+   3,
+   3
+  ],
+  "cache_menu": [
+   0,
+   0
+  ],
+  "cache_routes": [
+   2,
+   2
+  ],
+  "cachetags": [
+   63,
+   63
+  ],
+  "menu_tree": [
+   53,
+   53
+  ],
+  "router": [
+   313,
+   313
+  ],
+  "semaphore": [
+   0,
+   0
+  ],
+  "watchdog": [
+   36,
+   36
+  ]
+ },
+ "runtime_key_value": {},
+ "tables_added": {},
+ "tables_changed": {},
+ "tables_removed": []
+}

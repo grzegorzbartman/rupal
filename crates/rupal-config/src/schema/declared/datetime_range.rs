@@ -1,0 +1,93 @@
+//! Config schema of `datetime_range` as Rust declarations.
+//!
+//! One `config_schema!` for each schema file. The resolved definitions are
+//! checked against PHP's in `crates/rupal-config/tests/schema_parity.rs`.
+
+crate::config_schema! {
+    provider: "datetime_range",
+    kind: Module,
+    file: "datetime_range.schema",
+    types: {
+        "field.storage_settings.daterange": { type: "field.storage_settings.datetime", label: "Date range settings" },
+        "field.value.daterange": {
+            type: "mapping",
+            label: "Default value",
+            mapping: {
+                default_date_type: { type: "string", label: "Default start date type" },
+                default_date: { type: "string", label: "Default start date value" },
+                default_end_date_type: { type: "string", label: "Default end date type" },
+                default_end_date: { type: "string", label: "Default end date value" },
+            },
+        },
+        "field.formatter.settings.daterange_default": {
+            type: "field.formatter.settings.datetime_default",
+            label: "Date range default display format settings",
+            mapping: {
+                from_to: {
+                    type: "string",
+                    label: "Display",
+                    constraints: {
+                        Choice: {
+                            choices: ["both", "start_date", "end_date"],
+                        },
+                    },
+                },
+                separator: {
+                    type: "label",
+                    label: "Separator",
+                    "translation context": "Date range separator",
+                },
+            },
+        },
+        "field.formatter.settings.daterange_plain": {
+            type: "field.formatter.settings.datetime_plain",
+            label: "Date range plain display format settings",
+            mapping: {
+                from_to: {
+                    type: "string",
+                    label: "Display",
+                    constraints: {
+                        Choice: {
+                            choices: ["both", "start_date", "end_date"],
+                        },
+                    },
+                },
+                separator: {
+                    type: "label",
+                    label: "Separator",
+                    "translation context": "Date range separator",
+                },
+            },
+        },
+        "field.formatter.settings.daterange_custom": {
+            type: "field.formatter.settings.datetime_custom",
+            label: "Date range custom display format settings",
+            mapping: {
+                from_to: {
+                    type: "string",
+                    label: "Display",
+                    constraints: {
+                        Choice: {
+                            choices: ["both", "start_date", "end_date"],
+                        },
+                    },
+                },
+                separator: {
+                    type: "label",
+                    label: "Separator",
+                    "translation context": "Date range separator",
+                },
+            },
+        },
+        "field.widget.settings.daterange_datelist": {
+            type: "mapping",
+            label: "Date range select list display format settings",
+            mapping: {
+                increment: { type: "integer", label: "Time increments" },
+                date_order: { type: "string", label: "Date part order" },
+                time_type: { type: "string", label: "Time type" },
+            },
+        },
+        "field.widget.settings.daterange_default": { type: "mapping", label: "Date range default display format settings" },
+    },
+}

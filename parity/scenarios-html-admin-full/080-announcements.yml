@@ -1,0 +1,9 @@
+# The page of the announcements_feed module (docs/guides/modules/announcements_feed.md): the feed of
+# parity/announcements/fixture.py, which scripts/parity-html-admin.sh writes
+# to key_value_expire before the captures and removes after them (neither
+# site fetches www.drupal.org). The sidebar link of the navigation module is
+# on every admin page of the other scenarios.
+name: announcements
+user: admin
+requests:
+  - GET /admin/announcements_feed

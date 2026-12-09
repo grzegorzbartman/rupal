@@ -1,0 +1,67 @@
+_meta:
+  version: '1.0'
+  entity_type: 'node'
+  uuid: 'a0274504-9edf-50f2-a4ea-127225be025f'
+  bundle: 'article'
+  default_langcode: 'en'
+  depends:
+    c5a52fff-4ada-5302-80b4-89eebd16dcc4: 'media'
+    9280c27c-2258-5e5c-801e-156ca29cd2b4: 'taxonomy_term'
+    c7d7a402-b4bf-55d1-9489-c699afa9d74e: 'taxonomy_term'
+default:
+  title:
+    -
+      value: 'Five pantry staples that rescue weeknight dinners'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  created:
+    -
+      value: 1794211200
+  changed:
+    -
+      value: 1794211200
+  promote:
+    -
+      value: true
+  sticky:
+    -
+      value: false
+  moderation_state:
+    -
+      value: 'published'
+  path:
+    -
+      alias: '/articles/five-pantry-staples'
+      langcode: 'en'
+  field_body:
+    -
+      value: '<p>Some evenings the fridge is nearly empty and nobody wants to go shopping. A small, well-chosen pantry turns those evenings into a proper meal.</p><p><strong>Tinned tomatoes</strong> are the base of quick sauces, soups and curries. <strong>Dried pasta and rice</strong> keep for months and fill a plate in fifteen minutes. <strong>Lentils and chickpeas</strong> add protein without any planning. <strong>A good olive oil</strong> makes simple food taste generous. And <strong>a few spices</strong> (cumin, smoked paprika, chilli flakes) change the character of a dish with one spoon.</p><p>Keep them where you can see them, use the oldest first and write the next shopping list the moment a jar is half empty.</p>'
+      format: 'basic_html'
+  field_media_image:
+    -
+      entity: 'c5a52fff-4ada-5302-80b4-89eebd16dcc4'
+  field_tags:
+    -
+      entity: '9280c27c-2258-5e5c-801e-156ca29cd2b4'
+    -
+      entity: 'c7d7a402-b4bf-55d1-9489-c699afa9d74e'
+translations:
+  es:
+    title:
+      -
+        value: 'Cinco básicos de despensa que salvan las cenas entre semana'
+    moderation_state:
+      -
+        value: 'published'
+    path:
+      -
+        alias: '/articulos/cinco-basicos-de-despensa'
+        langcode: 'es'
+    field_body:
+      -
+        value: '<p>Algunas noches la nevera está casi vacía y nadie quiere ir a comprar. Una despensa pequeña y bien elegida convierte esas noches en una cena de verdad.</p><p><strong>El tomate en lata</strong> es la base de salsas, sopas y curries rápidos. <strong>La pasta y el arroz</strong> duran meses y llenan un plato en quince minutos. <strong>Las lentejas y los garbanzos</strong> aportan proteína sin planificar. <strong>Un buen aceite de oliva</strong> hace que la comida sencilla sepa generosa. Y <strong>unas pocas especias</strong> (comino, pimentón ahumado, guindilla) cambian el carácter de un plato con una sola cucharada.</p><p>Tenlos a la vista, usa primero lo más antiguo y apunta en la lista de la compra en cuanto un tarro esté a medias.</p>'
+        format: 'basic_html'

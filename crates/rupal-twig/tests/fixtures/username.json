@@ -1,0 +1,19 @@
+{
+ "source": "core/modules/user/templates/username.html.twig",
+ "vars": {
+  "link_path": "/user/1",
+  "attributes": {
+   "__attribute": {
+    "href": "/user/1",
+    "title": "View user profile.",
+    "class": [
+     "username"
+    ]
+   }
+  },
+  "name": "admin <root>",
+  "extra": {
+   "__markup": " (not verified)"
+  }
+ }
+}

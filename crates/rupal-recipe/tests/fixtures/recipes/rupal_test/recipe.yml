@@ -1,0 +1,48 @@
+name: 'Rupal test'
+description: 'Recipe parity test of Rupal: sub-recipes, config import, config actions and default content.'
+type: 'Test'
+recipes:
+  - core/recipes/tags_taxonomy
+  - core/recipes/content_editor_role
+install:
+  - node
+  - text
+  - path
+  - menu_ui
+config:
+  strict: false
+  import:
+    node:
+      - core.entity_view_mode.node.teaser
+  actions:
+    node.type.article:
+      setNewRevision: false
+      setDisplaySubmitted: false
+      setThirdPartySetting:
+        module: menu_ui
+        key: available_menus
+        value:
+          - main
+    user.role.content_editor:
+      grantPermissionsForEachNodeType:
+        - 'create %bundle content'
+        - 'edit own %bundle content'
+    user.role.authenticated:
+      grantPermissions:
+        - 'access content'
+        - 'create terms in tags'
+    field.field.node.article.field_tags:
+      setLabel: Topics
+      setDescription: 'Pick topics.'
+      setRequired: true
+    taxonomy.vocabulary.tags:
+      setProperties:
+        description: 'Tag words'
+        weight: 3
+    core.entity_view_display.node.article.default:
+      hideComponent: links
+    text.settings:
+      simpleConfigUpdate:
+        default_summary_length: 500
+    ?node.type.page:
+      setNewRevision: false

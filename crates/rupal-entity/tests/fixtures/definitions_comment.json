@@ -1,0 +1,1283 @@
+{
+ "entity_types": [
+  {
+   "id": "comment",
+   "provider": "comment",
+   "label": "Comment",
+   "entity_keys": {
+    "id": "cid",
+    "bundle": "comment_type",
+    "label": "subject",
+    "langcode": "langcode",
+    "uuid": "uuid",
+    "published": "status",
+    "owner": "uid",
+    "revision": "",
+    "default_langcode": "default_langcode",
+    "revision_translation_affected": "revision_translation_affected"
+   },
+   "revision_metadata_keys": {
+    "revision_default": "revision_default"
+   },
+   "base_table": "comment",
+   "data_table": "comment_field_data",
+   "revision_table": null,
+   "revision_data_table": null,
+   "translatable": true,
+   "revisionable": false,
+   "bundle_entity_type": "comment_type",
+   "admin_permission": false,
+   "constraints": {
+    "CommentName": [],
+    "EntityChanged": null,
+    "EntityUntranslatableFields": null
+   },
+   "base_fields": [
+    {
+     "name": "cid",
+     "type": "integer",
+     "label": "Comment ID",
+     "description": "The comment ID.",
+     "provider": "comment",
+     "cardinality": 1,
+     "required": false,
+     "translatable": false,
+     "revisionable": false,
+     "read_only": true,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "unsigned": true,
+      "size": "normal",
+      "min": "",
+      "max": "",
+      "prefix": "",
+      "suffix": ""
+     },
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": [],
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "integer",
+       "label": "Integer value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "int",
+       "unsigned": true,
+       "size": "normal"
+      }
+     }
+    },
+    {
+     "name": "uuid",
+     "type": "uuid",
+     "label": "UUID",
+     "description": "The comment UUID.",
+     "provider": "comment",
+     "cardinality": 1,
+     "required": false,
+     "translatable": false,
+     "revisionable": false,
+     "read_only": true,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "max_length": 128,
+      "is_ascii": true,
+      "case_sensitive": false
+     },
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": {
+      "ComplexData": {
+       "properties": {
+        "value": {
+         "Uuid": []
+        }
+       }
+      }
+     },
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "string",
+       "label": "Text value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": {
+        "case_sensitive": false
+       }
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "varchar_ascii",
+       "length": 128,
+       "binary": false
+      }
+     }
+    },
+    {
+     "name": "langcode",
+     "type": "language",
+     "label": "Language",
+     "description": "The comment language code.",
+     "provider": "comment",
+     "cardinality": 1,
+     "required": false,
+     "translatable": true,
+     "revisionable": false,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": [],
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": {
+      "ComplexData": {
+       "properties": {
+        "value": {
+         "Length": {
+          "max": 12
+         }
+        }
+       }
+      },
+      "AllowedValues": []
+     },
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "string",
+       "label": "Language code",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": []
+      },
+      {
+       "name": "language",
+       "type": "language_reference",
+       "label": "Language object",
+       "required": false,
+       "computed": true,
+       "read_only": false,
+       "internal": true,
+       "constraints": [],
+       "settings": []
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "varchar_ascii",
+       "length": 12
+      }
+     }
+    },
+    {
+     "name": "comment_type",
+     "type": "entity_reference",
+     "label": "Comment Type",
+     "description": "The comment type.",
+     "provider": "comment",
+     "cardinality": 1,
+     "required": true,
+     "translatable": false,
+     "revisionable": false,
+     "read_only": true,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "target_type": "comment_type",
+      "handler": "default",
+      "handler_settings": []
+     },
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": {
+      "NotNull": []
+     },
+     "item_constraints": {
+      "AllowedValues": []
+     },
+     "main_property": "target_id",
+     "properties": [
+      {
+       "name": "target_id",
+       "type": "string",
+       "label": "Comment type ID",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": []
+      },
+      {
+       "name": "entity",
+       "type": "entity_reference",
+       "label": "Comment type",
+       "required": false,
+       "computed": true,
+       "read_only": false,
+       "internal": true,
+       "constraints": {
+        "EntityType": {
+         "type": "comment_type"
+        }
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "target_id": {
+       "description": "The ID of the target entity.",
+       "type": "varchar_ascii",
+       "length": 32
+      }
+     }
+    },
+    {
+     "name": "status",
+     "type": "boolean",
+     "label": "Published",
+     "description": null,
+     "provider": "comment",
+     "cardinality": 1,
+     "required": false,
+     "translatable": true,
+     "revisionable": true,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "on_label": "On",
+      "off_label": "Off"
+     },
+     "default_value": [
+      {
+       "value": true
+      }
+     ],
+     "default_value_callback": "Drupal\\comment\\Entity\\Comment::getDefaultStatus",
+     "constraints": [],
+     "item_constraints": {
+      "AllowedValues": []
+     },
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "boolean",
+       "label": "Boolean value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "int",
+       "size": "tiny"
+      }
+     }
+    },
+    {
+     "name": "uid",
+     "type": "entity_reference",
+     "label": "User ID",
+     "description": "The user ID of the comment author.",
+     "provider": "comment",
+     "cardinality": 1,
+     "required": false,
+     "translatable": true,
+     "revisionable": false,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "target_type": "user",
+      "handler": "default",
+      "handler_settings": []
+     },
+     "default_value": [],
+     "default_value_callback": "Drupal\\comment\\Entity\\Comment::getDefaultEntityOwner",
+     "constraints": [],
+     "item_constraints": {
+      "AllowedValues": []
+     },
+     "main_property": "target_id",
+     "properties": [
+      {
+       "name": "target_id",
+       "type": "integer",
+       "label": "User ID",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": {
+        "unsigned": true
+       }
+      },
+      {
+       "name": "entity",
+       "type": "entity_reference",
+       "label": "User",
+       "required": false,
+       "computed": true,
+       "read_only": false,
+       "internal": true,
+       "constraints": {
+        "EntityType": {
+         "type": "user"
+        }
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "target_id": {
+       "description": "The ID of the target entity.",
+       "type": "int",
+       "unsigned": true
+      }
+     }
+    },
+    {
+     "name": "pid",
+     "type": "entity_reference",
+     "label": "Parent ID",
+     "description": "The parent comment ID if this is a reply to a comment.",
+     "provider": "comment",
+     "cardinality": 1,
+     "required": false,
+     "translatable": false,
+     "revisionable": false,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "target_type": "comment",
+      "handler": "default",
+      "handler_settings": []
+     },
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": {
+      "AllowedValues": []
+     },
+     "main_property": "target_id",
+     "properties": [
+      {
+       "name": "target_id",
+       "type": "integer",
+       "label": "Comment ID",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": {
+        "unsigned": true
+       }
+      },
+      {
+       "name": "entity",
+       "type": "entity_reference",
+       "label": "Comment",
+       "required": false,
+       "computed": true,
+       "read_only": false,
+       "internal": true,
+       "constraints": {
+        "EntityType": {
+         "type": "comment"
+        }
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "target_id": {
+       "description": "The ID of the target entity.",
+       "type": "int",
+       "unsigned": true
+      }
+     }
+    },
+    {
+     "name": "entity_id",
+     "type": "entity_reference",
+     "label": "Entity ID",
+     "description": "The ID of the entity of which this comment is a reply.",
+     "provider": "comment",
+     "cardinality": 1,
+     "required": true,
+     "translatable": false,
+     "revisionable": false,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "target_type": "node",
+      "handler": "default",
+      "handler_settings": []
+     },
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": {
+      "NotNull": []
+     },
+     "item_constraints": {
+      "AllowedValues": []
+     },
+     "main_property": "target_id",
+     "properties": [
+      {
+       "name": "target_id",
+       "type": "integer",
+       "label": "Content ID",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": {
+        "unsigned": true
+       }
+      },
+      {
+       "name": "entity",
+       "type": "entity_reference",
+       "label": "Content",
+       "required": false,
+       "computed": true,
+       "read_only": false,
+       "internal": true,
+       "constraints": {
+        "EntityType": {
+         "type": "node"
+        }
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "target_id": {
+       "description": "The ID of the target entity.",
+       "type": "int",
+       "unsigned": true
+      }
+     }
+    },
+    {
+     "name": "subject",
+     "type": "string",
+     "label": "Subject",
+     "description": null,
+     "provider": "comment",
+     "cardinality": 1,
+     "required": false,
+     "translatable": true,
+     "revisionable": false,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "max_length": 64,
+      "is_ascii": false,
+      "case_sensitive": false
+     },
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": [],
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "string",
+       "label": "Text value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": {
+        "case_sensitive": false
+       }
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "varchar",
+       "length": 64,
+       "binary": false
+      }
+     }
+    },
+    {
+     "name": "name",
+     "type": "string",
+     "label": "Name",
+     "description": "The comment author's name.",
+     "provider": "comment",
+     "cardinality": 1,
+     "required": false,
+     "translatable": true,
+     "revisionable": false,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "max_length": 60,
+      "is_ascii": false,
+      "case_sensitive": false
+     },
+     "default_value": [
+      {
+       "value": ""
+      }
+     ],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": [],
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "string",
+       "label": "Text value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": {
+        "case_sensitive": false
+       }
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "varchar",
+       "length": 60,
+       "binary": false
+      }
+     }
+    },
+    {
+     "name": "mail",
+     "type": "email",
+     "label": "Email",
+     "description": "The comment author's email address.",
+     "provider": "comment",
+     "cardinality": 1,
+     "required": false,
+     "translatable": true,
+     "revisionable": false,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": [],
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": [],
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "email",
+       "label": "Email",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "Email": [],
+        "NotNull": []
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "varchar",
+       "length": 254
+      }
+     }
+    },
+    {
+     "name": "homepage",
+     "type": "uri",
+     "label": "Homepage",
+     "description": "The comment author's home page address.",
+     "provider": "comment",
+     "cardinality": 1,
+     "required": false,
+     "translatable": true,
+     "revisionable": false,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "max_length": 255,
+      "case_sensitive": false
+     },
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": [],
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "uri",
+       "label": "URI value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": {
+        "case_sensitive": false
+       }
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "varchar",
+       "length": 255,
+       "binary": false
+      }
+     }
+    },
+    {
+     "name": "hostname",
+     "type": "string",
+     "label": "Hostname",
+     "description": "The comment author's hostname.",
+     "provider": "comment",
+     "cardinality": 1,
+     "required": false,
+     "translatable": true,
+     "revisionable": false,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "max_length": 128,
+      "is_ascii": false,
+      "case_sensitive": false
+     },
+     "default_value": [],
+     "default_value_callback": "Drupal\\comment\\Entity\\Comment::getDefaultHostname",
+     "constraints": [],
+     "item_constraints": [],
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "string",
+       "label": "Text value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": {
+        "case_sensitive": false
+       }
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "varchar",
+       "length": 128,
+       "binary": false
+      }
+     }
+    },
+    {
+     "name": "created",
+     "type": "created",
+     "label": "Created",
+     "description": "The time that the comment was created.",
+     "provider": "comment",
+     "cardinality": 1,
+     "required": false,
+     "translatable": true,
+     "revisionable": false,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": [],
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": {
+      "ComplexData": {
+       "properties": {
+        "value": {
+         "Range": {
+          "min": "-2147483648",
+          "max": "2147483648"
+         }
+        }
+       }
+      }
+     },
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "timestamp",
+       "label": "Timestamp value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "int"
+      }
+     }
+    },
+    {
+     "name": "changed",
+     "type": "changed",
+     "label": "Changed",
+     "description": "The time that the comment was last edited.",
+     "provider": "comment",
+     "cardinality": 1,
+     "required": false,
+     "translatable": true,
+     "revisionable": false,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": [],
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": {
+      "ComplexData": {
+       "properties": {
+        "value": {
+         "Range": {
+          "min": "-2147483648",
+          "max": "2147483648"
+         }
+        }
+       }
+      }
+     },
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "timestamp",
+       "label": "Timestamp value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "int"
+      }
+     }
+    },
+    {
+     "name": "thread",
+     "type": "string",
+     "label": "Thread place",
+     "description": "The alphadecimal representation of the comment's place in a thread, consisting of a base 36 string prefixed by an integer indicating its length.",
+     "provider": "comment",
+     "cardinality": 1,
+     "required": false,
+     "translatable": false,
+     "revisionable": false,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "max_length": 255,
+      "is_ascii": false,
+      "case_sensitive": false
+     },
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": [],
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "string",
+       "label": "Text value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": {
+        "case_sensitive": false
+       }
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "varchar",
+       "length": 255,
+       "binary": false
+      }
+     }
+    },
+    {
+     "name": "entity_type",
+     "type": "string",
+     "label": "Entity type",
+     "description": "The entity type to which this comment is attached.",
+     "provider": "comment",
+     "cardinality": 1,
+     "required": true,
+     "translatable": false,
+     "revisionable": false,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "max_length": 32,
+      "is_ascii": true,
+      "case_sensitive": false
+     },
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": {
+      "NotNull": []
+     },
+     "item_constraints": [],
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "string",
+       "label": "Text value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": {
+        "case_sensitive": false
+       }
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "varchar_ascii",
+       "length": 32,
+       "binary": false
+      }
+     }
+    },
+    {
+     "name": "field_name",
+     "type": "string",
+     "label": "Comment field name",
+     "description": "The field name through which this comment was added.",
+     "provider": "comment",
+     "cardinality": 1,
+     "required": true,
+     "translatable": false,
+     "revisionable": false,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "max_length": 32,
+      "is_ascii": true,
+      "case_sensitive": false
+     },
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": {
+      "NotNull": []
+     },
+     "item_constraints": [],
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "string",
+       "label": "Text value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": {
+        "case_sensitive": false
+       }
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "varchar_ascii",
+       "length": 32,
+       "binary": false
+      }
+     }
+    },
+    {
+     "name": "default_langcode",
+     "type": "boolean",
+     "label": "Default translation",
+     "description": "A flag indicating whether this is the default translation.",
+     "provider": "comment",
+     "cardinality": 1,
+     "required": false,
+     "translatable": true,
+     "revisionable": true,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "on_label": "On",
+      "off_label": "Off"
+     },
+     "default_value": [
+      {
+       "value": true
+      }
+     ],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": {
+      "AllowedValues": []
+     },
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "boolean",
+       "label": "Boolean value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "int",
+       "size": "tiny"
+      }
+     }
+    }
+   ],
+   "configurable_fields": [
+    {
+     "name": "comment_body",
+     "type": "text_long",
+     "cardinality": 1,
+     "translatable": true,
+     "revisionable": true,
+     "settings": [],
+     "unique_storage_id": "comment-comment_body",
+     "properties": [
+      {
+       "name": "value",
+       "type": "string",
+       "label": "Text",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": []
+      },
+      {
+       "name": "format",
+       "type": "filter_format",
+       "label": "Text format",
+       "required": false,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "AllowedValues": []
+       },
+       "settings": {
+        "allowed_formats": null
+       }
+      },
+      {
+       "name": "processed",
+       "type": "string",
+       "label": "Processed text",
+       "required": false,
+       "computed": true,
+       "read_only": true,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": {
+        "text source": "value"
+       }
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "text",
+       "size": "big"
+      },
+      "format": {
+       "type": "varchar_ascii",
+       "length": 255
+      }
+     }
+    }
+   ],
+   "tables": [
+    {
+     "name": "comment",
+     "columns": [
+      "cid",
+      "comment_type",
+      "uuid",
+      "langcode"
+     ],
+     "fields": {
+      "cid": {
+       "value": "cid"
+      },
+      "comment_type": {
+       "target_id": "comment_type"
+      },
+      "uuid": {
+       "value": "uuid"
+      },
+      "langcode": {
+       "value": "langcode"
+      }
+     },
+     "extra_columns": []
+    },
+    {
+     "name": "comment_field_data",
+     "columns": [
+      "cid",
+      "comment_type",
+      "langcode",
+      "status",
+      "uid",
+      "pid",
+      "entity_id",
+      "subject",
+      "name",
+      "mail",
+      "homepage",
+      "hostname",
+      "created",
+      "changed",
+      "thread",
+      "entity_type",
+      "field_name",
+      "default_langcode"
+     ],
+     "fields": {
+      "cid": {
+       "value": "cid"
+      },
+      "comment_type": {
+       "target_id": "comment_type"
+      },
+      "langcode": {
+       "value": "langcode"
+      },
+      "status": {
+       "value": "status"
+      },
+      "uid": {
+       "target_id": "uid"
+      },
+      "pid": {
+       "target_id": "pid"
+      },
+      "entity_id": {
+       "target_id": "entity_id"
+      },
+      "subject": {
+       "value": "subject"
+      },
+      "name": {
+       "value": "name"
+      },
+      "mail": {
+       "value": "mail"
+      },
+      "homepage": {
+       "value": "homepage"
+      },
+      "hostname": {
+       "value": "hostname"
+      },
+      "created": {
+       "value": "created"
+      },
+      "changed": {
+       "value": "changed"
+      },
+      "thread": {
+       "value": "thread"
+      },
+      "entity_type": {
+       "value": "entity_type"
+      },
+      "field_name": {
+       "value": "field_name"
+      },
+      "default_langcode": {
+       "value": "default_langcode"
+      }
+     },
+     "extra_columns": []
+    },
+    {
+     "name": "comment__comment_body",
+     "columns": [
+      "bundle",
+      "deleted",
+      "entity_id",
+      "revision_id",
+      "langcode",
+      "delta",
+      "comment_body_value",
+      "comment_body_format"
+     ],
+     "fields": {
+      "comment_body": {
+       "value": "comment_body_value",
+       "format": "comment_body_format"
+      }
+     },
+     "extra_columns": [
+      "bundle",
+      "deleted",
+      "entity_id",
+      "revision_id",
+      "langcode",
+      "delta"
+     ]
+    }
+   ]
+  }
+ ],
+ "field_types": {
+  "uri": {
+   "storage_settings": {
+    "max_length": 2048,
+    "case_sensitive": false
+   },
+   "field_settings": [],
+   "list_class": "\\Drupal\\Core\\Field\\FieldItemList",
+   "provider": "core"
+  }
+ }
+}

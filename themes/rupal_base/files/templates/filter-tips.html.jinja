@@ -1,0 +1,10 @@
+{% if multiple %}<h2>{{ 'Text Formats'|t }}</h2>{% endif %}
+{% if tips|length %}
+  {% for name, tip in tips|items %}
+    {% if multiple %}<div{{ attributes }}><h3>{{ tip.name }}</h3>{% endif %}
+    {% if tip.list|length %}
+      <ul class="r-filter-tips">{% for k, item in tip.list|items %}<li{{ tip.attributes }}>{{ item.tip }}</li>{% endfor %}</ul>
+    {% endif %}
+    {% if multiple %}</div>{% endif %}
+  {% endfor %}
+{% endif %}

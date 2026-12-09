@@ -1,0 +1,233 @@
+{
+    "driver": "pgsql",
+    "results": [
+        [
+            "p1.get(a)",
+            {
+                "x": 1
+            }
+        ],
+        [
+            "p1.getMetadata(a)",
+            [
+                1,
+                1767225600
+            ]
+        ],
+        [
+            "p2.get(a)",
+            null
+        ],
+        [
+            "p2.delete(a)",
+            true
+        ],
+        [
+            "p2.get(a) own",
+            "two"
+        ],
+        [
+            "p1.delete(a)",
+            true
+        ],
+        [
+            "p1.get(a) deleted",
+            null
+        ],
+        [
+            "p1.getMetadata(a) deleted",
+            null
+        ],
+        [
+            "anon.get(k)",
+            5
+        ],
+        [
+            "anon.getMetadata(k)",
+            [
+                "anon-owner-1",
+                1767225605
+            ]
+        ],
+        [
+            "anon (no owner).get(k)",
+            null
+        ],
+        [
+            "anon (no owner).delete(k)",
+            true
+        ],
+        [
+            "s1.setIfNotExists(a, v1)",
+            true
+        ],
+        [
+            "s1.setIfNotExists(a, v2)",
+            false
+        ],
+        [
+            "s2.get(a)",
+            "v1"
+        ],
+        [
+            "s2.getIfOwner(a)",
+            null
+        ],
+        [
+            "s2.setIfOwner(a, v3)",
+            false
+        ],
+        [
+            "s2.deleteIfOwner(a)",
+            false
+        ],
+        [
+            "s1.setIfOwner(a, v4)",
+            true
+        ],
+        [
+            "s1.getMetadata(a)",
+            [
+                1,
+                1767225610
+            ]
+        ],
+        [
+            "s(owner \"1\").getIfOwner(a)",
+            "v4"
+        ],
+        [
+            "s1.get(b)",
+            [
+                1,
+                2
+            ]
+        ],
+        [
+            "s1.get(b) deleted",
+            null
+        ],
+        [
+            "s1.deleteIfOwner(zz)",
+            true
+        ],
+        [
+            "s1.setIfOwner(new)",
+            true
+        ],
+        [
+            "anon.setIfNotExists(c)",
+            true
+        ],
+        [
+            "session shared owner",
+            "anon-s"
+        ],
+        [
+            "anon.getIfOwner(d)",
+            "dd"
+        ],
+        [
+            "x.get(e) before expire",
+            1
+        ],
+        [
+            "x.get(e) after expire",
+            null
+        ],
+        [
+            "x.setIfNotExists(e) after expire",
+            true
+        ]
+    ],
+    "rows": [
+        [
+            "tempstore.private.rupal_p",
+            "1:keep",
+            {
+                "owner": 1,
+                "data": [
+                    true,
+                    null,
+                    1.5,
+                    "ü"
+                ],
+                "updated": 1767225605
+            },
+            1767830405
+        ],
+        [
+            "tempstore.private.rupal_p",
+            "2:a",
+            {
+                "owner": 2,
+                "data": "two",
+                "updated": 1767225605
+            },
+            1767830405
+        ],
+        [
+            "tempstore.private.rupal_p",
+            "anon-owner-1:k",
+            {
+                "owner": "anon-owner-1",
+                "data": 5,
+                "updated": 1767225605
+            },
+            1767830405
+        ],
+        [
+            "tempstore.shared.rupal_s",
+            "a",
+            {
+                "owner": 1,
+                "data": "v4",
+                "updated": 1767225610
+            },
+            1767830410
+        ],
+        [
+            "tempstore.shared.rupal_s",
+            "c",
+            {
+                "owner": "anon-s",
+                "data": true,
+                "updated": 1767225610
+            },
+            1767830410
+        ],
+        [
+            "tempstore.shared.rupal_s",
+            "d",
+            {
+                "owner": "anon-s",
+                "data": "dd",
+                "updated": 1767225610
+            },
+            1767830410
+        ],
+        [
+            "tempstore.shared.rupal_s",
+            "new",
+            {
+                "owner": 1,
+                "data": {
+                    "n": 1
+                },
+                "updated": 1767225610
+            },
+            1767830410
+        ],
+        [
+            "tempstore.shared.rupal_x",
+            "e",
+            {
+                "owner": 1,
+                "data": 2,
+                "updated": 1767225800
+            },
+            1767225900
+        ]
+    ],
+    "semaphore_rows": 0
+}

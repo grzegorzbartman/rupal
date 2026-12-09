@@ -1,0 +1,8 @@
+# Default config of `announcements_feed` (Rupal): `install` is
+# installed with the extension, `optional` when its dependencies are met.
+# Config names and keys are Drupal's.
+install:
+  announcements_feed.settings:
+    max_age: 86400
+    cron_interval: 21600
+    limit: 10

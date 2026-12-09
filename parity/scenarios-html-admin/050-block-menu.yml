@@ -1,0 +1,16 @@
+# Block and menu admin pages. Compare the <main> element
+# (parity/journeys/block/main_diff.py masks the help region: PHP renders it
+# as a BigPipe placeholder for sessions).
+name: block-menu-admin
+user: admin
+requests:
+  - GET /admin/structure/block
+  - GET /admin/structure/block/list/default_admin
+  - GET /admin/structure/block/library/default_admin
+  - GET /admin/structure/block/add/system_powered_by_block/default_admin
+  - GET /admin/structure/block/manage/default_admin_help
+  - GET /admin/structure/block/manage/default_admin_help/delete
+  - GET /admin/structure/menu
+  - GET /admin/structure/menu/manage/main
+  - GET /admin/structure/menu/manage/footer
+  - GET /admin/structure/menu/manage/main/add

@@ -1,0 +1,22 @@
+{
+ "config": {},
+ "key_value": {
+  "migrate_last_imported": {
+   "rmt_users": "<time>"
+  }
+ },
+ "rows": {
+  "migrate_message_rmt_users": {
+   "added": [],
+   "removed": [
+    {
+     "level": 4,
+     "message": "rmt_users:roles: No static mapping found for ''unknown'' and no default value provided for destination 'roles'.",
+     "msgid": 1,
+     "source_ids_hash": "12a042f72cad9a2a8c7715df0c7695d762975f0687d87f5d480725dae1432a6f"
+    }
+   ]
+  }
+ },
+ "tables": {}
+}

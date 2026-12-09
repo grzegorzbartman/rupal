@@ -1,0 +1,8 @@
+# Admin overview pages as uid 1 (docs/guides/menu.md). Rupal logs in with
+# `rupal serve --debug-login` (`rupal-parity capture --login rupal-debug`).
+name: admin-pages
+user: admin
+requests:
+  - GET /admin
+  - GET /admin/structure
+  - GET /admin/config

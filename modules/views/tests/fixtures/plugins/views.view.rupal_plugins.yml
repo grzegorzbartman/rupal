@@ -1,0 +1,68 @@
+# The base view of the plugin goldens:
+# exists only in memory, never saved. Each case of `plugins_matrix.php`
+# replaces display options of the default display (`options` in
+# `plugins_matrix.json`): filters, sorts, arguments, relationships, fields,
+# access, cache, exposed form, style.
+langcode: en
+status: true
+dependencies: {  }
+id: rupal_plugins
+label: 'Rupal plugins'
+module: views
+description: ''
+tag: ''
+base_table: node_field_data
+base_field: nid
+display:
+  default:
+    id: default
+    display_title: Default
+    display_plugin: default
+    position: 0
+    display_options:
+      title: Plugins
+      fields:
+        title:
+          id: title
+          table: node_field_data
+          field: title
+          entity_type: node
+          entity_field: title
+          plugin_id: field
+      pager:
+        type: some
+        options:
+          items_per_page: 20
+          offset: 0
+      exposed_form:
+        type: basic
+        options:
+          submit_button: Apply
+      access:
+        type: none
+      cache:
+        type: none
+      empty: {  }
+      sorts:
+        nid:
+          id: nid
+          table: node_field_data
+          field: nid
+          relationship: none
+          plugin_id: standard
+          order: ASC
+      arguments: {  }
+      filters: {  }
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      style:
+        type: default
+      row:
+        type: fields
+      query:
+        type: views_query
+      relationships: {  }
+      header: {  }
+      footer: {  }

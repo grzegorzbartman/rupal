@@ -1,0 +1,14 @@
+[
+    {
+        "level": "1",
+        "source_ids": "field_rmt_note",
+        "destination_ids": "node : field_rmt_note",
+        "message": "'field_storage_config' entity with ID 'node.field_rmt_note' already exists. (/var/www/html/web/core/lib/Drupal/Core/Entity/EntityStorageBase.php:626)"
+    },
+    {
+        "level": "1",
+        "source_ids": "field_rmt_count",
+        "destination_ids": "node : field_rmt_count",
+        "message": "'field_storage_config' entity with ID 'node.field_rmt_count' already exists. (/var/www/html/web/core/lib/Drupal/Core/Entity/EntityStorageBase.php:626)"
+    }
+]

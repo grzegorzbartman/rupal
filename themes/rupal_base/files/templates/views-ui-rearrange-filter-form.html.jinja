@@ -1,0 +1,57 @@
+{#- Views UI: rearrange the filters of a display (`views_ui_rearrange_filter_form`). One table per filter group: the group's AND/OR operator,
+    its filters with weight, group and remove; "Remove group" under an empty
+    group. The selects move a filter to another group without JavaScript. -#}
+{{ form.override }}
+<div class="r-rearrange-filters">
+  {% if grouping %}{{ form.filter_groups.operator }}{% endif %}
+  {% for g in groups|values %}
+    <div class="r-table-wrapper">
+    <table class="r-rearrange-filters__group" id="views-group-{{ g.id }}">
+      <caption>
+        <span class="r-rearrange-filters__label">{{ g.label }}</span>
+        {% if grouping %}<span class="r-rearrange-filters__operator">{{ g.operator }}</span>{% endif %}
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">{{ t('Filter') }}</th>
+          <th scope="col">{{ t('Weight') }}</th>
+          <th scope="col">{{ t('Group') }}</th>
+          <th scope="col">{{ t('Remove') }}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for row in g.rows|values %}
+          <tr id="views-row-{{ row.id }}">
+            <td>{{ row.name }}</td>
+            <td>{{ row.weight }}</td>
+            <td>{{ row.group }}</td>
+            <td>{{ row.removed }}</td>
+          </tr>
+        {% else %}
+          <tr class="group-empty">
+            <td colspan="4">{{ t('No filters have been added.') }} {{ g.remove }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    </div>
+    {% if g.rows|values|length > 0 and g.remove %}<div class="r-rearrange-filters__remove">{{ g.remove }}</div>{% endif %}
+  {% endfor %}
+  {% if ungroupable|values|length > 0 %}
+    <div class="r-table-wrapper">
+    <table class="r-rearrange-filters__group">
+      <caption>{{ t('Ungroupable filters') }}</caption>
+      <tbody>
+        {% for row in ungroupable|values %}
+          <tr id="views-row-{{ row.id }}">
+            <td>{{ row.name }}</td>
+            <td>{{ row.weight }}</td>
+            <td>{{ row.removed }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    </div>
+  {% endif %}
+</div>
+{{ form|without('override', 'filter_groups', 'remove_groups', 'filters') }}

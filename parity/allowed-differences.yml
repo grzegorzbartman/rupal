@@ -1,0 +1,5 @@
+# Accepted differences between snapshots.
+# Each item needs a reason. Review this list at the end of each phase.
+skip:
+  - file: admin/09-admin_reports_status.html
+    reason: "The status report shows environment values (memory, PHP version, cron run time). Compare it with a dedicated check later."

@@ -1,0 +1,53 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "definedVar": "defined",
+                "zeroVar": 0,
+                "nullVar": null,
+                "nested": {
+                    "definedVar": "defined",
+                    "zeroVar": 0,
+                    "nullVar": null,
+                    "definedArray": [
+                        0
+                    ]
+                },
+                "object": {
+                    "__php_object": "Twig\\Tests\\TwigTestFoo"
+                }
+            },
+            "config": {},
+            "objects": [
+                "Twig\\Tests\\TwigTestFoo"
+            ],
+            "skip": "php-object: Twig\\Tests\\TwigTestFoo"
+        },
+        {
+            "data": {
+                "definedVar": "defined",
+                "zeroVar": 0,
+                "nullVar": null,
+                "nested": {
+                    "definedVar": "defined",
+                    "zeroVar": 0,
+                    "nullVar": null,
+                    "definedArray": [
+                        0
+                    ]
+                },
+                "object": {
+                    "__php_object": "Twig\\Tests\\TwigTestFoo"
+                }
+            },
+            "config": {
+                "strict_variables": false
+            },
+            "objects": [
+                "Twig\\Tests\\TwigTestFoo"
+            ],
+            "skip": "php-object: Twig\\Tests\\TwigTestFoo"
+        }
+    ]
+}

@@ -1,0 +1,67 @@
+_meta:
+  version: '1.0'
+  entity_type: 'node'
+  uuid: '800c1992-c470-5601-920b-2607cf4b46d4'
+  bundle: 'article'
+  default_langcode: 'en'
+  depends:
+    476ff4e4-8c85-5235-a4dd-eec57742b09c: 'media'
+    cee903d5-ff0b-5bde-99a2-0d4042d7a522: 'taxonomy_term'
+    9280c27c-2258-5e5c-801e-156ca29cd2b4: 'taxonomy_term'
+default:
+  title:
+    -
+      value: 'A first loaf: baking bread at home'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  created:
+    -
+      value: 1794384000
+  changed:
+    -
+      value: 1794384000
+  promote:
+    -
+      value: true
+  sticky:
+    -
+      value: false
+  moderation_state:
+    -
+      value: 'published'
+  path:
+    -
+      alias: '/articles/baking-bread-at-home'
+      langcode: 'en'
+  field_body:
+    -
+      value: '<p>Bread needs only flour, water, salt and yeast, and most of the work is waiting. That makes it a good weekend project.</p><p>Mix 500 g of strong flour with 10 g of salt, 7 g of dried yeast and 350 ml of lukewarm water. Knead for ten minutes until the dough is smooth and springs back, then let it rise until doubled.</p><p>Shape it into a tight ball, let it rise again on a floured tray and bake at 230 °C for about 35 minutes. Tap the bottom: when it sounds hollow, the bread is done. Let it cool before you cut it, however hard that is.</p>'
+      format: 'basic_html'
+  field_media_image:
+    -
+      entity: '476ff4e4-8c85-5235-a4dd-eec57742b09c'
+  field_tags:
+    -
+      entity: 'cee903d5-ff0b-5bde-99a2-0d4042d7a522'
+    -
+      entity: '9280c27c-2258-5e5c-801e-156ca29cd2b4'
+translations:
+  es:
+    title:
+      -
+        value: 'Una primera hogaza: hacer pan en casa'
+    moderation_state:
+      -
+        value: 'published'
+    path:
+      -
+        alias: '/articulos/hacer-pan-en-casa'
+        langcode: 'es'
+    field_body:
+      -
+        value: '<p>El pan solo necesita harina, agua, sal y levadura, y la mayor parte del trabajo es esperar. Por eso es un buen proyecto de fin de semana.</p><p>Mezcla 500 g de harina de fuerza con 10 g de sal, 7 g de levadura seca y 350 ml de agua tibia. Amasa diez minutos hasta que la masa esté lisa y elástica y deja que doble su tamaño.</p><p>Dale forma de bola tensa, deja que vuelva a subir en una bandeja enharinada y hornea a 230 °C unos 35 minutos. Golpea la base: si suena hueca, el pan está hecho. Deja que se enfríe antes de cortarlo, aunque cueste.</p>'
+        format: 'basic_html'

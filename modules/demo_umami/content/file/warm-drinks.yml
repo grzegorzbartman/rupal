@@ -1,0 +1,21 @@
+_meta:
+  version: '1.0'
+  entity_type: 'file'
+  uuid: 'af9a62a3-43b1-56d6-93cf-5280d6811e04'
+  default_langcode: 'en'
+default:
+  filename:
+    -
+      value: 'warm-drinks.jpg'
+  uri:
+    -
+      value: 'public://demo/warm-drinks.jpg'
+  status:
+    -
+      value: true
+  filemime:
+    -
+      value: 'image/jpeg'
+  filesize:
+    -
+      value: 32318

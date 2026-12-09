@@ -1,0 +1,166 @@
+id: rmt_articles
+label: 'RMT articles'
+migration_tags:
+  - rmt
+source:
+  plugin: embedded_data
+  track_changes: true
+  data_rows:
+    -
+      id: a1
+      title: '  First article  '
+      author: 1
+      state: published
+      tags: '10,11'
+      body: 'Hello <b>world</b>'
+      created: '2025-04-01T08:00:00'
+      files:
+        -
+          fid: 1
+          description: 'The alpha file'
+      extra:
+        meta:
+          sticky: 1
+    -
+      id: a2
+      title: 'Second article'
+      author: 2
+      state: draft
+      tags: '12,14'
+      body: 'Second body'
+      created: '2025-04-02T09:15:00'
+      files:
+        -
+          fid: 2
+          description: Beta
+        -
+          fid: 3
+          description: 'The missing one'
+      extra:
+        meta:
+          sticky: 0
+    -
+      id: a3
+      title: ''
+      author: 1
+      state: published
+      tags: ''
+      body: 'No title'
+      created: '2025-04-03T10:00:00'
+      files: {  }
+      extra:
+        meta:
+          sticky: 0
+    -
+      id: a4
+      title: 'Archived article'
+      author: 1
+      state: archived
+      tags: '10'
+      body: 'Archived'
+      created: '2025-04-04T11:00:00'
+      files: {  }
+      extra:
+        meta:
+          sticky: 0
+    -
+      id: a5
+      title: 'No metadata'
+      author: 2
+      state: published
+      tags: '11'
+      body: 'Missing extra'
+      created: '2025-04-05T12:00:00'
+      files: {  }
+      extra:
+        other: 1
+    -
+      id: a6
+      title: 'Unknown author'
+      author: 99
+      state: published
+      tags: '99'
+      body: 'Nobody wrote this'
+      created: '2025-04-06T13:00:00'
+      files: {  }
+      extra:
+        meta:
+          sticky: 1
+  ids:
+    id:
+      type: string
+  constants:
+    type: article
+    format: basic_html
+process:
+  type: constants/type
+  title:
+    -
+      plugin: skip_on_empty
+      method: row
+      source: title
+      message: 'Article without a title.'
+    -
+      plugin: callback
+      callable: trim
+  body/value: body
+  body/format: constants/format
+  uid:
+    plugin: migration_lookup
+    migration: rmt_users
+    source: author
+    no_stub: true
+  status:
+    plugin: static_map
+    source: state
+    map:
+      published: 1
+      draft: 0
+  promote:
+    -
+      plugin: default_value
+      default_value: 0
+    -
+      plugin: log
+  created:
+    plugin: format_date
+    source: created
+    from_format: 'Y-m-d\TH:i:s'
+    to_format: U
+    from_timezone: Europe/Berlin
+  field_tags:
+    -
+      plugin: explode
+      source: tags
+      delimiter: ','
+    -
+      plugin: migration_lookup
+      migration: rmt_tags
+      no_stub: true
+  field_attachment:
+    plugin: sub_process
+    source: files
+    process:
+      target_id:
+        plugin: migration_lookup
+        migration: rmt_files
+        source: fid
+        no_stub: true
+      description: description
+      display:
+        plugin: default_value
+        default_value: 1
+  sticky:
+    plugin: extract
+    source: extra
+    index:
+      - meta
+      - sticky
+destination:
+  plugin: 'entity:node'
+migration_dependencies:
+  required:
+    - rmt_users
+    - rmt_tags
+  optional:
+    - rmt_files

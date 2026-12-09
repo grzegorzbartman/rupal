@@ -1,0 +1,13 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "value": "ab\n"
+            },
+            "config": {},
+            "objects": [],
+            "skip": null
+        }
+    ]
+}

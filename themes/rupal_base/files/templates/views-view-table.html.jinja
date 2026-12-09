@@ -1,0 +1,31 @@
+<div class="r-table-wrapper">
+<table{{ attributes.addClass('r-table', 'r-table--views') }}>
+  {% if caption_needed %}<caption>{% if caption %}{{ caption }}{% else %}{{ title }}{% endif %}{% if summary_element is not empty %}{{ summary_element }}{% endif %}</caption>{% endif %}
+  {% if header %}
+    <thead>
+      <tr>
+        {% for key, column in header|items %}
+          <th{{ column.attributes.addClass('r-table__sorted' if column.sort_indicator).setAttribute('scope', 'col') }}>
+            {%- if column.url -%}
+              <a href="{{ column.url }}" title="{{ column.title }}" rel="nofollow" class="r-table__sort-link">{{ column.content }}{{ column.sort_indicator }}</a>
+            {%- else -%}
+              {{ column.content }}{{ column.sort_indicator }}
+            {%- endif -%}
+          </th>
+        {% endfor %}
+      </tr>
+    </thead>
+  {% endif %}
+  <tbody>
+    {% for key, row in rows|items %}
+      <tr{{ row.attributes }}>
+        {% for k, column in row.columns|items %}
+          <td{{ column.attributes.addClass('r-table__cell--' ~ k|clean_class) }}>
+            {%- for i, content in column.content|items -%}{{ content.separator }}{{ content.field_output }}{%- endfor -%}
+          </td>
+        {% endfor %}
+      </tr>
+    {% endfor %}
+  </tbody>
+</table>
+</div>

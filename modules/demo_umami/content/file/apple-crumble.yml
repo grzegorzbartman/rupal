@@ -1,0 +1,21 @@
+_meta:
+  version: '1.0'
+  entity_type: 'file'
+  uuid: 'f4c8337f-d90b-5ee3-bae7-478993d68266'
+  default_langcode: 'en'
+default:
+  filename:
+    -
+      value: 'apple-crumble.jpg'
+  uri:
+    -
+      value: 'public://demo/apple-crumble.jpg'
+  status:
+    -
+      value: true
+  filemime:
+    -
+      value: 'image/jpeg'
+  filesize:
+    -
+      value: 35460

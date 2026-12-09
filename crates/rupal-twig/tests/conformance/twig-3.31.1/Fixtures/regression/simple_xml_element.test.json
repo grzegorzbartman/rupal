@@ -1,0 +1,17 @@
+{
+    "condition": false,
+    "outputs": [
+        {
+            "data": {
+                "images": {
+                    "__php_object": "SimpleXMLElement"
+                }
+            },
+            "config": {},
+            "objects": [
+                "SimpleXMLElement"
+            ],
+            "skip": "php-object: SimpleXMLElement"
+        }
+    ]
+}

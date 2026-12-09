@@ -1,0 +1,92 @@
+# Default config of `image` (Rupal): `install` is
+# installed with the extension, `optional` when its dependencies are met.
+# Config names and keys are Drupal's.
+install:
+  image.settings:
+    preview_image: core/modules/image/sample.png
+    allow_insecure_derivatives: false
+    suppress_itok_output: false
+  image.style.large:
+    langcode: en
+    status: true
+    dependencies: {}
+    name: large
+    label: 'Large (480×480)'
+    effects:
+      ddd73aa7-4bd6-4c85-b600-bdf2b1628d1d:
+        uuid: ddd73aa7-4bd6-4c85-b600-bdf2b1628d1d
+        id: image_scale
+        weight: 0
+        data:
+          width: 480
+          height: 480
+          upscale: false
+      6e8fe467-84c1-4ef0-a73b-7eccf1cc20e8:
+        uuid: 6e8fe467-84c1-4ef0-a73b-7eccf1cc20e8
+        id: image_convert_avif
+        weight: 2
+        data:
+          extension: webp
+  image.style.medium:
+    langcode: en
+    status: true
+    dependencies: {}
+    name: medium
+    label: 'Medium (220×220)'
+    effects:
+      bddf0d06-42f9-4c75-a700-a33cafa25ea0:
+        uuid: bddf0d06-42f9-4c75-a700-a33cafa25ea0
+        id: image_scale
+        weight: 0
+        data:
+          width: 220
+          height: 220
+          upscale: false
+      c410ed2f-aa30-4d9c-a224-d2865d9188cd:
+        uuid: c410ed2f-aa30-4d9c-a224-d2865d9188cd
+        id: image_convert_avif
+        weight: 2
+        data:
+          extension: webp
+  image.style.thumbnail:
+    langcode: en
+    status: true
+    dependencies: {}
+    name: thumbnail
+    label: 'Thumbnail (100×100)'
+    effects:
+      1cfec298-8620-4749-b100-ccb6c4500779:
+        uuid: 1cfec298-8620-4749-b100-ccb6c4500779
+        id: image_scale
+        weight: 0
+        data:
+          width: 100
+          height: 100
+          upscale: false
+      c4eb9942-2c9e-4a81-949f-6161a44b6559:
+        uuid: c4eb9942-2c9e-4a81-949f-6161a44b6559
+        id: image_convert_avif
+        weight: 2
+        data:
+          extension: webp
+  image.style.wide:
+    langcode: en
+    status: true
+    dependencies: {}
+    name: wide
+    label: 'Wide (1090)'
+    effects:
+      09959c15-59ce-4f6d-90df-e2d7cf32bce5:
+        uuid: 09959c15-59ce-4f6d-90df-e2d7cf32bce5
+        id: image_scale
+        weight: 1
+        data:
+          width: 1090
+          height: null
+          upscale: false
+      294c5f76-42a4-43ce-82c2-81c2f4723da0:
+        uuid: 294c5f76-42a4-43ce-82c2-81c2f4723da0
+        id: image_convert_avif
+        weight: 2
+        data:
+          extension: webp

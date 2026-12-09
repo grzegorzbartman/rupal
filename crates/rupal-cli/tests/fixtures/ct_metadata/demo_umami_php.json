@@ -1,0 +1,535 @@
+{
+ "steps": [
+  [
+   "node add",
+   {
+    "node_field_data": [
+     {
+      "nid": "<node>",
+      "vid": "<rev 0>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     }
+    ],
+    "node_field_revision": [
+     {
+      "nid": "<node>",
+      "vid": "<rev 0>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     }
+    ]
+   }
+  ],
+  [
+   "node edit",
+   {
+    "node_field_data": [
+     {
+      "nid": "<node>",
+      "vid": "<rev 0>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     }
+    ],
+    "node_field_revision": [
+     {
+      "nid": "<node>",
+      "vid": "<rev 0>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     },
+     {
+      "nid": "<node>",
+      "vid": "<rev 1>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     }
+    ]
+   }
+  ],
+  [
+   "translation add",
+   {
+    "node_field_data": [
+     {
+      "nid": "<node>",
+      "vid": "<rev 0>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     },
+     {
+      "nid": "<node>",
+      "vid": "<rev 0>",
+      "langcode": "es",
+      "default_langcode": "0",
+      "content_translation_source": "en",
+      "content_translation_outdated": "0"
+     }
+    ],
+    "node_field_revision": [
+     {
+      "nid": "<node>",
+      "vid": "<rev 0>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     },
+     {
+      "nid": "<node>",
+      "vid": "<rev 1>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     },
+     {
+      "nid": "<node>",
+      "vid": "<rev 2>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     },
+     {
+      "nid": "<node>",
+      "vid": "<rev 2>",
+      "langcode": "es",
+      "default_langcode": "0",
+      "content_translation_source": "en",
+      "content_translation_outdated": "0"
+     }
+    ]
+   }
+  ],
+  [
+   "retranslate",
+   {
+    "node_field_data": [
+     {
+      "nid": "<node>",
+      "vid": "<rev 0>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     },
+     {
+      "nid": "<node>",
+      "vid": "<rev 0>",
+      "langcode": "es",
+      "default_langcode": "0",
+      "content_translation_source": "en",
+      "content_translation_outdated": "0"
+     }
+    ],
+    "node_field_revision": [
+     {
+      "nid": "<node>",
+      "vid": "<rev 0>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     },
+     {
+      "nid": "<node>",
+      "vid": "<rev 1>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     },
+     {
+      "nid": "<node>",
+      "vid": "<rev 2>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     },
+     {
+      "nid": "<node>",
+      "vid": "<rev 2>",
+      "langcode": "es",
+      "default_langcode": "0",
+      "content_translation_source": "en",
+      "content_translation_outdated": "0"
+     },
+     {
+      "nid": "<node>",
+      "vid": "<rev 3>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     },
+     {
+      "nid": "<node>",
+      "vid": "<rev 3>",
+      "langcode": "es",
+      "default_langcode": "0",
+      "content_translation_source": "en",
+      "content_translation_outdated": "0"
+     }
+    ]
+   }
+  ],
+  [
+   "term add",
+   {
+    "node_field_data": [
+     {
+      "nid": "<node>",
+      "vid": "<rev 0>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     },
+     {
+      "nid": "<node>",
+      "vid": "<rev 0>",
+      "langcode": "es",
+      "default_langcode": "0",
+      "content_translation_source": "en",
+      "content_translation_outdated": "0"
+     }
+    ],
+    "node_field_revision": [
+     {
+      "nid": "<node>",
+      "vid": "<rev 0>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     },
+     {
+      "nid": "<node>",
+      "vid": "<rev 1>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     },
+     {
+      "nid": "<node>",
+      "vid": "<rev 2>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     },
+     {
+      "nid": "<node>",
+      "vid": "<rev 2>",
+      "langcode": "es",
+      "default_langcode": "0",
+      "content_translation_source": "en",
+      "content_translation_outdated": "0"
+     },
+     {
+      "nid": "<node>",
+      "vid": "<rev 3>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     },
+     {
+      "nid": "<node>",
+      "vid": "<rev 3>",
+      "langcode": "es",
+      "default_langcode": "0",
+      "content_translation_source": "en",
+      "content_translation_outdated": "0"
+     }
+    ],
+    "taxonomy_term_field_data": [
+     {
+      "tid": "<taxonomy_term>",
+      "revision_id": "<rev 0>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0",
+      "content_translation_uid": "1",
+      "content_translation_created": "<time>"
+     }
+    ],
+    "taxonomy_term_field_revision": [
+     {
+      "tid": "<taxonomy_term>",
+      "revision_id": "<rev 0>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0",
+      "content_translation_uid": "1",
+      "content_translation_created": "<time>"
+     }
+    ]
+   }
+  ],
+  [
+   "term edit",
+   {
+    "node_field_data": [
+     {
+      "nid": "<node>",
+      "vid": "<rev 0>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     },
+     {
+      "nid": "<node>",
+      "vid": "<rev 0>",
+      "langcode": "es",
+      "default_langcode": "0",
+      "content_translation_source": "en",
+      "content_translation_outdated": "0"
+     }
+    ],
+    "node_field_revision": [
+     {
+      "nid": "<node>",
+      "vid": "<rev 0>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     },
+     {
+      "nid": "<node>",
+      "vid": "<rev 1>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     },
+     {
+      "nid": "<node>",
+      "vid": "<rev 2>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     },
+     {
+      "nid": "<node>",
+      "vid": "<rev 2>",
+      "langcode": "es",
+      "default_langcode": "0",
+      "content_translation_source": "en",
+      "content_translation_outdated": "0"
+     },
+     {
+      "nid": "<node>",
+      "vid": "<rev 3>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     },
+     {
+      "nid": "<node>",
+      "vid": "<rev 3>",
+      "langcode": "es",
+      "default_langcode": "0",
+      "content_translation_source": "en",
+      "content_translation_outdated": "0"
+     }
+    ],
+    "taxonomy_term_field_data": [
+     {
+      "tid": "<taxonomy_term>",
+      "revision_id": "<rev 0>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0",
+      "content_translation_uid": "1",
+      "content_translation_created": "<time>"
+     }
+    ],
+    "taxonomy_term_field_revision": [
+     {
+      "tid": "<taxonomy_term>",
+      "revision_id": "<rev 0>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0",
+      "content_translation_uid": "1",
+      "content_translation_created": "<time>"
+     }
+    ]
+   }
+  ],
+  [
+   "media edit",
+   {
+    "node_field_data": [
+     {
+      "nid": "<node>",
+      "vid": "<rev 0>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     },
+     {
+      "nid": "<node>",
+      "vid": "<rev 0>",
+      "langcode": "es",
+      "default_langcode": "0",
+      "content_translation_source": "en",
+      "content_translation_outdated": "0"
+     }
+    ],
+    "node_field_revision": [
+     {
+      "nid": "<node>",
+      "vid": "<rev 0>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     },
+     {
+      "nid": "<node>",
+      "vid": "<rev 1>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     },
+     {
+      "nid": "<node>",
+      "vid": "<rev 2>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     },
+     {
+      "nid": "<node>",
+      "vid": "<rev 2>",
+      "langcode": "es",
+      "default_langcode": "0",
+      "content_translation_source": "en",
+      "content_translation_outdated": "0"
+     },
+     {
+      "nid": "<node>",
+      "vid": "<rev 3>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     },
+     {
+      "nid": "<node>",
+      "vid": "<rev 3>",
+      "langcode": "es",
+      "default_langcode": "0",
+      "content_translation_source": "en",
+      "content_translation_outdated": "0"
+     }
+    ],
+    "taxonomy_term_field_data": [
+     {
+      "tid": "<taxonomy_term>",
+      "revision_id": "<rev 0>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0",
+      "content_translation_uid": "1",
+      "content_translation_created": "<time>"
+     }
+    ],
+    "taxonomy_term_field_revision": [
+     {
+      "tid": "<taxonomy_term>",
+      "revision_id": "<rev 0>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0",
+      "content_translation_uid": "1",
+      "content_translation_created": "<time>"
+     }
+    ],
+    "media_field_data": [
+     {
+      "mid": "<media>",
+      "vid": "<rev 0>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     },
+     {
+      "mid": "<media>",
+      "vid": "<rev 0>",
+      "langcode": "es",
+      "default_langcode": "0",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     }
+    ],
+    "media_field_revision": [
+     {
+      "mid": "<media>",
+      "vid": "<rev 0>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     },
+     {
+      "mid": "<media>",
+      "vid": "<rev 0>",
+      "langcode": "es",
+      "default_langcode": "0",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     },
+     {
+      "mid": "<media>",
+      "vid": "<rev 1>",
+      "langcode": "en",
+      "default_langcode": "1",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     },
+     {
+      "mid": "<media>",
+      "vid": "<rev 1>",
+      "langcode": "es",
+      "default_langcode": "0",
+      "content_translation_source": "und",
+      "content_translation_outdated": "0"
+     }
+    ]
+   }
+  ]
+ ]
+}

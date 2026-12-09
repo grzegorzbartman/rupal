@@ -1,0 +1,17 @@
+# The Field UI pages of the user, block_content and taxonomy_term bundles
+# that Rupal renders: Manage fields, the
+# field type choice of Add field and the Manage display overview. Their
+# field, form display and view display forms answer 501.
+name: field-ui-bundles
+user: admin
+requests:
+  - GET /admin/config/people/accounts/fields
+  - GET /admin/config/people/accounts/fields/add-field
+  - GET /admin/config/people/accounts/display
+  - GET /admin/structure/block-content/manage/basic/fields
+  - GET /admin/structure/block-content/manage/basic/fields/add-field
+  - GET /admin/structure/block-content/manage/basic/display
+  - GET /admin/structure/taxonomy/manage/tags/overview/fields
+  - GET /admin/structure/taxonomy/manage/tags/overview/fields/add-field
+  - GET /admin/structure/taxonomy/manage/tags/overview/display
+  - GET /admin/structure/types/manage/article/fields/add-field

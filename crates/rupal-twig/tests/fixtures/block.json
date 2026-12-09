@@ -1,0 +1,23 @@
+{
+ "source": "core/modules/block/templates/block.html.twig",
+ "vars": {
+  "attributes": {
+   "__attribute": {
+    "id": "block-main",
+    "class": [
+     "block",
+     "block-system"
+    ]
+   }
+  },
+  "title_attributes": {
+   "__attribute": {}
+  },
+  "title_prefix": "",
+  "title_suffix": "",
+  "label": "Main <content>",
+  "content": {
+   "#markup": "<p>Hello</p>"
+  }
+ }
+}

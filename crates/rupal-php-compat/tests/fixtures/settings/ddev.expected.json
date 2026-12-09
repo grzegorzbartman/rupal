@@ -1,0 +1,61 @@
+{
+    "databases": {
+        "default": {
+            "default": {
+                "database": "db",
+                "username": "db",
+                "password": "db",
+                "host": "db",
+                "port": 3306,
+                "driver": "mysql"
+            }
+        }
+    },
+    "settings": {
+        "hash_salt": "rupal-test-fixture-salt",
+        "skip_permissions_hardening": true,
+        "trusted_host_patterns": [
+            ".*"
+        ],
+        "config_sync_directory": "sites/default/files/sync",
+        "aggregate_gc_threshold": 0
+    },
+    "config": {
+        "symfony_mailer.settings": {
+            "default_transport": "sendmail"
+        },
+        "symfony_mailer.mailer_transport.sendmail": {
+            "plugin": "smtp",
+            "configuration": {
+                "user": "",
+                "pass": "",
+                "host": "localhost",
+                "port": "1025"
+            }
+        },
+        "mailer_transport.settings": {
+            "default_transport": "sendmail"
+        },
+        "mailer_transport.mailer_transport.sendmail": {
+            "plugin": "smtp",
+            "configuration": {
+                "user": "",
+                "pass": "",
+                "host": "localhost",
+                "port": "1025"
+            }
+        },
+        "symfony_mailer_lite.settings": {
+            "default_transport": "native"
+        },
+        "symfony_mailer_lite.symfony_mailer_lite_transport.native": {
+            "plugin": "dsn",
+            "configuration": {
+                "dsn": "smtp://127.0.0.1:1025"
+            }
+        },
+        "system.logging": {
+            "error_level": "verbose"
+        }
+    }
+}

@@ -1,0 +1,57 @@
+{
+ "source": "core/modules/system/templates/links.html.twig",
+ "vars": {
+  "links": [
+   {
+    "attributes": {
+     "__attribute": {
+      "class": [
+       "node-readmore"
+      ]
+     }
+    },
+    "link": {
+     "__markup": "<a href=\"/node/1\">Read more</a>"
+    }
+   },
+   {
+    "attributes": {
+     "__attribute": {}
+    },
+    "text_attributes": {
+     "__attribute": {
+      "class": [
+       "txt"
+      ]
+     }
+    },
+    "text": "Plain & text"
+   },
+   {
+    "attributes": {
+     "__attribute": {}
+    },
+    "text": "Only text"
+   }
+  ],
+  "heading": {
+   "text": "Node links",
+   "level": "h3",
+   "attributes": {
+    "__attribute": {
+     "class": [
+      "visually-hidden"
+     ]
+    }
+   }
+  },
+  "attributes": {
+   "__attribute": {
+    "class": [
+     "links",
+     "inline"
+    ]
+   }
+  }
+ }
+}

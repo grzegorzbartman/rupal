@@ -1,0 +1,16 @@
+{# Operators, tests and core filters. #}
+<p>{{ missing ?? 'fallback' }}|{{ nothing ?? 'n' }}|{{ zero ?? 'z' }}</p>
+<p>{{ flag ? 'yes' : 'no' }}|{{ empty_str ?: 'elvis' }}|{{ zero_str ? 'T' : 'F' }}</p>
+<p>{{ num == '2' ? 'loose' : 'strict' }}|{{ 'b' in letters ? 'in' }}|{{ 'z' not in letters ? 'notin' }}</p>
+<p>{{ 'a' ~ num ~ null_val ~ true ~ false }}|{{ 7 // 2 }}|{{ 2 ** 3 }}|{{ 7 % 3 }}|{{ -num }}</p>
+<p>{{ list is empty ? 'E' : 'NE' }}|{{ empty_list is empty ? 'E' : 'NE' }}|{{ zero is empty ? 'E' : 'NE' }}|{{ missing is defined ? 'D' : 'U' }}</p>
+<p>{{ list|length }}|{{ 'héllo'|length }}|{{ map|length }}|{{ list|join(', ') }}|{{ list|join(', ', ' and ') }}</p>
+<p>{{ map|keys|join(',') }}|{{ (list|merge(['x']))|join }}|{{ map|merge({b: 'B2', c: 'C'})|join(',') }}</p>
+<p>{{ list|first }}|{{ list|last }}|{{ 'abc'|upper }}|{{ 'hello world'|capitalize }}|{{ '  t  '|trim }}|{{ 'a-b'|replace({'-': '+'}) }}</p>
+<p>{{ (1..4)|join(',') }}|{{ range(3, 1)|join(',') }}|{{ list[1:2]|join(',') }}|{{ 'abcdef'|slice(1, 3) }}|{{ list|reverse|join }}</p>
+<p>{{ html }}|{{ html|raw }}|{{ html|e }}|{{ '<b>lit</b>' }}|{{ 'x' ~ '<b>' }}</p>
+<p>{{ 'Hello @name'|t({'@name': html}) }}|{{ 'Hi %n'|t({'%n': 'N'}) }}|{{ html|placeholder }}</p>
+<p>{{ 'Main Content_Area[1]'|clean_class }}|{{ 'Edit Form_ID'|clean_id }}|{{ 'a,b,c'|split(',')|join('|') }}</p>
+<p>{{ map.a }}|{{ map['b'] }}|{{ attribute(map, 'a') }}|{{ nested.inner.deep }}|{{ nested.nope.deeper }}</p>
+<p>{{ "interp #{num} and #{map.a}" }}|{{ num is even ? 'even' : 'odd' }}|{{ 6 is divisible by(3) ? 'div' }}</p>
+<p>{{ 1.5 }}|{{ 2.0 }}|{{ num > 1 and num < 3 ? 'range' }}|{{ not flag ? 'nf' : 'f' }}|{{ (flag or zero) }}|{{ (zero and flag) }}</p>

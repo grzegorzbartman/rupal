@@ -1,0 +1,18 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "value": "bar",
+                "object": [
+                    "hi"
+                ]
+            },
+            "config": {},
+            "objects": [
+                "ArrayObject (as array)"
+            ],
+            "skip": null
+        }
+    ]
+}

@@ -1,0 +1,58 @@
+{
+ "source": "core/modules/system/templates/menu.html.twig",
+ "vars": {
+  "attributes": {
+   "__attribute": {
+    "class": [
+     "menu"
+    ]
+   }
+  },
+  "items": [
+   {
+    "attributes": {
+     "__attribute": {
+      "class": [
+       "menu-item"
+      ]
+     }
+    },
+    "title": "Home",
+    "url": {
+     "__url": "/node"
+    },
+    "below": []
+   },
+   {
+    "attributes": {
+     "__attribute": {
+      "class": [
+       "menu-item",
+       "menu-item--expanded"
+      ]
+     }
+    },
+    "title": "About & us",
+    "url": {
+     "__url": "/about"
+    },
+    "below": [
+     {
+      "attributes": {
+       "__attribute": {
+        "class": [
+         "menu-item"
+        ]
+       }
+      },
+      "title": "Team",
+      "url": {
+       "__url": "/about/team"
+      },
+      "below": []
+     }
+    ]
+   }
+  ]
+ }
+}

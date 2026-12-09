@@ -1,0 +1,17 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "items": {
+                    "__php_object": "ItemsIterator"
+                }
+            },
+            "config": {},
+            "objects": [
+                "ItemsIterator"
+            ],
+            "skip": "php-object: ItemsIterator"
+        }
+    ]
+}

@@ -1,0 +1,135 @@
+/* Rupal Admin: the status report (system.status). Rupal's own CSS and icons, laid out like Drupal 12's Claro
+   status report: counters, general information cards, grouped rows. */
+
+.r-status {
+  --r-status-card-border: #d4d4d8;
+  --r-status-panel-border: rgb(0 0 0 / 0.08);
+  --r-status-panel-shadow: 0 1px 2px rgb(20 45 82 / 0.02), 0 3px 4px rgb(20 45 82 / 0.03), 0 5px 8px rgb(20 45 82 / 0.04);
+  --r-status-header-bg: #e1eafc;
+  --r-status-header-text: #1d47b8;
+  --r-status-accent: #1f5fde;
+  --r-status-checked: #1e8a55;
+  --r-status-warning: #d3a40b;
+  --r-status-error: #d22b2b;
+  --r-status-text: #222330;
+  color: var(--r-status-text);
+}
+@media (prefers-color-scheme: dark) {
+  .r-status {
+    --r-status-card-border: #3a404b;
+    --r-status-panel-border: rgb(255 255 255 / 0.08);
+    --r-status-panel-shadow: 0 1px 2px rgb(0 0 0 / 0.4);
+    --r-status-header-bg: #1c2b4d;
+    --r-status-header-text: #b9cdfb;
+    --r-status-accent: #7eaaf6;
+    --r-status-checked: #4fbf86;
+    --r-status-warning: #e8c04a;
+    --r-status-error: #f07272;
+    --r-status-text: var(--r-text);
+  }
+}
+
+/* Icons: CSS masks of Rupal's own drawings, colored by currentColor. */
+.r-status {
+  --r-status-icon-checked: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M8 12.4l2.8 2.8L16.2 9.6'/%3E%3C/svg%3E");
+  --r-status-icon-warning: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3.6 21.2 19.6H2.8z'/%3E%3Cpath d='M12 9.6v4.4'/%3E%3Ccircle cx='12' cy='16.9' r='.35'/%3E%3C/svg%3E");
+  --r-status-icon-error: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8.3 3h7.4L21 8.3v7.4L15.7 21H8.3L3 15.7V8.3z'/%3E%3Cpath d='M9.3 9.3l5.4 5.4M14.7 9.3l-5.4 5.4'/%3E%3C/svg%3E");
+  --r-status-icon-rupal: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linejoin='round'%3E%3Cpath d='M12 2.6l8.2 4.7v9.4L12 21.4l-8.2-4.7V7.3z'/%3E%3Cpath d='M9.5 16.5v-9h3.4a2.4 2.4 0 0 1 0 4.8H9.5M12.6 12.3l2.6 4.2' stroke-linecap='round'/%3E%3C/svg%3E");
+  --r-status-icon-server: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round'%3E%3Crect x='3.5' y='4' width='17' height='7' rx='2'/%3E%3Crect x='3.5' y='13' width='17' height='7' rx='2'/%3E%3Cpath d='M7 7.5h.01M7 16.5h.01M11 7.5h6M11 16.5h6'/%3E%3C/svg%3E");
+  --r-status-icon-clock: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 6.8V12l3.6 2.2'/%3E%3C/svg%3E");
+  --r-status-icon-runtime: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='6.5' y='6.5' width='11' height='11' rx='1.8'/%3E%3Cpath d='M9.5 3v3.5M14.5 3v3.5M9.5 17.5V21M14.5 17.5V21M3 9.5h3.5M3 14.5h3.5M17.5 9.5H21M17.5 14.5H21M10 10h4v4h-4z'/%3E%3C/svg%3E");
+  --r-status-icon-database: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8'%3E%3Cellipse cx='12' cy='6' rx='7.5' ry='3'/%3E%3Cpath d='M4.5 6v12c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3V6M4.5 12c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3'/%3E%3C/svg%3E");
+  --r-status-icon-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 15l6-6 6 6'/%3E%3C/svg%3E");
+}
+.r-status-icon, .r-status-info__icon {
+  display: inline-block; flex: none; background-color: currentColor;
+  -webkit-mask: var(--r-status-icon) center / contain no-repeat; mask: var(--r-status-icon) center / contain no-repeat;
+}
+.r-status-icon--checked, .r-status-icon--ok { --r-status-icon: var(--r-status-icon-checked); color: var(--r-status-checked); }
+.r-status-icon--warning { --r-status-icon: var(--r-status-icon-warning); color: var(--r-status-warning); }
+.r-status-icon--error { --r-status-icon: var(--r-status-icon-error); color: var(--r-status-error); }
+.r-status-info__icon { width: 2.25rem; height: 2.25rem; color: var(--r-status-accent); }
+.r-status-info__icon--rupal { --r-status-icon: var(--r-status-icon-rupal); }
+.r-status-info__icon--server { --r-status-icon: var(--r-status-icon-server); }
+.r-status-info__icon--clock { --r-status-icon: var(--r-status-icon-clock); }
+.r-status-info__icon--runtime { --r-status-icon: var(--r-status-icon-runtime); }
+.r-status-info__icon--database { --r-status-icon: var(--r-status-icon-database); }
+
+/* Counters. */
+.r-status-counters { display: flex; flex-wrap: wrap; gap: 1.25rem; margin: 0.625rem 0 1.25rem; }
+.r-status-counters__item { flex: 1 1 14rem; min-width: 0; }
+.r-status-counter {
+  display: flex; align-items: center; gap: 1rem; height: 100%; box-sizing: border-box;
+  padding: 1rem 1.25rem; background: var(--r-surface);
+  border: 1px solid var(--r-status-card-border); border-radius: 0.5rem; box-shadow: var(--r-status-panel-shadow);
+}
+.r-status-counter__icon { width: 2rem; height: 2rem; }
+.r-status-counter__body { display: flex; flex-direction: column; gap: 0.5rem; }
+.r-status-counter__count { font-size: 1.125rem; font-weight: 550; line-height: 1; }
+.r-status-counter__details { font-size: 0.875rem; line-height: 1.3; }
+
+/* Panels: the general information and the status details. */
+.r-status-panel {
+  margin: 0 0 1.5rem; padding: 1.5rem; background: var(--r-surface);
+  border: 1px solid var(--r-status-panel-border); border-radius: 0.75rem; box-shadow: var(--r-status-panel-shadow);
+}
+.r-status-panel__header {
+  margin: 0 0 1rem; padding: 1rem 1.5rem; border-radius: 0.5rem;
+  background: var(--r-status-header-bg); color: var(--r-status-header-text);
+  font-size: 1.125rem; font-weight: 600; line-height: 1.3; letter-spacing: -0.02em;
+}
+
+/* General information cards. */
+.r-status-info__items { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1rem 1.5rem; }
+.r-status-info__item {
+  display: flex; gap: 0.875rem; align-items: flex-start; padding: 1rem;
+  border: 1px solid var(--r-status-card-border); border-radius: 0.5rem; font-size: 0.875rem; line-height: 1.5;
+}
+.r-status-info__details { min-width: 0; overflow-wrap: anywhere; }
+.r-status-info__title { margin: 0 0 0.5rem; font-size: 1rem; font-weight: 550; line-height: 1.3; letter-spacing: -0.02em; }
+.r-status-info__subtitle { margin: 0.875rem 0 0; font-size: 0.875rem; font-weight: 600; line-height: 1.3; }
+.r-status-info__title + .r-status-info__subtitle { margin-top: 0; }
+.r-status-info__description { color: var(--r-text-muted); }
+.r-status-info__run-cron { margin: 0.75rem 0 0; }
+.r-status-info__run-cron .button { margin: 0; }
+
+/* Status details: one disclosure per severity. */
+.r-status-group {
+  margin: 1rem 0 0; background: var(--r-surface);
+  border: 1px solid var(--r-status-card-border); border-radius: 0.5rem; box-shadow: 0 2px 4px rgb(0 0 0 / 0.06);
+}
+.r-status-group__summary {
+  position: relative; display: block; list-style: none; cursor: pointer;
+  padding: 1.25rem 1rem 1.25rem 2.75rem; font-weight: 550; line-height: 1; border-radius: 0.5rem;
+}
+.r-status-group__summary::-webkit-details-marker { display: none; }
+.r-status-group__summary::before {
+  content: ""; position: absolute; left: 1.125rem; top: 50%; width: 1rem; height: 1rem; margin-top: -0.5rem;
+  background-color: currentColor; -webkit-mask: var(--r-status-icon-chevron) center / contain no-repeat;
+  mask: var(--r-status-icon-chevron) center / contain no-repeat; transform: rotate(180deg);
+}
+.r-status-group[open] > .r-status-group__summary::before { transform: none; }
+.r-status-group__summary:hover { color: var(--r-status-accent); }
+.r-status-group__summary:focus-visible { outline: 3px solid var(--r-focus); outline-offset: -3px; }
+.r-status-group__rows { margin: 0 1.25rem 1rem; }
+.r-status-row { display: flex; border-top: 1px solid var(--r-status-card-border); }
+.r-status-row:first-child { border-top: 0; }
+.r-status-row__title {
+  position: relative; flex: 0 0 33.333%; box-sizing: border-box; padding: 1rem 1rem 1rem 3rem;
+  font-weight: 550; line-height: 1.3;
+}
+.r-status-row__icon { position: absolute; left: 0.625rem; top: 0.875rem; width: 1.5rem; height: 1.5rem; }
+.r-status-row__value { flex: 1 1 auto; min-width: 0; padding: 1rem 1rem 1rem 0; font-size: 0.875rem; line-height: 1.5; overflow-wrap: anywhere; }
+.r-status-row__description { margin-top: 0.125rem; }
+.r-status-row__description ul { margin: 0.25rem 0; padding-left: 1.25rem; }
+.r-status-row__value em.placeholder { font-style: italic; }
+
+/* Narrow screens: stacked rows and cards. */
+@media (max-width: 40rem) {
+  .r-status-panel { padding: 1rem; }
+  .r-status-panel__header { padding: 0.75rem 1rem; }
+  .r-status-group__rows { margin: 0 0.75rem 0.75rem; }
+  .r-status-row { flex-direction: column; }
+  .r-status-row__title { flex-basis: auto; padding-bottom: 0.25rem; }
+  .r-status-row__value { padding: 0 0 1rem 3rem; }
+}

@@ -1,0 +1,21 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "obj": {
+                    "__php_object": "TwigTestStringy"
+                },
+                "holder": {
+                    "__php_object": "TwigTestHolder"
+                }
+            },
+            "config": {},
+            "objects": [
+                "TwigTestStringy",
+                "TwigTestHolder"
+            ],
+            "skip": "php-object: TwigTestStringy"
+        }
+    ]
+}

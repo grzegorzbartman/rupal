@@ -1,0 +1,22 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "bar": "OK",
+                "foo": {
+                    "bar": "OK"
+                },
+                "obj": {
+                    "__php_object": "Twig\\Tests\\TwigTestFoo"
+                },
+                "tag": "<br>"
+            },
+            "config": {},
+            "objects": [
+                "Twig\\Tests\\TwigTestFoo"
+            ],
+            "skip": "php-object: Twig\\Tests\\TwigTestFoo"
+        }
+    ]
+}

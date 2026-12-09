@@ -1,0 +1,17 @@
+{
+    "condition": true,
+    "outputs": [
+        {
+            "data": {
+                "foo": "foo",
+                "bar": "bar"
+            },
+            "config": {
+                "debug": true,
+                "autoescape": false
+            },
+            "objects": [],
+            "skip": null
+        }
+    ]
+}

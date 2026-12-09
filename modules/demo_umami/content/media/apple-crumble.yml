@@ -1,0 +1,34 @@
+_meta:
+  version: '1.0'
+  entity_type: 'media'
+  uuid: 'c00cdb8f-c638-5848-a38a-676cb2bf03a2'
+  bundle: 'image'
+  default_langcode: 'en'
+  depends:
+    f4c8337f-d90b-5ee3-bae7-478993d68266: 'file'
+default:
+  name:
+    -
+      value: 'Apple crumble with a golden topping on a blue plate, a spoon and a bowl of cream'
+  status:
+    -
+      value: true
+  field_media_image:
+    -
+      entity: 'f4c8337f-d90b-5ee3-bae7-478993d68266'
+      alt: 'Apple crumble with a golden topping on a blue plate, a spoon and a bowl of cream'
+      title: ''
+      width: 1200
+      height: 800
+translations:
+  es:
+    name:
+      -
+        value: 'Crumble de manzana dorado en un plato azul, una cuchara y un cuenco de nata'
+    field_media_image:
+      -
+        entity: 'f4c8337f-d90b-5ee3-bae7-478993d68266'
+        alt: 'Crumble de manzana dorado en un plato azul, una cuchara y un cuenco de nata'
+        title: ''
+        width: 1200
+        height: 800

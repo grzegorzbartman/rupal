@@ -1,0 +1,16 @@
+# The media library on the media scratch site (docs/guides/modules/media_library.md;
+# parity/journeys/media/scratch.sh up). The `page` display of the
+# `media_library` view (grid, exposed sorts, bulk form in the `default`
+# style) and the node forms with the `media_library_widget` of
+# `field_media`. Run with scripts/parity-html-admin.sh and the scratch site
+# variables (SITE_URI, RUPAL_PARITY_HOST, RUPAL_DB, PHP_URL,
+# SCENARIOS=parity/scenarios-html-media-library).
+name: media-library-admin
+user: admin
+requests:
+  - GET /admin/content/media-grid
+  - GET /admin/content/media-grid?sort_by=name
+  - GET /admin/content/media-grid?sort_by=name_1&type=image&status=1
+  - GET /admin/content/media-grid?name=pixel&sort_by=created
+  - GET /node/1/edit
+  - GET /node/add/article

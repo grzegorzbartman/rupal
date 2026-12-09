@@ -1,0 +1,83 @@
+{
+ "config_added": {},
+ "config_changed": {},
+ "config_removed": [],
+ "content_rows": {},
+ "key_value": {
+  "state": {
+   "config.checkpoints": {
+    "#0": {
+     "__class": "Drupal\\Core\\Config\\Checkpoint\\Checkpoint",
+     "id": "#0",
+     "label": "Backup before the 'Default comments' recipe.",
+     "parent": null,
+     "timestamp": "<time>"
+    },
+    "#1": {
+     "__class": "Drupal\\Core\\Config\\Checkpoint\\Checkpoint",
+     "id": "#1",
+     "label": "Backup before the 'Default comments' recipe.",
+     "parent": "#0",
+     "timestamp": "<time>"
+    }
+   }
+  }
+ },
+ "menu_tree_added": [],
+ "menu_tree_removed": [],
+ "menu_tree_rows": {},
+ "runtime_counts": {
+  "cache_bootstrap": [
+   4,
+   5
+  ],
+  "cache_config": [
+   46,
+   46
+  ],
+  "cache_container": [
+   1,
+   1
+  ],
+  "cache_default": [
+   3,
+   4
+  ],
+  "cache_discovery": [
+   67,
+   67
+  ],
+  "cache_file_parsing": [
+   2,
+   2
+  ],
+  "cache_menu": [
+   0,
+   0
+  ],
+  "cachetags": [
+   27,
+   27
+  ],
+  "menu_tree": [
+   43,
+   43
+  ],
+  "router": [
+   193,
+   193
+  ],
+  "semaphore": [
+   0,
+   0
+  ],
+  "watchdog": [
+   17,
+   17
+  ]
+ },
+ "runtime_key_value": {},
+ "tables_added": {},
+ "tables_changed": {},
+ "tables_removed": []
+}

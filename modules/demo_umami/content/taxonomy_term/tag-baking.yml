@@ -1,0 +1,21 @@
+_meta:
+  version: '1.0'
+  entity_type: 'taxonomy_term'
+  uuid: 'cee903d5-ff0b-5bde-99a2-0d4042d7a522'
+  bundle: 'tags'
+  default_langcode: 'en'
+default:
+  name:
+    -
+      value: 'Baking'
+  weight:
+    -
+      value: 3
+  status:
+    -
+      value: true
+translations:
+  es:
+    name:
+      -
+        value: 'Repostería'

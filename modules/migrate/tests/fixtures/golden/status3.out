@@ -1,0 +1,98 @@
+[
+    {
+        "id": "rmt_articles",
+        "status": "Idle",
+        "total": 6,
+        "imported": 0,
+        "unprocessed": 6,
+        "last_imported": ""
+    },
+    {
+        "id": "rmt_field_instances",
+        "status": "Idle",
+        "total": 4,
+        "imported": 0,
+        "unprocessed": 4,
+        "last_imported": ""
+    },
+    {
+        "id": "rmt_field_storages",
+        "status": "Idle",
+        "total": 2,
+        "imported": 0,
+        "unprocessed": 2,
+        "last_imported": ""
+    },
+    {
+        "id": "rmt_files",
+        "status": "Idle",
+        "total": 3,
+        "imported": 0,
+        "unprocessed": 3,
+        "last_imported": ""
+    },
+    {
+        "id": "rmt_kitchen",
+        "status": "Idle",
+        "total": 3,
+        "imported": 0,
+        "unprocessed": 3,
+        "last_imported": ""
+    },
+    {
+        "id": "rmt_node_types",
+        "status": "Idle",
+        "total": 2,
+        "imported": 0,
+        "unprocessed": 2,
+        "last_imported": ""
+    },
+    {
+        "id": "rmt_site",
+        "status": "Idle",
+        "total": 1,
+        "imported": 0,
+        "unprocessed": 1,
+        "last_imported": ""
+    },
+    {
+        "id": "rmt_sql_pages",
+        "status": "Idle",
+        "total": 4,
+        "imported": 0,
+        "unprocessed": 4,
+        "last_imported": ""
+    },
+    {
+        "id": "rmt_sql_tracked",
+        "status": "Idle",
+        "total": 3,
+        "imported": 0,
+        "unprocessed": 3,
+        "last_imported": ""
+    },
+    {
+        "id": "rmt_tags",
+        "status": "Idle",
+        "total": 4,
+        "imported": 0,
+        "unprocessed": 4,
+        "last_imported": ""
+    },
+    {
+        "id": "rmt_users",
+        "status": "Idle",
+        "total": 3,
+        "imported": 0,
+        "unprocessed": 3,
+        "last_imported": ""
+    },
+    {
+        "id": "rmt_vocabulary",
+        "status": "Idle",
+        "total": 1,
+        "imported": 0,
+        "unprocessed": 1,
+        "last_imported": ""
+    }
+]

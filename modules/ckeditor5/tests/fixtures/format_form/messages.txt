@@ -1,0 +1,16 @@
+unchanged: 200 /admin/config/content/formats/manage/basic_html :: The text format Basic HTML has been updated.
+add code block: 200 /admin/config/content/formats/manage/basic_html :: The text format Basic HTML has been updated.
+code block languages: 200 /admin/config/content/formats/manage/basic_html :: The text format Basic HTML has been updated.
+headings without 5 and 6: 200 /admin/config/content/formats/manage/basic_html :: The text format Basic HTML has been updated.
+list reversed: 200 /admin/config/content/formats/manage/basic_html :: The text format Basic HTML has been updated.
+source editing adds abbr: 200 /admin/config/content/formats/manage/basic_html :: The text format Basic HTML has been updated.
+source editing redundant strong: 200 /admin/config/content/formats/manage/basic_html :: The following tag(s) are already supported by enabled plugins and should not be added to the Source Editing "Manually editable HTML tags" field: Bold (<strong>) .
+source editing self-XSS: 200 /admin/config/content/formats/manage/basic_html :: The current CKEditor 5 build requires the following elements and attributes: <* dir="ltr rtl" lang> <a hreflang href> <abbr title> <blockquote cite> <br> <cite> <code class="language-*"> <dd> <dl> <dt> <em> <h2 id> <h3 id> <h4 id> <h5 id> <h6 id> <img src alt height width data-entity-uuid data-entity-type data-caption data-align> <li> <ol type reversed start> <p> <pre> <span onclick style> <strong> <ul type> The following elements are missing: <span onclick style> The following tag in the Source Editing "Manually editable HTML tags" field is a security risk: <span onclick style> .
+invalid toolbar item: 200 /admin/config/content/formats/manage/basic_html :: The provided toolbar item rupalNoSuchItem is not valid.
+empty toolbar: 200 /admin/config/content/formats/manage/basic_html :: Invalid toolbar value.
+image upload settings: 200 /admin/config/content/formats/manage/basic_html :: The text format Basic HTML has been updated.
+remove block quote: 200 /admin/config/content/formats/manage/basic_html :: The text format Basic HTML has been updated.
+image uploads off: 200 /admin/config/content/formats/manage/basic_html :: The text format Basic HTML has been updated.
+image uploads on: 200 /admin/config/content/formats/manage/basic_html :: The text format Basic HTML has been updated.
+full_html without table and line: 200 /admin/config/content/formats/manage/full_html :: The text format Full HTML has been updated.
+full_html source editing adds abbr: 200 /admin/config/content/formats/manage/full_html :: The text format Full HTML has been updated.

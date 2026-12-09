@@ -1,0 +1,21 @@
+_meta:
+  version: '1.0'
+  entity_type: 'file'
+  uuid: '5cda2edd-3ee2-5adf-8b8a-1e63035f013e'
+  default_langcode: 'en'
+default:
+  filename:
+    -
+      value: 'squash-soup.jpg'
+  uri:
+    -
+      value: 'public://demo/squash-soup.jpg'
+  status:
+    -
+      value: true
+  filemime:
+    -
+      value: 'image/jpeg'
+  filesize:
+    -
+      value: 45456

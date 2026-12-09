@@ -1,0 +1,23 @@
+id: rmt_site
+label: 'RMT site settings'
+migration_tags:
+  - rmt
+source:
+  plugin: embedded_data
+  data_rows:
+    -
+      id: 1
+      slogan: 'Migrated slogan'
+      mail: site@example.com
+      not_found: /node
+  ids:
+    id:
+      type: integer
+process:
+  slogan: slogan
+  mail: mail
+  page/404: not_found
+  missing_value: nothing
+destination:
+  plugin: config
+  config_name: system.site

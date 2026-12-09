@@ -1,0 +1,5 @@
+{# help_topic: one help topic of Rupal (/admin/help/topic/{id}): the text and the related topics. #}
+<article class="r-help-topic">
+  <div class="r-help-topic__body">{{ body }}</div>
+  {% if related %}<nav class="r-help-topic__related" aria-label="{{ 'Related topics'|t }}">{{ related }}</nav>{% endif %}
+</article>

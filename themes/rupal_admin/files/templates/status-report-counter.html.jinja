@@ -1,0 +1,9 @@
+{#- One counter of the status report: the number of rows of a severity and
+    a link to their group. -#}
+<div class="r-status-counter r-status-counter--{{ severity }}">
+  <span class="r-status-icon r-status-icon--{{ severity }} r-status-counter__icon" aria-hidden="true"></span>
+  <div class="r-status-counter__body">
+    <span class="r-status-counter__count">{{ amount }} {{ text }}</span>
+    <a class="r-status-counter__details" href="#{{ severity }}"><span class="visually-hidden">{{ text }} </span>{{ 'Details'|t }}</a>
+  </div>
+</div>

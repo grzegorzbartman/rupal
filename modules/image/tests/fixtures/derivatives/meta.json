@@ -1,0 +1,9 @@
+{
+    "php": "8.5.13",
+    "gd": "2.3.3",
+    "avif": true,
+    "toolkit": "gd",
+    "jpeg_quality": 75,
+    "allow_insecure_derivatives": false,
+    "suppress_itok_output": false
+}

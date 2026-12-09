@@ -1,0 +1,56 @@
+{
+ "config_added": {},
+ "config_changed": {},
+ "config_removed": [],
+ "content_rows": {},
+ "key_value": {},
+ "menu_tree_added": [],
+ "menu_tree_removed": [],
+ "menu_tree_rows": {},
+ "runtime_counts": {
+  "cache_bootstrap": [
+   5,
+   4
+  ],
+  "cache_config": [
+   19,
+   19
+  ],
+  "cache_container": [
+   1,
+   1
+  ],
+  "cache_default": [
+   3,
+   3
+  ],
+  "cache_discovery": [
+   5,
+   5
+  ],
+  "cachetags": [
+   1,
+   1
+  ],
+  "menu_tree": [
+   41,
+   41
+  ],
+  "router": [
+   176,
+   176
+  ],
+  "semaphore": [
+   0,
+   0
+  ],
+  "watchdog": [
+   15,
+   15
+  ]
+ },
+ "runtime_key_value": {},
+ "tables_added": {},
+ "tables_changed": {},
+ "tables_removed": []
+}

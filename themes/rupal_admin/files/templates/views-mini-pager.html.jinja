@@ -1,0 +1,12 @@
+{#- Rupal Admin: the mini pager; the current page is a number in a circle
+    (css/content.css), with "Current page" for screen readers. -#}
+{% if items.previous or items.next %}
+  <nav class="r-pager r-pager--mini" role="navigation" aria-labelledby="{{ heading_id }}">
+    <h{{ pagination_heading_level|default(4) }} id="{{ heading_id }}" class="r-visually-hidden">{{ 'Pagination'|t }}</h{{ pagination_heading_level|default(4) }}>
+    <ul class="r-pager__items">
+      {% if items.previous %}<li class="r-pager__item r-pager__item--previous"><a href="{{ items.previous.href }}" title="{{ 'Go to previous page'|t }}" rel="prev"><span class="r-visually-hidden">{{ 'Previous page'|t }}</span><span aria-hidden="true">{{ items.previous.text|default('‹') }}</span></a></li>{% endif %}
+      <li class="r-pager__item r-pager__item--current" aria-current="page"><span class="r-visually-hidden">{{ 'Current page'|t }}</span>{{ items.current }}</li>
+      {% if items.next %}<li class="r-pager__item r-pager__item--next"><a href="{{ items.next.href }}" title="{{ 'Go to next page'|t }}" rel="next"><span class="r-visually-hidden">{{ 'Next page'|t }}</span><span aria-hidden="true">{{ items.next.text|default('›') }}</span></a></li>{% endif %}
+    </ul>
+  </nav>
+{% endif %}

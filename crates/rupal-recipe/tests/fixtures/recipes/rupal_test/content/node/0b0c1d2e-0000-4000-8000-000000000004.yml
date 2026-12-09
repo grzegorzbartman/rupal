@@ -1,0 +1,43 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0b0c1d2e-0000-4000-8000-000000000004
+  bundle: article
+  default_langcode: en
+  depends:
+    0b0c1d2e-0000-4000-8000-000000000001: user
+    0b0c1d2e-0000-4000-8000-000000000002: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      entity: 0b0c1d2e-0000-4000-8000-000000000001
+  title:
+    -
+      value: 'Test Article'
+  created:
+    -
+      value: 1700000000
+  promote:
+    -
+      value: true
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /test-article
+      langcode: en
+  field_tags:
+    -
+      entity: 0b0c1d2e-0000-4000-8000-000000000002
+    -
+      entity: 0b0c1d2e-0000-4000-8000-000000000003

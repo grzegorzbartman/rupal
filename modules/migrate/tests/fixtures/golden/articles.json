@@ -1,0 +1,528 @@
+{
+ "config": {},
+ "key_value": {
+  "migrate_last_imported": {
+   "rmt_articles": "<time>"
+  },
+  "migrate_status": {
+   "rmt_articles": 0
+  }
+ },
+ "rows": {
+  "file_usage": {
+   "added": [
+    {
+     "count": 1,
+     "fid": 1,
+     "id": "1",
+     "module": "file",
+     "type": "node"
+    },
+    {
+     "count": 1,
+     "fid": 2,
+     "id": "2",
+     "module": "file",
+     "type": "node"
+    }
+   ],
+   "removed": []
+  },
+  "migrate_map_rmt_articles": {
+   "added": [
+    {
+     "destid1": 1,
+     "hash": "3490d47cdbb41aa654da6974c33996f3296565e1f5e05a5a12cd0fbbd7667fe7",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "dbd31f81d012b673e5aadfecdbb1b89b2da0006d82f2bc9ddeeea36e26ca3c13",
+     "source_row_status": 0,
+     "sourceid1": "a1"
+    },
+    {
+     "destid1": 2,
+     "hash": "d6805819a7326b4cf2baab4c10262f03808c1ed6ceaba9de434cc53bce294b6a",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "5c5f03f77b37162ac596f3efc936555cac774c3ab3895fe41dd647d4bc2629bd",
+     "source_row_status": 0,
+     "sourceid1": "a2"
+    },
+    {
+     "destid1": 3,
+     "hash": "495ebd039d1ae2946ec0694db49f41ebe2a23c7525f6a6093ff524e89d5ae4e7",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "ec54d22c21a137976ed7ca1adf800639d4a09c7c92b305f9bc8f762fe482455a",
+     "source_row_status": 0,
+     "sourceid1": "a6"
+    },
+    {
+     "destid1": null,
+     "hash": "35f4272c60b5eca07d6fb86b8581d951a00ec237bd0e33a77489c8ca3d9b2a76",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "cc8be81e1d86880f7d3e13a278e386b8c9563fa212e4009de5b4904515835707",
+     "source_row_status": 2,
+     "sourceid1": "a4"
+    },
+    {
+     "destid1": null,
+     "hash": "87780096e5bc79169cf9ac03937acee6f4350bacd3c8a0541f5fbb93646372ed",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "324e70ed1aba303537c151965741d7e74bde19afc92b4fe59c1987477c4d84e6",
+     "source_row_status": 3,
+     "sourceid1": "a5"
+    },
+    {
+     "destid1": null,
+     "hash": "b057e570fb397fd660e2b761e55b30eadca45f26b0f81c041de76e64475c5642",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "7efea5d7c90f14c9f9551f47d6fc7b2d1c677c140807ecdbbe25f51577f93ef7",
+     "source_row_status": 2,
+     "sourceid1": "a3"
+    }
+   ],
+   "removed": []
+  },
+  "migrate_message_rmt_articles": {
+   "added": [
+    {
+     "level": 1,
+     "message": "'promote' value is '0'",
+     "msgid": 1,
+     "source_ids_hash": "dbd31f81d012b673e5aadfecdbb1b89b2da0006d82f2bc9ddeeea36e26ca3c13"
+    },
+    {
+     "level": 1,
+     "message": "'promote' value is '0'",
+     "msgid": 2,
+     "source_ids_hash": "5c5f03f77b37162ac596f3efc936555cac774c3ab3895fe41dd647d4bc2629bd"
+    },
+    {
+     "level": 1,
+     "message": "'promote' value is '0'",
+     "msgid": 5,
+     "source_ids_hash": "324e70ed1aba303537c151965741d7e74bde19afc92b4fe59c1987477c4d84e6"
+    },
+    {
+     "level": 1,
+     "message": "'promote' value is '0'",
+     "msgid": 7,
+     "source_ids_hash": "ec54d22c21a137976ed7ca1adf800639d4a09c7c92b305f9bc8f762fe482455a"
+    },
+    {
+     "level": 1,
+     "message": "rmt_articles:sticky:extract: Array index missing, extraction failed for '[\n  'other' => 1,\n]'. Consider adding a `default` key to the configuration.",
+     "msgid": 6,
+     "source_ids_hash": "324e70ed1aba303537c151965741d7e74bde19afc92b4fe59c1987477c4d84e6"
+    },
+    {
+     "level": 4,
+     "message": "rmt_articles:status: No static mapping found for ''archived'' and no default value provided for destination 'status'.",
+     "msgid": 4,
+     "source_ids_hash": "cc8be81e1d86880f7d3e13a278e386b8c9563fa212e4009de5b4904515835707"
+    },
+    {
+     "level": 4,
+     "message": "rmt_articles:title: Article without a title.",
+     "msgid": 3,
+     "source_ids_hash": "7efea5d7c90f14c9f9551f47d6fc7b2d1c677c140807ecdbbe25f51577f93ef7"
+    }
+   ],
+   "removed": []
+  },
+  "node": {
+   "added": [
+    {
+     "langcode": "en",
+     "nid": 1,
+     "type": "article",
+     "uuid": "<uuid>",
+     "vid": 1
+    },
+    {
+     "langcode": "en",
+     "nid": 2,
+     "type": "article",
+     "uuid": "<uuid>",
+     "vid": 2
+    },
+    {
+     "langcode": "en",
+     "nid": 3,
+     "type": "article",
+     "uuid": "<uuid>",
+     "vid": 3
+    }
+   ],
+   "removed": []
+  },
+  "node__body": {
+   "added": [
+    {
+     "body_format": "basic_html",
+     "body_value": "Hello <b>world</b>",
+     "bundle": "article",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 1,
+     "langcode": "en",
+     "revision_id": 1
+    },
+    {
+     "body_format": "basic_html",
+     "body_value": "Nobody wrote this",
+     "bundle": "article",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 3,
+     "langcode": "en",
+     "revision_id": 3
+    },
+    {
+     "body_format": "basic_html",
+     "body_value": "Second body",
+     "bundle": "article",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 2,
+     "langcode": "en",
+     "revision_id": 2
+    }
+   ],
+   "removed": []
+  },
+  "node__field_attachment": {
+   "added": [
+    {
+     "bundle": "article",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 1,
+     "field_attachment_description": "The alpha file",
+     "field_attachment_display": 1,
+     "field_attachment_target_id": 1,
+     "langcode": "en",
+     "revision_id": 1
+    },
+    {
+     "bundle": "article",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 2,
+     "field_attachment_description": "Beta",
+     "field_attachment_display": 1,
+     "field_attachment_target_id": 2,
+     "langcode": "en",
+     "revision_id": 2
+    }
+   ],
+   "removed": []
+  },
+  "node__field_tags": {
+   "added": [
+    {
+     "bundle": "article",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 1,
+     "field_tags_target_id": 3,
+     "langcode": "en",
+     "revision_id": 1
+    },
+    {
+     "bundle": "article",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 2,
+     "field_tags_target_id": 6,
+     "langcode": "en",
+     "revision_id": 2
+    },
+    {
+     "bundle": "article",
+     "deleted": 0,
+     "delta": 1,
+     "entity_id": 1,
+     "field_tags_target_id": 4,
+     "langcode": "en",
+     "revision_id": 1
+    },
+    {
+     "bundle": "article",
+     "deleted": 0,
+     "delta": 1,
+     "entity_id": 2,
+     "field_tags_target_id": 5,
+     "langcode": "en",
+     "revision_id": 2
+    }
+   ],
+   "removed": []
+  },
+  "node_field_data": {
+   "added": [
+    {
+     "changed": 1767225600,
+     "created": 1743487200,
+     "default_langcode": 1,
+     "langcode": "en",
+     "nid": 1,
+     "promote": 0,
+     "revision_translation_affected": 1,
+     "status": 1,
+     "sticky": 1,
+     "title": "First article",
+     "type": "article",
+     "uid": 2,
+     "vid": 1
+    },
+    {
+     "changed": 1767225600,
+     "created": 1743578100,
+     "default_langcode": 1,
+     "langcode": "en",
+     "nid": 2,
+     "promote": 0,
+     "revision_translation_affected": 1,
+     "status": 0,
+     "sticky": 0,
+     "title": "Second article",
+     "type": "article",
+     "uid": 3,
+     "vid": 2
+    },
+    {
+     "changed": 1767225600,
+     "created": 1743937200,
+     "default_langcode": 1,
+     "langcode": "en",
+     "nid": 3,
+     "promote": 0,
+     "revision_translation_affected": 1,
+     "status": 1,
+     "sticky": 1,
+     "title": "Unknown author",
+     "type": "article",
+     "uid": 0,
+     "vid": 3
+    }
+   ],
+   "removed": []
+  },
+  "node_field_revision": {
+   "added": [
+    {
+     "changed": 1767225600,
+     "created": 1743487200,
+     "default_langcode": 1,
+     "langcode": "en",
+     "nid": 1,
+     "promote": 0,
+     "revision_translation_affected": 1,
+     "status": 1,
+     "sticky": 1,
+     "title": "First article",
+     "uid": 2,
+     "vid": 1
+    },
+    {
+     "changed": 1767225600,
+     "created": 1743578100,
+     "default_langcode": 1,
+     "langcode": "en",
+     "nid": 2,
+     "promote": 0,
+     "revision_translation_affected": 1,
+     "status": 0,
+     "sticky": 0,
+     "title": "Second article",
+     "uid": 3,
+     "vid": 2
+    },
+    {
+     "changed": 1767225600,
+     "created": 1743937200,
+     "default_langcode": 1,
+     "langcode": "en",
+     "nid": 3,
+     "promote": 0,
+     "revision_translation_affected": 1,
+     "status": 1,
+     "sticky": 1,
+     "title": "Unknown author",
+     "uid": 0,
+     "vid": 3
+    }
+   ],
+   "removed": []
+  },
+  "node_revision": {
+   "added": [
+    {
+     "langcode": "en",
+     "nid": 1,
+     "revision_default": 1,
+     "revision_log": null,
+     "revision_timestamp": 1767225600,
+     "revision_uid": 2,
+     "vid": 1
+    },
+    {
+     "langcode": "en",
+     "nid": 2,
+     "revision_default": 1,
+     "revision_log": null,
+     "revision_timestamp": 1767225600,
+     "revision_uid": 3,
+     "vid": 2
+    },
+    {
+     "langcode": "en",
+     "nid": 3,
+     "revision_default": 1,
+     "revision_log": null,
+     "revision_timestamp": 1767225600,
+     "revision_uid": 0,
+     "vid": 3
+    }
+   ],
+   "removed": []
+  },
+  "node_revision__body": {
+   "added": [
+    {
+     "body_format": "basic_html",
+     "body_value": "Hello <b>world</b>",
+     "bundle": "article",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 1,
+     "langcode": "en",
+     "revision_id": 1
+    },
+    {
+     "body_format": "basic_html",
+     "body_value": "Nobody wrote this",
+     "bundle": "article",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 3,
+     "langcode": "en",
+     "revision_id": 3
+    },
+    {
+     "body_format": "basic_html",
+     "body_value": "Second body",
+     "bundle": "article",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 2,
+     "langcode": "en",
+     "revision_id": 2
+    }
+   ],
+   "removed": []
+  },
+  "node_revision__field_attachment": {
+   "added": [
+    {
+     "bundle": "article",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 1,
+     "field_attachment_description": "The alpha file",
+     "field_attachment_display": 1,
+     "field_attachment_target_id": 1,
+     "langcode": "en",
+     "revision_id": 1
+    },
+    {
+     "bundle": "article",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 2,
+     "field_attachment_description": "Beta",
+     "field_attachment_display": 1,
+     "field_attachment_target_id": 2,
+     "langcode": "en",
+     "revision_id": 2
+    }
+   ],
+   "removed": []
+  },
+  "node_revision__field_tags": {
+   "added": [
+    {
+     "bundle": "article",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 1,
+     "field_tags_target_id": 3,
+     "langcode": "en",
+     "revision_id": 1
+    },
+    {
+     "bundle": "article",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 2,
+     "field_tags_target_id": 6,
+     "langcode": "en",
+     "revision_id": 2
+    },
+    {
+     "bundle": "article",
+     "deleted": 0,
+     "delta": 1,
+     "entity_id": 1,
+     "field_tags_target_id": 4,
+     "langcode": "en",
+     "revision_id": 1
+    },
+    {
+     "bundle": "article",
+     "deleted": 0,
+     "delta": 1,
+     "entity_id": 2,
+     "field_tags_target_id": 5,
+     "langcode": "en",
+     "revision_id": 2
+    }
+   ],
+   "removed": []
+  },
+  "taxonomy_index": {
+   "added": [
+    {
+     "created": 1743487200,
+     "nid": 1,
+     "status": 1,
+     "sticky": 1,
+     "tid": 3
+    },
+    {
+     "created": 1743487200,
+     "nid": 1,
+     "status": 1,
+     "sticky": 1,
+     "tid": 4
+    }
+   ],
+   "removed": []
+  }
+ },
+ "tables": {
+  "migrate_map_rmt_articles": {
+   "after": "CREATE TABLE `migrate_map_rmt_articles` (\n  `source_ids_hash` varchar(64) NOT NULL COMMENT 'Hash of source ids. Used as primary key',\n  `sourceid1` varchar(255) NOT NULL,\n  `destid1` int unsigned DEFAULT NULL,\n  `source_row_status` tinyint unsigned NOT NULL DEFAULT '0' COMMENT 'Indicates current status of the source row',\n  `rollback_action` tinyint unsigned NOT NULL DEFAULT '0' COMMENT 'Flag indicating what to do for this item on rollback',\n  `last_imported` bigint unsigned NOT NULL DEFAULT '0' COMMENT 'UNIX timestamp of the last time this row was imported',\n  `hash` varchar(64) DEFAULT NULL COMMENT 'Hash of source row data, for detecting changes',\n  PRIMARY KEY (`source_ids_hash`),\n  KEY `source` (`sourceid1`(191))\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Mappings from source identifier value(s) to destination…'",
+   "before": null
+  },
+  "migrate_message_rmt_articles": {
+   "after": "CREATE TABLE `migrate_message_rmt_articles` (\n  `msgid` int unsigned NOT NULL AUTO_INCREMENT,\n  `source_ids_hash` varchar(64) NOT NULL COMMENT 'Hash of source ids. Used as primary key',\n  `level` int unsigned NOT NULL DEFAULT '1',\n  `message` mediumtext NOT NULL,\n  PRIMARY KEY (`msgid`),\n  KEY `source_ids_hash` (`source_ids_hash`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Messages generated during a migration process'",
+   "before": null
+  }
+ }
+}

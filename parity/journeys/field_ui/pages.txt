@@ -1,0 +1,12 @@
+/admin/structure/types
+/admin/structure/types/add
+/admin/structure/types/manage/article
+/admin/structure/types/manage/article/delete
+/admin/structure/types/manage/article/fields
+/admin/structure/types/manage/article/fields/add-field
+/admin/structure/types/manage/article/fields/add-field/plain_text/true?entity_type=node
+/admin/structure/types/manage/article/fields/add-field/number/true?entity_type=node
+/admin/structure/types/manage/article/fields/node.article.body
+/admin/structure/types/manage/article/form-display
+/admin/structure/types/manage/article/display
+/admin/structure/types/manage/article/display/default

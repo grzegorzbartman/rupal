@@ -1,0 +1,21 @@
+_meta:
+  version: '1.0'
+  entity_type: 'taxonomy_term'
+  uuid: '4a2ddab0-05be-511b-a932-d179fe1c5996'
+  bundle: 'recipe_category'
+  default_langcode: 'en'
+default:
+  name:
+    -
+      value: 'Drinks'
+  weight:
+    -
+      value: 4
+  status:
+    -
+      value: true
+translations:
+  es:
+    name:
+      -
+        value: 'Bebidas'

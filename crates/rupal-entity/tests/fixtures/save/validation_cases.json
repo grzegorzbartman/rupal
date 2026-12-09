@@ -1,0 +1,697 @@
+{
+ "comment": "Entity validation cases: values for create(), or load (ID on the scratch site after scenario.json) then set(). PHP: validate.php; Rust: tests/live_validate.rs. Made by gen_validation_cases.py.",
+ "cases": [
+  {
+   "name": "node/valid",
+   "entity_type": "node",
+   "values": {
+    "type": "article",
+    "title": "Hello"
+   }
+  },
+  {
+   "name": "node/valid_full",
+   "entity_type": "node",
+   "values": {
+    "type": "article",
+    "title": "Hello",
+    "body": {
+     "value": "<p>x</p>",
+     "format": "basic_html"
+    },
+    "field_tags": [
+     {
+      "target_id": 1
+     },
+     {
+      "target_id": 2
+     }
+    ],
+    "field_image": {
+     "target_id": 1,
+     "alt": "a",
+     "width": 1,
+     "height": 1
+    },
+    "uid": 1,
+    "status": 0,
+    "promote": 1,
+    "sticky": 0
+   }
+  },
+  {
+   "name": "node/no_title",
+   "entity_type": "node",
+   "values": {
+    "type": "article"
+   }
+  },
+  {
+   "name": "node/empty_title",
+   "entity_type": "node",
+   "values": {
+    "type": "article",
+    "title": ""
+   }
+  },
+  {
+   "name": "node/long_title",
+   "entity_type": "node",
+   "values": {
+    "type": "article",
+    "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+   }
+  },
+  {
+   "name": "node/max_title",
+   "entity_type": "node",
+   "values": {
+    "type": "article",
+    "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+   }
+  },
+  {
+   "name": "node/bad_uid",
+   "entity_type": "node",
+   "values": {
+    "type": "article",
+    "title": "Hello",
+    "uid": 999
+   }
+  },
+  {
+   "name": "node/bad_revision_uid",
+   "entity_type": "node",
+   "values": {
+    "type": "article",
+    "title": "Hello",
+    "revision_uid": 999
+   }
+  },
+  {
+   "name": "node/bad_tag",
+   "entity_type": "node",
+   "values": {
+    "type": "article",
+    "title": "Hello",
+    "field_tags": [
+     {
+      "target_id": 1
+     },
+     {
+      "target_id": 999
+     }
+    ]
+   }
+  },
+  {
+   "name": "node/tag_zero",
+   "entity_type": "node",
+   "values": {
+    "type": "article",
+    "title": "Hello",
+    "field_tags": [
+     {
+      "target_id": 0
+     }
+    ]
+   }
+  },
+  {
+   "name": "node/status_string",
+   "entity_type": "node",
+   "values": {
+    "type": "article",
+    "title": "Hello",
+    "status": "abc"
+   }
+  },
+  {
+   "name": "node/status_two",
+   "entity_type": "node",
+   "values": {
+    "type": "article",
+    "title": "Hello",
+    "status": 2
+   }
+  },
+  {
+   "name": "node/promote_string",
+   "entity_type": "node",
+   "values": {
+    "type": "article",
+    "title": "Hello",
+    "promote": "yes"
+   }
+  },
+  {
+   "name": "node/created_string",
+   "entity_type": "node",
+   "values": {
+    "type": "article",
+    "title": "Hello",
+    "created": "yesterday"
+   }
+  },
+  {
+   "name": "node/changed_float",
+   "entity_type": "node",
+   "values": {
+    "type": "article",
+    "title": "Hello",
+    "changed": 1.5
+   }
+  },
+  {
+   "name": "node/body_bad_format",
+   "entity_type": "node",
+   "values": {
+    "type": "article",
+    "title": "Hello",
+    "body": {
+     "value": "x",
+     "format": "nope"
+    }
+   }
+  },
+  {
+   "name": "node/body_no_format",
+   "entity_type": "node",
+   "values": {
+    "type": "article",
+    "title": "Hello",
+    "body": {
+     "value": "x"
+    }
+   }
+  },
+  {
+   "name": "node/image_bad_file",
+   "entity_type": "node",
+   "values": {
+    "type": "article",
+    "title": "Hello",
+    "field_image": {
+     "target_id": 999,
+     "alt": "a"
+    }
+   }
+  },
+  {
+   "name": "node/image_long_alt",
+   "entity_type": "node",
+   "values": {
+    "type": "article",
+    "title": "Hello",
+    "field_image": {
+     "target_id": 1,
+     "alt": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+    }
+   }
+  },
+  {
+   "name": "node/image_width_string",
+   "entity_type": "node",
+   "values": {
+    "type": "article",
+    "title": "Hello",
+    "field_image": {
+     "target_id": 1,
+     "alt": "a",
+     "width": "wide"
+    }
+   }
+  },
+  {
+   "name": "node/image_width_negative",
+   "entity_type": "node",
+   "values": {
+    "type": "article",
+    "title": "Hello",
+    "field_image": {
+     "target_id": 1,
+     "alt": "a",
+     "width": -1
+    }
+   }
+  },
+  {
+   "name": "node/uuid_taken",
+   "entity_type": "node",
+   "values": {
+    "type": "article",
+    "title": "Hello",
+    "uuid": "8c1f6a0e-0000-4000-8000-000000000005"
+   }
+  },
+  {
+   "name": "node/uuid_new",
+   "entity_type": "node",
+   "values": {
+    "type": "article",
+    "title": "Hello",
+    "uuid": "8c1f6a0e-0000-4000-8000-0000000000ff"
+   }
+  },
+  {
+   "name": "node/langcode_bad",
+   "entity_type": "node",
+   "values": {
+    "type": "article",
+    "title": "Hello",
+    "langcode": "xx"
+   }
+  },
+  {
+   "name": "node/langcode_und",
+   "entity_type": "node",
+   "values": {
+    "type": "article",
+    "title": "Hello",
+    "langcode": "und"
+   }
+  },
+  {
+   "name": "node/load_valid",
+   "entity_type": "node",
+   "load": 1,
+   "values": {}
+  },
+  {
+   "name": "node/load_changed_old",
+   "entity_type": "node",
+   "load": 1,
+   "values": {
+    "changed": 1000
+   }
+  },
+  {
+   "name": "node/load_changed_new",
+   "entity_type": "node",
+   "load": 1,
+   "values": {
+    "changed": 1999999999
+   }
+  },
+  {
+   "name": "node/load_uuid_same",
+   "entity_type": "node",
+   "load": 1,
+   "values": {
+    "uuid": "8c1f6a0e-0000-4000-8000-000000000005"
+   }
+  },
+  {
+   "name": "node/load_uuid_other",
+   "entity_type": "node",
+   "load": 1,
+   "values": {
+    "uuid": "8c1f6a0e-0000-4000-8000-000000000006"
+   }
+  },
+  {
+   "name": "node/load_title_null",
+   "entity_type": "node",
+   "load": 1,
+   "values": {
+    "title": null
+   }
+  },
+  {
+   "name": "user/valid",
+   "entity_type": "user",
+   "values": {
+    "name": "newuser",
+    "mail": "new@example.com"
+   }
+  },
+  {
+   "name": "user/no_name",
+   "entity_type": "user",
+   "values": {
+    "mail": "x@example.com"
+   }
+  },
+  {
+   "name": "user/name_long",
+   "entity_type": "user",
+   "values": {
+    "name": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "mail": "new@example.com"
+   }
+  },
+  {
+   "name": "user/name_max",
+   "entity_type": "user",
+   "values": {
+    "name": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "mail": "new@example.com"
+   }
+  },
+  {
+   "name": "user/name_comma",
+   "entity_type": "user",
+   "values": {
+    "name": "bad,name",
+    "mail": "new@example.com"
+   }
+  },
+  {
+   "name": "user/name_leading_space",
+   "entity_type": "user",
+   "values": {
+    "name": " lead",
+    "mail": "new@example.com"
+   }
+  },
+  {
+   "name": "user/name_trailing_space",
+   "entity_type": "user",
+   "values": {
+    "name": "trail ",
+    "mail": "new@example.com"
+   }
+  },
+  {
+   "name": "user/name_double_space",
+   "entity_type": "user",
+   "values": {
+    "name": "a  b",
+    "mail": "new@example.com"
+   }
+  },
+  {
+   "name": "user/name_taken",
+   "entity_type": "user",
+   "values": {
+    "name": "admin",
+    "mail": "new@example.com"
+   }
+  },
+  {
+   "name": "user/name_taken_case",
+   "entity_type": "user",
+   "values": {
+    "name": "ADMIN",
+    "mail": "new@example.com"
+   }
+  },
+  {
+   "name": "user/name_punctuation",
+   "entity_type": "user",
+   "values": {
+    "name": "a.b@c-d_e'f",
+    "mail": "new@example.com"
+   }
+  },
+  {
+   "name": "user/mail_invalid",
+   "entity_type": "user",
+   "values": {
+    "name": "newuser",
+    "mail": "notanemail"
+   }
+  },
+  {
+   "name": "user/mail_taken",
+   "entity_type": "user",
+   "values": {
+    "name": "newuser",
+    "mail": "admin@example.com"
+   }
+  },
+  {
+   "name": "user/mail_taken_case",
+   "entity_type": "user",
+   "values": {
+    "name": "newuser",
+    "mail": "ADMIN@example.com"
+   }
+  },
+  {
+   "name": "user/no_mail",
+   "entity_type": "user",
+   "values": {
+    "name": "nomail"
+   }
+  },
+  {
+   "name": "user/mail_long",
+   "entity_type": "user",
+   "values": {
+    "name": "newuser",
+    "mail": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx@example.com"
+   }
+  },
+  {
+   "name": "user/timezone_bad",
+   "entity_type": "user",
+   "values": {
+    "name": "newuser",
+    "mail": "new@example.com",
+    "timezone": "Mars/Base"
+   }
+  },
+  {
+   "name": "user/timezone_ok",
+   "entity_type": "user",
+   "values": {
+    "name": "newuser",
+    "mail": "new@example.com",
+    "timezone": "Europe/Berlin"
+   }
+  },
+  {
+   "name": "user/status_five",
+   "entity_type": "user",
+   "values": {
+    "name": "newuser",
+    "mail": "new@example.com",
+    "status": 5
+   }
+  },
+  {
+   "name": "user/role_bad",
+   "entity_type": "user",
+   "values": {
+    "name": "newuser",
+    "mail": "new@example.com",
+    "roles": [
+     {
+      "target_id": "nope"
+     }
+    ]
+   }
+  },
+  {
+   "name": "user/role_ok",
+   "entity_type": "user",
+   "values": {
+    "name": "newuser",
+    "mail": "new@example.com",
+    "roles": [
+     {
+      "target_id": "content_editor"
+     }
+    ]
+   }
+  },
+  {
+   "name": "user/init_invalid",
+   "entity_type": "user",
+   "values": {
+    "name": "newuser",
+    "mail": "new@example.com",
+    "init": "nope"
+   }
+  },
+  {
+   "name": "user/preferred_langcode_bad",
+   "entity_type": "user",
+   "values": {
+    "name": "newuser",
+    "mail": "new@example.com",
+    "preferred_langcode": "xx"
+   }
+  },
+  {
+   "name": "user/uuid_taken",
+   "entity_type": "user",
+   "values": {
+    "name": "newuser",
+    "mail": "new@example.com",
+    "uuid": "8c1f6a0e-0000-4000-8000-000000000004"
+   }
+  },
+  {
+   "name": "user/load_valid",
+   "entity_type": "user",
+   "load": 2,
+   "values": {}
+  },
+  {
+   "name": "user/load_changed_old",
+   "entity_type": "user",
+   "load": 2,
+   "values": {
+    "changed": 1000
+   }
+  },
+  {
+   "name": "user/load_name_taken",
+   "entity_type": "user",
+   "load": 2,
+   "values": {
+    "name": "admin"
+   }
+  },
+  {
+   "name": "user/load_mail_same",
+   "entity_type": "user",
+   "load": 2,
+   "values": {
+    "mail": "parity2@example.com"
+   }
+  },
+  {
+   "name": "term/valid",
+   "entity_type": "taxonomy_term",
+   "values": {
+    "vid": "tags",
+    "name": "Term"
+   }
+  },
+  {
+   "name": "term/no_name",
+   "entity_type": "taxonomy_term",
+   "values": {
+    "vid": "tags"
+   }
+  },
+  {
+   "name": "term/name_long",
+   "entity_type": "taxonomy_term",
+   "values": {
+    "vid": "tags",
+    "name": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+   }
+  },
+  {
+   "name": "term/bad_vid",
+   "entity_type": "taxonomy_term",
+   "values": {
+    "vid": "nope",
+    "name": "Term"
+   }
+  },
+  {
+   "name": "term/bad_parent",
+   "entity_type": "taxonomy_term",
+   "values": {
+    "vid": "tags",
+    "name": "Term",
+    "parent": [
+     {
+      "target_id": 999
+     }
+    ]
+   }
+  },
+  {
+   "name": "term/parent_zero",
+   "entity_type": "taxonomy_term",
+   "values": {
+    "vid": "tags",
+    "name": "Term",
+    "parent": [
+     {
+      "target_id": 0
+     }
+    ]
+   }
+  },
+  {
+   "name": "term/parent_ok",
+   "entity_type": "taxonomy_term",
+   "values": {
+    "vid": "tags",
+    "name": "Term",
+    "parent": [
+     {
+      "target_id": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "term/weight_string",
+   "entity_type": "taxonomy_term",
+   "values": {
+    "vid": "tags",
+    "name": "Term",
+    "weight": "heavy"
+   }
+  },
+  {
+   "name": "term/description_bad_format",
+   "entity_type": "taxonomy_term",
+   "values": {
+    "vid": "tags",
+    "name": "Term",
+    "description": {
+     "value": "x",
+     "format": "nope"
+    }
+   }
+  },
+  {
+   "name": "term/status_string",
+   "entity_type": "taxonomy_term",
+   "values": {
+    "vid": "tags",
+    "name": "Term",
+    "status": "x"
+   }
+  },
+  {
+   "name": "term/uuid_taken",
+   "entity_type": "taxonomy_term",
+   "values": {
+    "vid": "tags",
+    "name": "Term",
+    "uuid": "8c1f6a0e-0000-4000-8000-000000000001"
+   }
+  },
+  {
+   "name": "term/langcode_bad",
+   "entity_type": "taxonomy_term",
+   "values": {
+    "vid": "tags",
+    "name": "Term",
+    "langcode": "xx"
+   }
+  },
+  {
+   "name": "term/load_valid",
+   "entity_type": "taxonomy_term",
+   "load": 1,
+   "values": {}
+  },
+  {
+   "name": "term/load_changed_old",
+   "entity_type": "taxonomy_term",
+   "load": 1,
+   "values": {
+    "changed": 1000
+   }
+  },
+  {
+   "name": "term/load_name_empty",
+   "entity_type": "taxonomy_term",
+   "load": 1,
+   "values": {
+    "name": ""
+   }
+  }
+ ]
+}

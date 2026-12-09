@@ -1,0 +1,18 @@
+# Logged-in admin pages of an imported standard scratch site (import_sites.sh
+# parity std|sqlite <this dir> <port>; content from import_setup.php).
+# revision 2: the admin logs in on Rupal with the imported PHP password
+# hash; the node edit form reads the imported (JSON) state and definitions;
+# the Views UI edit page of `content` resumes the PHP edit session that the
+# import keeps (tempstore.shared.views, revision 4).
+name: imp-std-admin
+user: admin
+requests:
+  - GET /node/1
+  - GET /node/1/edit
+  - GET /node/2/edit
+  - GET /admin/content
+  - GET /admin/structure/types
+  - GET /admin/structure/types/manage/article/fields
+  - GET /admin/people
+  - GET /admin/structure/views
+  - GET /admin/structure/views/view/content

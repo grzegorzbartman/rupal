@@ -1,0 +1,11 @@
+# The `moderated_content` view of content_moderation on
+# the scratch site of parity/default-views/scratch.sh: the latest
+# translation-affected revision of each moderated article that is not
+# published (drafts, archived, pending drafts of published articles), the
+# exposed moderation state and title filters, click sorts. See
+# 010-files.yml for the command. One file per kind of page (
+# the pages of one display share PHP's render cache redirect).
+name: views-default-moderated
+user: admin
+requests:
+  - GET /admin/content/moderated

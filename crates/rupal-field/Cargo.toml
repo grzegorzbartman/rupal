@@ -1,0 +1,30 @@
+[package]
+name = "rupal-field"
+description = "Rupal Field API: core field type plugins, configurable field definitions from config, the field storage schema handler and the core formatters."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+rupal-cache = { path = "../rupal-cache" }
+rupal-config = { path = "../rupal-config" }
+rupal-database = { path = "../rupal-database" }
+rupal-component.workspace = true
+rupal-entity = { path = "../rupal-entity" }
+rupal-keyvalue = { path = "../rupal-keyvalue" }
+rupal-php-compat = { path = "../rupal-php-compat" }
+rupal-plugin = { path = "../rupal-plugin" }
+rupal-render = { path = "../rupal-render" }
+rupal-string-translation = { path = "../rupal-string-translation" }
+rupal-token = { path = "../rupal-token" }
+rupal-typed-data = { path = "../rupal-typed-data" }
+serde_json = { workspace = true, features = ["preserve_order"] }
+thiserror.workspace = true
+
+[dev-dependencies]

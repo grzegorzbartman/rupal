@@ -1,0 +1,5 @@
+{#- Views UI: one setting of a display (label and the links that open its form). -#}
+<div{{ attributes.addClass("r-views-setting", "views-display-setting", "r-views-setting--overridden" if overridden, "r-views-setting--defaulted" if defaulted, class) }}>
+  {%- if description %}<span class="r-views-setting__label">{{ description }}</span> {% endif -%}
+  {%- if settings_links %}<span class="r-views-setting__links">{{ settings_links|safe_join(" | ") }}</span>{% endif -%}
+</div>

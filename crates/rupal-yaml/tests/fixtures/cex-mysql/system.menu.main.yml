@@ -1,0 +1,10 @@
+uuid: cd32d4c3-508c-4c36-8b97-47d51aa8a857
+langcode: en
+status: true
+dependencies: {}
+_core:
+  default_config_hash: Q2Ra3jfoIVk0f3SjxJX61byRQFVBAbpzYDQOiY-kno8
+id: main
+label: 'Main navigation'
+description: 'Site section links'
+locked: true

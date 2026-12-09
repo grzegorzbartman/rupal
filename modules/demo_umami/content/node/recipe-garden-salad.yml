@@ -1,0 +1,128 @@
+_meta:
+  version: '1.0'
+  entity_type: 'node'
+  uuid: '1667e440-2f36-55a7-9be6-9cb01fdeb2a9'
+  bundle: 'recipe'
+  default_langcode: 'en'
+  depends:
+    1759c40b-40bb-51e2-9875-a3bda116e8d8: 'media'
+    7333816b-05b4-5927-b7b9-359c89673114: 'taxonomy_term'
+    48b6f377-95ea-58b8-8ef3-6848e6499caa: 'taxonomy_term'
+    b326cdad-6b5b-5676-832c-a17f0bb4d315: 'taxonomy_term'
+    c7d7a402-b4bf-55d1-9489-c699afa9d74e: 'taxonomy_term'
+default:
+  title:
+    -
+      value: 'Green garden salad with citrus dressing'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  created:
+    -
+      value: 1794038400
+  changed:
+    -
+      value: 1794038400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  moderation_state:
+    -
+      value: 'published'
+  path:
+    -
+      alias: '/recipes/green-garden-salad'
+      langcode: 'en'
+  field_summary:
+    -
+      value: '<p>Crisp leaves, sweet tomatoes and a bright orange dressing. Ready before the kettle boils.</p>'
+      format: 'basic_html'
+  field_ingredients:
+    -
+      value: '2 handfuls of mixed salad leaves'
+    -
+      value: '12 cherry tomatoes'
+    -
+      value: '1/2 cucumber'
+    -
+      value: '1 avocado'
+    -
+      value: 'For the dressing: juice of 1 orange'
+    -
+      value: '1 tbsp lemon juice'
+    -
+      value: '3 tbsp olive oil'
+    -
+      value: '1 tsp mustard'
+  field_recipe_instruction:
+    -
+      value: '<ol><li>Wash and dry the leaves.</li><li>Halve the tomatoes, slice the cucumber and the avocado.</li><li>Shake the dressing ingredients in a jar with a pinch of salt.</li><li>Toss everything together just before serving.</li></ol>'
+      format: 'basic_html'
+  field_media_image:
+    -
+      entity: '1759c40b-40bb-51e2-9875-a3bda116e8d8'
+  field_recipe_category:
+    -
+      entity: '7333816b-05b4-5927-b7b9-359c89673114'
+  field_tags:
+    -
+      entity: '48b6f377-95ea-58b8-8ef3-6848e6499caa'
+    -
+      entity: 'b326cdad-6b5b-5676-832c-a17f0bb4d315'
+    -
+      entity: 'c7d7a402-b4bf-55d1-9489-c699afa9d74e'
+  field_difficulty:
+    -
+      value: 'easy'
+  field_preparation_time:
+    -
+      value: 15
+  field_cooking_time:
+    -
+      value: 0
+  field_number_of_servings:
+    -
+      value: 2
+translations:
+  es:
+    title:
+      -
+        value: 'Ensalada verde con aliño de cítricos'
+    moderation_state:
+      -
+        value: 'published'
+    path:
+      -
+        alias: '/recetas/ensalada-verde-con-citricos'
+        langcode: 'es'
+    field_summary:
+      -
+        value: '<p>Hojas crujientes, tomates dulces y un aliño de naranja. Lista antes de que hierva el agua.</p>'
+        format: 'basic_html'
+    field_ingredients:
+      -
+        value: '2 puñados de hojas variadas'
+      -
+        value: '12 tomates cherry'
+      -
+        value: '1/2 pepino'
+      -
+        value: '1 aguacate'
+      -
+        value: 'Para el aliño: zumo de 1 naranja'
+      -
+        value: '1 cucharada de zumo de limón'
+      -
+        value: '3 cucharadas de aceite de oliva'
+      -
+        value: '1 cucharadita de mostaza'
+    field_recipe_instruction:
+      -
+        value: '<ol><li>Lava y seca las hojas.</li><li>Corta los tomates por la mitad y el pepino y el aguacate en láminas.</li><li>Agita los ingredientes del aliño en un tarro con una pizca de sal.</li><li>Mezcla todo justo antes de servir.</li></ol>'
+        format: 'basic_html'

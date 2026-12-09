@@ -1,0 +1,613 @@
+[
+    {
+        "name": "node/valid",
+        "violations": [],
+        "error": null
+    },
+    {
+        "name": "node/valid_full",
+        "violations": [],
+        "error": null
+    },
+    {
+        "name": "node/no_title",
+        "violations": [
+            [
+                "title",
+                "This value should not be null."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "node/empty_title",
+        "violations": [
+            [
+                "title",
+                "This value should not be null."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "node/long_title",
+        "violations": [
+            [
+                "title.0.value",
+                "<em class=\"placeholder\">Title</em>: may not be longer than 255 characters."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "node/max_title",
+        "violations": [],
+        "error": null
+    },
+    {
+        "name": "node/bad_uid",
+        "violations": [
+            [
+                "uid.0.target_id",
+                "The referenced entity (<em class=\"placeholder\">user</em>: <em class=\"placeholder\">999</em>) does not exist."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "node/bad_revision_uid",
+        "violations": [
+            [
+                "revision_uid.0.target_id",
+                "The referenced entity (<em class=\"placeholder\">user</em>: <em class=\"placeholder\">999</em>) does not exist."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "node/bad_tag",
+        "violations": [
+            [
+                "field_tags.1.target_id",
+                "The referenced entity (<em class=\"placeholder\">taxonomy_term</em>: <em class=\"placeholder\">999</em>) does not exist."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "node/tag_zero",
+        "violations": [],
+        "error": null
+    },
+    {
+        "name": "node/status_string",
+        "violations": [
+            [
+                "status.0.value",
+                "This value should be of the correct primitive type."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "node/status_two",
+        "violations": [
+            [
+                "status.0.value",
+                "This value should be of the correct primitive type."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "node/promote_string",
+        "violations": [
+            [
+                "promote.0.value",
+                "This value should be of the correct primitive type."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "node/created_string",
+        "violations": [
+            [
+                "created.0.value",
+                "This value should be a valid number."
+            ],
+            [
+                "created.0.value",
+                "This value should be of the correct primitive type."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "node/changed_float",
+        "violations": [
+            [
+                "changed.0.value",
+                "This value should be of the correct primitive type."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "node/body_bad_format",
+        "violations": [
+            [
+                "body.0.format",
+                "The value you selected is not a valid choice."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "node/body_no_format",
+        "violations": [],
+        "error": null
+    },
+    {
+        "name": "node/image_bad_file",
+        "violations": [
+            [
+                "field_image.0.target_id",
+                "The referenced entity (<em class=\"placeholder\">file</em>: <em class=\"placeholder\">999</em>) does not exist."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "node/image_long_alt",
+        "violations": [],
+        "error": null
+    },
+    {
+        "name": "node/image_width_string",
+        "violations": [
+            [
+                "field_image.0.width",
+                "This value should be of the correct primitive type."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "node/image_width_negative",
+        "violations": [],
+        "error": null
+    },
+    {
+        "name": "node/uuid_taken",
+        "violations": [],
+        "error": null
+    },
+    {
+        "name": "node/uuid_new",
+        "violations": [],
+        "error": null
+    },
+    {
+        "name": "node/langcode_bad",
+        "violations": [
+            [
+                "langcode.0",
+                "The value you selected is not a valid choice."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "node/langcode_und",
+        "violations": [],
+        "error": null
+    },
+    {
+        "name": "node/load_valid",
+        "violations": [],
+        "error": null
+    },
+    {
+        "name": "node/load_changed_old",
+        "violations": [
+            [
+                "",
+                "The content has either been modified by another user, or you have already submitted modifications. As a result, your changes cannot be saved."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "node/load_changed_new",
+        "violations": [],
+        "error": null
+    },
+    {
+        "name": "node/load_uuid_same",
+        "violations": [],
+        "error": null
+    },
+    {
+        "name": "node/load_uuid_other",
+        "violations": [],
+        "error": null
+    },
+    {
+        "name": "node/load_title_null",
+        "violations": [
+            [
+                "title",
+                "This value should not be null."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "user/valid",
+        "violations": [],
+        "error": null
+    },
+    {
+        "name": "user/no_name",
+        "violations": [
+            [
+                "name",
+                "You must enter a username."
+            ],
+            [
+                "name",
+                "This value should not be null."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "user/name_long",
+        "violations": [
+            [
+                "name",
+                "The username <em class=\"placeholder\">xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx</em> is too long: it must be <em class=\"placeholder\">60</em> characters or less."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "user/name_max",
+        "violations": [],
+        "error": null
+    },
+    {
+        "name": "user/name_comma",
+        "violations": [
+            [
+                "name",
+                "The username contains an invalid character."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "user/name_leading_space",
+        "violations": [
+            [
+                "name",
+                "The username cannot begin with a space."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "user/name_trailing_space",
+        "violations": [
+            [
+                "name",
+                "The username cannot end with a space."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "user/name_double_space",
+        "violations": [
+            [
+                "name",
+                "The username cannot contain multiple spaces in a row."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "user/name_taken",
+        "violations": [
+            [
+                "name",
+                "The username <em class=\"placeholder\">admin</em> is already taken."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "user/name_taken_case",
+        "violations": [
+            [
+                "name",
+                "The username <em class=\"placeholder\">ADMIN</em> is already taken."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "user/name_punctuation",
+        "violations": [],
+        "error": null
+    },
+    {
+        "name": "user/mail_invalid",
+        "violations": [
+            [
+                "mail.0.value",
+                "This value is not a valid email address."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "user/mail_taken",
+        "violations": [
+            [
+                "mail",
+                "The email address <em class=\"placeholder\">admin@example.com</em> is already taken."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "user/mail_taken_case",
+        "violations": [
+            [
+                "mail",
+                "The email address <em class=\"placeholder\">ADMIN@example.com</em> is already taken."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "user/no_mail",
+        "violations": [],
+        "error": null
+    },
+    {
+        "name": "user/mail_long",
+        "violations": [
+            [
+                "mail.0.value",
+                "<em class=\"placeholder\">Email</em>: the email address can not be longer than 254 characters."
+            ],
+            [
+                "mail.0.value",
+                "This value is not a valid email address."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "user/timezone_bad",
+        "violations": [
+            [
+                "timezone.0.value",
+                "The value you selected is not a valid choice."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "user/timezone_ok",
+        "violations": [],
+        "error": null
+    },
+    {
+        "name": "user/status_five",
+        "violations": [
+            [
+                "status.0.value",
+                "This value should be of the correct primitive type."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "user/role_bad",
+        "violations": [
+            [
+                "roles.0.target_id",
+                "The referenced entity (<em class=\"placeholder\">user_role</em>: <em class=\"placeholder\">nope</em>) does not exist."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "user/role_ok",
+        "violations": [],
+        "error": null
+    },
+    {
+        "name": "user/init_invalid",
+        "violations": [
+            [
+                "init.0.value",
+                "This value is not a valid email address."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "user/preferred_langcode_bad",
+        "violations": [
+            [
+                "preferred_langcode.0.value",
+                "The value you selected is not a valid choice."
+            ],
+            [
+                "preferred_langcode.0",
+                "The value you selected is not a valid choice."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "user/uuid_taken",
+        "violations": [],
+        "error": null
+    },
+    {
+        "name": "user/load_valid",
+        "violations": [],
+        "error": null
+    },
+    {
+        "name": "user/load_changed_old",
+        "violations": [
+            [
+                "",
+                "The content has either been modified by another user, or you have already submitted modifications. As a result, your changes cannot be saved."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "user/load_name_taken",
+        "violations": [
+            [
+                "name",
+                "The username <em class=\"placeholder\">admin</em> is already taken."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "user/load_mail_same",
+        "violations": [],
+        "error": null
+    },
+    {
+        "name": "term/valid",
+        "violations": [],
+        "error": null
+    },
+    {
+        "name": "term/no_name",
+        "violations": [
+            [
+                "name",
+                "This value should not be null."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "term/name_long",
+        "violations": [
+            [
+                "name.0.value",
+                "<em class=\"placeholder\">Name</em>: may not be longer than 255 characters."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "term/bad_vid",
+        "violations": [],
+        "error": "Drupal\\Component\\Plugin\\Exception\\PluginNotFoundException: The \"entity:taxonomy_term:nope\" plugin does not exist. Valid plugin IDs for Drupal\\Core\\TypedData\\TypedDataManager are: filter_format, layout_section, resolvable_uri, boolean, list, string, binary, language_reference, decimal, duration_iso8601, enum, email, integer, any, float, datetime_iso8601, map, uri, timestamp, language, timespan, field_item:datetime, field_item:file_uri, field_item:file, field_item:image, field_item:layout_section, field_item:link, field_item:list_float, field_item:list_string, field_item:list_integer, field_item:path, field_item:text_long, field_item:text, field_item:uri, field_item:uuid, field_item:timestamp, field_item:created, field_item:email, field_item:string_long, field_item:password, field_item:boolean, field_item:language, field_item:changed, field_item:entity_reference, field_item:decimal, field_item:integer, field_item:map, field_item:string, field_item:float, entity_reference, entity, entity:block, entity:block_content, entity:block_content:basic, entity:block_content_type, entity:editor, entity:field_storage_config, entity:field_config, entity:file, entity:filter_format, entity:image_style, entity:menu_link_content, entity:menu_link_content:menu_link_content, entity:node, entity:node:article, entity:node_type, entity:path_alias, entity:action, entity:menu, entity:taxonomy_vocabulary, entity:taxonomy_term, entity:taxonomy_term:tags, entity:user_role, entity:user, entity:view, entity:design_token, entity:base_field_override, entity:entity_view_mode, entity:entity_form_display, entity:entity_view_display, entity:entity_form_mode, entity:date_format"
+    },
+    {
+        "name": "term/bad_parent",
+        "violations": [
+            [
+                "parent.0.target_id",
+                "The referenced entity (<em class=\"placeholder\">taxonomy_term</em>: <em class=\"placeholder\">999</em>) does not exist."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "term/parent_zero",
+        "violations": [],
+        "error": null
+    },
+    {
+        "name": "term/parent_ok",
+        "violations": [],
+        "error": null
+    },
+    {
+        "name": "term/weight_string",
+        "violations": [
+            [
+                "weight.0.value",
+                "This value should be of the correct primitive type."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "term/description_bad_format",
+        "violations": [
+            [
+                "description.0.format",
+                "The value you selected is not a valid choice."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "term/status_string",
+        "violations": [
+            [
+                "status.0.value",
+                "This value should be of the correct primitive type."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "term/uuid_taken",
+        "violations": [],
+        "error": null
+    },
+    {
+        "name": "term/langcode_bad",
+        "violations": [
+            [
+                "langcode.0",
+                "The value you selected is not a valid choice."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "term/load_valid",
+        "violations": [],
+        "error": null
+    },
+    {
+        "name": "term/load_changed_old",
+        "violations": [
+            [
+                "",
+                "The content has either been modified by another user, or you have already submitted modifications. As a result, your changes cannot be saved."
+            ]
+        ],
+        "error": null
+    },
+    {
+        "name": "term/load_name_empty",
+        "violations": [
+            [
+                "name",
+                "This value should not be null."
+            ]
+        ],
+        "error": null
+    }
+]

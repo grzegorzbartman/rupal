@@ -1,0 +1,15 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "vars": {
+                    "foo": "bar"
+                }
+            },
+            "config": {},
+            "objects": [],
+            "skip": null
+        }
+    ]
+}

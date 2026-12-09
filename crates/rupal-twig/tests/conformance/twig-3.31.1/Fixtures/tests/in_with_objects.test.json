@@ -1,0 +1,25 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "object": {
+                    "__php_object": "Twig\\Tests\\TwigTestFoo"
+                },
+                "object_list": [
+                    {
+                        "__php_object": "Twig\\Tests\\TwigTestFoo"
+                    },
+                    {
+                        "__php_object": "Twig\\Tests\\TwigTestFoo"
+                    }
+                ]
+            },
+            "config": {},
+            "objects": [
+                "Twig\\Tests\\TwigTestFoo"
+            ],
+            "skip": "php-object: Twig\\Tests\\TwigTestFoo"
+        }
+    ]
+}

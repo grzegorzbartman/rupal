@@ -1,0 +1,13 @@
+description: "Two\x07lines"
+install:
+  - not_a_module
+  - ''
+recipes:
+  - bad_action
+  - not_a_recipe
+config:
+  strict: 7
+  import:
+    node: 'some'
+extra:
+  'bad-name': 1

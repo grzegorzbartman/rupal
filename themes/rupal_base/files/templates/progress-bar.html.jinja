@@ -1,0 +1,7 @@
+{#- A progress bar (the batch pages): label, percent (0-100), message. -#}
+<div class="r-progress" data-drupal-progress>
+  {%- if label %}<div class="r-progress__label">{{ label }}</div>{% endif %}
+  <progress class="r-progress__bar" max="100" value="{{ percent }}">{{ percent }}%</progress>
+  <div class="r-progress__percentage">{{ percent }}%</div>
+  <div class="r-progress__description">{{ message }}</div>
+</div>

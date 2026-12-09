@@ -1,0 +1,295 @@
+[
+    {
+        "name": "auto_max_age_0",
+        "input": {
+            "a": {
+                "#markup": "A"
+            },
+            "b": {
+                "#lazy_builder": [
+                    "RupalRenderTest::lazyText",
+                    [
+                        "m",
+                        0
+                    ]
+                ],
+                "#cache": {
+                    "max-age": 0
+                }
+            }
+        },
+        "output": "A<drupal-render-placeholder callback=\"RupalRenderTest::lazyText\" arguments=\"0=m&amp;1=0\" token=\"BQN2R0X_obCdLSP_cCQDj2Dqy2O0uG6UggnL4dmxkiY\"></drupal-render-placeholder>",
+        "cache": {
+            "tags": [],
+            "max-age": -1,
+            "contexts": []
+        },
+        "attached": {
+            "placeholders": {
+                "<drupal-render-placeholder callback=\"RupalRenderTest::lazyText\" arguments=\"0=m&amp;1=0\" token=\"BQN2R0X_obCdLSP_cCQDj2Dqy2O0uG6UggnL4dmxkiY\"></drupal-render-placeholder>": {
+                    "#lazy_builder": [
+                        "RupalRenderTest::lazyText",
+                        [
+                            "m",
+                            0
+                        ]
+                    ],
+                    "#cache": {
+                        "max-age": 0
+                    }
+                }
+            }
+        },
+        "big_pipe_ids": {
+            "<drupal-render-placeholder callback=\"RupalRenderTest::lazyText\" arguments=\"0=m&amp;1=0\" token=\"BQN2R0X_obCdLSP_cCQDj2Dqy2O0uG6UggnL4dmxkiY\"></drupal-render-placeholder>": "callback=RupalRenderTest%3A%3AlazyText&args%5B0%5D=m&args%5B1%5D=0&token=BQN2R0X_obCdLSP_cCQDj2Dqy2O0uG6UggnL4dmxkiY"
+        }
+    },
+    {
+        "name": "create_placeholder",
+        "input": {
+            "b": {
+                "#lazy_builder": [
+                    "RupalRenderTest::lazyMeta",
+                    [
+                        "cp"
+                    ]
+                ],
+                "#create_placeholder": true
+            }
+        },
+        "output": "<drupal-render-placeholder callback=\"RupalRenderTest::lazyMeta\" arguments=\"0=cp\" token=\"te0bGtspimxJmTsGbsLZdnhte7xgevqRvgqoVedparw\"></drupal-render-placeholder>",
+        "cache": {
+            "tags": [],
+            "max-age": -1,
+            "contexts": []
+        },
+        "attached": {
+            "placeholders": {
+                "<drupal-render-placeholder callback=\"RupalRenderTest::lazyMeta\" arguments=\"0=cp\" token=\"te0bGtspimxJmTsGbsLZdnhte7xgevqRvgqoVedparw\"></drupal-render-placeholder>": {
+                    "#lazy_builder": [
+                        "RupalRenderTest::lazyMeta",
+                        [
+                            "cp"
+                        ]
+                    ]
+                }
+            }
+        },
+        "big_pipe_ids": {
+            "<drupal-render-placeholder callback=\"RupalRenderTest::lazyMeta\" arguments=\"0=cp\" token=\"te0bGtspimxJmTsGbsLZdnhte7xgevqRvgqoVedparw\"></drupal-render-placeholder>": "callback=RupalRenderTest%3A%3AlazyMeta&args%5B0%5D=cp&token=te0bGtspimxJmTsGbsLZdnhte7xgevqRvgqoVedparw"
+        }
+    },
+    {
+        "name": "cache_order",
+        "input": {
+            "b": {
+                "#cache": {
+                    "tags": [
+                        "z",
+                        "a"
+                    ],
+                    "contexts": [
+                        "user",
+                        "url.path"
+                    ],
+                    "max-age": 0
+                },
+                "#lazy_builder": [
+                    "RupalRenderTest::lazyText",
+                    [
+                        "o",
+                        1
+                    ]
+                ]
+            }
+        },
+        "output": "<drupal-render-placeholder callback=\"RupalRenderTest::lazyText\" arguments=\"0=o&amp;1=1\" token=\"_05FG_TNagXZoG1yCWEiEtRdBZyQrtm2u_hC2w0sQPg\"></drupal-render-placeholder>",
+        "cache": {
+            "tags": [],
+            "max-age": -1,
+            "contexts": []
+        },
+        "attached": {
+            "placeholders": {
+                "<drupal-render-placeholder callback=\"RupalRenderTest::lazyText\" arguments=\"0=o&amp;1=1\" token=\"_05FG_TNagXZoG1yCWEiEtRdBZyQrtm2u_hC2w0sQPg\"></drupal-render-placeholder>": {
+                    "#cache": {
+                        "tags": [
+                            "a",
+                            "z"
+                        ],
+                        "contexts": [
+                            "url.path",
+                            "user"
+                        ],
+                        "max-age": 0
+                    },
+                    "#lazy_builder": [
+                        "RupalRenderTest::lazyText",
+                        [
+                            "o",
+                            1
+                        ]
+                    ]
+                }
+            }
+        },
+        "big_pipe_ids": {
+            "<drupal-render-placeholder callback=\"RupalRenderTest::lazyText\" arguments=\"0=o&amp;1=1\" token=\"_05FG_TNagXZoG1yCWEiEtRdBZyQrtm2u_hC2w0sQPg\"></drupal-render-placeholder>": "callback=RupalRenderTest%3A%3AlazyText&args%5B0%5D=o&args%5B1%5D=1&token=_05FG_TNagXZoG1yCWEiEtRdBZyQrtm2u_hC2w0sQPg"
+        }
+    },
+    {
+        "name": "denylist",
+        "input": {
+            "b": {
+                "#lazy_builder": [
+                    "RupalRenderTest::lazyText",
+                    [
+                        "d",
+                        1
+                    ]
+                ],
+                "#create_placeholder": true,
+                "#placeholder_strategy_denylist": {
+                    "X": true
+                }
+            }
+        },
+        "output": "<drupal-render-placeholder callback=\"RupalRenderTest::lazyText\" arguments=\"0=d&amp;1=1\" token=\"AQffxRVn1o4-vgLN-B267G-rP8HpdG5BdVBoTEFI4VE\"></drupal-render-placeholder>",
+        "cache": {
+            "tags": [],
+            "max-age": -1,
+            "contexts": []
+        },
+        "attached": {
+            "placeholders": {
+                "<drupal-render-placeholder callback=\"RupalRenderTest::lazyText\" arguments=\"0=d&amp;1=1\" token=\"AQffxRVn1o4-vgLN-B267G-rP8HpdG5BdVBoTEFI4VE\"></drupal-render-placeholder>": {
+                    "#lazy_builder": [
+                        "RupalRenderTest::lazyText",
+                        [
+                            "d",
+                            1
+                        ]
+                    ],
+                    "#placeholder_strategy_denylist": {
+                        "X": true
+                    }
+                }
+            }
+        },
+        "big_pipe_ids": {
+            "<drupal-render-placeholder callback=\"RupalRenderTest::lazyText\" arguments=\"0=d&amp;1=1\" token=\"AQffxRVn1o4-vgLN-B267G-rP8HpdG5BdVBoTEFI4VE\"></drupal-render-placeholder>": "callback=RupalRenderTest%3A%3AlazyText&args%5B0%5D=d&args%5B1%5D=1&token=AQffxRVn1o4-vgLN-B267G-rP8HpdG5BdVBoTEFI4VE"
+        }
+    },
+    {
+        "name": "preview",
+        "input": {
+            "b": {
+                "#lazy_builder": [
+                    "RupalRenderTest::lazyText",
+                    [
+                        "pv",
+                        2
+                    ]
+                ],
+                "#create_placeholder": true,
+                "#lazy_builder_preview": {
+                    "#markup": "loading"
+                }
+            }
+        },
+        "output": "<drupal-render-placeholder callback=\"RupalRenderTest::lazyText\" arguments=\"0=pv&amp;1=2\" token=\"BNx8G8swYabFmXsOW0hx48K5MoB106LsKTE_CvaOI2U\"></drupal-render-placeholder>",
+        "cache": {
+            "tags": [],
+            "max-age": -1,
+            "contexts": []
+        },
+        "attached": {
+            "placeholders": {
+                "<drupal-render-placeholder callback=\"RupalRenderTest::lazyText\" arguments=\"0=pv&amp;1=2\" token=\"BNx8G8swYabFmXsOW0hx48K5MoB106LsKTE_CvaOI2U\"></drupal-render-placeholder>": {
+                    "#lazy_builder": [
+                        "RupalRenderTest::lazyText",
+                        [
+                            "pv",
+                            2
+                        ]
+                    ],
+                    "#preview": {
+                        "#markup": "loading"
+                    }
+                }
+            }
+        },
+        "big_pipe_ids": {
+            "<drupal-render-placeholder callback=\"RupalRenderTest::lazyText\" arguments=\"0=pv&amp;1=2\" token=\"BNx8G8swYabFmXsOW0hx48K5MoB106LsKTE_CvaOI2U\"></drupal-render-placeholder>": "callback=RupalRenderTest%3A%3AlazyText&args%5B0%5D=pv&args%5B1%5D=2&token=BNx8G8swYabFmXsOW0hx48K5MoB106LsKTE_CvaOI2U"
+        }
+    },
+    {
+        "name": "args",
+        "input": {
+            "b": {
+                "#lazy_builder": [
+                    "RupalRenderTest::lazyText",
+                    [
+                        "a b&c=d",
+                        -7
+                    ]
+                ],
+                "#create_placeholder": true
+            }
+        },
+        "output": "<drupal-render-placeholder callback=\"RupalRenderTest::lazyText\" arguments=\"0=a%20b%26c%3Dd&amp;1=-7\" token=\"8X-NigJp5LpwmSbi2V1yQkAsdBP7JEkeLLbyjPABwEg\"></drupal-render-placeholder>",
+        "cache": {
+            "tags": [],
+            "max-age": -1,
+            "contexts": []
+        },
+        "attached": {
+            "placeholders": {
+                "<drupal-render-placeholder callback=\"RupalRenderTest::lazyText\" arguments=\"0=a%20b%26c%3Dd&amp;1=-7\" token=\"8X-NigJp5LpwmSbi2V1yQkAsdBP7JEkeLLbyjPABwEg\"></drupal-render-placeholder>": {
+                    "#lazy_builder": [
+                        "RupalRenderTest::lazyText",
+                        [
+                            "a b&c=d",
+                            -7
+                        ]
+                    ]
+                }
+            }
+        },
+        "big_pipe_ids": {
+            "<drupal-render-placeholder callback=\"RupalRenderTest::lazyText\" arguments=\"0=a%20b%26c%3Dd&amp;1=-7\" token=\"8X-NigJp5LpwmSbi2V1yQkAsdBP7JEkeLLbyjPABwEg\"></drupal-render-placeholder>": "callback=RupalRenderTest%3A%3AlazyText&args%5B0%5D=a%20b%26c%3Dd&args%5B1%5D=-7&token=8X-NigJp5LpwmSbi2V1yQkAsdBP7JEkeLLbyjPABwEg"
+        }
+    },
+    {
+        "name": "status_messages",
+        "input": {
+            "m": {
+                "#type": "status_messages"
+            }
+        },
+        "output": "<drupal-render-placeholder callback=\"Drupal\\Core\\Render\\Element\\StatusMessages::renderMessages\" arguments=\"0\" token=\"mljXt4H3lncs_pxKGqBCSVaOLIQ2sB0si7UedcPU9SY\"></drupal-render-placeholder>",
+        "cache": {
+            "tags": [],
+            "max-age": -1,
+            "contexts": []
+        },
+        "attached": {
+            "placeholders": {
+                "<drupal-render-placeholder callback=\"Drupal\\Core\\Render\\Element\\StatusMessages::renderMessages\" arguments=\"0\" token=\"mljXt4H3lncs_pxKGqBCSVaOLIQ2sB0si7UedcPU9SY\"></drupal-render-placeholder>": {
+                    "#lazy_builder": [
+                        "Drupal\\Core\\Render\\Element\\StatusMessages::renderMessages",
+                        [
+                            null
+                        ]
+                    ],
+                    "#placeholder_strategy_denylist": {
+                        "Drupal\\big_pipe\\Render\\Placeholder\\BigPipeStrategy": true
+                    }
+                }
+            }
+        },
+        "big_pipe_ids": {
+            "<drupal-render-placeholder callback=\"Drupal\\Core\\Render\\Element\\StatusMessages::renderMessages\" arguments=\"0\" token=\"mljXt4H3lncs_pxKGqBCSVaOLIQ2sB0si7UedcPU9SY\"></drupal-render-placeholder>": "callback=Drupal%5CCore%5CRender%5CElement%5CStatusMessages%3A%3ArenderMessages&args%5B0%5D&token=mljXt4H3lncs_pxKGqBCSVaOLIQ2sB0si7UedcPU9SY"
+        }
+    }
+]

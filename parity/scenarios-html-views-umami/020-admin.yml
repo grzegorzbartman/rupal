@@ -1,0 +1,11 @@
+# The umami `media` view (media_page_list) as admin: each translation is
+# a row (rendered in its language), the anonymous author, the Translate
+# operation of content_translation. See 010-anonymous.yml for the command.
+# `/es/...` differs outside the view (navigation links without the `/es`
+# prefix, block contextual link groups): its `<main>` is equal.
+name: views-umami-admin
+user: admin
+requests:
+  - GET /en/admin/content/media
+  - GET /en/admin/content/media?type=image&order=name&sort=asc
+  - GET /es/admin/content/media

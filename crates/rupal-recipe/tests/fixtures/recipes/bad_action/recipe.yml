@@ -1,0 +1,5 @@
+name: 'Bad action'
+config:
+  actions:
+    user.role.anonymous:
+      revokePermission: 'access content'

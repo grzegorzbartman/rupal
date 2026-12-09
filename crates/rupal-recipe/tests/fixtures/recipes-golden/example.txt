@@ -1,0 +1,32 @@
+ [info] Drush bootstrap phase: bootstrapDrupalRoot()
+ [info] Change working directory to /var/www/html/web
+ [info] Initialized Drupal 12.0.0-rc1 root directory at /var/www/html/web
+ [info] Drush bootstrap phase: bootstrapDrupalSite()
+ [info] Initialized Drupal site rcp-php at sites/rcp-php
+ [info] Drush bootstrap phase: bootstrapDrupalConfiguration()
+ [info] Drush bootstrap phase: bootstrapDrupalDatabase()
+ [info] Successfully connected to the Drupal database.
+ [info] Drush bootstrap phase: bootstrapDrupalFull()
+
+In ConfigConfigurator.php line 69:
+                                                                               
+  [Drupal\Core\Recipe\RecipePreExistingConfigException]                        
+  The configuration 'text.settings' exists already and does not match the      
+  recipe's configuration                                                       
+                                                                               
+
+Exception trace:
+  at /var/www/html/web/core/lib/Drupal/Core/Recipe/ConfigConfigurator.php:69
+ Drupal\Core\Recipe\ConfigConfigurator->__construct() at /var/www/html/web/core/lib/Drupal/Core/Recipe/Recipe.php:96
+ Drupal\Core\Recipe\Recipe::createFromDirectory() at /var/www/html/web/core/lib/Drupal/Core/Recipe/Command/RecipeCommand.php:77
+ Drupal\Core\Recipe\Command\RecipeCommand->execute() at /var/www/html/vendor/symfony/console/Command/Command.php:313
+ Symfony\Component\Console\Command\Command->run() at /var/www/html/vendor/symfony/console/Application.php:1203
+ Symfony\Component\Console\Application->doRunCommand() at /var/www/html/vendor/drush/drush/src/Application.php:200
+ Drush\Application->doRunCommand() at /var/www/html/vendor/symfony/console/Application.php:433
+ Symfony\Component\Console\Application->doRun() at /var/www/html/vendor/symfony/console/Application.php:228
+ Symfony\Component\Console\Application->run() at /var/www/html/vendor/drush/drush/src/Runtime/Runtime.php:114
+ Drush\Runtime\Runtime->doRun() at /var/www/html/vendor/drush/drush/src/Runtime/Runtime.php:41
+ Drush\Runtime\Runtime->run() at /var/www/html/vendor/drush/drush/drush.php:140
+ include() at /var/www/html/vendor/bin/drush.php:119
+
+Failed to run drush --uri=http://rcp-php recipe /var/www/html/web/core/recipes/example -v: exit status 1

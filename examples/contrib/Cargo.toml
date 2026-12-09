@@ -1,0 +1,14 @@
+# Spike S6: a contrib module and a site binary OUTSIDE the Rupal workspace.
+# The root Cargo.toml excludes this folder. Build and test it with:
+#   cargo test --manifest-path examples/contrib/Cargo.toml
+#   cargo run --manifest-path examples/contrib/Cargo.toml -p contrib-site -- examples/contrib/site/config/core.extension.yml
+[workspace]
+resolver = "3"
+members = ["hello_contrib", "site"]
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"

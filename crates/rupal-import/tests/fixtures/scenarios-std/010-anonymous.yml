@@ -1,0 +1,26 @@
+# Anonymous pages of a standard import scratch site (import_sites.sh parity
+# std|pg|sqlite; content from import_setup.php).
+name: imp-std
+user: anonymous
+requests:
+# The front page /admin/welcome: a themed 403 for anonymous.
+  - GET /
+  - GET /node/1
+  - GET /node/2
+# Unpublished: 403.
+  - GET /node/3
+  - GET /taxonomy/term/1
+  - GET /user/login
+  - GET /user/password
+  - GET /no-such-page
+# A private file without a referencing entity: 403 (no module answers headers).
+  - GET /system/files/imp/secret.txt
+# Private files of import_setup_private.php: attached to published node 1
+# (200, Cache-Control: private), to unpublished node 3 (403), missing (the
+# Fast404 page), a path outside the private directory.
+  - GET /system/files/imp/attachment.txt
+  - GET /system/files/imp/pixel.png
+  - GET /system/files/imp/draft.txt
+  - GET /system/files/imp/nope.txt
+  - GET /system/files/imp/nope
+  - GET /no-such-file.txt

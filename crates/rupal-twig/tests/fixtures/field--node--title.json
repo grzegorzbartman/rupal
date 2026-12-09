@@ -1,0 +1,21 @@
+{
+ "source": "core/modules/node/templates/field--node--title.html.twig",
+ "vars": {
+  "is_inline": false,
+  "label_hidden": true,
+  "multiple": false,
+  "attributes": {
+   "__attribute": {
+    "class": [
+     "field",
+     "field--name-title"
+    ]
+   }
+  },
+  "items": [
+   {
+    "content": "My <title>"
+   }
+  ]
+ }
+}

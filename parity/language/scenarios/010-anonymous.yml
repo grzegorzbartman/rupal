@@ -1,0 +1,18 @@
+# Multilingual full-page parity (docs/guides/modules/language.md) on the lang-scratch site: en (default, no
+# prefix), de and pl with URL prefix negotiation, system.site:name translated
+# for de, the language switcher block in default_admin's content region.
+# Run with parity/language/run.sh.
+name: language-anonymous
+user: anonymous
+requests:
+  - GET /
+  - GET /de
+  - GET /pl
+  - GET /node/1
+  - GET /de/node/1
+  - GET /pl/node/1
+  - GET /node/2
+  - GET /de/node/2
+  - GET /de/does-not-exist
+  - GET /pl/does-not-exist
+  - GET /de/node/1?a=1

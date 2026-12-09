@@ -1,0 +1,153 @@
+{
+    "html_tag": {
+        "core": {
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\HtmlTag::preRenderHtmlTag"
+            ],
+            "#attributes": [],
+            "#value": null,
+            "#type": "html_tag",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\HtmlTag::preRenderHtmlTag"
+            ],
+            "#attributes": [],
+            "#value": null,
+            "#type": "html_tag",
+            "#defaults_loaded": true
+        }
+    },
+    "container": {
+        "core": {
+            "#optional": false,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Container::processGroup",
+                "Drupal\\Core\\Render\\Element\\Container::processContainer"
+            ],
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Container::preRenderGroup",
+                "Drupal\\Core\\Render\\Element\\Container::preRenderContainer"
+            ],
+            "#theme_wrappers": [
+                "container"
+            ],
+            "#type": "container",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#optional": false,
+            "#process": [
+                "Drupal\\Core\\Render\\Element\\Container::processGroup",
+                "Drupal\\Core\\Render\\Element\\Container::processContainer"
+            ],
+            "#pre_render": [
+                "Drupal\\default_admin\\Hook\\ThemeHooks::container",
+                "Drupal\\Core\\Render\\Element\\Container::preRenderGroup",
+                "Drupal\\Core\\Render\\Element\\Container::preRenderContainer"
+            ],
+            "#theme_wrappers": [
+                "container"
+            ],
+            "#type": "container",
+            "#defaults_loaded": true
+        }
+    },
+    "link": {
+        "core": {
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Link::preRenderLink"
+            ],
+            "#type": "link",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\Link::preRenderLink"
+            ],
+            "#type": "link",
+            "#defaults_loaded": true
+        }
+    },
+    "status_messages": {
+        "core": {
+            "#display": null,
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\StatusMessages::generatePlaceholder"
+            ],
+            "#include_fallback": false,
+            "#type": "status_messages",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#display": null,
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\StatusMessages::generatePlaceholder",
+                "Drupal\\default_admin\\Hook\\ThemeHooks::messagePlaceholder"
+            ],
+            "#include_fallback": false,
+            "#type": "status_messages",
+            "#defaults_loaded": true
+        }
+    },
+    "page": {
+        "core": {
+            "#theme": "page",
+            "#title": "",
+            "#type": "page",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#theme": "page",
+            "#title": "",
+            "#type": "page",
+            "#theme_wrappers": {
+                "off_canvas_page_wrapper": {
+                    "#weight": -1000
+                }
+            },
+            "#defaults_loaded": true
+        }
+    },
+    "html": {
+        "core": {
+            "#theme": "html",
+            "#type": "html",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#theme": "html",
+            "#type": "html",
+            "#defaults_loaded": true
+        }
+    },
+    "inline_template": {
+        "core": {
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\InlineTemplate::preRenderInlineTemplate"
+            ],
+            "#template": "",
+            "#context": [],
+            "#type": "inline_template",
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#pre_render": [
+                "Drupal\\Core\\Render\\Element\\InlineTemplate::preRenderInlineTemplate"
+            ],
+            "#template": "",
+            "#context": [],
+            "#type": "inline_template",
+            "#defaults_loaded": true
+        }
+    },
+    "no_such_type": {
+        "core": {
+            "#defaults_loaded": true
+        },
+        "site": {
+            "#defaults_loaded": true
+        }
+    }
+}

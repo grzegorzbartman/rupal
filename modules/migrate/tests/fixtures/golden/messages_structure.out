@@ -1,0 +1,8 @@
+[
+    {
+        "level": "1",
+        "source_ids": "rmt_event : field_rmt_missing",
+        "destination_ids": " :  : ",
+        "message": "Attempted to create, modify or delete an instance of field with name field_rmt_missing on entity type node when the field storage does not exist. (/var/www/html/web/core/modules/field/src/Entity/FieldConfig.php:320)"
+    }
+]

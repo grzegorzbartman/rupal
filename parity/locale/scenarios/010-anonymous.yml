@@ -1,0 +1,17 @@
+# Interface translation, anonymous full pages: the
+# strings of parity/locale/de.po and pl.po in templates (`t`, `trans`), form
+# elements, local tasks, route titles, block links and a date (`F` with the
+# context "Long month name"); English pages of a locale site.
+name: locale-anonymous
+user: anonymous
+requests:
+  - GET /de/user/login
+  - GET /pl/user/login
+  - GET /pl/user/password
+  - GET /de/user/password
+  - GET /de/node/1
+  - GET /pl/node/1
+  - GET /de/node/2
+  - GET /node/1
+  - GET /user/login
+  - GET /de

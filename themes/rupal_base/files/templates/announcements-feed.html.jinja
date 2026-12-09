@@ -1,0 +1,36 @@
+{#
+  announcements_feed: the announcements of the feed (the dialog and, through
+  announcements_feed_admin, /admin/announcements_feed). `featured`,
+  `standard`: announcements (title, url, content, datePublishedTimestamp);
+  `count`; `feed_link`.
+#}
+<div class="r-announcements">
+  {% if count %}
+    {% if featured %}
+      <div class="r-announcements__featured">
+        {% for a in featured|values %}
+          <article class="r-announcement r-announcement--featured">
+            <h3 class="r-announcement__title">{{ a.title }}</h3>
+            <div class="r-announcement__content">{{ a.content }}</div>
+            {% if a.url %}<p class="r-announcement__more"><a href="{{ a.url }}" target="_blank" rel="noopener">{{ 'Learn more'|t }}<span class="r-visually-hidden"> {{ 'about @title (opens in a new window)'|t({'@title': a.title}) }}</span></a></p>{% endif %}
+          </article>
+        {% endfor %}
+      </div>
+    {% endif %}
+    {% if standard %}
+      <ul class="r-announcements__list">
+        {% for a in standard|values %}
+          <li class="r-announcement">
+            <a class="r-announcement__link" href="{{ a.url }}" target="_blank" rel="noopener">{{ a.title }}</a>
+            {% if a.datePublishedTimestamp %}<span class="r-announcement__date">{{ a.datePublishedTimestamp|format_date('custom', 'M j, Y') }}</span>{% endif %}
+          </li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+  {% else %}
+    <p class="r-announcements__empty">{{ 'No announcements available'|t }}</p>
+  {% endif %}
+  {% if feed_link %}
+    <p class="r-announcements__all"><a href="{{ feed_link }}" target="_blank" rel="noopener">{{ 'View all announcements'|t }}</a></p>
+  {% endif %}
+</div>

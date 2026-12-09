@@ -1,0 +1,6 @@
+tmp/*
+/target
+/target-*
+# scripts/release.sh output
+/dist/
+__pycache__/

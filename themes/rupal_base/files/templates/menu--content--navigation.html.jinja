@@ -1,0 +1,9 @@
+{#- The `content` menu (navigation module: "Create", "Blocks", "Content",
+    "Files") at the top of the Navigation sidebar,
+    with a divider below it. Macros: navigation-macros.html.jinja. -#}
+{% import "navigation-macros.html.jinja" as nav %}
+{% if items %}
+  <ul class="r-nav__list r-nav__list--content">
+    {% for key, item in items|items %}{{ nav.entry(key, item) }}{% endfor %}
+  </ul>
+{% endif %}

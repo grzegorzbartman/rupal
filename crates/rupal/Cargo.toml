@@ -1,0 +1,22 @@
+[package]
+name = "rupal"
+description = "Rupal: Drupal core in Rust. Facade crate."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+rupal-component.workspace = true
+rupal-hook = { path = "../rupal-hook" }
+rupal-kernel = { path = "../rupal-kernel" }
+rupal-plugin = { path = "../rupal-plugin" }
+rupal-service = { path = "../rupal-service" }
+
+[dev-dependencies]
+regex = "1"

@@ -1,0 +1,7 @@
+{#- The `grid_responsive` views style: `items` (content, attributes) and the
+    style's `options`: at most `columns` per row, cells at least
+    `cell_min_width` pixels wide, `grid_gutter` pixels apart. -#}
+{% if title %}<h3>{{ title }}</h3>{% endif %}
+<div class="r-grid" style="--r-grid-columns: {{ options.columns|default(4) }}; --r-grid-min: {{ options.cell_min_width|default(100) }}px; --r-grid-gap: {{ options.grid_gutter|default(10) }}px">
+{% for key, item in items|items %}<div{{ item.attributes.addClass('r-grid__item') }}>{{ item.content }}</div>
+{% endfor %}</div>

@@ -1,0 +1,8 @@
+# Content translation, anonymous: the
+# hreflang `<link rel="alternate">` tags of pageAttachments() on a node page
+# (one per viewable translation; on the base site the article has English
+# only).
+name: content-translation-anonymous
+requests:
+  - GET /node/1
+  - GET /de/node/1

@@ -1,0 +1,50 @@
+{
+ "source": "core/modules/node/templates/node.html.twig",
+ "vars": {
+  "attributes": {
+   "__attribute": {
+    "class": [
+     "node",
+     "node--type-article"
+    ],
+    "data-history-node-id": "1"
+   }
+  },
+  "title_attributes": {
+   "__attribute": {}
+  },
+  "content_attributes": {
+   "__attribute": {
+    "class": [
+     "node__content"
+    ]
+   }
+  },
+  "author_attributes": {
+   "__attribute": {
+    "class": [
+     "node__submitted"
+    ]
+   }
+  },
+  "title_prefix": "",
+  "title_suffix": "",
+  "label": "Article & title",
+  "view_mode": "teaser",
+  "url": "/node/1?a=1&b=2",
+  "display_submitted": true,
+  "author_picture": "",
+  "author_name": {
+   "__markup": "<span>admin</span>"
+  },
+  "date": "Wed, 12/02/2026 - 10:00 <x>",
+  "content": {
+   "body": {
+    "#markup": "<p>Body</p>"
+   },
+   "links": {
+    "#markup": "<ul>links</ul>"
+   }
+  }
+ }
+}

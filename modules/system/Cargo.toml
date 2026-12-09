@@ -1,0 +1,68 @@
+[package]
+name = "rupal-module-system"
+description = "Rupal port of the Drupal core module `system` (first part): HTTP 4xx controllers, system block plugins, hook_page_attachments()."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[features]
+# The legacy Drupal-theme path.
+drupal-themes = ["rupal-page/drupal-themes"]
+
+[dependencies]
+# Rupal's library map: the names of the attached core libraries.
+rupal-template = { path = "../../crates/rupal-template" }
+rupal-extension = { path = "../../crates/rupal-extension" }
+rupal-update = { path = "../../crates/rupal-update" }
+rupal-file = { path = "../../crates/rupal-file" }
+rupal-cron = { path = "../../crates/rupal-cron" }
+rupal-logger = { path = "../../crates/rupal-logger" }
+rupal-entity = { path = "../../crates/rupal-entity" }
+rupal-field = { path = "../../crates/rupal-field" }
+reqwest = "0.13"
+rupal-keyvalue = { path = "../../crates/rupal-keyvalue" }
+serde_json = "1"
+async-trait = "0.1"
+regex = "1"
+rupal-config = { path = "../../crates/rupal-config" }
+rupal-database = { path = "../../crates/rupal-database" }
+rupal-form = { path = "../../crates/rupal-form" }
+rupal-installer = { path = "../../crates/rupal-installer" }
+inventory = "0.3"
+rupal-cache = { path = "../../crates/rupal-cache", default-features = false }
+rupal-component.workspace = true
+rupal-hook = { path = "../../crates/rupal-hook" }
+rupal-kernel = { path = "../../crates/rupal-kernel" }
+rupal-menu = { path = "../../crates/rupal-menu" }
+rupal-page = { path = "../../crates/rupal-page" }
+rupal-php-compat = { path = "../../crates/rupal-php-compat" }
+rupal-plugin = { path = "../../crates/rupal-plugin" }
+rupal-render = { path = "../../crates/rupal-render" }
+rupal-routing = { path = "../../crates/rupal-routing" }
+rupal-string-translation = { path = "../../crates/rupal-string-translation" }
+rupal-theme = { path = "../../crates/rupal-theme" }
+rupal-token = { path = "../../crates/rupal-token" }
+rupal-password = { path = "../../crates/rupal-password" }
+rupal-session = { path = "../../crates/rupal-session" }
+indexmap = "2"
+rupal-yaml = { path = "../../crates/rupal-yaml" }
+
+[dev-dependencies]
+rupal-test-support = { path = "../../crates/rupal-test-support" }
+rupal-cache = { path = "../../crates/rupal-cache" }
+# The theme fixture helpers (rupal-theme tests/common) link these modules' hooks.
+rupal-module-block = { path = "../block" }
+rupal-module-filter = { path = "../filter" }
+rupal-module-image = { path = "../image" }
+rupal-module-layout-discovery = { path = "../layout_discovery" }
+rupal-module-link = { path = "../link" }
+rupal-module-node = { path = "../node" }
+rupal-module-user = { path = "../user" }
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }

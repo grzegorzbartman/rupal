@@ -1,0 +1,13 @@
+{% if context.list_style %}{% set wrapper_attributes = wrapper_attributes.addClass('item-list--' ~ context.list_style) %}{% endif %}
+{% if items or empty %}
+  <div{{ wrapper_attributes.addClass('r-item-list') }}>
+    {% if title %}<h3>{{ title }}</h3>{% endif %}
+    {% if items %}
+      <{{ list_type }}{{ attributes }}>
+        {% for key, item in items|items %}<li{{ item.attributes }}>{{ item.value }}</li>{% endfor %}
+      </{{ list_type }}>
+    {% else %}
+      {{ empty }}
+    {% endif %}
+  </div>
+{% endif %}

@@ -1,0 +1,7 @@
+# The `taxonomy_term` page and feed of the term of
+# parity/default-views/comments.php, anonymous (see 050-term-feed.yml).
+name: views-default-term
+user: anonymous
+requests:
+  - GET /taxonomy/term/1
+  - GET /taxonomy/term/1/feed

@@ -1,0 +1,34 @@
+{
+    "databases": {
+        "default": {
+            "default": {
+                "database": "db",
+                "username": "db",
+                "password": "db",
+                "prefix": "",
+                "host": "db",
+                "port": "3306",
+                "isolation_level": "READ COMMITTED",
+                "driver": "mysql",
+                "namespace": "Drupal\\mysql\\Driver\\Database\\mysql",
+                "autoload": "core/modules/mysql/src/Driver/Database/mysql/"
+            }
+        }
+    },
+    "settings": {
+        "hash_salt": "rupal-test-fixture-salt",
+        "update_free_access": false,
+        "container_yamls": [
+            "/var/www/html/web/sites/default/services.yml"
+        ],
+        "file_scan_ignore_directories": [
+            "node_modules",
+            "bower_components"
+        ],
+        "entity_update_batch_size": 50,
+        "entity_update_backup": true,
+        "config_sync_directory": "sites/default/files/config_LHss753lS9W6KBQe59EV87750-hLhrw8RYMRY0Khn4u3afnBO5kLZLFnGLYApJ94CziPldD1hQ/sync",
+        "rupal_parity_clock": 1767225600
+    },
+    "config": []
+}

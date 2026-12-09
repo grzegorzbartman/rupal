@@ -1,0 +1,4 @@
+{
+ "source": "s1-include.html.twig",
+ "vars": {"outer": "OUT", "label": "outer-label"}
+}

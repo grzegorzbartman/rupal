@@ -1,0 +1,9 @@
+# content_translation, first part: the "Translate"
+# tab of a node page (ContentTranslationLocalTasks; hidden without a
+# translate permission) and the renamed "Content language and translation"
+# admin menu link (menuLinksDiscoveredAlter). Run after
+# `drush en content_translation` on loc-scratch.
+name: content-translation-anonymous
+requests:
+  - GET /node/1
+  - GET /de/node/2

@@ -1,0 +1,34 @@
+_meta:
+  version: '1.0'
+  entity_type: 'media'
+  uuid: 'aaba634b-324d-588f-ad5d-0b2423dc0136'
+  bundle: 'image'
+  default_langcode: 'en'
+  depends:
+    fd4dc319-54ab-5cfe-9bac-9d2d2ba62a00: 'file'
+default:
+  name:
+    -
+      value: 'Creamy risotto with mushrooms and spinach leaves on a white plate'
+  status:
+    -
+      value: true
+  field_media_image:
+    -
+      entity: 'fd4dc319-54ab-5cfe-9bac-9d2d2ba62a00'
+      alt: 'Creamy risotto with mushrooms and spinach leaves on a white plate'
+      title: ''
+      width: 1200
+      height: 800
+translations:
+  es:
+    name:
+      -
+        value: 'Risotto cremoso con setas y hojas de espinaca en un plato blanco'
+    field_media_image:
+      -
+        entity: 'fd4dc319-54ab-5cfe-9bac-9d2d2ba62a00'
+        alt: 'Risotto cremoso con setas y hojas de espinaca en un plato blanco'
+        title: ''
+        width: 1200
+        height: 800

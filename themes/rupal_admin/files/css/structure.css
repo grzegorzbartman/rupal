@@ -1,0 +1,31 @@
+/* Rupal Admin: structure pages, Views UI edit page, Field UI, dialogs. */
+.views-display-columns, .r-views-columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: var(--r-space-4); align-items: start; }
+.r-views-bucket { border: 1px solid var(--r-border); border-radius: var(--r-radius); background: var(--r-surface); margin: 0 0 var(--r-space-4); }
+.r-views-bucket__header { display: flex; align-items: center; justify-content: space-between; gap: var(--r-space-2); padding: var(--r-space-2) var(--r-space-3); background: var(--r-bg-subtle); border-bottom: 1px solid var(--r-border); border-radius: var(--r-radius) var(--r-radius) 0 0; }
+.r-views-bucket__title { margin: 0; font-size: var(--r-font-size); text-transform: none; }
+.r-views-bucket__content { padding: var(--r-space-2) var(--r-space-3); }
+.r-views-bucket--overridden .r-views-bucket__title { font-style: italic; }
+.r-views-setting { padding: var(--r-space-1) 0; font-size: var(--r-font-size-sm); overflow-wrap: anywhere; }
+.r-views-setting + .r-views-setting { border-top: 1px dashed var(--r-border); }
+.r-views-setting__label { color: var(--r-text-muted); }
+.r-views-setting--overridden { font-style: italic; }
+.r-views-highlight { outline: 3px solid var(--r-focus); outline-offset: 2px; }
+.views-display-top, #views-display-top { display: flex; flex-wrap: wrap; align-items: center; gap: var(--r-space-2); margin: 0 0 var(--r-space-4); }
+.views-display-top ul, #views-display-top ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--r-space-2); }
+.views-display-top .r-dropbutton ul input[type="submit"] { width: 100%; text-align: start; }
+
+/* Field UI: the field type choice cards ("Add field"). */
+.add-field-container { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: var(--r-space-3); margin-top: var(--r-space-2); }
+.field-option {
+  display: flex; gap: var(--r-space-3); align-items: flex-start; padding: var(--r-space-3) var(--r-space-4);
+  border: 1px solid var(--r-border); border-radius: var(--r-radius); background: var(--r-surface);
+  color: var(--r-text); text-decoration: none;
+}
+.field-option:hover, .field-option:focus-visible { border-color: var(--r-primary); box-shadow: var(--r-shadow); color: var(--r-text); }
+.field-option__label { display: block; font-weight: 600; color: var(--r-link); }
+.field-option__description { font-size: var(--r-font-size-sm); color: var(--r-text-muted); }
+.field-option__thumb { display: none; }
+
+/* Views UI: the display actions (buttons in a list) and the "Add display" buttons. */
+.views-ui-display-tab-actions ul.dropbutton { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--r-space-2); }
+.views-ui-display-tab-bucket.views-ui-display-tab-actions { margin: 0 0 var(--r-space-3); }

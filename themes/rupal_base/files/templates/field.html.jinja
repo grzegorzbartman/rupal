@@ -1,0 +1,15 @@
+{% set field_classes = ['r-field', 'r-field--' ~ field_name|clean_class, 'r-field--label-' ~ label_display] %}
+{% if label_hidden %}
+  {% if multiple %}
+    <div{{ attributes.addClass(field_classes) }}>{% for key, item in items|items %}<div{{ item.attributes.addClass('r-field__item') }}>{{ item.content }}</div>{% endfor %}</div>
+  {% else %}
+    {% for key, item in items|items %}<div{{ attributes.addClass(field_classes, 'r-field__item') }}>{{ item.content }}</div>{% endfor %}
+  {% endif %}
+{% else %}
+  <div{{ attributes.addClass(field_classes) }}>
+    <div{{ title_attributes.addClass('r-field__label', 'r-visually-hidden' if label_display == 'visually_hidden') }}>{{ label }}</div>
+    {% if multiple %}<div class="r-field__items">{% endif %}
+    {% for key, item in items|items %}<div{{ item.attributes.addClass('r-field__item') }}>{{ item.content }}</div>{% endfor %}
+    {% if multiple %}</div>{% endif %}
+  </div>
+{% endif %}

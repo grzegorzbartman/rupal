@@ -1,0 +1,19 @@
+{#- Rupal Front: the comment section of an entity (`field__comment`):
+    the thread, then the form ("Add new comment"). -#}
+{% set heading_id = ('r-comments-' ~ field_name)|clean_id %}
+<section{{ attributes.addClass('r-comments') }} aria-labelledby="{{ heading_id }}">
+  {{ title_prefix }}
+  {% if comments and not label_hidden %}
+    <h2{{ title_attributes.addClass('r-comments__title') }} id="{{ heading_id }}">{{ label }}</h2>
+  {% else %}
+    <h2 class="r-visually-hidden" id="{{ heading_id }}">{{ label|default('Comments'|t) }}</h2>
+  {% endif %}
+  {{ title_suffix }}
+  {% if comments %}<div class="r-comments__thread">{{ comments }}</div>{% endif %}
+  {% if comment_form %}
+    <div class="r-comments__form">
+      <h2 class="r-comments__form-title">{{ 'Add new comment'|t }}</h2>
+      {{ comment_form }}
+    </div>
+  {% endif %}
+</section>

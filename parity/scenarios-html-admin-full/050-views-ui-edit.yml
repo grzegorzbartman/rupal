@@ -1,0 +1,19 @@
+# Full-page parity of the Views UI edit page (modules/views_ui/src/edit.rs) on the reference site: the default views
+# of the standard profile, their default display and a second display. A GET
+# writes no tempstore row on either side; the last two pages are the no-JS
+# title form (modules/views_ui/src/display_form.rs). Run with
+# scripts/parity-html-admin.sh.
+name: views-ui-edit
+user: admin
+requests:
+  - GET /admin/structure/views/view/content
+  - GET /admin/structure/views/view/files
+  - GET /admin/structure/views/view/files/edit/page_2
+  - GET /admin/structure/views/view/promoted_content
+  - GET /admin/structure/views/view/promoted_content/edit/feed_1
+  - GET /admin/structure/views/view/taxonomy_term
+  - GET /admin/structure/views/view/user_admin_people
+  - GET /admin/structure/views/view/block_content
+  - GET /admin/structure/views/view/watchdog
+  - GET /admin/structure/views/nojs/display/content/page_1/title
+  - GET /admin/structure/views/nojs/display/files/page_2/title

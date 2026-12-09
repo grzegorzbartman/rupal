@@ -1,0 +1,340 @@
+{
+ "nid": 2,
+ "steps": [
+  [
+   "add",
+   {
+    "links": {
+     "3": {
+      "menu_link_content": [
+       {
+        "bundle": "menu_link_content",
+        "id": "3",
+        "langcode": "en",
+        "revision_id": "3",
+        "uuid": "4035b037-e1d3-4d83-850d-ee0aea34945a"
+       }
+      ],
+      "menu_link_content_data": [
+       {
+        "bundle": "menu_link_content",
+        "changed": "1796495274",
+        "default_langcode": "1",
+        "description": "MUI description",
+        "enabled": "1",
+        "expanded": "0",
+        "external": "0",
+        "id": "3",
+        "langcode": "en",
+        "link__options": "a:0:{}",
+        "link__title": null,
+        "link__uri": "entity:node/2",
+        "menu_name": "main",
+        "parent": null,
+        "rediscover": "0",
+        "revision_id": "3",
+        "revision_translation_affected": "1",
+        "title": "MUI link",
+        "weight": "3"
+       }
+      ],
+      "menu_link_content_field_revision": [
+       {
+        "changed": "1796495274",
+        "default_langcode": "1",
+        "description": "MUI description",
+        "enabled": "1",
+        "external": "0",
+        "id": "3",
+        "langcode": "en",
+        "link__options": "a:0:{}",
+        "link__title": null,
+        "link__uri": "entity:node/2",
+        "revision_id": "3",
+        "revision_translation_affected": "1",
+        "title": "MUI link"
+       }
+      ],
+      "menu_link_content_revision": [
+       {
+        "id": "3",
+        "langcode": "en",
+        "revision_created": "1796495274",
+        "revision_default": "1",
+        "revision_id": "3",
+        "revision_log_message": null,
+        "revision_user": null
+       }
+      ]
+     }
+    },
+    "menu_tree": [
+     {
+      "class": "Drupal\\menu_link_content\\Plugin\\Menu\\MenuLinkContent",
+      "depth": "1",
+      "description": "s:15:\"MUI description\";",
+      "discovered": "0",
+      "enabled": "1",
+      "expanded": "0",
+      "form_class": "\\Drupal\\menu_link_content\\Form\\MenuLinkContentForm",
+      "has_children": "0",
+      "id": "menu_link_content:4035b037-e1d3-4d83-850d-ee0aea34945a",
+      "menu_name": "main",
+      "metadata": "a:1:{s:9:\"entity_id\";s:1:\"3\";}",
+      "mlid": "70",
+      "options": "a:0:{}",
+      "p1": "70",
+      "p2": "0",
+      "p3": "0",
+      "p4": "0",
+      "p5": "0",
+      "p6": "0",
+      "p7": "0",
+      "p8": "0",
+      "p9": "0",
+      "parent": "",
+      "provider": "menu_link_content",
+      "route_name": "entity.node.canonical",
+      "route_param_key": "node=2",
+      "route_parameters": "a:1:{s:4:\"node\";s:1:\"2\";}",
+      "title": "s:8:\"MUI link\";",
+      "url": "",
+      "weight": "3"
+     }
+    ],
+    "mlids": {
+     "70": "menu_link_content:4035b037-e1d3-4d83-850d-ee0aea34945a"
+    }
+   }
+  ],
+  [
+   "edit",
+   {
+    "links": {
+     "3": {
+      "menu_link_content": [
+       {
+        "bundle": "menu_link_content",
+        "id": "3",
+        "langcode": "en",
+        "revision_id": "3",
+        "uuid": "4035b037-e1d3-4d83-850d-ee0aea34945a"
+       }
+      ],
+      "menu_link_content_data": [
+       {
+        "bundle": "menu_link_content",
+        "changed": "1796495282",
+        "default_langcode": "1",
+        "description": "MUI description",
+        "enabled": "1",
+        "expanded": "0",
+        "external": "0",
+        "id": "3",
+        "langcode": "en",
+        "link__options": "a:0:{}",
+        "link__title": null,
+        "link__uri": "entity:node/2",
+        "menu_name": "main",
+        "parent": "standard.front_page",
+        "rediscover": "0",
+        "revision_id": "3",
+        "revision_translation_affected": "1",
+        "title": "MUI link edited",
+        "weight": "-2"
+       }
+      ],
+      "menu_link_content_field_revision": [
+       {
+        "changed": "1796495282",
+        "default_langcode": "1",
+        "description": "MUI description",
+        "enabled": "1",
+        "external": "0",
+        "id": "3",
+        "langcode": "en",
+        "link__options": "a:0:{}",
+        "link__title": null,
+        "link__uri": "entity:node/2",
+        "revision_id": "3",
+        "revision_translation_affected": "1",
+        "title": "MUI link edited"
+       }
+      ],
+      "menu_link_content_revision": [
+       {
+        "id": "3",
+        "langcode": "en",
+        "revision_created": "1796495274",
+        "revision_default": "1",
+        "revision_id": "3",
+        "revision_log_message": null,
+        "revision_user": null
+       }
+      ]
+     }
+    },
+    "menu_tree": [
+     {
+      "class": "Drupal\\menu_link_content\\Plugin\\Menu\\MenuLinkContent",
+      "depth": "2",
+      "description": "s:15:\"MUI description\";",
+      "discovered": "0",
+      "enabled": "1",
+      "expanded": "0",
+      "form_class": "\\Drupal\\menu_link_content\\Form\\MenuLinkContentForm",
+      "has_children": "0",
+      "id": "menu_link_content:4035b037-e1d3-4d83-850d-ee0aea34945a",
+      "menu_name": "main",
+      "metadata": "a:1:{s:9:\"entity_id\";s:1:\"3\";}",
+      "mlid": "70",
+      "options": "a:0:{}",
+      "p1": "62",
+      "p2": "70",
+      "p3": "0",
+      "p4": "0",
+      "p5": "0",
+      "p6": "0",
+      "p7": "0",
+      "p8": "0",
+      "p9": "0",
+      "parent": "standard.front_page",
+      "provider": "menu_link_content",
+      "route_name": "entity.node.canonical",
+      "route_param_key": "node=2",
+      "route_parameters": "a:1:{s:4:\"node\";s:1:\"2\";}",
+      "title": "s:15:\"MUI link edited\";",
+      "url": "",
+      "weight": "-2"
+     }
+    ],
+    "mlids": {
+     "62": "standard.front_page",
+     "70": "menu_link_content:4035b037-e1d3-4d83-850d-ee0aea34945a"
+    }
+   }
+  ],
+  [
+   "off",
+   {
+    "links": {},
+    "menu_tree": [],
+    "mlids": {}
+   }
+  ],
+  [
+   "on",
+   {
+    "links": {
+     "4": {
+      "menu_link_content": [
+       {
+        "bundle": "menu_link_content",
+        "id": "4",
+        "langcode": "en",
+        "revision_id": "4",
+        "uuid": "0b50d172-645d-47db-9aa7-ad06c5c48e38"
+       }
+      ],
+      "menu_link_content_data": [
+       {
+        "bundle": "menu_link_content",
+        "changed": "1796495293",
+        "default_langcode": "1",
+        "description": null,
+        "enabled": "1",
+        "expanded": "0",
+        "external": "0",
+        "id": "4",
+        "langcode": "en",
+        "link__options": "a:0:{}",
+        "link__title": null,
+        "link__uri": "entity:node/2",
+        "menu_name": "main",
+        "parent": null,
+        "rediscover": "0",
+        "revision_id": "4",
+        "revision_translation_affected": "1",
+        "title": "MUI node",
+        "weight": "0"
+       }
+      ],
+      "menu_link_content_field_revision": [
+       {
+        "changed": "1796495293",
+        "default_langcode": "1",
+        "description": null,
+        "enabled": "1",
+        "external": "0",
+        "id": "4",
+        "langcode": "en",
+        "link__options": "a:0:{}",
+        "link__title": null,
+        "link__uri": "entity:node/2",
+        "revision_id": "4",
+        "revision_translation_affected": "1",
+        "title": "MUI node"
+       }
+      ],
+      "menu_link_content_revision": [
+       {
+        "id": "4",
+        "langcode": "en",
+        "revision_created": "1796495293",
+        "revision_default": "1",
+        "revision_id": "4",
+        "revision_log_message": null,
+        "revision_user": null
+       }
+      ]
+     }
+    },
+    "menu_tree": [
+     {
+      "class": "Drupal\\menu_link_content\\Plugin\\Menu\\MenuLinkContent",
+      "depth": "1",
+      "description": null,
+      "discovered": "0",
+      "enabled": "1",
+      "expanded": "0",
+      "form_class": "\\Drupal\\menu_link_content\\Form\\MenuLinkContentForm",
+      "has_children": "0",
+      "id": "menu_link_content:0b50d172-645d-47db-9aa7-ad06c5c48e38",
+      "menu_name": "main",
+      "metadata": "a:1:{s:9:\"entity_id\";s:1:\"4\";}",
+      "mlid": "71",
+      "options": "a:0:{}",
+      "p1": "71",
+      "p2": "0",
+      "p3": "0",
+      "p4": "0",
+      "p5": "0",
+      "p6": "0",
+      "p7": "0",
+      "p8": "0",
+      "p9": "0",
+      "parent": "",
+      "provider": "menu_link_content",
+      "route_name": "entity.node.canonical",
+      "route_param_key": "node=2",
+      "route_parameters": "a:1:{s:4:\"node\";s:1:\"2\";}",
+      "title": "s:8:\"MUI node\";",
+      "url": "",
+      "weight": "0"
+     }
+    ],
+    "mlids": {
+     "71": "menu_link_content:0b50d172-645d-47db-9aa7-ad06c5c48e38"
+    }
+   }
+  ],
+  [
+   "node_delete",
+   {
+    "links": {},
+    "menu_tree": [],
+    "mlids": {}
+   }
+  ]
+ ]
+}

@@ -1,0 +1,19 @@
+{#- Views UI: the options of an exposed filter (`views_ui_expose_filter_form`). The buttons and the main choices first (the exposed
+    filter's buttons, required, label, description, operator and value),
+    then the expose settings in a second group, the "More" details last. -#}
+<div class="r-expose-filter">
+  {{ form.form_description }}
+  <div class="r-expose-filter__buttons">{{ form.expose_button }}{{ form.group_button }}</div>
+  <div class="r-expose-filter__main">
+    {{ form.required }}
+    {{ form.label }}
+    {{ form.description }}
+    {{ form.operator }}
+    {{ form.value }}
+    {{ form.use_operator }}
+  </div>
+  <div class="r-expose-filter__settings">
+    {{ form|without('form_description', 'expose_button', 'group_button', 'required', 'label', 'description', 'operator', 'value', 'use_operator', 'more') }}
+  </div>
+  {{ form.more }}
+</div>

@@ -1,0 +1,39 @@
+{#- Rupal Demo: the page. A paper header with the wordmark, the language
+    switcher and the account links on top, the main navigation below it
+    (behind the "Menu" button on phones, demo.js; open without JS); the
+    banner region spans the page; content with an optional sidebar; a dark
+    green footer band. -#}
+<div class="d-site">
+  <header class="d-header" role="banner">
+    <div class="d-wrap d-header__top">
+      <div class="d-header__brand">{{ page.header }}</div>
+      {% if page.secondary_menu %}<div class="d-header__tools">{{ page.secondary_menu }}</div>{% endif %}
+    </div>
+    {% if page.primary_menu %}
+      <div class="d-header__nav">
+        <div class="d-wrap">
+          <button type="button" class="d-nav-toggle" aria-expanded="false" aria-controls="d-nav" hidden>
+            <span class="d-nav-toggle__bars" aria-hidden="true"></span>{{ 'Menu'|t }}
+          </button>
+          <nav id="d-nav" class="d-nav" aria-label="{{ 'Main'|t }}">{{ page.primary_menu }}</nav>
+        </div>
+      </div>
+    {% endif %}
+  </header>
+  {% if page.banner %}<div class="d-banner-region">{{ page.banner }}</div>{% endif %}
+  {% if page.breadcrumb %}<div class="d-wrap d-crumbs">{{ page.breadcrumb }}</div>{% endif %}
+  <div class="d-wrap d-body{% if page.sidebar %} d-body--sidebar{% endif %}">
+    <main id="main-content" class="d-main" tabindex="-1">
+      {{ page.highlighted }}
+      {{ page.content_above }}
+      {{ page.help }}
+      {{ page.content }}
+      {% if page.content_below %}<div class="d-below">{{ page.content_below }}</div>{% endif %}
+    </main>
+    {% if page.sidebar %}<aside class="d-aside" aria-label="{{ 'More to read'|t }}">{{ page.sidebar }}</aside>{% endif %}
+  </div>
+  <footer class="d-footer" role="contentinfo">
+    {% if page.footer_top %}<div class="d-wrap d-footer__top">{{ page.footer_top }}</div>{% endif %}
+    <div class="d-wrap d-footer__inner">{{ page.footer }}</div>
+  </footer>
+</div>

@@ -1,0 +1,63 @@
+{
+ "source": "core/modules/system/templates/pager.html.twig",
+ "vars": {
+  "heading_id": "pagination-heading",
+  "pagination_heading_level": "h4",
+  "items": {
+   "first": {
+    "href": "?page=0",
+    "attributes": {
+     "__attribute": {
+      "href": "x",
+      "title": "y",
+      "data-x": "1"
+     }
+    }
+   },
+   "previous": {
+    "href": "?page=1",
+    "attributes": {
+     "__attribute": {}
+    }
+   },
+   "pages": {
+    "1": {
+     "href": "?page=0",
+     "attributes": {
+      "__attribute": {}
+     }
+    },
+    "2": {
+     "href": "?page=1",
+     "attributes": {
+      "__attribute": {}
+     }
+    },
+    "3": {
+     "href": "?page=2",
+     "attributes": {
+      "__attribute": {}
+     }
+    }
+   },
+   "next": {
+    "href": "?page=3",
+    "text": "Onward",
+    "attributes": {
+     "__attribute": {}
+    }
+   },
+   "last": {
+    "href": "?page=9",
+    "attributes": {
+     "__attribute": {}
+    }
+   }
+  },
+  "current": 2,
+  "ellipses": {
+   "previous": false,
+   "next": true
+  }
+ }
+}

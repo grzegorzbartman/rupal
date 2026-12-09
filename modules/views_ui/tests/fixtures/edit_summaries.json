@@ -1,0 +1,4926 @@
+{
+    "content": {
+        "default": {
+            "categories": {
+                "title": {
+                    "title": "Title",
+                    "column": "first"
+                },
+                "format": {
+                    "title": "Format",
+                    "column": "first"
+                },
+                "filters": {
+                    "title": "Filters",
+                    "column": "first"
+                },
+                "fields": {
+                    "title": "Fields",
+                    "column": "first"
+                },
+                "pager": {
+                    "title": "Pager",
+                    "column": "second"
+                },
+                "language": {
+                    "title": "Language",
+                    "column": "second"
+                },
+                "exposed": {
+                    "title": "Exposed form",
+                    "column": "third"
+                },
+                "access": {
+                    "title": "",
+                    "column": "second"
+                },
+                "other": {
+                    "title": "Other",
+                    "column": "third"
+                }
+            },
+            "options": {
+                "display_comment": {
+                    "category": "other",
+                    "title": "Administrative comment",
+                    "value": "None",
+                    "desc": "Comment or document this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "title": {
+                    "category": "title",
+                    "title": "Title",
+                    "value": "Content",
+                    "desc": "Change the title that this display will use.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "style": {
+                    "category": "format",
+                    "title": "Format",
+                    "value": "Table",
+                    "setting": "Settings",
+                    "desc": "Change the way content is formatted.",
+                    "links": {
+                        "style_options": "Change settings for this format"
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "use_ajax": {
+                    "category": "other",
+                    "title": "Use AJAX",
+                    "value": "No",
+                    "desc": "Change whether or not this display will use AJAX.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "hide_attachment_summary": {
+                    "category": "other",
+                    "title": "Hide attachments in summary",
+                    "value": "No",
+                    "desc": "Change whether or not to display attachments when displaying a contextual filter summary.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "show_admin_links": {
+                    "category": "other",
+                    "title": "Contextual links",
+                    "value": "Hidden",
+                    "desc": "Change whether or not to display contextual links for this view.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "pager": {
+                    "category": "pager",
+                    "title": "Use pager",
+                    "value": "Full",
+                    "setting": "Paged, 50 items",
+                    "desc": "Change this display's pager setting.",
+                    "links": {
+                        "pager_options": "Change settings for this pager type."
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "use_more": {
+                    "category": "pager",
+                    "title": "More link",
+                    "value": "No",
+                    "desc": "Specify whether this display will provide a \"more\" link.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "group_by": {
+                    "category": "other",
+                    "title": "Use aggregation",
+                    "value": "No",
+                    "desc": "Allow grouping and aggregation (calculation) of fields.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "query": {
+                    "category": "other",
+                    "title": "Query settings",
+                    "value": "Settings",
+                    "desc": "Allow to set some advanced settings for the query plugin",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "access": {
+                    "category": "access",
+                    "title": "Access",
+                    "value": "Permission",
+                    "setting": "Access the Content overview page",
+                    "desc": "Specify access control type for this display.",
+                    "links": {
+                        "access_options": "Change settings for this access type."
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "cache": {
+                    "category": "other",
+                    "title": "Caching",
+                    "value": "Tag based",
+                    "setting": "Tag",
+                    "desc": "Specify caching type for this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "link_display": {
+                    "category": "pager",
+                    "title": "Link display",
+                    "value": "None",
+                    "desc": "Specify which display or custom URL this display will link to.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "exposed_form": {
+                    "category": "exposed",
+                    "title": "Exposed Form",
+                    "value": "Basic",
+                    "setting": "Settings",
+                    "desc": "Select the kind of exposed filter to use.",
+                    "links": {
+                        "exposed_form_options": "Exposed form settings for this exposed form style."
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "css_class": {
+                    "category": "other",
+                    "title": "CSS class",
+                    "value": "None",
+                    "desc": "Change the CSS class name(s) that will be added to this display.",
+                    "defaulted": false,
+                    "overridden": false
+                }
+            },
+            "handlers": {
+                "field": {
+                    "node_bulk_form": {
+                        "broken": false,
+                        "label": "Content: Node operations bulk form",
+                        "summary": "",
+                        "extra": false
+                    },
+                    "title": {
+                        "broken": false,
+                        "label": "Content: Title",
+                        "summary": "Title",
+                        "extra": false
+                    },
+                    "type": {
+                        "broken": false,
+                        "label": "Content: Content type",
+                        "summary": "Content type",
+                        "extra": false
+                    },
+                    "name": {
+                        "broken": false,
+                        "label": "User: Name",
+                        "summary": "Author",
+                        "extra": false
+                    },
+                    "status": {
+                        "broken": false,
+                        "label": "Content: Published",
+                        "summary": "Status",
+                        "extra": false
+                    },
+                    "changed": {
+                        "broken": false,
+                        "label": "Content: Changed",
+                        "summary": "Updated",
+                        "extra": false
+                    },
+                    "langcode": {
+                        "broken": false,
+                        "label": "Content: Translation language",
+                        "summary": "Language",
+                        "extra": false
+                    },
+                    "operations": {
+                        "broken": false,
+                        "label": "Content: Operations links",
+                        "summary": "Operations",
+                        "extra": false
+                    }
+                },
+                "field:defaulted": false,
+                "filter": {
+                    "title": {
+                        "broken": false,
+                        "label": "Content: Title",
+                        "summary": "exposed",
+                        "extra": false
+                    },
+                    "type": {
+                        "broken": false,
+                        "label": "Content: Content type",
+                        "summary": "exposed",
+                        "extra": false
+                    },
+                    "status": {
+                        "broken": false,
+                        "label": "Content: Published",
+                        "summary": "grouped",
+                        "extra": false
+                    },
+                    "langcode": {
+                        "broken": false,
+                        "label": "Content: Translation language",
+                        "summary": "exposed",
+                        "extra": false
+                    },
+                    "status_extra": {
+                        "broken": false,
+                        "label": "Content: Published status or admin user",
+                        "summary": "",
+                        "extra": false
+                    }
+                },
+                "filter:defaulted": false,
+                "sort:defaulted": false,
+                "header:defaulted": false,
+                "footer:defaulted": false,
+                "empty": {
+                    "area_text_custom": {
+                        "broken": false,
+                        "label": "Global: Unfiltered text",
+                        "summary": "Global: Unfiltered text",
+                        "extra": false
+                    }
+                },
+                "empty:defaulted": false,
+                "relationship": {
+                    "uid": {
+                        "broken": false,
+                        "label": "author",
+                        "summary": "",
+                        "extra": false
+                    }
+                },
+                "relationship:defaulted": false,
+                "argument:defaulted": false
+            },
+            "uses_fields": true,
+            "uses_areas": true,
+            "enabled": true,
+            "has_path": false,
+            "path": null
+        },
+        "page_1": {
+            "categories": {
+                "title": {
+                    "title": "Title",
+                    "column": "first"
+                },
+                "format": {
+                    "title": "Format",
+                    "column": "first"
+                },
+                "filters": {
+                    "title": "Filters",
+                    "column": "first"
+                },
+                "fields": {
+                    "title": "Fields",
+                    "column": "first"
+                },
+                "pager": {
+                    "title": "Pager",
+                    "column": "second"
+                },
+                "language": {
+                    "title": "Language",
+                    "column": "second"
+                },
+                "exposed": {
+                    "title": "Exposed form",
+                    "column": "third"
+                },
+                "access": {
+                    "title": "",
+                    "column": "second"
+                },
+                "other": {
+                    "title": "Other",
+                    "column": "third"
+                },
+                "page": {
+                    "title": "Page settings",
+                    "column": "second"
+                }
+            },
+            "options": {
+                "display_id": {
+                    "category": "other",
+                    "title": "Machine Name",
+                    "value": "page_1",
+                    "desc": "Change the machine name of this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "display_comment": {
+                    "category": "other",
+                    "title": "Administrative comment",
+                    "value": "None",
+                    "desc": "Comment or document this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "title": {
+                    "category": "title",
+                    "title": "Title",
+                    "value": "Content",
+                    "desc": "Change the title that this display will use.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "style": {
+                    "category": "format",
+                    "title": "Format",
+                    "value": "Table",
+                    "setting": "Settings",
+                    "desc": "Change the way content is formatted.",
+                    "links": {
+                        "style_options": "Change settings for this format"
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "use_ajax": {
+                    "category": "other",
+                    "title": "Use AJAX",
+                    "value": "No",
+                    "desc": "Change whether or not this display will use AJAX.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "hide_attachment_summary": {
+                    "category": "other",
+                    "title": "Hide attachments in summary",
+                    "value": "No",
+                    "desc": "Change whether or not to display attachments when displaying a contextual filter summary.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "show_admin_links": {
+                    "category": "other",
+                    "title": "Contextual links",
+                    "value": "Hidden",
+                    "desc": "Change whether or not to display contextual links for this view.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "pager": {
+                    "category": "pager",
+                    "title": "Use pager",
+                    "value": "Full",
+                    "setting": "Paged, 50 items",
+                    "desc": "Change this display's pager setting.",
+                    "links": {
+                        "pager_options": "Change settings for this pager type."
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "use_more": {
+                    "category": "pager",
+                    "title": "More link",
+                    "value": "No",
+                    "desc": "Specify whether this display will provide a \"more\" link.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "group_by": {
+                    "category": "other",
+                    "title": "Use aggregation",
+                    "value": "No",
+                    "desc": "Allow grouping and aggregation (calculation) of fields.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "query": {
+                    "category": "other",
+                    "title": "Query settings",
+                    "value": "Settings",
+                    "desc": "Allow to set some advanced settings for the query plugin",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "access": {
+                    "category": "access",
+                    "title": "Access",
+                    "value": "Permission",
+                    "setting": "Access the Content overview page",
+                    "desc": "Specify access control type for this display.",
+                    "links": {
+                        "access_options": "Change settings for this access type."
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "cache": {
+                    "category": "other",
+                    "title": "Caching",
+                    "value": "Tag based",
+                    "setting": "Tag",
+                    "desc": "Specify caching type for this display.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "exposed_block": {
+                    "category": "exposed",
+                    "title": "Exposed form in block",
+                    "value": "No",
+                    "desc": "Allow the exposed form to appear in a block instead of the view.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "exposed_form": {
+                    "category": "exposed",
+                    "title": "Exposed Form",
+                    "value": "Basic",
+                    "setting": "Settings",
+                    "desc": "Select the kind of exposed filter to use.",
+                    "links": {
+                        "exposed_form_options": "Exposed form settings for this exposed form style."
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "css_class": {
+                    "category": "other",
+                    "title": "CSS class",
+                    "value": "None",
+                    "desc": "Change the CSS class name(s) that will be added to this display.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "path": {
+                    "category": "page",
+                    "title": "Path",
+                    "value": "/admin/content/node",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "menu": {
+                    "category": "page",
+                    "title": "Menu",
+                    "value": "Tab: Content",
+                    "setting": "Parent menu link",
+                    "links": {
+                        "tab_options": "Change settings for the parent menu"
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "use_admin_theme": {
+                    "category": "page",
+                    "title": "Administration theme",
+                    "value": "Yes (admin path)",
+                    "desc": "Use the administration theme when rendering this display.",
+                    "defaulted": false,
+                    "overridden": false
+                }
+            },
+            "handlers": {
+                "field": {
+                    "node_bulk_form": {
+                        "broken": false,
+                        "label": "Content: Node operations bulk form",
+                        "summary": "",
+                        "extra": false
+                    },
+                    "title": {
+                        "broken": false,
+                        "label": "Content: Title",
+                        "summary": "Title",
+                        "extra": false
+                    },
+                    "type": {
+                        "broken": false,
+                        "label": "Content: Content type",
+                        "summary": "Content type",
+                        "extra": false
+                    },
+                    "name": {
+                        "broken": false,
+                        "label": "User: Name",
+                        "summary": "Author",
+                        "extra": false
+                    },
+                    "status": {
+                        "broken": false,
+                        "label": "Content: Published",
+                        "summary": "Status",
+                        "extra": false
+                    },
+                    "changed": {
+                        "broken": false,
+                        "label": "Content: Changed",
+                        "summary": "Updated",
+                        "extra": false
+                    },
+                    "langcode": {
+                        "broken": false,
+                        "label": "Content: Translation language",
+                        "summary": "Language",
+                        "extra": false
+                    },
+                    "operations": {
+                        "broken": false,
+                        "label": "Content: Operations links",
+                        "summary": "Operations",
+                        "extra": false
+                    }
+                },
+                "field:defaulted": true,
+                "filter": {
+                    "title": {
+                        "broken": false,
+                        "label": "Content: Title",
+                        "summary": "exposed",
+                        "extra": false
+                    },
+                    "type": {
+                        "broken": false,
+                        "label": "Content: Content type",
+                        "summary": "exposed",
+                        "extra": false
+                    },
+                    "status": {
+                        "broken": false,
+                        "label": "Content: Published",
+                        "summary": "grouped",
+                        "extra": false
+                    },
+                    "langcode": {
+                        "broken": false,
+                        "label": "Content: Translation language",
+                        "summary": "exposed",
+                        "extra": false
+                    },
+                    "status_extra": {
+                        "broken": false,
+                        "label": "Content: Published status or admin user",
+                        "summary": "",
+                        "extra": false
+                    }
+                },
+                "filter:defaulted": true,
+                "sort:defaulted": true,
+                "header:defaulted": true,
+                "footer:defaulted": true,
+                "empty": {
+                    "area_text_custom": {
+                        "broken": false,
+                        "label": "Global: Unfiltered text",
+                        "summary": "Global: Unfiltered text",
+                        "extra": false
+                    }
+                },
+                "empty:defaulted": true,
+                "relationship": {
+                    "uid": {
+                        "broken": false,
+                        "label": "author",
+                        "summary": "",
+                        "extra": false
+                    }
+                },
+                "relationship:defaulted": true,
+                "argument:defaulted": true
+            },
+            "uses_fields": true,
+            "uses_areas": true,
+            "enabled": true,
+            "has_path": true,
+            "path": "admin/content"
+        }
+    },
+    "files": {
+        "default": {
+            "categories": {
+                "title": {
+                    "title": "Title",
+                    "column": "first"
+                },
+                "format": {
+                    "title": "Format",
+                    "column": "first"
+                },
+                "filters": {
+                    "title": "Filters",
+                    "column": "first"
+                },
+                "fields": {
+                    "title": "Fields",
+                    "column": "first"
+                },
+                "pager": {
+                    "title": "Pager",
+                    "column": "second"
+                },
+                "language": {
+                    "title": "Language",
+                    "column": "second"
+                },
+                "exposed": {
+                    "title": "Exposed form",
+                    "column": "third"
+                },
+                "access": {
+                    "title": "",
+                    "column": "second"
+                },
+                "other": {
+                    "title": "Other",
+                    "column": "third"
+                }
+            },
+            "options": {
+                "display_comment": {
+                    "category": "other",
+                    "title": "Administrative comment",
+                    "value": "None",
+                    "desc": "Comment or document this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "title": {
+                    "category": "title",
+                    "title": "Title",
+                    "value": "Files",
+                    "desc": "Change the title that this display will use.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "style": {
+                    "category": "format",
+                    "title": "Format",
+                    "value": "Table",
+                    "setting": "Settings",
+                    "desc": "Change the way content is formatted.",
+                    "links": {
+                        "style_options": "Change settings for this format"
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "use_ajax": {
+                    "category": "other",
+                    "title": "Use AJAX",
+                    "value": "No",
+                    "desc": "Change whether or not this display will use AJAX.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "hide_attachment_summary": {
+                    "category": "other",
+                    "title": "Hide attachments in summary",
+                    "value": "No",
+                    "desc": "Change whether or not to display attachments when displaying a contextual filter summary.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "show_admin_links": {
+                    "category": "other",
+                    "title": "Contextual links",
+                    "value": "Shown",
+                    "desc": "Change whether or not to display contextual links for this view.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "pager": {
+                    "category": "pager",
+                    "title": "Use pager",
+                    "value": "Mini",
+                    "setting": "Mini pager, 50 items",
+                    "desc": "Change this display's pager setting.",
+                    "links": {
+                        "pager_options": "Change settings for this pager type."
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "use_more": {
+                    "category": "pager",
+                    "title": "More link",
+                    "value": "No",
+                    "desc": "Specify whether this display will provide a \"more\" link.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "group_by": {
+                    "category": "other",
+                    "title": "Use aggregation",
+                    "value": "Yes",
+                    "desc": "Allow grouping and aggregation (calculation) of fields.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "query": {
+                    "category": "other",
+                    "title": "Query settings",
+                    "value": "Settings",
+                    "desc": "Allow to set some advanced settings for the query plugin",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "access": {
+                    "category": "access",
+                    "title": "Access",
+                    "value": "Permission",
+                    "setting": "Access the Files overview page",
+                    "desc": "Specify access control type for this display.",
+                    "links": {
+                        "access_options": "Change settings for this access type."
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "cache": {
+                    "category": "other",
+                    "title": "Caching",
+                    "value": "Tag based",
+                    "setting": "Tag",
+                    "desc": "Specify caching type for this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "link_display": {
+                    "category": "pager",
+                    "title": "Link display",
+                    "value": "None",
+                    "desc": "Specify which display or custom URL this display will link to.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "exposed_form": {
+                    "category": "exposed",
+                    "title": "Exposed Form",
+                    "value": "Basic",
+                    "setting": "Settings",
+                    "desc": "Select the kind of exposed filter to use.",
+                    "links": {
+                        "exposed_form_options": "Exposed form settings for this exposed form style."
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "css_class": {
+                    "category": "other",
+                    "title": "CSS class",
+                    "value": "None",
+                    "desc": "Change the CSS class name(s) that will be added to this display.",
+                    "defaulted": false,
+                    "overridden": false
+                }
+            },
+            "handlers": {
+                "field": {
+                    "fid": {
+                        "broken": false,
+                        "label": "File: File ID",
+                        "summary": "Fid",
+                        "extra": false
+                    },
+                    "filename": {
+                        "broken": false,
+                        "label": "File: Filename",
+                        "summary": "Name",
+                        "extra": false
+                    },
+                    "filemime": {
+                        "broken": false,
+                        "label": "File: File MIME type",
+                        "summary": "MIME type",
+                        "extra": false
+                    },
+                    "filesize": {
+                        "broken": false,
+                        "label": "File: File size",
+                        "summary": "Size",
+                        "extra": false
+                    },
+                    "status": {
+                        "broken": false,
+                        "label": "File: Status",
+                        "summary": "Status",
+                        "extra": false
+                    },
+                    "created": {
+                        "broken": false,
+                        "label": "File: Created",
+                        "summary": "Upload date",
+                        "extra": false
+                    },
+                    "changed": {
+                        "broken": false,
+                        "label": "File: Changed",
+                        "summary": "Changed date",
+                        "extra": false
+                    },
+                    "count": {
+                        "broken": false,
+                        "label": "SUM(File Usage: Use count)",
+                        "summary": "Used in",
+                        "extra": false
+                    },
+                    "operations": {
+                        "broken": false,
+                        "label": "File: Operations links",
+                        "summary": "Operations",
+                        "extra": false
+                    }
+                },
+                "field:defaulted": false,
+                "filter": {
+                    "filename": {
+                        "broken": false,
+                        "label": "File: Filename",
+                        "summary": "exposed",
+                        "extra": false
+                    },
+                    "filemime": {
+                        "broken": false,
+                        "label": "File: File MIME type",
+                        "summary": "exposed",
+                        "extra": false
+                    },
+                    "status": {
+                        "broken": false,
+                        "label": "File: Status",
+                        "summary": "exposed",
+                        "extra": false
+                    }
+                },
+                "filter:defaulted": false,
+                "sort:defaulted": false,
+                "header:defaulted": false,
+                "footer:defaulted": false,
+                "empty": {
+                    "area_text_custom": {
+                        "broken": false,
+                        "label": "Global: Unfiltered text",
+                        "summary": "Global: Unfiltered text",
+                        "extra": false
+                    }
+                },
+                "empty:defaulted": false,
+                "relationship": {
+                    "fid": {
+                        "broken": false,
+                        "label": "File usage",
+                        "summary": "",
+                        "extra": false
+                    }
+                },
+                "relationship:defaulted": false,
+                "argument:defaulted": false
+            },
+            "uses_fields": true,
+            "uses_areas": true,
+            "enabled": true,
+            "has_path": false,
+            "path": null
+        },
+        "page_1": {
+            "categories": {
+                "title": {
+                    "title": "Title",
+                    "column": "first"
+                },
+                "format": {
+                    "title": "Format",
+                    "column": "first"
+                },
+                "filters": {
+                    "title": "Filters",
+                    "column": "first"
+                },
+                "fields": {
+                    "title": "Fields",
+                    "column": "first"
+                },
+                "pager": {
+                    "title": "Pager",
+                    "column": "second"
+                },
+                "language": {
+                    "title": "Language",
+                    "column": "second"
+                },
+                "exposed": {
+                    "title": "Exposed form",
+                    "column": "third"
+                },
+                "access": {
+                    "title": "",
+                    "column": "second"
+                },
+                "other": {
+                    "title": "Other",
+                    "column": "third"
+                },
+                "page": {
+                    "title": "Page settings",
+                    "column": "second"
+                }
+            },
+            "options": {
+                "display_id": {
+                    "category": "other",
+                    "title": "Machine Name",
+                    "value": "page_1",
+                    "desc": "Change the machine name of this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "display_comment": {
+                    "category": "other",
+                    "title": "Administrative comment",
+                    "value": "None",
+                    "desc": "Comment or document this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "title": {
+                    "category": "title",
+                    "title": "Title",
+                    "value": "Files",
+                    "desc": "Change the title that this display will use.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "style": {
+                    "category": "format",
+                    "title": "Format",
+                    "value": "Table",
+                    "setting": "Settings",
+                    "desc": "Change the way content is formatted.",
+                    "links": {
+                        "style_options": "Change settings for this format"
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "use_ajax": {
+                    "category": "other",
+                    "title": "Use AJAX",
+                    "value": "No",
+                    "desc": "Change whether or not this display will use AJAX.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "hide_attachment_summary": {
+                    "category": "other",
+                    "title": "Hide attachments in summary",
+                    "value": "No",
+                    "desc": "Change whether or not to display attachments when displaying a contextual filter summary.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "show_admin_links": {
+                    "category": "other",
+                    "title": "Contextual links",
+                    "value": "Shown",
+                    "desc": "Change whether or not to display contextual links for this view.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "pager": {
+                    "category": "pager",
+                    "title": "Use pager",
+                    "value": "Mini",
+                    "setting": "Mini pager, 50 items",
+                    "desc": "Change this display's pager setting.",
+                    "links": {
+                        "pager_options": "Change settings for this pager type."
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "use_more": {
+                    "category": "pager",
+                    "title": "More link",
+                    "value": "No",
+                    "desc": "Specify whether this display will provide a \"more\" link.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "group_by": {
+                    "category": "other",
+                    "title": "Use aggregation",
+                    "value": "Yes",
+                    "desc": "Allow grouping and aggregation (calculation) of fields.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "query": {
+                    "category": "other",
+                    "title": "Query settings",
+                    "value": "Settings",
+                    "desc": "Allow to set some advanced settings for the query plugin",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "access": {
+                    "category": "access",
+                    "title": "Access",
+                    "value": "Permission",
+                    "setting": "Access the Files overview page",
+                    "desc": "Specify access control type for this display.",
+                    "links": {
+                        "access_options": "Change settings for this access type."
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "cache": {
+                    "category": "other",
+                    "title": "Caching",
+                    "value": "Tag based",
+                    "setting": "Tag",
+                    "desc": "Specify caching type for this display.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "exposed_block": {
+                    "category": "exposed",
+                    "title": "Exposed form in block",
+                    "value": "No",
+                    "desc": "Allow the exposed form to appear in a block instead of the view.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "exposed_form": {
+                    "category": "exposed",
+                    "title": "Exposed Form",
+                    "value": "Basic",
+                    "setting": "Settings",
+                    "desc": "Select the kind of exposed filter to use.",
+                    "links": {
+                        "exposed_form_options": "Exposed form settings for this exposed form style."
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "css_class": {
+                    "category": "other",
+                    "title": "CSS class",
+                    "value": "None",
+                    "desc": "Change the CSS class name(s) that will be added to this display.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "path": {
+                    "category": "page",
+                    "title": "Path",
+                    "value": "/admin/content/files",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "menu": {
+                    "category": "page",
+                    "title": "Menu",
+                    "value": "Tab: Files",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "use_admin_theme": {
+                    "category": "page",
+                    "title": "Administration theme",
+                    "value": "Yes (admin path)",
+                    "desc": "Use the administration theme when rendering this display.",
+                    "defaulted": false,
+                    "overridden": false
+                }
+            },
+            "handlers": {
+                "field": {
+                    "fid": {
+                        "broken": false,
+                        "label": "File: File ID",
+                        "summary": "Fid",
+                        "extra": false
+                    },
+                    "filename": {
+                        "broken": false,
+                        "label": "File: Filename",
+                        "summary": "Name",
+                        "extra": false
+                    },
+                    "filemime": {
+                        "broken": false,
+                        "label": "File: File MIME type",
+                        "summary": "MIME type",
+                        "extra": false
+                    },
+                    "filesize": {
+                        "broken": false,
+                        "label": "File: File size",
+                        "summary": "Size",
+                        "extra": false
+                    },
+                    "status": {
+                        "broken": false,
+                        "label": "File: Status",
+                        "summary": "Status",
+                        "extra": false
+                    },
+                    "created": {
+                        "broken": false,
+                        "label": "File: Created",
+                        "summary": "Upload date",
+                        "extra": false
+                    },
+                    "changed": {
+                        "broken": false,
+                        "label": "File: Changed",
+                        "summary": "Changed date",
+                        "extra": false
+                    },
+                    "count": {
+                        "broken": false,
+                        "label": "SUM(File Usage: Use count)",
+                        "summary": "Used in",
+                        "extra": false
+                    },
+                    "operations": {
+                        "broken": false,
+                        "label": "File: Operations links",
+                        "summary": "Operations",
+                        "extra": false
+                    }
+                },
+                "field:defaulted": true,
+                "filter": {
+                    "filename": {
+                        "broken": false,
+                        "label": "File: Filename",
+                        "summary": "exposed",
+                        "extra": false
+                    },
+                    "filemime": {
+                        "broken": false,
+                        "label": "File: File MIME type",
+                        "summary": "exposed",
+                        "extra": false
+                    },
+                    "status": {
+                        "broken": false,
+                        "label": "File: Status",
+                        "summary": "exposed",
+                        "extra": false
+                    }
+                },
+                "filter:defaulted": true,
+                "sort:defaulted": true,
+                "header:defaulted": true,
+                "footer:defaulted": true,
+                "empty": {
+                    "area_text_custom": {
+                        "broken": false,
+                        "label": "Global: Unfiltered text",
+                        "summary": "Global: Unfiltered text",
+                        "extra": false
+                    }
+                },
+                "empty:defaulted": true,
+                "relationship": {
+                    "fid": {
+                        "broken": false,
+                        "label": "File usage",
+                        "summary": "",
+                        "extra": false
+                    }
+                },
+                "relationship:defaulted": false,
+                "argument:defaulted": true
+            },
+            "uses_fields": true,
+            "uses_areas": true,
+            "enabled": true,
+            "has_path": true,
+            "path": "admin/content/files"
+        },
+        "page_2": {
+            "categories": {
+                "title": {
+                    "title": "Title",
+                    "column": "first"
+                },
+                "format": {
+                    "title": "Format",
+                    "column": "first"
+                },
+                "filters": {
+                    "title": "Filters",
+                    "column": "first"
+                },
+                "fields": {
+                    "title": "Fields",
+                    "column": "first"
+                },
+                "pager": {
+                    "title": "Pager",
+                    "column": "second"
+                },
+                "language": {
+                    "title": "Language",
+                    "column": "second"
+                },
+                "exposed": {
+                    "title": "Exposed form",
+                    "column": "third"
+                },
+                "access": {
+                    "title": "",
+                    "column": "second"
+                },
+                "other": {
+                    "title": "Other",
+                    "column": "third"
+                },
+                "page": {
+                    "title": "Page settings",
+                    "column": "second"
+                }
+            },
+            "options": {
+                "display_id": {
+                    "category": "other",
+                    "title": "Machine Name",
+                    "value": "page_2",
+                    "desc": "Change the machine name of this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "display_comment": {
+                    "category": "other",
+                    "title": "Administrative comment",
+                    "value": "None",
+                    "desc": "Comment or document this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "title": {
+                    "category": "title",
+                    "title": "Title",
+                    "value": "File usage",
+                    "desc": "Change the title that this display will use.",
+                    "defaulted": false,
+                    "overridden": true
+                },
+                "style": {
+                    "category": "format",
+                    "title": "Format",
+                    "value": "Table",
+                    "setting": "Settings",
+                    "desc": "Change the way content is formatted.",
+                    "links": {
+                        "style_options": "Change settings for this format"
+                    },
+                    "defaulted": false,
+                    "overridden": true
+                },
+                "use_ajax": {
+                    "category": "other",
+                    "title": "Use AJAX",
+                    "value": "No",
+                    "desc": "Change whether or not this display will use AJAX.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "hide_attachment_summary": {
+                    "category": "other",
+                    "title": "Hide attachments in summary",
+                    "value": "No",
+                    "desc": "Change whether or not to display attachments when displaying a contextual filter summary.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "show_admin_links": {
+                    "category": "other",
+                    "title": "Contextual links",
+                    "value": "Shown",
+                    "desc": "Change whether or not to display contextual links for this view.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "pager": {
+                    "category": "pager",
+                    "title": "Use pager",
+                    "value": "Mini",
+                    "setting": "Mini pager, 10 items",
+                    "desc": "Change this display's pager setting.",
+                    "links": {
+                        "pager_options": "Change settings for this pager type."
+                    },
+                    "defaulted": false,
+                    "overridden": true
+                },
+                "use_more": {
+                    "category": "pager",
+                    "title": "More link",
+                    "value": "No",
+                    "desc": "Specify whether this display will provide a \"more\" link.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "group_by": {
+                    "category": "other",
+                    "title": "Use aggregation",
+                    "value": "No",
+                    "desc": "Allow grouping and aggregation (calculation) of fields.",
+                    "defaulted": false,
+                    "overridden": true
+                },
+                "query": {
+                    "category": "other",
+                    "title": "Query settings",
+                    "value": "Settings",
+                    "desc": "Allow to set some advanced settings for the query plugin",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "access": {
+                    "category": "access",
+                    "title": "Access",
+                    "value": "Permission",
+                    "setting": "Access the Files overview page",
+                    "desc": "Specify access control type for this display.",
+                    "links": {
+                        "access_options": "Change settings for this access type."
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "cache": {
+                    "category": "other",
+                    "title": "Caching",
+                    "value": "Tag based",
+                    "setting": "Tag",
+                    "desc": "Specify caching type for this display.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "exposed_block": {
+                    "category": "exposed",
+                    "title": "Exposed form in block",
+                    "value": "No",
+                    "desc": "Allow the exposed form to appear in a block instead of the view.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "exposed_form": {
+                    "category": "exposed",
+                    "title": "Exposed Form",
+                    "value": "Basic",
+                    "setting": "Settings",
+                    "desc": "Select the kind of exposed filter to use.",
+                    "links": {
+                        "exposed_form_options": "Exposed form settings for this exposed form style."
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "css_class": {
+                    "category": "other",
+                    "title": "CSS class",
+                    "value": "None",
+                    "desc": "Change the CSS class name(s) that will be added to this display.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "path": {
+                    "category": "page",
+                    "title": "Path",
+                    "value": "/admin/content/files/us…",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "menu": {
+                    "category": "page",
+                    "title": "Menu",
+                    "value": "No menu",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "use_admin_theme": {
+                    "category": "page",
+                    "title": "Administration theme",
+                    "value": "Yes (admin path)",
+                    "desc": "Use the administration theme when rendering this display.",
+                    "defaulted": false,
+                    "overridden": false
+                }
+            },
+            "handlers": {
+                "field": {
+                    "entity_label": {
+                        "broken": false,
+                        "label": "File Usage: Entity label",
+                        "summary": "Entity",
+                        "extra": false
+                    },
+                    "type": {
+                        "broken": false,
+                        "label": "File Usage: Entity type",
+                        "summary": "Entity type",
+                        "extra": false
+                    },
+                    "module": {
+                        "broken": false,
+                        "label": "File Usage: Module",
+                        "summary": "Registering module",
+                        "extra": false
+                    },
+                    "count": {
+                        "broken": false,
+                        "label": "File Usage: Use count",
+                        "summary": "Use count",
+                        "extra": false
+                    }
+                },
+                "field:defaulted": false,
+                "filter:defaulted": false,
+                "sort:defaulted": true,
+                "header:defaulted": true,
+                "footer:defaulted": true,
+                "empty:defaulted": false,
+                "relationship": {
+                    "fid": {
+                        "broken": false,
+                        "label": "File usage",
+                        "summary": "",
+                        "extra": false
+                    }
+                },
+                "relationship:defaulted": false,
+                "argument": {
+                    "fid": {
+                        "broken": false,
+                        "label": "File: File ID",
+                        "summary": "",
+                        "extra": false
+                    }
+                },
+                "argument:defaulted": false
+            },
+            "uses_fields": true,
+            "uses_areas": true,
+            "enabled": true,
+            "has_path": true,
+            "path": "admin/content/files/usage/%"
+        }
+    },
+    "promoted_content": {
+        "default": {
+            "categories": {
+                "title": {
+                    "title": "Title",
+                    "column": "first"
+                },
+                "format": {
+                    "title": "Format",
+                    "column": "first"
+                },
+                "filters": {
+                    "title": "Filters",
+                    "column": "first"
+                },
+                "fields": {
+                    "title": "Fields",
+                    "column": "first"
+                },
+                "pager": {
+                    "title": "Pager",
+                    "column": "second"
+                },
+                "language": {
+                    "title": "Language",
+                    "column": "second"
+                },
+                "exposed": {
+                    "title": "Exposed form",
+                    "column": "third"
+                },
+                "access": {
+                    "title": "",
+                    "column": "second"
+                },
+                "other": {
+                    "title": "Other",
+                    "column": "third"
+                }
+            },
+            "options": {
+                "display_comment": {
+                    "category": "other",
+                    "title": "Administrative comment",
+                    "value": "None",
+                    "desc": "Comment or document this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "title": {
+                    "category": "title",
+                    "title": "Title",
+                    "value": "None",
+                    "desc": "Change the title that this display will use.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "style": {
+                    "category": "format",
+                    "title": "Format",
+                    "value": "Unformatted list",
+                    "setting": "Settings",
+                    "desc": "Change the way content is formatted.",
+                    "links": {
+                        "style_options": "Change settings for this format"
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "row": {
+                    "category": "format",
+                    "title": "Show",
+                    "value": "Content view mode",
+                    "setting": "Teaser",
+                    "desc": "Change the way each row in the view is styled.",
+                    "links": {
+                        "row_options": "Change settings for this style"
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "use_ajax": {
+                    "category": "other",
+                    "title": "Use AJAX",
+                    "value": "No",
+                    "desc": "Change whether or not this display will use AJAX.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "hide_attachment_summary": {
+                    "category": "other",
+                    "title": "Hide attachments in summary",
+                    "value": "No",
+                    "desc": "Change whether or not to display attachments when displaying a contextual filter summary.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "show_admin_links": {
+                    "category": "other",
+                    "title": "Contextual links",
+                    "value": "Shown",
+                    "desc": "Change whether or not to display contextual links for this view.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "pager": {
+                    "category": "pager",
+                    "title": "Use pager",
+                    "value": "Full",
+                    "setting": "Paged, 10 items",
+                    "desc": "Change this display's pager setting.",
+                    "links": {
+                        "pager_options": "Change settings for this pager type."
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "use_more": {
+                    "category": "pager",
+                    "title": "More link",
+                    "value": "No",
+                    "desc": "Specify whether this display will provide a \"more\" link.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "group_by": {
+                    "category": "other",
+                    "title": "Use aggregation",
+                    "value": "No",
+                    "desc": "Allow grouping and aggregation (calculation) of fields.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "query": {
+                    "category": "other",
+                    "title": "Query settings",
+                    "value": "Settings",
+                    "desc": "Allow to set some advanced settings for the query plugin",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "access": {
+                    "category": "access",
+                    "title": "Access",
+                    "value": "Permission",
+                    "setting": "View published content",
+                    "desc": "Specify access control type for this display.",
+                    "links": {
+                        "access_options": "Change settings for this access type."
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "cache": {
+                    "category": "other",
+                    "title": "Caching",
+                    "value": "Tag based",
+                    "setting": "Tag",
+                    "desc": "Specify caching type for this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "link_display": {
+                    "category": "pager",
+                    "title": "Link display",
+                    "value": "None",
+                    "desc": "Specify which display or custom URL this display will link to.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "exposed_form": {
+                    "category": "exposed",
+                    "title": "Exposed Form",
+                    "value": "Basic",
+                    "setting": "Settings",
+                    "desc": "Select the kind of exposed filter to use.",
+                    "links": {
+                        "exposed_form_options": "Exposed form settings for this exposed form style."
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "css_class": {
+                    "category": "other",
+                    "title": "CSS class",
+                    "value": "None",
+                    "desc": "Change the CSS class name(s) that will be added to this display.",
+                    "defaulted": false,
+                    "overridden": false
+                }
+            },
+            "handlers": {
+                "field:defaulted": false,
+                "filter": {
+                    "promote": {
+                        "broken": false,
+                        "label": "Content: Promoted",
+                        "summary": "= Yes",
+                        "extra": false
+                    },
+                    "status": {
+                        "broken": false,
+                        "label": "Content: Published",
+                        "summary": "= Yes",
+                        "extra": false
+                    },
+                    "langcode": {
+                        "broken": false,
+                        "label": "Content: Translation language",
+                        "summary": "= Content language selected for page",
+                        "extra": false
+                    }
+                },
+                "filter:defaulted": false,
+                "sort": {
+                    "sticky": {
+                        "broken": false,
+                        "label": "Content: Sticky at top of lists",
+                        "summary": "desc",
+                        "extra": false
+                    },
+                    "created": {
+                        "broken": false,
+                        "label": "Content: Authored on",
+                        "summary": "desc",
+                        "extra": false
+                    }
+                },
+                "sort:defaulted": false,
+                "header:defaulted": false,
+                "footer:defaulted": false,
+                "empty": {
+                    "area_text_custom": {
+                        "broken": false,
+                        "label": "Global: Unfiltered text",
+                        "summary": "Global: Unfiltered text",
+                        "extra": false
+                    },
+                    "node_listing_empty": {
+                        "broken": false,
+                        "label": "Content: Empty Node Frontpage behavior",
+                        "summary": "Content: Empty Node Frontpage behavior",
+                        "extra": false
+                    },
+                    "title": {
+                        "broken": false,
+                        "label": "Global: Title override",
+                        "summary": "Global: Title override",
+                        "extra": false
+                    }
+                },
+                "empty:defaulted": false,
+                "relationship:defaulted": false,
+                "argument:defaulted": false
+            },
+            "uses_fields": false,
+            "uses_areas": true,
+            "enabled": true,
+            "has_path": false,
+            "path": null
+        },
+        "feed_1": {
+            "categories": {
+                "title": {
+                    "title": "Title",
+                    "column": "first"
+                },
+                "format": {
+                    "title": "Format",
+                    "column": "first"
+                },
+                "filters": {
+                    "title": "Filters",
+                    "column": "first"
+                },
+                "fields": {
+                    "title": "Fields",
+                    "column": "first"
+                },
+                "pager": {
+                    "title": "Pager",
+                    "column": "second"
+                },
+                "language": {
+                    "title": "Language",
+                    "column": "second"
+                },
+                "exposed": {
+                    "title": "Exposed form",
+                    "column": "third"
+                },
+                "access": {
+                    "title": "",
+                    "column": "second"
+                },
+                "other": {
+                    "title": "Other",
+                    "column": "third"
+                },
+                "page": {
+                    "title": "Feed settings",
+                    "column": "second"
+                }
+            },
+            "options": {
+                "display_id": {
+                    "category": "other",
+                    "title": "Machine Name",
+                    "value": "feed_1",
+                    "desc": "Change the machine name of this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "display_comment": {
+                    "category": "other",
+                    "title": "Administrative comment",
+                    "value": "None",
+                    "desc": "Comment or document this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "title": {
+                    "category": "title",
+                    "title": "Title",
+                    "value": "Using the site name",
+                    "desc": "Change the title that this display will use.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "style": {
+                    "category": "format",
+                    "title": "Format",
+                    "value": "RSS Feed",
+                    "setting": "Settings",
+                    "desc": "Change the way content is formatted.",
+                    "links": {
+                        "style_options": "Change settings for this format"
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "row": {
+                    "category": "format",
+                    "title": "Show",
+                    "value": "Content",
+                    "setting": "RSS",
+                    "desc": "Change the way each row in the view is styled.",
+                    "links": {
+                        "row_options": "Change settings for this style"
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "use_ajax": {
+                    "category": "other",
+                    "title": "Use AJAX",
+                    "value": "No",
+                    "desc": "Change whether or not this display will use AJAX.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "show_admin_links": {
+                    "category": "other",
+                    "title": "Contextual links",
+                    "value": "Shown",
+                    "desc": "Change whether or not to display contextual links for this view.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "pager": {
+                    "category": "pager",
+                    "title": "Items to display",
+                    "value": "Display a specified number of items",
+                    "setting": "10 items",
+                    "desc": "Change this display's pager setting.",
+                    "links": {
+                        "pager_options": "Change settings for this pager type."
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "use_more": {
+                    "category": "pager",
+                    "title": "More link",
+                    "value": "No",
+                    "desc": "Specify whether this display will provide a \"more\" link.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "group_by": {
+                    "category": "other",
+                    "title": "Use aggregation",
+                    "value": "No",
+                    "desc": "Allow grouping and aggregation (calculation) of fields.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "query": {
+                    "category": "other",
+                    "title": "Query settings",
+                    "value": "Settings",
+                    "desc": "Allow to set some advanced settings for the query plugin",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "access": {
+                    "category": "access",
+                    "title": "Access",
+                    "value": "Permission",
+                    "setting": "View published content",
+                    "desc": "Specify access control type for this display.",
+                    "links": {
+                        "access_options": "Change settings for this access type."
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "cache": {
+                    "category": "other",
+                    "title": "Caching",
+                    "value": "Tag based",
+                    "setting": "Tag",
+                    "desc": "Specify caching type for this display.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "link_display": {
+                    "category": "pager",
+                    "title": "Link display",
+                    "value": "None",
+                    "desc": "Specify which display or custom URL this display will link to.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "exposed_block": {
+                    "category": "exposed",
+                    "title": "Exposed form in block",
+                    "value": "No",
+                    "desc": "Allow the exposed form to appear in a block instead of the view.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "exposed_form": {
+                    "category": "exposed",
+                    "title": "Exposed Form",
+                    "value": "Basic",
+                    "setting": "Settings",
+                    "desc": "Select the kind of exposed filter to use.",
+                    "links": {
+                        "exposed_form_options": "Exposed form settings for this exposed form style."
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "css_class": {
+                    "category": "other",
+                    "title": "CSS class",
+                    "value": "None",
+                    "desc": "Change the CSS class name(s) that will be added to this display.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "path": {
+                    "category": "page",
+                    "title": "Path",
+                    "value": "/rss.xml",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "displays": {
+                    "category": "page",
+                    "title": "Attach to",
+                    "value": "Page",
+                    "defaulted": false,
+                    "overridden": false
+                }
+            },
+            "handlers": {
+                "field:defaulted": true,
+                "filter": {
+                    "promote": {
+                        "broken": false,
+                        "label": "Content: Promoted",
+                        "summary": "= Yes",
+                        "extra": false
+                    },
+                    "status": {
+                        "broken": false,
+                        "label": "Content: Published",
+                        "summary": "= Yes",
+                        "extra": false
+                    },
+                    "langcode": {
+                        "broken": false,
+                        "label": "Content: Translation language",
+                        "summary": "= Content language selected for page",
+                        "extra": false
+                    }
+                },
+                "filter:defaulted": true,
+                "sort": {
+                    "sticky": {
+                        "broken": false,
+                        "label": "Content: Sticky at top of lists",
+                        "summary": "desc",
+                        "extra": false
+                    },
+                    "created": {
+                        "broken": false,
+                        "label": "Content: Authored on",
+                        "summary": "desc",
+                        "extra": false
+                    }
+                },
+                "sort:defaulted": true,
+                "header:defaulted": true,
+                "footer:defaulted": true,
+                "empty": {
+                    "area_text_custom": {
+                        "broken": false,
+                        "label": "Global: Unfiltered text",
+                        "summary": "Global: Unfiltered text",
+                        "extra": false
+                    },
+                    "node_listing_empty": {
+                        "broken": false,
+                        "label": "Content: Empty Node Frontpage behavior",
+                        "summary": "Content: Empty Node Frontpage behavior",
+                        "extra": false
+                    },
+                    "title": {
+                        "broken": false,
+                        "label": "Global: Title override",
+                        "summary": "Global: Title override",
+                        "extra": false
+                    }
+                },
+                "empty:defaulted": true,
+                "relationship:defaulted": true,
+                "argument:defaulted": true
+            },
+            "uses_fields": false,
+            "uses_areas": true,
+            "enabled": true,
+            "has_path": true,
+            "path": "rss.xml"
+        },
+        "page_1": {
+            "categories": {
+                "title": {
+                    "title": "Title",
+                    "column": "first"
+                },
+                "format": {
+                    "title": "Format",
+                    "column": "first"
+                },
+                "filters": {
+                    "title": "Filters",
+                    "column": "first"
+                },
+                "fields": {
+                    "title": "Fields",
+                    "column": "first"
+                },
+                "pager": {
+                    "title": "Pager",
+                    "column": "second"
+                },
+                "language": {
+                    "title": "Language",
+                    "column": "second"
+                },
+                "exposed": {
+                    "title": "Exposed form",
+                    "column": "third"
+                },
+                "access": {
+                    "title": "",
+                    "column": "second"
+                },
+                "other": {
+                    "title": "Other",
+                    "column": "third"
+                },
+                "page": {
+                    "title": "Page settings",
+                    "column": "second"
+                }
+            },
+            "options": {
+                "display_id": {
+                    "category": "other",
+                    "title": "Machine Name",
+                    "value": "page_1",
+                    "desc": "Change the machine name of this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "display_comment": {
+                    "category": "other",
+                    "title": "Administrative comment",
+                    "value": "None",
+                    "desc": "Comment or document this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "title": {
+                    "category": "title",
+                    "title": "Title",
+                    "value": "None",
+                    "desc": "Change the title that this display will use.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "style": {
+                    "category": "format",
+                    "title": "Format",
+                    "value": "Unformatted list",
+                    "setting": "Settings",
+                    "desc": "Change the way content is formatted.",
+                    "links": {
+                        "style_options": "Change settings for this format"
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "row": {
+                    "category": "format",
+                    "title": "Show",
+                    "value": "Content view mode",
+                    "setting": "Teaser",
+                    "desc": "Change the way each row in the view is styled.",
+                    "links": {
+                        "row_options": "Change settings for this style"
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "use_ajax": {
+                    "category": "other",
+                    "title": "Use AJAX",
+                    "value": "No",
+                    "desc": "Change whether or not this display will use AJAX.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "hide_attachment_summary": {
+                    "category": "other",
+                    "title": "Hide attachments in summary",
+                    "value": "No",
+                    "desc": "Change whether or not to display attachments when displaying a contextual filter summary.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "show_admin_links": {
+                    "category": "other",
+                    "title": "Contextual links",
+                    "value": "Shown",
+                    "desc": "Change whether or not to display contextual links for this view.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "pager": {
+                    "category": "pager",
+                    "title": "Use pager",
+                    "value": "Full",
+                    "setting": "Paged, 10 items",
+                    "desc": "Change this display's pager setting.",
+                    "links": {
+                        "pager_options": "Change settings for this pager type."
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "use_more": {
+                    "category": "pager",
+                    "title": "More link",
+                    "value": "No",
+                    "desc": "Specify whether this display will provide a \"more\" link.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "group_by": {
+                    "category": "other",
+                    "title": "Use aggregation",
+                    "value": "No",
+                    "desc": "Allow grouping and aggregation (calculation) of fields.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "query": {
+                    "category": "other",
+                    "title": "Query settings",
+                    "value": "Settings",
+                    "desc": "Allow to set some advanced settings for the query plugin",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "access": {
+                    "category": "access",
+                    "title": "Access",
+                    "value": "Permission",
+                    "setting": "View published content",
+                    "desc": "Specify access control type for this display.",
+                    "links": {
+                        "access_options": "Change settings for this access type."
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "cache": {
+                    "category": "other",
+                    "title": "Caching",
+                    "value": "Tag based",
+                    "setting": "Tag",
+                    "desc": "Specify caching type for this display.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "exposed_block": {
+                    "category": "exposed",
+                    "title": "Exposed form in block",
+                    "value": "No",
+                    "desc": "Allow the exposed form to appear in a block instead of the view.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "exposed_form": {
+                    "category": "exposed",
+                    "title": "Exposed Form",
+                    "value": "Basic",
+                    "setting": "Settings",
+                    "desc": "Select the kind of exposed filter to use.",
+                    "links": {
+                        "exposed_form_options": "Exposed form settings for this exposed form style."
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "css_class": {
+                    "category": "other",
+                    "title": "CSS class",
+                    "value": "None",
+                    "desc": "Change the CSS class name(s) that will be added to this display.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "path": {
+                    "category": "page",
+                    "title": "Path",
+                    "value": "/node",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "menu": {
+                    "category": "page",
+                    "title": "Menu",
+                    "value": "No menu",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "use_admin_theme": {
+                    "category": "page",
+                    "title": "Administration theme",
+                    "value": "No",
+                    "desc": "Use the administration theme when rendering this display.",
+                    "defaulted": false,
+                    "overridden": false
+                }
+            },
+            "handlers": {
+                "field:defaulted": true,
+                "filter": {
+                    "promote": {
+                        "broken": false,
+                        "label": "Content: Promoted",
+                        "summary": "= Yes",
+                        "extra": false
+                    },
+                    "status": {
+                        "broken": false,
+                        "label": "Content: Published",
+                        "summary": "= Yes",
+                        "extra": false
+                    },
+                    "langcode": {
+                        "broken": false,
+                        "label": "Content: Translation language",
+                        "summary": "= Content language selected for page",
+                        "extra": false
+                    }
+                },
+                "filter:defaulted": true,
+                "sort": {
+                    "sticky": {
+                        "broken": false,
+                        "label": "Content: Sticky at top of lists",
+                        "summary": "desc",
+                        "extra": false
+                    },
+                    "created": {
+                        "broken": false,
+                        "label": "Content: Authored on",
+                        "summary": "desc",
+                        "extra": false
+                    }
+                },
+                "sort:defaulted": true,
+                "header:defaulted": true,
+                "footer:defaulted": true,
+                "empty": {
+                    "area_text_custom": {
+                        "broken": false,
+                        "label": "Global: Unfiltered text",
+                        "summary": "Global: Unfiltered text",
+                        "extra": false
+                    },
+                    "node_listing_empty": {
+                        "broken": false,
+                        "label": "Content: Empty Node Frontpage behavior",
+                        "summary": "Content: Empty Node Frontpage behavior",
+                        "extra": false
+                    },
+                    "title": {
+                        "broken": false,
+                        "label": "Global: Title override",
+                        "summary": "Global: Title override",
+                        "extra": false
+                    }
+                },
+                "empty:defaulted": true,
+                "relationship:defaulted": true,
+                "argument:defaulted": true
+            },
+            "uses_fields": false,
+            "uses_areas": true,
+            "enabled": true,
+            "has_path": true,
+            "path": "node"
+        }
+    },
+    "taxonomy_term": {
+        "default": {
+            "categories": {
+                "title": {
+                    "title": "Title",
+                    "column": "first"
+                },
+                "format": {
+                    "title": "Format",
+                    "column": "first"
+                },
+                "filters": {
+                    "title": "Filters",
+                    "column": "first"
+                },
+                "fields": {
+                    "title": "Fields",
+                    "column": "first"
+                },
+                "pager": {
+                    "title": "Pager",
+                    "column": "second"
+                },
+                "language": {
+                    "title": "Language",
+                    "column": "second"
+                },
+                "exposed": {
+                    "title": "Exposed form",
+                    "column": "third"
+                },
+                "access": {
+                    "title": "",
+                    "column": "second"
+                },
+                "other": {
+                    "title": "Other",
+                    "column": "third"
+                }
+            },
+            "options": {
+                "display_comment": {
+                    "category": "other",
+                    "title": "Administrative comment",
+                    "value": "None",
+                    "desc": "Comment or document this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "title": {
+                    "category": "title",
+                    "title": "Title",
+                    "value": "None",
+                    "desc": "Change the title that this display will use.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "style": {
+                    "category": "format",
+                    "title": "Format",
+                    "value": "Unformatted list",
+                    "setting": "Settings",
+                    "desc": "Change the way content is formatted.",
+                    "links": {
+                        "style_options": "Change settings for this format"
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "row": {
+                    "category": "format",
+                    "title": "Show",
+                    "value": "Content view mode",
+                    "setting": "Teaser",
+                    "desc": "Change the way each row in the view is styled.",
+                    "links": {
+                        "row_options": "Change settings for this style"
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "use_ajax": {
+                    "category": "other",
+                    "title": "Use AJAX",
+                    "value": "No",
+                    "desc": "Change whether or not this display will use AJAX.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "hide_attachment_summary": {
+                    "category": "other",
+                    "title": "Hide attachments in summary",
+                    "value": "No",
+                    "desc": "Change whether or not to display attachments when displaying a contextual filter summary.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "show_admin_links": {
+                    "category": "other",
+                    "title": "Contextual links",
+                    "value": "Shown",
+                    "desc": "Change whether or not to display contextual links for this view.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "pager": {
+                    "category": "pager",
+                    "title": "Use pager",
+                    "value": "Mini",
+                    "setting": "Mini pager, 10 items",
+                    "desc": "Change this display's pager setting.",
+                    "links": {
+                        "pager_options": "Change settings for this pager type."
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "use_more": {
+                    "category": "pager",
+                    "title": "More link",
+                    "value": "No",
+                    "desc": "Specify whether this display will provide a \"more\" link.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "group_by": {
+                    "category": "other",
+                    "title": "Use aggregation",
+                    "value": "No",
+                    "desc": "Allow grouping and aggregation (calculation) of fields.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "query": {
+                    "category": "other",
+                    "title": "Query settings",
+                    "value": "Settings",
+                    "desc": "Allow to set some advanced settings for the query plugin",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "access": {
+                    "category": "access",
+                    "title": "Access",
+                    "value": "Permission",
+                    "setting": "View published content",
+                    "desc": "Specify access control type for this display.",
+                    "links": {
+                        "access_options": "Change settings for this access type."
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "cache": {
+                    "category": "other",
+                    "title": "Caching",
+                    "value": "Tag based",
+                    "setting": "Tag",
+                    "desc": "Specify caching type for this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "link_display": {
+                    "category": "pager",
+                    "title": "Link display",
+                    "value": "Page",
+                    "desc": "Specify which display or custom URL this display will link to.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "exposed_form": {
+                    "category": "exposed",
+                    "title": "Exposed Form",
+                    "value": "Basic",
+                    "setting": "Settings",
+                    "desc": "Select the kind of exposed filter to use.",
+                    "links": {
+                        "exposed_form_options": "Exposed form settings for this exposed form style."
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "css_class": {
+                    "category": "other",
+                    "title": "CSS class",
+                    "value": "None",
+                    "desc": "Change the CSS class name(s) that will be added to this display.",
+                    "defaulted": false,
+                    "overridden": false
+                }
+            },
+            "handlers": {
+                "field:defaulted": false,
+                "filter": {
+                    "langcode": {
+                        "broken": false,
+                        "label": "Content: Translation language",
+                        "summary": "= Content language selected for page",
+                        "extra": false
+                    },
+                    "status": {
+                        "broken": false,
+                        "label": "Taxonomy term: Publish status",
+                        "summary": "= Yes",
+                        "extra": false
+                    }
+                },
+                "filter:defaulted": false,
+                "sort": {
+                    "sticky": {
+                        "broken": false,
+                        "label": "Taxonomy term: Sticky status",
+                        "summary": "desc",
+                        "extra": false
+                    },
+                    "created": {
+                        "broken": false,
+                        "label": "Taxonomy term: Post date",
+                        "summary": "desc",
+                        "extra": false
+                    }
+                },
+                "sort:defaulted": false,
+                "header": {
+                    "entity_taxonomy_term": {
+                        "broken": false,
+                        "label": "Global: Rendered entity - Taxonomy term",
+                        "summary": "Global: Rendered entity - Taxonomy term",
+                        "extra": false
+                    }
+                },
+                "header:defaulted": false,
+                "footer:defaulted": false,
+                "empty:defaulted": false,
+                "relationship:defaulted": false,
+                "argument": {
+                    "tid": {
+                        "broken": false,
+                        "label": "Content: Has taxonomy term ID",
+                        "summary": "",
+                        "extra": false
+                    }
+                },
+                "argument:defaulted": false
+            },
+            "uses_fields": false,
+            "uses_areas": true,
+            "enabled": true,
+            "has_path": false,
+            "path": null
+        },
+        "feed_1": {
+            "categories": {
+                "title": {
+                    "title": "Title",
+                    "column": "first"
+                },
+                "format": {
+                    "title": "Format",
+                    "column": "first"
+                },
+                "filters": {
+                    "title": "Filters",
+                    "column": "first"
+                },
+                "fields": {
+                    "title": "Fields",
+                    "column": "first"
+                },
+                "pager": {
+                    "title": "Pager",
+                    "column": "second"
+                },
+                "language": {
+                    "title": "Language",
+                    "column": "second"
+                },
+                "exposed": {
+                    "title": "Exposed form",
+                    "column": "third"
+                },
+                "access": {
+                    "title": "",
+                    "column": "second"
+                },
+                "other": {
+                    "title": "Other",
+                    "column": "third"
+                },
+                "page": {
+                    "title": "Feed settings",
+                    "column": "second"
+                }
+            },
+            "options": {
+                "display_id": {
+                    "category": "other",
+                    "title": "Machine Name",
+                    "value": "feed_1",
+                    "desc": "Change the machine name of this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "display_comment": {
+                    "category": "other",
+                    "title": "Administrative comment",
+                    "value": "None",
+                    "desc": "Comment or document this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "title": {
+                    "category": "title",
+                    "title": "Title",
+                    "value": "None",
+                    "desc": "Change the title that this display will use.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "style": {
+                    "category": "format",
+                    "title": "Format",
+                    "value": "RSS Feed",
+                    "setting": "Settings",
+                    "desc": "Change the way content is formatted.",
+                    "links": {
+                        "style_options": "Change settings for this format"
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "row": {
+                    "category": "format",
+                    "title": "Show",
+                    "value": "Content",
+                    "setting": "RSS",
+                    "desc": "Change the way each row in the view is styled.",
+                    "links": {
+                        "row_options": "Change settings for this style"
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "use_ajax": {
+                    "category": "other",
+                    "title": "Use AJAX",
+                    "value": "No",
+                    "desc": "Change whether or not this display will use AJAX.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "show_admin_links": {
+                    "category": "other",
+                    "title": "Contextual links",
+                    "value": "Shown",
+                    "desc": "Change whether or not to display contextual links for this view.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "pager": {
+                    "category": "pager",
+                    "title": "Items to display",
+                    "value": "Display a specified number of items",
+                    "setting": "10 items",
+                    "desc": "Change this display's pager setting.",
+                    "links": {
+                        "pager_options": "Change settings for this pager type."
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "use_more": {
+                    "category": "pager",
+                    "title": "More link",
+                    "value": "No",
+                    "desc": "Specify whether this display will provide a \"more\" link.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "group_by": {
+                    "category": "other",
+                    "title": "Use aggregation",
+                    "value": "No",
+                    "desc": "Allow grouping and aggregation (calculation) of fields.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "query": {
+                    "category": "other",
+                    "title": "Query settings",
+                    "value": "Settings",
+                    "desc": "Allow to set some advanced settings for the query plugin",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "access": {
+                    "category": "access",
+                    "title": "Access",
+                    "value": "Permission",
+                    "setting": "View published content",
+                    "desc": "Specify access control type for this display.",
+                    "links": {
+                        "access_options": "Change settings for this access type."
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "cache": {
+                    "category": "other",
+                    "title": "Caching",
+                    "value": "Tag based",
+                    "setting": "Tag",
+                    "desc": "Specify caching type for this display.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "link_display": {
+                    "category": "pager",
+                    "title": "Link display",
+                    "value": "Page",
+                    "desc": "Specify which display or custom URL this display will link to.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "exposed_block": {
+                    "category": "exposed",
+                    "title": "Exposed form in block",
+                    "value": "No",
+                    "desc": "Allow the exposed form to appear in a block instead of the view.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "exposed_form": {
+                    "category": "exposed",
+                    "title": "Exposed Form",
+                    "value": "Basic",
+                    "setting": "Settings",
+                    "desc": "Select the kind of exposed filter to use.",
+                    "links": {
+                        "exposed_form_options": "Exposed form settings for this exposed form style."
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "css_class": {
+                    "category": "other",
+                    "title": "CSS class",
+                    "value": "None",
+                    "desc": "Change the CSS class name(s) that will be added to this display.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "path": {
+                    "category": "page",
+                    "title": "Path",
+                    "value": "/taxonomy/term/%/feed",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "displays": {
+                    "category": "page",
+                    "title": "Attach to",
+                    "value": "Page",
+                    "defaulted": false,
+                    "overridden": false
+                }
+            },
+            "handlers": {
+                "field:defaulted": true,
+                "filter": {
+                    "langcode": {
+                        "broken": false,
+                        "label": "Content: Translation language",
+                        "summary": "= Content language selected for page",
+                        "extra": false
+                    },
+                    "status": {
+                        "broken": false,
+                        "label": "Taxonomy term: Publish status",
+                        "summary": "= Yes",
+                        "extra": false
+                    }
+                },
+                "filter:defaulted": true,
+                "sort": {
+                    "sticky": {
+                        "broken": false,
+                        "label": "Taxonomy term: Sticky status",
+                        "summary": "desc",
+                        "extra": false
+                    },
+                    "created": {
+                        "broken": false,
+                        "label": "Taxonomy term: Post date",
+                        "summary": "desc",
+                        "extra": false
+                    }
+                },
+                "sort:defaulted": true,
+                "header": {
+                    "entity_taxonomy_term": {
+                        "broken": false,
+                        "label": "Global: Rendered entity - Taxonomy term",
+                        "summary": "Global: Rendered entity - Taxonomy term",
+                        "extra": false
+                    }
+                },
+                "header:defaulted": true,
+                "footer:defaulted": true,
+                "empty:defaulted": true,
+                "relationship:defaulted": true,
+                "argument": {
+                    "tid": {
+                        "broken": false,
+                        "label": "Content: Has taxonomy term ID",
+                        "summary": "",
+                        "extra": false
+                    }
+                },
+                "argument:defaulted": true
+            },
+            "uses_fields": false,
+            "uses_areas": true,
+            "enabled": true,
+            "has_path": true,
+            "path": "taxonomy/term/%/feed"
+        },
+        "page_1": {
+            "categories": {
+                "title": {
+                    "title": "Title",
+                    "column": "first"
+                },
+                "format": {
+                    "title": "Format",
+                    "column": "first"
+                },
+                "filters": {
+                    "title": "Filters",
+                    "column": "first"
+                },
+                "fields": {
+                    "title": "Fields",
+                    "column": "first"
+                },
+                "pager": {
+                    "title": "Pager",
+                    "column": "second"
+                },
+                "language": {
+                    "title": "Language",
+                    "column": "second"
+                },
+                "exposed": {
+                    "title": "Exposed form",
+                    "column": "third"
+                },
+                "access": {
+                    "title": "",
+                    "column": "second"
+                },
+                "other": {
+                    "title": "Other",
+                    "column": "third"
+                },
+                "page": {
+                    "title": "Page settings",
+                    "column": "second"
+                }
+            },
+            "options": {
+                "display_id": {
+                    "category": "other",
+                    "title": "Machine Name",
+                    "value": "page_1",
+                    "desc": "Change the machine name of this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "display_comment": {
+                    "category": "other",
+                    "title": "Administrative comment",
+                    "value": "None",
+                    "desc": "Comment or document this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "title": {
+                    "category": "title",
+                    "title": "Title",
+                    "value": "None",
+                    "desc": "Change the title that this display will use.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "style": {
+                    "category": "format",
+                    "title": "Format",
+                    "value": "Unformatted list",
+                    "setting": "Settings",
+                    "desc": "Change the way content is formatted.",
+                    "links": {
+                        "style_options": "Change settings for this format"
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "row": {
+                    "category": "format",
+                    "title": "Show",
+                    "value": "Content view mode",
+                    "setting": "Teaser",
+                    "desc": "Change the way each row in the view is styled.",
+                    "links": {
+                        "row_options": "Change settings for this style"
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "use_ajax": {
+                    "category": "other",
+                    "title": "Use AJAX",
+                    "value": "No",
+                    "desc": "Change whether or not this display will use AJAX.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "hide_attachment_summary": {
+                    "category": "other",
+                    "title": "Hide attachments in summary",
+                    "value": "No",
+                    "desc": "Change whether or not to display attachments when displaying a contextual filter summary.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "show_admin_links": {
+                    "category": "other",
+                    "title": "Contextual links",
+                    "value": "Shown",
+                    "desc": "Change whether or not to display contextual links for this view.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "pager": {
+                    "category": "pager",
+                    "title": "Use pager",
+                    "value": "Mini",
+                    "setting": "Mini pager, 10 items",
+                    "desc": "Change this display's pager setting.",
+                    "links": {
+                        "pager_options": "Change settings for this pager type."
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "use_more": {
+                    "category": "pager",
+                    "title": "More link",
+                    "value": "No",
+                    "desc": "Specify whether this display will provide a \"more\" link.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "group_by": {
+                    "category": "other",
+                    "title": "Use aggregation",
+                    "value": "No",
+                    "desc": "Allow grouping and aggregation (calculation) of fields.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "query": {
+                    "category": "other",
+                    "title": "Query settings",
+                    "value": "Settings",
+                    "desc": "Allow to set some advanced settings for the query plugin",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "access": {
+                    "category": "access",
+                    "title": "Access",
+                    "value": "Permission",
+                    "setting": "View published content",
+                    "desc": "Specify access control type for this display.",
+                    "links": {
+                        "access_options": "Change settings for this access type."
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "cache": {
+                    "category": "other",
+                    "title": "Caching",
+                    "value": "Tag based",
+                    "setting": "Tag",
+                    "desc": "Specify caching type for this display.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "exposed_block": {
+                    "category": "exposed",
+                    "title": "Exposed form in block",
+                    "value": "No",
+                    "desc": "Allow the exposed form to appear in a block instead of the view.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "exposed_form": {
+                    "category": "exposed",
+                    "title": "Exposed Form",
+                    "value": "Basic",
+                    "setting": "Settings",
+                    "desc": "Select the kind of exposed filter to use.",
+                    "links": {
+                        "exposed_form_options": "Exposed form settings for this exposed form style."
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "css_class": {
+                    "category": "other",
+                    "title": "CSS class",
+                    "value": "None",
+                    "desc": "Change the CSS class name(s) that will be added to this display.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "path": {
+                    "category": "page",
+                    "title": "Path",
+                    "value": "/taxonomy/term/%",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "menu": {
+                    "category": "page",
+                    "title": "Menu",
+                    "value": "No menu",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "use_admin_theme": {
+                    "category": "page",
+                    "title": "Administration theme",
+                    "value": "No",
+                    "desc": "Use the administration theme when rendering this display.",
+                    "defaulted": false,
+                    "overridden": false
+                }
+            },
+            "handlers": {
+                "field:defaulted": true,
+                "filter": {
+                    "langcode": {
+                        "broken": false,
+                        "label": "Content: Translation language",
+                        "summary": "= Content language selected for page",
+                        "extra": false
+                    },
+                    "status": {
+                        "broken": false,
+                        "label": "Taxonomy term: Publish status",
+                        "summary": "= Yes",
+                        "extra": false
+                    }
+                },
+                "filter:defaulted": true,
+                "sort": {
+                    "sticky": {
+                        "broken": false,
+                        "label": "Taxonomy term: Sticky status",
+                        "summary": "desc",
+                        "extra": false
+                    },
+                    "created": {
+                        "broken": false,
+                        "label": "Taxonomy term: Post date",
+                        "summary": "desc",
+                        "extra": false
+                    }
+                },
+                "sort:defaulted": true,
+                "header": {
+                    "entity_taxonomy_term": {
+                        "broken": false,
+                        "label": "Global: Rendered entity - Taxonomy term",
+                        "summary": "Global: Rendered entity - Taxonomy term",
+                        "extra": false
+                    }
+                },
+                "header:defaulted": true,
+                "footer:defaulted": true,
+                "empty:defaulted": true,
+                "relationship:defaulted": true,
+                "argument": {
+                    "tid": {
+                        "broken": false,
+                        "label": "Content: Has taxonomy term ID",
+                        "summary": "",
+                        "extra": false
+                    }
+                },
+                "argument:defaulted": true
+            },
+            "uses_fields": false,
+            "uses_areas": true,
+            "enabled": true,
+            "has_path": true,
+            "path": "taxonomy/term/%"
+        }
+    },
+    "user_admin_people": {
+        "default": {
+            "categories": {
+                "title": {
+                    "title": "Title",
+                    "column": "first"
+                },
+                "format": {
+                    "title": "Format",
+                    "column": "first"
+                },
+                "filters": {
+                    "title": "Filters",
+                    "column": "first"
+                },
+                "fields": {
+                    "title": "Fields",
+                    "column": "first"
+                },
+                "pager": {
+                    "title": "Pager",
+                    "column": "second"
+                },
+                "language": {
+                    "title": "Language",
+                    "column": "second"
+                },
+                "exposed": {
+                    "title": "Exposed form",
+                    "column": "third"
+                },
+                "access": {
+                    "title": "",
+                    "column": "second"
+                },
+                "other": {
+                    "title": "Other",
+                    "column": "third"
+                }
+            },
+            "options": {
+                "display_comment": {
+                    "category": "other",
+                    "title": "Administrative comment",
+                    "value": "None",
+                    "desc": "Comment or document this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "title": {
+                    "category": "title",
+                    "title": "Title",
+                    "value": "People",
+                    "desc": "Change the title that this display will use.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "style": {
+                    "category": "format",
+                    "title": "Format",
+                    "value": "Table",
+                    "setting": "Settings",
+                    "desc": "Change the way content is formatted.",
+                    "links": {
+                        "style_options": "Change settings for this format"
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "use_ajax": {
+                    "category": "other",
+                    "title": "Use AJAX",
+                    "value": "No",
+                    "desc": "Change whether or not this display will use AJAX.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "hide_attachment_summary": {
+                    "category": "other",
+                    "title": "Hide attachments in summary",
+                    "value": "No",
+                    "desc": "Change whether or not to display attachments when displaying a contextual filter summary.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "show_admin_links": {
+                    "category": "other",
+                    "title": "Contextual links",
+                    "value": "Shown",
+                    "desc": "Change whether or not to display contextual links for this view.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "pager": {
+                    "category": "pager",
+                    "title": "Use pager",
+                    "value": "Full",
+                    "setting": "Paged, 50 items",
+                    "desc": "Change this display's pager setting.",
+                    "links": {
+                        "pager_options": "Change settings for this pager type."
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "use_more": {
+                    "category": "pager",
+                    "title": "More link",
+                    "value": "No",
+                    "desc": "Specify whether this display will provide a \"more\" link.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "group_by": {
+                    "category": "other",
+                    "title": "Use aggregation",
+                    "value": "No",
+                    "desc": "Allow grouping and aggregation (calculation) of fields.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "query": {
+                    "category": "other",
+                    "title": "Query settings",
+                    "value": "Settings",
+                    "desc": "Allow to set some advanced settings for the query plugin",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "access": {
+                    "category": "access",
+                    "title": "Access",
+                    "value": "Permission",
+                    "setting": "Administer users",
+                    "desc": "Specify access control type for this display.",
+                    "links": {
+                        "access_options": "Change settings for this access type."
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "cache": {
+                    "category": "other",
+                    "title": "Caching",
+                    "value": "Tag based",
+                    "setting": "Tag",
+                    "desc": "Specify caching type for this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "link_display": {
+                    "category": "pager",
+                    "title": "Link display",
+                    "value": "Page",
+                    "desc": "Specify which display or custom URL this display will link to.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "exposed_form": {
+                    "category": "exposed",
+                    "title": "Exposed Form",
+                    "value": "Basic",
+                    "setting": "Settings",
+                    "desc": "Select the kind of exposed filter to use.",
+                    "links": {
+                        "exposed_form_options": "Exposed form settings for this exposed form style."
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "css_class": {
+                    "category": "other",
+                    "title": "CSS class",
+                    "value": "None",
+                    "desc": "Change the CSS class name(s) that will be added to this display.",
+                    "defaulted": false,
+                    "overridden": false
+                }
+            },
+            "handlers": {
+                "field": {
+                    "user_bulk_form": {
+                        "broken": false,
+                        "label": "User: Bulk update",
+                        "summary": "Bulk update",
+                        "extra": false
+                    },
+                    "name": {
+                        "broken": false,
+                        "label": "User: Name",
+                        "summary": "Username",
+                        "extra": false
+                    },
+                    "status": {
+                        "broken": false,
+                        "label": "User: User status",
+                        "summary": "Status",
+                        "extra": false
+                    },
+                    "roles_target_id": {
+                        "broken": false,
+                        "label": "User: Roles",
+                        "summary": "Roles",
+                        "extra": false
+                    },
+                    "created": {
+                        "broken": false,
+                        "label": "User: Created",
+                        "summary": "Member for",
+                        "extra": false
+                    },
+                    "access": {
+                        "broken": false,
+                        "label": "User: Last access",
+                        "summary": "Last access",
+                        "extra": false
+                    },
+                    "operations": {
+                        "broken": false,
+                        "label": "User: Operations links",
+                        "summary": "Operations",
+                        "extra": false
+                    },
+                    "mail": {
+                        "broken": false,
+                        "label": "User: Email",
+                        "summary": "",
+                        "extra": false
+                    }
+                },
+                "field:defaulted": false,
+                "filter": {
+                    "combine": {
+                        "broken": false,
+                        "label": "Global: Combine fields filter",
+                        "summary": "exposed",
+                        "extra": false
+                    },
+                    "status": {
+                        "broken": false,
+                        "label": "User: User status",
+                        "summary": "grouped",
+                        "extra": false
+                    },
+                    "roles_target_id": {
+                        "broken": false,
+                        "label": "User: Roles",
+                        "summary": "exposed",
+                        "extra": false
+                    },
+                    "permission": {
+                        "broken": false,
+                        "label": "User: Permission",
+                        "summary": "exposed",
+                        "extra": false
+                    },
+                    "default_langcode": {
+                        "broken": false,
+                        "label": "User: Default translation",
+                        "summary": "= True",
+                        "extra": false
+                    },
+                    "uid_raw": {
+                        "broken": false,
+                        "label": "User: The user ID",
+                        "summary": "!= 0",
+                        "extra": false
+                    }
+                },
+                "filter:defaulted": false,
+                "sort": {
+                    "created": {
+                        "broken": false,
+                        "label": "User: Created",
+                        "summary": "desc",
+                        "extra": false
+                    }
+                },
+                "sort:defaulted": false,
+                "header:defaulted": false,
+                "footer:defaulted": false,
+                "empty": {
+                    "area_text_custom": {
+                        "broken": false,
+                        "label": "Global: Unfiltered text",
+                        "summary": "Global: Unfiltered text",
+                        "extra": false
+                    }
+                },
+                "empty:defaulted": false,
+                "relationship:defaulted": false,
+                "argument:defaulted": false
+            },
+            "uses_fields": true,
+            "uses_areas": true,
+            "enabled": true,
+            "has_path": false,
+            "path": null
+        },
+        "page_1": {
+            "categories": {
+                "title": {
+                    "title": "Title",
+                    "column": "first"
+                },
+                "format": {
+                    "title": "Format",
+                    "column": "first"
+                },
+                "filters": {
+                    "title": "Filters",
+                    "column": "first"
+                },
+                "fields": {
+                    "title": "Fields",
+                    "column": "first"
+                },
+                "pager": {
+                    "title": "Pager",
+                    "column": "second"
+                },
+                "language": {
+                    "title": "Language",
+                    "column": "second"
+                },
+                "exposed": {
+                    "title": "Exposed form",
+                    "column": "third"
+                },
+                "access": {
+                    "title": "",
+                    "column": "second"
+                },
+                "other": {
+                    "title": "Other",
+                    "column": "third"
+                },
+                "page": {
+                    "title": "Page settings",
+                    "column": "second"
+                }
+            },
+            "options": {
+                "display_id": {
+                    "category": "other",
+                    "title": "Machine Name",
+                    "value": "page_1",
+                    "desc": "Change the machine name of this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "display_comment": {
+                    "category": "other",
+                    "title": "Administrative comment",
+                    "value": "None",
+                    "desc": "Comment or document this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "title": {
+                    "category": "title",
+                    "title": "Title",
+                    "value": "People",
+                    "desc": "Change the title that this display will use.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "style": {
+                    "category": "format",
+                    "title": "Format",
+                    "value": "Table",
+                    "setting": "Settings",
+                    "desc": "Change the way content is formatted.",
+                    "links": {
+                        "style_options": "Change settings for this format"
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "use_ajax": {
+                    "category": "other",
+                    "title": "Use AJAX",
+                    "value": "No",
+                    "desc": "Change whether or not this display will use AJAX.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "hide_attachment_summary": {
+                    "category": "other",
+                    "title": "Hide attachments in summary",
+                    "value": "No",
+                    "desc": "Change whether or not to display attachments when displaying a contextual filter summary.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "show_admin_links": {
+                    "category": "other",
+                    "title": "Contextual links",
+                    "value": "Hidden",
+                    "desc": "Change whether or not to display contextual links for this view.",
+                    "defaulted": false,
+                    "overridden": true
+                },
+                "pager": {
+                    "category": "pager",
+                    "title": "Use pager",
+                    "value": "Full",
+                    "setting": "Paged, 50 items",
+                    "desc": "Change this display's pager setting.",
+                    "links": {
+                        "pager_options": "Change settings for this pager type."
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "use_more": {
+                    "category": "pager",
+                    "title": "More link",
+                    "value": "No",
+                    "desc": "Specify whether this display will provide a \"more\" link.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "group_by": {
+                    "category": "other",
+                    "title": "Use aggregation",
+                    "value": "No",
+                    "desc": "Allow grouping and aggregation (calculation) of fields.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "query": {
+                    "category": "other",
+                    "title": "Query settings",
+                    "value": "Settings",
+                    "desc": "Allow to set some advanced settings for the query plugin",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "access": {
+                    "category": "access",
+                    "title": "Access",
+                    "value": "Permission",
+                    "setting": "Administer users",
+                    "desc": "Specify access control type for this display.",
+                    "links": {
+                        "access_options": "Change settings for this access type."
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "cache": {
+                    "category": "other",
+                    "title": "Caching",
+                    "value": "Tag based",
+                    "setting": "Tag",
+                    "desc": "Specify caching type for this display.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "exposed_block": {
+                    "category": "exposed",
+                    "title": "Exposed form in block",
+                    "value": "No",
+                    "desc": "Allow the exposed form to appear in a block instead of the view.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "exposed_form": {
+                    "category": "exposed",
+                    "title": "Exposed Form",
+                    "value": "Basic",
+                    "setting": "Settings",
+                    "desc": "Select the kind of exposed filter to use.",
+                    "links": {
+                        "exposed_form_options": "Exposed form settings for this exposed form style."
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "css_class": {
+                    "category": "other",
+                    "title": "CSS class",
+                    "value": "None",
+                    "desc": "Change the CSS class name(s) that will be added to this display.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "path": {
+                    "category": "page",
+                    "title": "Path",
+                    "value": "/admin/people/list",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "menu": {
+                    "category": "page",
+                    "title": "Menu",
+                    "value": "Tab: List",
+                    "setting": "Parent menu link",
+                    "links": {
+                        "tab_options": "Change settings for the parent menu"
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "use_admin_theme": {
+                    "category": "page",
+                    "title": "Administration theme",
+                    "value": "Yes (admin path)",
+                    "desc": "Use the administration theme when rendering this display.",
+                    "defaulted": false,
+                    "overridden": false
+                }
+            },
+            "handlers": {
+                "field": {
+                    "user_bulk_form": {
+                        "broken": false,
+                        "label": "User: Bulk update",
+                        "summary": "Bulk update",
+                        "extra": false
+                    },
+                    "name": {
+                        "broken": false,
+                        "label": "User: Name",
+                        "summary": "Username",
+                        "extra": false
+                    },
+                    "status": {
+                        "broken": false,
+                        "label": "User: User status",
+                        "summary": "Status",
+                        "extra": false
+                    },
+                    "roles_target_id": {
+                        "broken": false,
+                        "label": "User: Roles",
+                        "summary": "Roles",
+                        "extra": false
+                    },
+                    "created": {
+                        "broken": false,
+                        "label": "User: Created",
+                        "summary": "Member for",
+                        "extra": false
+                    },
+                    "access": {
+                        "broken": false,
+                        "label": "User: Last access",
+                        "summary": "Last access",
+                        "extra": false
+                    },
+                    "operations": {
+                        "broken": false,
+                        "label": "User: Operations links",
+                        "summary": "Operations",
+                        "extra": false
+                    },
+                    "mail": {
+                        "broken": false,
+                        "label": "User: Email",
+                        "summary": "",
+                        "extra": false
+                    }
+                },
+                "field:defaulted": true,
+                "filter": {
+                    "combine": {
+                        "broken": false,
+                        "label": "Global: Combine fields filter",
+                        "summary": "exposed",
+                        "extra": false
+                    },
+                    "status": {
+                        "broken": false,
+                        "label": "User: User status",
+                        "summary": "grouped",
+                        "extra": false
+                    },
+                    "roles_target_id": {
+                        "broken": false,
+                        "label": "User: Roles",
+                        "summary": "exposed",
+                        "extra": false
+                    },
+                    "permission": {
+                        "broken": false,
+                        "label": "User: Permission",
+                        "summary": "exposed",
+                        "extra": false
+                    },
+                    "default_langcode": {
+                        "broken": false,
+                        "label": "User: Default translation",
+                        "summary": "= True",
+                        "extra": false
+                    },
+                    "uid_raw": {
+                        "broken": false,
+                        "label": "User: The user ID",
+                        "summary": "!= 0",
+                        "extra": false
+                    }
+                },
+                "filter:defaulted": true,
+                "sort": {
+                    "created": {
+                        "broken": false,
+                        "label": "User: Created",
+                        "summary": "desc",
+                        "extra": false
+                    }
+                },
+                "sort:defaulted": true,
+                "header:defaulted": true,
+                "footer:defaulted": true,
+                "empty": {
+                    "area_text_custom": {
+                        "broken": false,
+                        "label": "Global: Unfiltered text",
+                        "summary": "Global: Unfiltered text",
+                        "extra": false
+                    }
+                },
+                "empty:defaulted": true,
+                "relationship:defaulted": true,
+                "argument:defaulted": true
+            },
+            "uses_fields": true,
+            "uses_areas": true,
+            "enabled": true,
+            "has_path": true,
+            "path": "admin/people"
+        }
+    },
+    "block_content": {
+        "default": {
+            "categories": {
+                "title": {
+                    "title": "Title",
+                    "column": "first"
+                },
+                "format": {
+                    "title": "Format",
+                    "column": "first"
+                },
+                "filters": {
+                    "title": "Filters",
+                    "column": "first"
+                },
+                "fields": {
+                    "title": "Fields",
+                    "column": "first"
+                },
+                "pager": {
+                    "title": "Pager",
+                    "column": "second"
+                },
+                "language": {
+                    "title": "Language",
+                    "column": "second"
+                },
+                "exposed": {
+                    "title": "Exposed form",
+                    "column": "third"
+                },
+                "access": {
+                    "title": "",
+                    "column": "second"
+                },
+                "other": {
+                    "title": "Other",
+                    "column": "third"
+                }
+            },
+            "options": {
+                "display_comment": {
+                    "category": "other",
+                    "title": "Administrative comment",
+                    "value": "None",
+                    "desc": "Comment or document this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "title": {
+                    "category": "title",
+                    "title": "Title",
+                    "value": "Content blocks",
+                    "desc": "Change the title that this display will use.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "style": {
+                    "category": "format",
+                    "title": "Format",
+                    "value": "Table",
+                    "setting": "Settings",
+                    "desc": "Change the way content is formatted.",
+                    "links": {
+                        "style_options": "Change settings for this format"
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "use_ajax": {
+                    "category": "other",
+                    "title": "Use AJAX",
+                    "value": "No",
+                    "desc": "Change whether or not this display will use AJAX.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "hide_attachment_summary": {
+                    "category": "other",
+                    "title": "Hide attachments in summary",
+                    "value": "No",
+                    "desc": "Change whether or not to display attachments when displaying a contextual filter summary.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "show_admin_links": {
+                    "category": "other",
+                    "title": "Contextual links",
+                    "value": "Shown",
+                    "desc": "Change whether or not to display contextual links for this view.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "pager": {
+                    "category": "pager",
+                    "title": "Use pager",
+                    "value": "Mini",
+                    "setting": "Mini pager, 50 items",
+                    "desc": "Change this display's pager setting.",
+                    "links": {
+                        "pager_options": "Change settings for this pager type."
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "use_more": {
+                    "category": "pager",
+                    "title": "More link",
+                    "value": "No",
+                    "desc": "Specify whether this display will provide a \"more\" link.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "group_by": {
+                    "category": "other",
+                    "title": "Use aggregation",
+                    "value": "No",
+                    "desc": "Allow grouping and aggregation (calculation) of fields.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "query": {
+                    "category": "other",
+                    "title": "Query settings",
+                    "value": "Settings",
+                    "desc": "Allow to set some advanced settings for the query plugin",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "access": {
+                    "category": "access",
+                    "title": "Access",
+                    "value": "Permission",
+                    "setting": "Access the Content blocks overview page",
+                    "desc": "Specify access control type for this display.",
+                    "links": {
+                        "access_options": "Change settings for this access type."
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "cache": {
+                    "category": "other",
+                    "title": "Caching",
+                    "value": "Tag based",
+                    "setting": "Tag",
+                    "desc": "Specify caching type for this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "link_display": {
+                    "category": "pager",
+                    "title": "Link display",
+                    "value": "None",
+                    "desc": "Specify which display or custom URL this display will link to.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "exposed_form": {
+                    "category": "exposed",
+                    "title": "Exposed Form",
+                    "value": "Basic",
+                    "setting": "Settings",
+                    "desc": "Select the kind of exposed filter to use.",
+                    "links": {
+                        "exposed_form_options": "Exposed form settings for this exposed form style."
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "css_class": {
+                    "category": "other",
+                    "title": "CSS class",
+                    "value": "None",
+                    "desc": "Change the CSS class name(s) that will be added to this display.",
+                    "defaulted": false,
+                    "overridden": false
+                }
+            },
+            "handlers": {
+                "field": {
+                    "info": {
+                        "broken": false,
+                        "label": "Content block: Block description",
+                        "summary": "Block description",
+                        "extra": false
+                    },
+                    "type": {
+                        "broken": false,
+                        "label": "Content block: Block type",
+                        "summary": "Block type",
+                        "extra": false
+                    },
+                    "changed": {
+                        "broken": false,
+                        "label": "Content block: Changed",
+                        "summary": "Updated",
+                        "extra": false
+                    },
+                    "operations": {
+                        "broken": false,
+                        "label": "Content block: Operations links",
+                        "summary": "Operations",
+                        "extra": false
+                    }
+                },
+                "field:defaulted": false,
+                "filter": {
+                    "info": {
+                        "broken": false,
+                        "label": "Content block: Block description",
+                        "summary": "exposed",
+                        "extra": false
+                    },
+                    "type": {
+                        "broken": false,
+                        "label": "Content block: Block type",
+                        "summary": "exposed",
+                        "extra": false
+                    },
+                    "reusable": {
+                        "broken": false,
+                        "label": "Content block: Reusable",
+                        "summary": "= True",
+                        "extra": false
+                    }
+                },
+                "filter:defaulted": false,
+                "sort:defaulted": false,
+                "header:defaulted": false,
+                "footer:defaulted": false,
+                "empty": {
+                    "area_text_custom": {
+                        "broken": false,
+                        "label": "Global: Unfiltered text",
+                        "summary": "Global: Unfiltered text",
+                        "extra": false
+                    }
+                },
+                "empty:defaulted": false,
+                "relationship:defaulted": false,
+                "argument:defaulted": false
+            },
+            "uses_fields": true,
+            "uses_areas": true,
+            "enabled": true,
+            "has_path": false,
+            "path": null
+        },
+        "page_1": {
+            "categories": {
+                "title": {
+                    "title": "Title",
+                    "column": "first"
+                },
+                "format": {
+                    "title": "Format",
+                    "column": "first"
+                },
+                "filters": {
+                    "title": "Filters",
+                    "column": "first"
+                },
+                "fields": {
+                    "title": "Fields",
+                    "column": "first"
+                },
+                "pager": {
+                    "title": "Pager",
+                    "column": "second"
+                },
+                "language": {
+                    "title": "Language",
+                    "column": "second"
+                },
+                "exposed": {
+                    "title": "Exposed form",
+                    "column": "third"
+                },
+                "access": {
+                    "title": "",
+                    "column": "second"
+                },
+                "other": {
+                    "title": "Other",
+                    "column": "third"
+                },
+                "page": {
+                    "title": "Page settings",
+                    "column": "second"
+                }
+            },
+            "options": {
+                "display_id": {
+                    "category": "other",
+                    "title": "Machine Name",
+                    "value": "page_1",
+                    "desc": "Change the machine name of this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "display_comment": {
+                    "category": "other",
+                    "title": "Administrative comment",
+                    "value": "None",
+                    "desc": "Comment or document this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "title": {
+                    "category": "title",
+                    "title": "Title",
+                    "value": "Content blocks",
+                    "desc": "Change the title that this display will use.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "style": {
+                    "category": "format",
+                    "title": "Format",
+                    "value": "Table",
+                    "setting": "Settings",
+                    "desc": "Change the way content is formatted.",
+                    "links": {
+                        "style_options": "Change settings for this format"
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "use_ajax": {
+                    "category": "other",
+                    "title": "Use AJAX",
+                    "value": "No",
+                    "desc": "Change whether or not this display will use AJAX.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "hide_attachment_summary": {
+                    "category": "other",
+                    "title": "Hide attachments in summary",
+                    "value": "No",
+                    "desc": "Change whether or not to display attachments when displaying a contextual filter summary.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "show_admin_links": {
+                    "category": "other",
+                    "title": "Contextual links",
+                    "value": "Shown",
+                    "desc": "Change whether or not to display contextual links for this view.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "pager": {
+                    "category": "pager",
+                    "title": "Use pager",
+                    "value": "Mini",
+                    "setting": "Mini pager, 50 items",
+                    "desc": "Change this display's pager setting.",
+                    "links": {
+                        "pager_options": "Change settings for this pager type."
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "use_more": {
+                    "category": "pager",
+                    "title": "More link",
+                    "value": "No",
+                    "desc": "Specify whether this display will provide a \"more\" link.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "group_by": {
+                    "category": "other",
+                    "title": "Use aggregation",
+                    "value": "No",
+                    "desc": "Allow grouping and aggregation (calculation) of fields.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "query": {
+                    "category": "other",
+                    "title": "Query settings",
+                    "value": "Settings",
+                    "desc": "Allow to set some advanced settings for the query plugin",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "access": {
+                    "category": "access",
+                    "title": "Access",
+                    "value": "Permission",
+                    "setting": "Access the Content blocks overview page",
+                    "desc": "Specify access control type for this display.",
+                    "links": {
+                        "access_options": "Change settings for this access type."
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "cache": {
+                    "category": "other",
+                    "title": "Caching",
+                    "value": "Tag based",
+                    "setting": "Tag",
+                    "desc": "Specify caching type for this display.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "exposed_block": {
+                    "category": "exposed",
+                    "title": "Exposed form in block",
+                    "value": "No",
+                    "desc": "Allow the exposed form to appear in a block instead of the view.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "exposed_form": {
+                    "category": "exposed",
+                    "title": "Exposed Form",
+                    "value": "Basic",
+                    "setting": "Settings",
+                    "desc": "Select the kind of exposed filter to use.",
+                    "links": {
+                        "exposed_form_options": "Exposed form settings for this exposed form style."
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "css_class": {
+                    "category": "other",
+                    "title": "CSS class",
+                    "value": "None",
+                    "desc": "Change the CSS class name(s) that will be added to this display.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "path": {
+                    "category": "page",
+                    "title": "Path",
+                    "value": "/admin/content/block",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "menu": {
+                    "category": "page",
+                    "title": "Menu",
+                    "value": "Tab: Blocks",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "use_admin_theme": {
+                    "category": "page",
+                    "title": "Administration theme",
+                    "value": "Yes (admin path)",
+                    "desc": "Use the administration theme when rendering this display.",
+                    "defaulted": false,
+                    "overridden": false
+                }
+            },
+            "handlers": {
+                "field": {
+                    "info": {
+                        "broken": false,
+                        "label": "Content block: Block description",
+                        "summary": "Block description",
+                        "extra": false
+                    },
+                    "type": {
+                        "broken": false,
+                        "label": "Content block: Block type",
+                        "summary": "Block type",
+                        "extra": false
+                    },
+                    "changed": {
+                        "broken": false,
+                        "label": "Content block: Changed",
+                        "summary": "Updated",
+                        "extra": false
+                    },
+                    "operations": {
+                        "broken": false,
+                        "label": "Content block: Operations links",
+                        "summary": "Operations",
+                        "extra": false
+                    }
+                },
+                "field:defaulted": true,
+                "filter": {
+                    "info": {
+                        "broken": false,
+                        "label": "Content block: Block description",
+                        "summary": "exposed",
+                        "extra": false
+                    },
+                    "type": {
+                        "broken": false,
+                        "label": "Content block: Block type",
+                        "summary": "exposed",
+                        "extra": false
+                    },
+                    "reusable": {
+                        "broken": false,
+                        "label": "Content block: Reusable",
+                        "summary": "= True",
+                        "extra": false
+                    }
+                },
+                "filter:defaulted": true,
+                "sort:defaulted": true,
+                "header:defaulted": true,
+                "footer:defaulted": true,
+                "empty": {
+                    "area_text_custom": {
+                        "broken": false,
+                        "label": "Global: Unfiltered text",
+                        "summary": "Global: Unfiltered text",
+                        "extra": false
+                    }
+                },
+                "empty:defaulted": true,
+                "relationship:defaulted": true,
+                "argument:defaulted": true
+            },
+            "uses_fields": true,
+            "uses_areas": true,
+            "enabled": true,
+            "has_path": true,
+            "path": "admin/content/block"
+        }
+    },
+    "watchdog": {
+        "default": {
+            "categories": {
+                "title": {
+                    "title": "Title",
+                    "column": "first"
+                },
+                "format": {
+                    "title": "Format",
+                    "column": "first"
+                },
+                "filters": {
+                    "title": "Filters",
+                    "column": "first"
+                },
+                "fields": {
+                    "title": "Fields",
+                    "column": "first"
+                },
+                "pager": {
+                    "title": "Pager",
+                    "column": "second"
+                },
+                "language": {
+                    "title": "Language",
+                    "column": "second"
+                },
+                "exposed": {
+                    "title": "Exposed form",
+                    "column": "third"
+                },
+                "access": {
+                    "title": "",
+                    "column": "second"
+                },
+                "other": {
+                    "title": "Other",
+                    "column": "third"
+                }
+            },
+            "options": {
+                "display_comment": {
+                    "category": "other",
+                    "title": "Administrative comment",
+                    "value": "None",
+                    "desc": "Comment or document this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "title": {
+                    "category": "title",
+                    "title": "Title",
+                    "value": "Recent log messages",
+                    "desc": "Change the title that this display will use.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "style": {
+                    "category": "format",
+                    "title": "Format",
+                    "value": "Table",
+                    "setting": "Settings",
+                    "desc": "Change the way content is formatted.",
+                    "links": {
+                        "style_options": "Change settings for this format"
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "use_ajax": {
+                    "category": "other",
+                    "title": "Use AJAX",
+                    "value": "No",
+                    "desc": "Change whether or not this display will use AJAX.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "hide_attachment_summary": {
+                    "category": "other",
+                    "title": "Hide attachments in summary",
+                    "value": "No",
+                    "desc": "Change whether or not to display attachments when displaying a contextual filter summary.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "show_admin_links": {
+                    "category": "other",
+                    "title": "Contextual links",
+                    "value": "Shown",
+                    "desc": "Change whether or not to display contextual links for this view.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "pager": {
+                    "category": "pager",
+                    "title": "Use pager",
+                    "value": "Mini",
+                    "setting": "Mini pager, 50 items",
+                    "desc": "Change this display's pager setting.",
+                    "links": {
+                        "pager_options": "Change settings for this pager type."
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "use_more": {
+                    "category": "pager",
+                    "title": "More link",
+                    "value": "No",
+                    "desc": "Specify whether this display will provide a \"more\" link.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "group_by": {
+                    "category": "other",
+                    "title": "Use aggregation",
+                    "value": "No",
+                    "desc": "Allow grouping and aggregation (calculation) of fields.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "query": {
+                    "category": "other",
+                    "title": "Query settings",
+                    "value": "Settings",
+                    "desc": "Allow to set some advanced settings for the query plugin",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "access": {
+                    "category": "access",
+                    "title": "Access",
+                    "value": "Permission",
+                    "setting": "View site reports",
+                    "desc": "Specify access control type for this display.",
+                    "links": {
+                        "access_options": "Change settings for this access type."
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "cache": {
+                    "category": "other",
+                    "title": "Caching",
+                    "value": "None",
+                    "setting": "None",
+                    "desc": "Specify caching type for this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "link_display": {
+                    "category": "pager",
+                    "title": "Link display",
+                    "value": "None",
+                    "desc": "Specify which display or custom URL this display will link to.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "exposed_form": {
+                    "category": "exposed",
+                    "title": "Exposed Form",
+                    "value": "Basic",
+                    "setting": "Settings",
+                    "desc": "Select the kind of exposed filter to use.",
+                    "links": {
+                        "exposed_form_options": "Exposed form settings for this exposed form style."
+                    },
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "css_class": {
+                    "category": "other",
+                    "title": "CSS class",
+                    "value": "admin-dblog",
+                    "desc": "Change the CSS class name(s) that will be added to this display.",
+                    "defaulted": false,
+                    "overridden": false
+                }
+            },
+            "handlers": {
+                "field": {
+                    "nothing": {
+                        "broken": false,
+                        "label": "Icon",
+                        "summary": "",
+                        "extra": false
+                    },
+                    "wid": {
+                        "broken": false,
+                        "label": "Watchdog: WID",
+                        "summary": "WID",
+                        "extra": false
+                    },
+                    "severity": {
+                        "broken": false,
+                        "label": "Watchdog: Severity level",
+                        "summary": "Severity",
+                        "extra": false
+                    },
+                    "type": {
+                        "broken": false,
+                        "label": "Watchdog: Type",
+                        "summary": "Type",
+                        "extra": false
+                    },
+                    "timestamp": {
+                        "broken": false,
+                        "label": "Watchdog: Timestamp",
+                        "summary": "Date",
+                        "extra": false
+                    },
+                    "message": {
+                        "broken": false,
+                        "label": "Watchdog: Message",
+                        "summary": "Message",
+                        "extra": false
+                    },
+                    "name": {
+                        "broken": false,
+                        "label": "User: Name",
+                        "summary": "User",
+                        "extra": false
+                    },
+                    "link": {
+                        "broken": false,
+                        "label": "Watchdog: Operations",
+                        "summary": "Operations",
+                        "extra": false
+                    }
+                },
+                "field:defaulted": false,
+                "filter": {
+                    "type": {
+                        "broken": false,
+                        "label": "Watchdog: Type",
+                        "summary": "exposed",
+                        "extra": false
+                    },
+                    "severity": {
+                        "broken": false,
+                        "label": "Watchdog: Severity level",
+                        "summary": "exposed",
+                        "extra": false
+                    }
+                },
+                "filter:defaulted": false,
+                "sort": {
+                    "wid": {
+                        "broken": false,
+                        "label": "Watchdog: WID",
+                        "summary": "desc",
+                        "extra": false
+                    }
+                },
+                "sort:defaulted": false,
+                "header:defaulted": false,
+                "footer:defaulted": false,
+                "empty": {
+                    "area": {
+                        "broken": false,
+                        "label": "No log messages available.",
+                        "summary": "No log messages available.",
+                        "extra": false
+                    }
+                },
+                "empty:defaulted": false,
+                "relationship": {
+                    "uid": {
+                        "broken": false,
+                        "label": "User",
+                        "summary": "",
+                        "extra": false
+                    }
+                },
+                "relationship:defaulted": false,
+                "argument:defaulted": false
+            },
+            "uses_fields": true,
+            "uses_areas": true,
+            "enabled": true,
+            "has_path": false,
+            "path": null
+        },
+        "page": {
+            "categories": {
+                "title": {
+                    "title": "Title",
+                    "column": "first"
+                },
+                "format": {
+                    "title": "Format",
+                    "column": "first"
+                },
+                "filters": {
+                    "title": "Filters",
+                    "column": "first"
+                },
+                "fields": {
+                    "title": "Fields",
+                    "column": "first"
+                },
+                "pager": {
+                    "title": "Pager",
+                    "column": "second"
+                },
+                "language": {
+                    "title": "Language",
+                    "column": "second"
+                },
+                "exposed": {
+                    "title": "Exposed form",
+                    "column": "third"
+                },
+                "access": {
+                    "title": "",
+                    "column": "second"
+                },
+                "other": {
+                    "title": "Other",
+                    "column": "third"
+                },
+                "page": {
+                    "title": "Page settings",
+                    "column": "second"
+                }
+            },
+            "options": {
+                "display_id": {
+                    "category": "other",
+                    "title": "Machine Name",
+                    "value": "page",
+                    "desc": "Change the machine name of this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "display_comment": {
+                    "category": "other",
+                    "title": "Administrative comment",
+                    "value": "None",
+                    "desc": "Comment or document this display.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "title": {
+                    "category": "title",
+                    "title": "Title",
+                    "value": "Recent log messages",
+                    "desc": "Change the title that this display will use.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "style": {
+                    "category": "format",
+                    "title": "Format",
+                    "value": "Table",
+                    "setting": "Settings",
+                    "desc": "Change the way content is formatted.",
+                    "links": {
+                        "style_options": "Change settings for this format"
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "use_ajax": {
+                    "category": "other",
+                    "title": "Use AJAX",
+                    "value": "No",
+                    "desc": "Change whether or not this display will use AJAX.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "hide_attachment_summary": {
+                    "category": "other",
+                    "title": "Hide attachments in summary",
+                    "value": "No",
+                    "desc": "Change whether or not to display attachments when displaying a contextual filter summary.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "show_admin_links": {
+                    "category": "other",
+                    "title": "Contextual links",
+                    "value": "Shown",
+                    "desc": "Change whether or not to display contextual links for this view.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "pager": {
+                    "category": "pager",
+                    "title": "Use pager",
+                    "value": "Mini",
+                    "setting": "Mini pager, 50 items",
+                    "desc": "Change this display's pager setting.",
+                    "links": {
+                        "pager_options": "Change settings for this pager type."
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "use_more": {
+                    "category": "pager",
+                    "title": "More link",
+                    "value": "No",
+                    "desc": "Specify whether this display will provide a \"more\" link.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "group_by": {
+                    "category": "other",
+                    "title": "Use aggregation",
+                    "value": "No",
+                    "desc": "Allow grouping and aggregation (calculation) of fields.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "query": {
+                    "category": "other",
+                    "title": "Query settings",
+                    "value": "Settings",
+                    "desc": "Allow to set some advanced settings for the query plugin",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "access": {
+                    "category": "access",
+                    "title": "Access",
+                    "value": "Permission",
+                    "setting": "View site reports",
+                    "desc": "Specify access control type for this display.",
+                    "links": {
+                        "access_options": "Change settings for this access type."
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "cache": {
+                    "category": "other",
+                    "title": "Caching",
+                    "value": "None",
+                    "setting": "None",
+                    "desc": "Specify caching type for this display.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "exposed_block": {
+                    "category": "exposed",
+                    "title": "Exposed form in block",
+                    "value": "No",
+                    "desc": "Allow the exposed form to appear in a block instead of the view.",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "exposed_form": {
+                    "category": "exposed",
+                    "title": "Exposed Form",
+                    "value": "Basic",
+                    "setting": "Settings",
+                    "desc": "Select the kind of exposed filter to use.",
+                    "links": {
+                        "exposed_form_options": "Exposed form settings for this exposed form style."
+                    },
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "css_class": {
+                    "category": "other",
+                    "title": "CSS class",
+                    "value": "admin-dblog",
+                    "desc": "Change the CSS class name(s) that will be added to this display.",
+                    "defaulted": true,
+                    "overridden": false
+                },
+                "path": {
+                    "category": "page",
+                    "title": "Path",
+                    "value": "/admin/reports/dblog",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "menu": {
+                    "category": "page",
+                    "title": "Menu",
+                    "value": "No menu",
+                    "defaulted": false,
+                    "overridden": false
+                },
+                "use_admin_theme": {
+                    "category": "page",
+                    "title": "Administration theme",
+                    "value": "Yes (admin path)",
+                    "desc": "Use the administration theme when rendering this display.",
+                    "defaulted": false,
+                    "overridden": false
+                }
+            },
+            "handlers": {
+                "field": {
+                    "nothing": {
+                        "broken": false,
+                        "label": "Icon",
+                        "summary": "",
+                        "extra": false
+                    },
+                    "wid": {
+                        "broken": false,
+                        "label": "Watchdog: WID",
+                        "summary": "WID",
+                        "extra": false
+                    },
+                    "severity": {
+                        "broken": false,
+                        "label": "Watchdog: Severity level",
+                        "summary": "Severity",
+                        "extra": false
+                    },
+                    "type": {
+                        "broken": false,
+                        "label": "Watchdog: Type",
+                        "summary": "Type",
+                        "extra": false
+                    },
+                    "timestamp": {
+                        "broken": false,
+                        "label": "Watchdog: Timestamp",
+                        "summary": "Date",
+                        "extra": false
+                    },
+                    "message": {
+                        "broken": false,
+                        "label": "Watchdog: Message",
+                        "summary": "Message",
+                        "extra": false
+                    },
+                    "name": {
+                        "broken": false,
+                        "label": "User: Name",
+                        "summary": "User",
+                        "extra": false
+                    },
+                    "link": {
+                        "broken": false,
+                        "label": "Watchdog: Operations",
+                        "summary": "Operations",
+                        "extra": false
+                    }
+                },
+                "field:defaulted": true,
+                "filter": {
+                    "type": {
+                        "broken": false,
+                        "label": "Watchdog: Type",
+                        "summary": "exposed",
+                        "extra": false
+                    },
+                    "severity": {
+                        "broken": false,
+                        "label": "Watchdog: Severity level",
+                        "summary": "exposed",
+                        "extra": false
+                    }
+                },
+                "filter:defaulted": true,
+                "sort": {
+                    "wid": {
+                        "broken": false,
+                        "label": "Watchdog: WID",
+                        "summary": "desc",
+                        "extra": false
+                    }
+                },
+                "sort:defaulted": true,
+                "header:defaulted": true,
+                "footer:defaulted": true,
+                "empty": {
+                    "area": {
+                        "broken": false,
+                        "label": "No log messages available.",
+                        "summary": "No log messages available.",
+                        "extra": false
+                    }
+                },
+                "empty:defaulted": true,
+                "relationship": {
+                    "uid": {
+                        "broken": false,
+                        "label": "User",
+                        "summary": "",
+                        "extra": false
+                    }
+                },
+                "relationship:defaulted": true,
+                "argument:defaulted": true
+            },
+            "uses_fields": true,
+            "uses_areas": true,
+            "enabled": true,
+            "has_path": true,
+            "path": "admin/reports/dblog"
+        }
+    }
+}

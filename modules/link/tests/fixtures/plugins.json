@@ -1,0 +1,61 @@
+{
+    "field_type": {
+        "link": {
+            "provider": "link",
+            "label": "Link",
+            "description": "A URL or internal path, with optional link text",
+            "category": "general",
+            "default_widget": "link_default",
+            "default_formatter": "link",
+            "no_ui": false
+        }
+    },
+    "field_widget": {
+        "link_default": {
+            "provider": "link",
+            "label": "Link",
+            "field_types": [
+                "link"
+            ],
+            "multiple_values": false
+        }
+    },
+    "field_formatter": {
+        "link": {
+            "provider": "link",
+            "label": "Link",
+            "field_types": [
+                "link"
+            ]
+        },
+        "link_separate": {
+            "provider": "link",
+            "label": "Separate link text and URL",
+            "field_types": [
+                "link"
+            ]
+        }
+    },
+    "constraint": {
+        "LinkAccess": {
+            "provider": "link",
+            "label": "Link URI can be accessed by the user."
+        },
+        "LinkExternalProtocols": {
+            "provider": "link",
+            "label": "No dangerous external protocols"
+        },
+        "LinkNotExistingInternal": {
+            "provider": "link",
+            "label": "No broken internal links"
+        },
+        "LinkTitleRequired": {
+            "provider": "link",
+            "label": "A link title was entered if a URL was entered."
+        },
+        "LinkType": {
+            "provider": "link",
+            "label": "Link data valid for link type."
+        }
+    }
+}

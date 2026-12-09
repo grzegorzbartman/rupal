@@ -1,0 +1,21 @@
+# Rupal's default robots.txt (served when the site root has no robots.txt
+# file). Put a robots.txt file into the site root to
+# replace it.
+
+User-agent: *
+# Pages of the administration, the account forms and search results.
+Disallow: /admin/
+Disallow: /batch
+Disallow: /node/add
+Disallow: /search/
+Disallow: /user/login
+Disallow: /user/logout
+Disallow: /user/password
+Disallow: /user/register
+# The same paths without clean URLs.
+Disallow: /index.php/admin/
+Disallow: /index.php/node/add
+Disallow: /index.php/search/
+Disallow: /index.php/user/
+# Never block the assets of the page.
+Allow: /rupal/

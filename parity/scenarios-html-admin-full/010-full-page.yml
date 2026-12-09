@@ -1,0 +1,41 @@
+# Full-page parity of logged-in admin pages:
+# the whole HTML document, not only <main>. Run with
+# scripts/parity-html-admin.sh (real login form on both sites; the harness
+# logs out with the logout confirm form). Masks: tokens, form build IDs,
+# BigPipe placeholder tokens, random ID suffixes (crates/rupal-parity).
+name: full-page-admin
+user: admin
+requests:
+  - GET /admin/content
+  - GET /node/add/article
+  - GET /node/1/edit
+  - GET /node/1
+  - GET /admin/structure/types
+  - GET /admin/structure/types/manage/article/fields
+  - GET /admin/structure/block
+  - GET /admin/structure/menu/manage/main
+  - GET /user/1
+# The user_admin_people view.
+  - GET /admin/people
+  - GET /admin/people?user=adm&status=1&role=administrator&permission=administer+nodes
+# All other admin pages of scripts/screenshots.js (the user picture help
+# needs Rupal started with RUPAL_UPLOAD_MAX_FILESIZE=100M
+# RUPAL_POST_MAX_SIZE=100M, the reference site's php.ini).
+  - GET /user/1/edit
+  - GET /admin/structure/types/manage/article/form-display
+  - GET /node/1/delete
+  - GET /admin/structure
+  - GET /admin/structure/types/add
+  - GET /admin/structure/types/manage/article/display
+  - GET /admin/structure/block/library/default_admin
+  - GET /admin/structure/menu
+  - GET /admin/people/create
+  - GET /admin/config
+# The module list and the uninstall list.
+  - GET /admin/modules
+  - GET /admin/modules/uninstall
+# Gap (Rupal answers 501: the dblog UI is not ported): /admin/reports/dblog.
+# Its screenshot differs.
+# The Views UI list (views_ui): enabled and disabled views,
+# displays with links, operations with CSRF tokens (masked).
+  - GET /admin/structure/views

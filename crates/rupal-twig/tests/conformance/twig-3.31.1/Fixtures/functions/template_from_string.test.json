@@ -1,0 +1,14 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "name": "Fabien",
+                "template": "Hello {{ name }}"
+            },
+            "config": {},
+            "objects": [],
+            "skip": null
+        }
+    ]
+}

@@ -1,0 +1,101 @@
+{
+ "config": {},
+ "key_value": {
+  "migrate_last_imported": {
+   "rmt_articles": "<time>"
+  }
+ },
+ "rows": {
+  "migrate_message_rmt_articles": {
+   "added": [
+    {
+     "level": 1,
+     "message": "'promote' value is '0'",
+     "msgid": 12,
+     "source_ids_hash": "324e70ed1aba303537c151965741d7e74bde19afc92b4fe59c1987477c4d84e6"
+    },
+    {
+     "level": 1,
+     "message": "'promote' value is '0'",
+     "msgid": 14,
+     "source_ids_hash": "ec54d22c21a137976ed7ca1adf800639d4a09c7c92b305f9bc8f762fe482455a"
+    },
+    {
+     "level": 1,
+     "message": "'promote' value is '0'",
+     "msgid": 8,
+     "source_ids_hash": "dbd31f81d012b673e5aadfecdbb1b89b2da0006d82f2bc9ddeeea36e26ca3c13"
+    },
+    {
+     "level": 1,
+     "message": "'promote' value is '0'",
+     "msgid": 9,
+     "source_ids_hash": "5c5f03f77b37162ac596f3efc936555cac774c3ab3895fe41dd647d4bc2629bd"
+    },
+    {
+     "level": 1,
+     "message": "rmt_articles:sticky:extract: Array index missing, extraction failed for '[\n  'other' => 1,\n]'. Consider adding a `default` key to the configuration.",
+     "msgid": 13,
+     "source_ids_hash": "324e70ed1aba303537c151965741d7e74bde19afc92b4fe59c1987477c4d84e6"
+    },
+    {
+     "level": 4,
+     "message": "rmt_articles:status: No static mapping found for ''archived'' and no default value provided for destination 'status'.",
+     "msgid": 11,
+     "source_ids_hash": "cc8be81e1d86880f7d3e13a278e386b8c9563fa212e4009de5b4904515835707"
+    },
+    {
+     "level": 4,
+     "message": "rmt_articles:title: Article without a title.",
+     "msgid": 10,
+     "source_ids_hash": "7efea5d7c90f14c9f9551f47d6fc7b2d1c677c140807ecdbbe25f51577f93ef7"
+    }
+   ],
+   "removed": [
+    {
+     "level": 1,
+     "message": "'promote' value is '0'",
+     "msgid": 1,
+     "source_ids_hash": "dbd31f81d012b673e5aadfecdbb1b89b2da0006d82f2bc9ddeeea36e26ca3c13"
+    },
+    {
+     "level": 1,
+     "message": "'promote' value is '0'",
+     "msgid": 2,
+     "source_ids_hash": "5c5f03f77b37162ac596f3efc936555cac774c3ab3895fe41dd647d4bc2629bd"
+    },
+    {
+     "level": 1,
+     "message": "'promote' value is '0'",
+     "msgid": 5,
+     "source_ids_hash": "324e70ed1aba303537c151965741d7e74bde19afc92b4fe59c1987477c4d84e6"
+    },
+    {
+     "level": 1,
+     "message": "'promote' value is '0'",
+     "msgid": 7,
+     "source_ids_hash": "ec54d22c21a137976ed7ca1adf800639d4a09c7c92b305f9bc8f762fe482455a"
+    },
+    {
+     "level": 1,
+     "message": "rmt_articles:sticky:extract: Array index missing, extraction failed for '[\n  'other' => 1,\n]'. Consider adding a `default` key to the configuration.",
+     "msgid": 6,
+     "source_ids_hash": "324e70ed1aba303537c151965741d7e74bde19afc92b4fe59c1987477c4d84e6"
+    },
+    {
+     "level": 4,
+     "message": "rmt_articles:status: No static mapping found for ''archived'' and no default value provided for destination 'status'.",
+     "msgid": 4,
+     "source_ids_hash": "cc8be81e1d86880f7d3e13a278e386b8c9563fa212e4009de5b4904515835707"
+    },
+    {
+     "level": 4,
+     "message": "rmt_articles:title: Article without a title.",
+     "msgid": 3,
+     "source_ids_hash": "7efea5d7c90f14c9f9551f47d6fc7b2d1c677c140807ecdbbe25f51577f93ef7"
+    }
+   ]
+  }
+ },
+ "tables": {}
+}

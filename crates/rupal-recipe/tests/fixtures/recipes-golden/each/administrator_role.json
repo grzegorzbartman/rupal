@@ -1,0 +1,98 @@
+{
+ "config_added": {
+  "system.action.user_add_role_action.administrator": "a:10:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:2:{s:6:\"config\";a:1:{i:0;s:23:\"user.role.administrator\";}s:6:\"module\";a:1:{i:0;s:4:\"user\";}}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"yUzlm1Umj7nSahRzVLlimnFGUJXoDhBMBB8GcFR95zY\";}s:2:\"id\";s:34:\"user_add_role_action.administrator\";s:5:\"label\";s:50:\"Add the Administrator role to the selected user(s)\";s:4:\"type\";s:4:\"user\";s:6:\"plugin\";s:20:\"user_add_role_action\";s:13:\"configuration\";a:1:{s:3:\"rid\";s:13:\"administrator\";}}",
+  "system.action.user_remove_role_action.administrator": "a:10:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:2:{s:6:\"config\";a:1:{i:0;s:23:\"user.role.administrator\";}s:6:\"module\";a:1:{i:0;s:4:\"user\";}}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"1nywZNyhS4YWdPZchmkxYyRNkW7ADE97EA3uk46Deu4\";}s:2:\"id\";s:37:\"user_remove_role_action.administrator\";s:5:\"label\";s:55:\"Remove the Administrator role from the selected user(s)\";s:4:\"type\";s:4:\"user\";s:6:\"plugin\";s:23:\"user_remove_role_action\";s:13:\"configuration\";a:1:{s:3:\"rid\";s:13:\"administrator\";}}",
+  "user.role.administrator": "a:10:{s:4:\"uuid\";s:36:\"<uuid>\";s:8:\"langcode\";s:2:\"en\";s:6:\"status\";b:1;s:12:\"dependencies\";a:0:{}s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"OeKGIkmZA_c-t6QLH81WNQx8gDCc1MRmxaTuQgxBByU\";}s:2:\"id\";s:13:\"administrator\";s:5:\"label\";s:13:\"Administrator\";s:6:\"weight\";i:3;s:8:\"is_admin\";b:1;s:11:\"permissions\";a:0:{}}"
+ },
+ "config_changed": {},
+ "config_removed": [],
+ "content_rows": {},
+ "key_value": {
+  "config.checkpoint.#0": {
+   "system.action.user_add_role_action.administrator": false,
+   "system.action.user_remove_role_action.administrator": false,
+   "user.role.administrator": false
+  },
+  "config.entity.key_store.action": {
+   "uuid:<[\"system.action.user_add_role_action.administrator\"]>": [
+    "system.action.user_add_role_action.administrator"
+   ],
+   "uuid:<[\"system.action.user_remove_role_action.administrator\"]>": [
+    "system.action.user_remove_role_action.administrator"
+   ]
+  },
+  "config.entity.key_store.user_role": {
+   "uuid:<[\"user.role.administrator\"]>": [
+    "user.role.administrator"
+   ]
+  },
+  "state": {
+   "config.checkpoints": {
+    "#0": {
+     "__class": "Drupal\\Core\\Config\\Checkpoint\\Checkpoint",
+     "id": "#0",
+     "label": "Backup before the 'Administrator role' recipe.",
+     "parent": null,
+     "timestamp": "<time>"
+    }
+   }
+  }
+ },
+ "menu_tree_added": [],
+ "menu_tree_removed": [],
+ "menu_tree_rows": {},
+ "runtime_counts": {
+  "cache_bootstrap": [
+   null,
+   5
+  ],
+  "cache_config": [
+   null,
+   9
+  ],
+  "cache_container": [
+   null,
+   1
+  ],
+  "cache_default": [
+   null,
+   3
+  ],
+  "cache_discovery": [
+   null,
+   5
+  ],
+  "cachetags": [
+   null,
+   2
+  ],
+  "menu_tree": [
+   41,
+   41
+  ],
+  "router": [
+   176,
+   176
+  ],
+  "semaphore": [
+   null,
+   0
+  ],
+  "watchdog": [
+   15,
+   15
+  ]
+ },
+ "runtime_key_value": {
+  "hook_data": [
+   "preprocess_for_suggestions",
+   "theme_hook_list"
+  ],
+  "state": [
+   "twig_extension_hash_prefix"
+  ]
+ },
+ "tables_added": {},
+ "tables_changed": {},
+ "tables_removed": []
+}

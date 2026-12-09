@@ -1,0 +1,9 @@
+{#- Rupal Front: a taxonomy term (its page shows the description above the
+    list of its content). -#}
+{% set body = content|render %}
+<div{{ attributes.addClass('r-term', 'r-term--' ~ view_mode|default('full')|clean_class) }}>
+  {{ title_prefix }}
+  {% if name and not page %}<h2{{ title_attributes.addClass('r-term__name') }}><a href="{{ url }}">{{ name }}</a></h2>{% endif %}
+  {{ title_suffix }}
+  {% if body|trim %}<div{{ content_attributes.addClass('r-term__content') }}>{{ body }}</div>{% endif %}
+</div>

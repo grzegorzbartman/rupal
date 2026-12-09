@@ -1,0 +1,21 @@
+_meta:
+  version: '1.0'
+  entity_type: 'taxonomy_term'
+  uuid: '2580be8e-b400-5f80-ae43-bdfeb50c23ea'
+  bundle: 'tags'
+  default_langcode: 'en'
+default:
+  name:
+    -
+      value: 'Vegetarian'
+  weight:
+    -
+      value: 0
+  status:
+    -
+      value: true
+translations:
+  es:
+    name:
+      -
+        value: 'Vegetariano'

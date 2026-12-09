@@ -1,0 +1,35 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "html": {
+                    "__markup": " <br /> "
+                },
+                "safe_everywhere": {
+                    "__markup": "<br />"
+                }
+            },
+            "config": {
+                "autoescape": "html"
+            },
+            "objects": [],
+            "skip": null
+        },
+        {
+            "data": {
+                "html": {
+                    "__markup": " <br /> "
+                },
+                "safe_everywhere": {
+                    "__markup": "<br />"
+                }
+            },
+            "config": {
+                "autoescape": "js"
+            },
+            "objects": [],
+            "skip": null
+        }
+    ]
+}

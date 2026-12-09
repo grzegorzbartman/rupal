@@ -1,0 +1,3932 @@
+{
+    "driver": "pgsql",
+    "config": {
+        "field.storage.block_content.body": {
+            "uuid": "de612b65-0ee9-4a69-8a7f-020520c59c31",
+            "langcode": "en",
+            "status": true,
+            "dependencies": {
+                "module": [
+                    "block_content",
+                    "text"
+                ]
+            },
+            "_core": {
+                "default_config_hash": "2WZSsjjllV5cVYJdmJ5ry7mMzjnILAowkJEeUymFslU"
+            },
+            "id": "block_content.body",
+            "field_name": "body",
+            "entity_type": "block_content",
+            "type": "text_long",
+            "settings": [],
+            "module": "text",
+            "locked": false,
+            "cardinality": 1,
+            "translatable": true,
+            "indexes": [],
+            "persist_with_no_fields": true,
+            "custom_storage": false
+        },
+        "field.storage.user.user_picture": {
+            "uuid": "677dab18-d51b-4249-a959-e0849f9a1525",
+            "langcode": "en",
+            "status": true,
+            "dependencies": {
+                "module": [
+                    "file",
+                    "image",
+                    "user"
+                ]
+            },
+            "_core": {
+                "default_config_hash": "0q8-mw8y-Ls5I578sIPQFLp4ljpH7WvVYpzY-I9O-8E"
+            },
+            "id": "user.user_picture",
+            "field_name": "user_picture",
+            "entity_type": "user",
+            "type": "image",
+            "settings": {
+                "target_type": "file",
+                "display_field": false,
+                "display_default": false,
+                "uri_scheme": "public",
+                "default_image": {
+                    "uuid": null,
+                    "alt": "",
+                    "title": "",
+                    "width": null,
+                    "height": null
+                }
+            },
+            "module": "image",
+            "locked": false,
+            "cardinality": 1,
+            "translatable": true,
+            "indexes": {
+                "target_id": [
+                    "target_id"
+                ]
+            },
+            "persist_with_no_fields": false,
+            "custom_storage": false
+        },
+        "field.field.block_content.basic.body": {
+            "uuid": "e83f8112-42cf-46c0-8682-689aee473dd4",
+            "langcode": "en",
+            "status": true,
+            "dependencies": {
+                "config": [
+                    "block_content.type.basic",
+                    "field.storage.block_content.body"
+                ],
+                "module": [
+                    "text"
+                ]
+            },
+            "_core": {
+                "default_config_hash": "EMr_qVrI5RWwhnTUxZkHqQEZhDT3UfcwmFfobpxgkbk"
+            },
+            "id": "block_content.basic.body",
+            "field_name": "body",
+            "entity_type": "block_content",
+            "bundle": "basic",
+            "label": "Body",
+            "description": "",
+            "required": false,
+            "translatable": true,
+            "default_value": [],
+            "default_value_callback": "",
+            "settings": {
+                "allowed_formats": []
+            },
+            "field_type": "text_long"
+        },
+        "field.field.user.user.user_picture": {
+            "uuid": "6f34d227-9270-48e7-81fc-6b392ede5b50",
+            "langcode": "en",
+            "status": true,
+            "dependencies": {
+                "config": [
+                    "field.storage.user.user_picture"
+                ],
+                "module": [
+                    "image",
+                    "user"
+                ]
+            },
+            "_core": {
+                "default_config_hash": "TE3gYVzd6g0deXqUl8SEu2azHwVG-SdXm3kwbrz0kHw"
+            },
+            "id": "user.user.user_picture",
+            "field_name": "user_picture",
+            "entity_type": "user",
+            "bundle": "user",
+            "label": "Picture",
+            "description": "Your virtual face or picture.",
+            "required": false,
+            "translatable": true,
+            "default_value": [],
+            "default_value_callback": "",
+            "settings": {
+                "handler": "default:file",
+                "handler_settings": [],
+                "file_directory": "pictures/[date:custom:Y]-[date:custom:m]",
+                "file_extensions": "png gif jpg jpeg webp",
+                "max_filesize": "",
+                "max_resolution": "",
+                "min_resolution": "",
+                "alt_field": false,
+                "alt_field_required": false,
+                "title_field": false,
+                "title_field_required": false,
+                "default_image": {
+                    "uuid": null,
+                    "alt": "",
+                    "title": "",
+                    "width": null,
+                    "height": null
+                }
+            },
+            "field_type": "image"
+        }
+    },
+    "entity_types": [
+        {
+            "id": "block_content",
+            "bundles": [
+                {
+                    "bundle": "basic",
+                    "fields": [
+                        {
+                            "name": "id",
+                            "kind": "BaseFieldDefinition",
+                            "type": "integer",
+                            "label": "Content block ID",
+                            "description": "The content block ID.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": true,
+                            "target_bundle": null,
+                            "settings": {
+                                "unsigned": true,
+                                "size": "normal",
+                                "min": "",
+                                "max": "",
+                                "prefix": "",
+                                "suffix": ""
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "block_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "block_content-id",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "unsigned": true,
+                                    "size": "normal",
+                                    "min": "",
+                                    "max": "",
+                                    "prefix": "",
+                                    "suffix": ""
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int",
+                                            "unsigned": true,
+                                            "size": "normal"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "uuid",
+                            "kind": "BaseFieldDefinition",
+                            "type": "uuid",
+                            "label": "UUID",
+                            "description": "The content block UUID.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": true,
+                            "target_bundle": null,
+                            "settings": {
+                                "max_length": 128,
+                                "is_ascii": true,
+                                "case_sensitive": false
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "block_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "block_content-uuid",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "max_length": 128,
+                                    "is_ascii": true,
+                                    "case_sensitive": false
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "varchar_ascii",
+                                            "length": 128,
+                                            "binary": false
+                                        }
+                                    },
+                                    "unique keys": {
+                                        "value": [
+                                            "value"
+                                        ]
+                                    },
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "revision_id",
+                            "kind": "BaseFieldDefinition",
+                            "type": "integer",
+                            "label": "Revision ID",
+                            "description": "The revision ID.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": true,
+                            "target_bundle": null,
+                            "settings": {
+                                "unsigned": true,
+                                "size": "normal",
+                                "min": "",
+                                "max": "",
+                                "prefix": "",
+                                "suffix": ""
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "block_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "block_content-revision_id",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "unsigned": true,
+                                    "size": "normal",
+                                    "min": "",
+                                    "max": "",
+                                    "prefix": "",
+                                    "suffix": ""
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int",
+                                            "unsigned": true,
+                                            "size": "normal"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "langcode",
+                            "kind": "BaseFieldDefinition",
+                            "type": "language",
+                            "label": "Language",
+                            "description": "The content block language code.",
+                            "required": false,
+                            "translatable": true,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": [],
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "block_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": true,
+                                "custom_storage": false,
+                                "unique_storage_id": "block_content-langcode",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value",
+                                    "language"
+                                ],
+                                "settings": [],
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "varchar_ascii",
+                                            "length": 12
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "type",
+                            "kind": "BaseFieldDefinition",
+                            "type": "entity_reference",
+                            "label": "Block type",
+                            "description": "The block type.",
+                            "required": true,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": true,
+                            "target_bundle": null,
+                            "settings": {
+                                "target_type": "block_content_type",
+                                "handler": "default",
+                                "handler_settings": []
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "block_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "block_content-type",
+                                "main_property": "target_id",
+                                "property_names": [
+                                    "target_id",
+                                    "entity"
+                                ],
+                                "settings": {
+                                    "target_type": "block_content_type",
+                                    "handler": "default",
+                                    "handler_settings": []
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "target_id": {
+                                            "description": "The ID of the target entity.",
+                                            "type": "varchar_ascii",
+                                            "length": 32
+                                        }
+                                    },
+                                    "indexes": {
+                                        "target_id": [
+                                            "target_id"
+                                        ]
+                                    },
+                                    "unique keys": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "revision_created",
+                            "kind": "BaseFieldDefinition",
+                            "type": "created",
+                            "label": "Revision create time",
+                            "description": "The time that the current revision was created.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": [],
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "block_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "block_content-revision_created",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": [],
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "revision_user",
+                            "kind": "BaseFieldDefinition",
+                            "type": "entity_reference",
+                            "label": "Revision user",
+                            "description": "The user ID of the author of the current revision.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "target_type": "user",
+                                "handler": "default",
+                                "handler_settings": []
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "block_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "block_content-revision_user",
+                                "main_property": "target_id",
+                                "property_names": [
+                                    "target_id",
+                                    "entity"
+                                ],
+                                "settings": {
+                                    "target_type": "user",
+                                    "handler": "default",
+                                    "handler_settings": []
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "target_id": {
+                                            "description": "The ID of the target entity.",
+                                            "type": "int",
+                                            "unsigned": true
+                                        }
+                                    },
+                                    "indexes": {
+                                        "target_id": [
+                                            "target_id"
+                                        ]
+                                    },
+                                    "unique keys": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "revision_log",
+                            "kind": "BaseFieldDefinition",
+                            "type": "string_long",
+                            "label": "Revision log message",
+                            "description": "The log entry explaining the changes in this revision.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "case_sensitive": false
+                            },
+                            "default_value": [
+                                {
+                                    "value": ""
+                                }
+                            ],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "block_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "block_content-revision_log",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "case_sensitive": false
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "text",
+                                            "size": "big"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "status",
+                            "kind": "BaseFieldDefinition",
+                            "type": "boolean",
+                            "label": "Published",
+                            "description": null,
+                            "required": false,
+                            "translatable": true,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "on_label": "On",
+                                "off_label": "Off"
+                            },
+                            "default_value": [
+                                {
+                                    "value": true
+                                }
+                            ],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "block_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": true,
+                                "custom_storage": false,
+                                "unique_storage_id": "block_content-status",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "on_label": "On",
+                                    "off_label": "Off"
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int",
+                                            "size": "tiny"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "info",
+                            "kind": "BaseFieldDefinition",
+                            "type": "string",
+                            "label": "Block description",
+                            "description": "A brief description of your block.",
+                            "required": true,
+                            "translatable": true,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "max_length": 255,
+                                "is_ascii": false,
+                                "case_sensitive": false
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "block_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": true,
+                                "custom_storage": false,
+                                "unique_storage_id": "block_content-info",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "max_length": 255,
+                                    "is_ascii": false,
+                                    "case_sensitive": false
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "varchar",
+                                            "length": 255,
+                                            "binary": false
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "changed",
+                            "kind": "BaseFieldDefinition",
+                            "type": "changed",
+                            "label": "Changed",
+                            "description": "The time that the content block was last edited.",
+                            "required": false,
+                            "translatable": true,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": [],
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "block_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": true,
+                                "custom_storage": false,
+                                "unique_storage_id": "block_content-changed",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": [],
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "reusable",
+                            "kind": "BaseFieldDefinition",
+                            "type": "boolean",
+                            "label": "Reusable",
+                            "description": "A boolean indicating whether this block is reusable.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "on_label": "On",
+                                "off_label": "Off"
+                            },
+                            "default_value": [
+                                {
+                                    "value": true
+                                }
+                            ],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "block_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "block_content-reusable",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "on_label": "On",
+                                    "off_label": "Off"
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int",
+                                            "size": "tiny"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "default_langcode",
+                            "kind": "BaseFieldDefinition",
+                            "type": "boolean",
+                            "label": "Default translation",
+                            "description": "A flag indicating whether this is the default translation.",
+                            "required": false,
+                            "translatable": true,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "on_label": "On",
+                                "off_label": "Off"
+                            },
+                            "default_value": [
+                                {
+                                    "value": true
+                                }
+                            ],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "block_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": true,
+                                "custom_storage": false,
+                                "unique_storage_id": "block_content-default_langcode",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "on_label": "On",
+                                    "off_label": "Off"
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int",
+                                            "size": "tiny"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "revision_default",
+                            "kind": "BaseFieldDefinition",
+                            "type": "boolean",
+                            "label": "Default revision",
+                            "description": "A flag indicating whether this was a default revision when it was saved.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "on_label": "On",
+                                "off_label": "Off"
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "block_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "block_content-revision_default",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "on_label": "On",
+                                    "off_label": "Off"
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int",
+                                            "size": "tiny"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "revision_translation_affected",
+                            "kind": "BaseFieldDefinition",
+                            "type": "boolean",
+                            "label": "Revision translation affected",
+                            "description": "Indicates if the last edit of a translation belongs to current revision.",
+                            "required": false,
+                            "translatable": true,
+                            "computed": false,
+                            "read_only": true,
+                            "target_bundle": null,
+                            "settings": {
+                                "on_label": "On",
+                                "off_label": "Off"
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "block_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": true,
+                                "custom_storage": false,
+                                "unique_storage_id": "block_content-revision_translation_affected",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "on_label": "On",
+                                    "off_label": "Off"
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int",
+                                            "size": "tiny"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "body",
+                            "kind": "FieldConfig",
+                            "type": "text_long",
+                            "label": "Body",
+                            "description": "",
+                            "required": false,
+                            "translatable": true,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": "basic",
+                            "settings": {
+                                "allowed_formats": []
+                            },
+                            "default_value": [],
+                            "default_value_callback": "",
+                            "storage": {
+                                "provider": "field",
+                                "base_field": false,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": true,
+                                "custom_storage": false,
+                                "unique_storage_id": "de612b65-0ee9-4a69-8a7f-020520c59c31",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value",
+                                    "format",
+                                    "processed"
+                                ],
+                                "settings": [],
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "text",
+                                            "size": "big"
+                                        },
+                                        "format": {
+                                            "type": "varchar_ascii",
+                                            "length": 255
+                                        }
+                                    },
+                                    "indexes": {
+                                        "format": [
+                                            "format"
+                                        ]
+                                    },
+                                    "unique keys": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "file",
+            "bundles": [
+                {
+                    "bundle": "file",
+                    "fields": [
+                        {
+                            "name": "fid",
+                            "kind": "BaseFieldDefinition",
+                            "type": "integer",
+                            "label": "File ID",
+                            "description": "The file ID.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": true,
+                            "target_bundle": null,
+                            "settings": {
+                                "unsigned": true,
+                                "size": "normal",
+                                "min": "",
+                                "max": "",
+                                "prefix": "",
+                                "suffix": ""
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "file",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "file-fid",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "unsigned": true,
+                                    "size": "normal",
+                                    "min": "",
+                                    "max": "",
+                                    "prefix": "",
+                                    "suffix": ""
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int",
+                                            "unsigned": true,
+                                            "size": "normal"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "uuid",
+                            "kind": "BaseFieldDefinition",
+                            "type": "uuid",
+                            "label": "UUID",
+                            "description": "The file UUID.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": true,
+                            "target_bundle": null,
+                            "settings": {
+                                "max_length": 128,
+                                "is_ascii": true,
+                                "case_sensitive": false
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "file",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "file-uuid",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "max_length": 128,
+                                    "is_ascii": true,
+                                    "case_sensitive": false
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "varchar_ascii",
+                                            "length": 128,
+                                            "binary": false
+                                        }
+                                    },
+                                    "unique keys": {
+                                        "value": [
+                                            "value"
+                                        ]
+                                    },
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "langcode",
+                            "kind": "BaseFieldDefinition",
+                            "type": "language",
+                            "label": "Language code",
+                            "description": "The file language code.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": [],
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "file",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "file-langcode",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value",
+                                    "language"
+                                ],
+                                "settings": [],
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "varchar_ascii",
+                                            "length": 12
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "uid",
+                            "kind": "BaseFieldDefinition",
+                            "type": "entity_reference",
+                            "label": "User ID",
+                            "description": "The user ID of the file.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "target_type": "user",
+                                "handler": "default",
+                                "handler_settings": []
+                            },
+                            "default_value": [],
+                            "default_value_callback": "Drupal\\file\\Entity\\File::getDefaultEntityOwner",
+                            "storage": {
+                                "provider": "file",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "file-uid",
+                                "main_property": "target_id",
+                                "property_names": [
+                                    "target_id",
+                                    "entity"
+                                ],
+                                "settings": {
+                                    "target_type": "user",
+                                    "handler": "default",
+                                    "handler_settings": []
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "target_id": {
+                                            "description": "The ID of the target entity.",
+                                            "type": "int",
+                                            "unsigned": true
+                                        }
+                                    },
+                                    "indexes": {
+                                        "target_id": [
+                                            "target_id"
+                                        ]
+                                    },
+                                    "unique keys": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "filename",
+                            "kind": "BaseFieldDefinition",
+                            "type": "string",
+                            "label": "Filename",
+                            "description": "Name of the file with no path components.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "max_length": 255,
+                                "is_ascii": false,
+                                "case_sensitive": false
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "file",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "file-filename",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "max_length": 255,
+                                    "is_ascii": false,
+                                    "case_sensitive": false
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "varchar",
+                                            "length": 255,
+                                            "binary": false
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "uri",
+                            "kind": "BaseFieldDefinition",
+                            "type": "file_uri",
+                            "label": "URI",
+                            "description": "The URI to access the file (either local or remote).",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "max_length": 255,
+                                "case_sensitive": true
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "file",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "file-uri",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value",
+                                    "url"
+                                ],
+                                "settings": {
+                                    "max_length": 255,
+                                    "case_sensitive": true
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "varchar",
+                                            "length": 255,
+                                            "binary": true
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "filemime",
+                            "kind": "BaseFieldDefinition",
+                            "type": "string",
+                            "label": "File MIME type",
+                            "description": "The file's MIME type.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "max_length": 255,
+                                "is_ascii": true,
+                                "case_sensitive": false
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "file",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "file-filemime",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "max_length": 255,
+                                    "is_ascii": true,
+                                    "case_sensitive": false
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "varchar_ascii",
+                                            "length": 255,
+                                            "binary": false
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "filesize",
+                            "kind": "BaseFieldDefinition",
+                            "type": "integer",
+                            "label": "File size",
+                            "description": "The size of the file in bytes.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "unsigned": true,
+                                "size": "big",
+                                "min": "",
+                                "max": "",
+                                "prefix": "",
+                                "suffix": ""
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "file",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "file-filesize",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "unsigned": true,
+                                    "size": "big",
+                                    "min": "",
+                                    "max": "",
+                                    "prefix": "",
+                                    "suffix": ""
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int",
+                                            "unsigned": true,
+                                            "size": "big"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "status",
+                            "kind": "BaseFieldDefinition",
+                            "type": "boolean",
+                            "label": "Status",
+                            "description": "The status of the file, temporary (FALSE) and permanent (TRUE).",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "on_label": "On",
+                                "off_label": "Off"
+                            },
+                            "default_value": [
+                                {
+                                    "value": false
+                                }
+                            ],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "file",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "file-status",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "on_label": "On",
+                                    "off_label": "Off"
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int",
+                                            "size": "tiny"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "created",
+                            "kind": "BaseFieldDefinition",
+                            "type": "created",
+                            "label": "Created",
+                            "description": "The timestamp that the file was created.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": [],
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "file",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "file-created",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": [],
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "changed",
+                            "kind": "BaseFieldDefinition",
+                            "type": "changed",
+                            "label": "Changed",
+                            "description": "The timestamp that the file was last changed.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": [],
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "file",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "file-changed",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": [],
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "menu_link_content",
+            "bundles": [
+                {
+                    "bundle": "menu_link_content",
+                    "fields": [
+                        {
+                            "name": "id",
+                            "kind": "BaseFieldDefinition",
+                            "type": "integer",
+                            "label": "Entity ID",
+                            "description": "The entity ID for this menu link content entity.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": true,
+                            "target_bundle": null,
+                            "settings": {
+                                "unsigned": true,
+                                "size": "normal",
+                                "min": "",
+                                "max": "",
+                                "prefix": "",
+                                "suffix": ""
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "menu_link_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "menu_link_content-id",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "unsigned": true,
+                                    "size": "normal",
+                                    "min": "",
+                                    "max": "",
+                                    "prefix": "",
+                                    "suffix": ""
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int",
+                                            "unsigned": true,
+                                            "size": "normal"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "uuid",
+                            "kind": "BaseFieldDefinition",
+                            "type": "uuid",
+                            "label": "UUID",
+                            "description": "The content menu link UUID.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": true,
+                            "target_bundle": null,
+                            "settings": {
+                                "max_length": 128,
+                                "is_ascii": true,
+                                "case_sensitive": false
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "menu_link_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "menu_link_content-uuid",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "max_length": 128,
+                                    "is_ascii": true,
+                                    "case_sensitive": false
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "varchar_ascii",
+                                            "length": 128,
+                                            "binary": false
+                                        }
+                                    },
+                                    "unique keys": {
+                                        "value": [
+                                            "value"
+                                        ]
+                                    },
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "revision_id",
+                            "kind": "BaseFieldDefinition",
+                            "type": "integer",
+                            "label": "Revision ID",
+                            "description": null,
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": true,
+                            "target_bundle": null,
+                            "settings": {
+                                "unsigned": true,
+                                "size": "normal",
+                                "min": "",
+                                "max": "",
+                                "prefix": "",
+                                "suffix": ""
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "menu_link_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "menu_link_content-revision_id",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "unsigned": true,
+                                    "size": "normal",
+                                    "min": "",
+                                    "max": "",
+                                    "prefix": "",
+                                    "suffix": ""
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int",
+                                            "unsigned": true,
+                                            "size": "normal"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "langcode",
+                            "kind": "BaseFieldDefinition",
+                            "type": "language",
+                            "label": "Language",
+                            "description": "The menu link language code.",
+                            "required": false,
+                            "translatable": true,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": [],
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "menu_link_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": true,
+                                "custom_storage": false,
+                                "unique_storage_id": "menu_link_content-langcode",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value",
+                                    "language"
+                                ],
+                                "settings": [],
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "varchar_ascii",
+                                            "length": 12
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "bundle",
+                            "kind": "BaseFieldDefinition",
+                            "type": "string",
+                            "label": "Custom menu link bundle",
+                            "description": "The content menu link bundle.",
+                            "required": true,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": true,
+                            "target_bundle": null,
+                            "settings": {
+                                "max_length": 32,
+                                "is_ascii": true,
+                                "case_sensitive": false
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "menu_link_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "menu_link_content-bundle",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "max_length": 32,
+                                    "is_ascii": true,
+                                    "case_sensitive": false
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "varchar_ascii",
+                                            "length": 32,
+                                            "binary": false
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "revision_created",
+                            "kind": "BaseFieldDefinition",
+                            "type": "created",
+                            "label": "Revision create time",
+                            "description": "The time that the current revision was created.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": [],
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "menu_link_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "menu_link_content-revision_created",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": [],
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "revision_user",
+                            "kind": "BaseFieldDefinition",
+                            "type": "entity_reference",
+                            "label": "Revision user",
+                            "description": "The user ID of the author of the current revision.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "target_type": "user",
+                                "handler": "default",
+                                "handler_settings": []
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "menu_link_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "menu_link_content-revision_user",
+                                "main_property": "target_id",
+                                "property_names": [
+                                    "target_id",
+                                    "entity"
+                                ],
+                                "settings": {
+                                    "target_type": "user",
+                                    "handler": "default",
+                                    "handler_settings": []
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "target_id": {
+                                            "description": "The ID of the target entity.",
+                                            "type": "int",
+                                            "unsigned": true
+                                        }
+                                    },
+                                    "indexes": {
+                                        "target_id": [
+                                            "target_id"
+                                        ]
+                                    },
+                                    "unique keys": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "revision_log_message",
+                            "kind": "BaseFieldDefinition",
+                            "type": "string_long",
+                            "label": "Revision log message",
+                            "description": "Briefly describe the changes you have made.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "case_sensitive": false
+                            },
+                            "default_value": [
+                                {
+                                    "value": ""
+                                }
+                            ],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "menu_link_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "menu_link_content-revision_log_message",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "case_sensitive": false
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "text",
+                                            "size": "big"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "enabled",
+                            "kind": "BaseFieldDefinition",
+                            "type": "boolean",
+                            "label": "Enabled",
+                            "description": "A flag for whether the link should be enabled in menus or hidden.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "on_label": "On",
+                                "off_label": "Off"
+                            },
+                            "default_value": [
+                                {
+                                    "value": true
+                                }
+                            ],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "menu_link_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "menu_link_content-enabled",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "on_label": "On",
+                                    "off_label": "Off"
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int",
+                                            "size": "tiny"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "title",
+                            "kind": "BaseFieldDefinition",
+                            "type": "string",
+                            "label": "Menu link title",
+                            "description": null,
+                            "required": true,
+                            "translatable": true,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "max_length": 255,
+                                "is_ascii": false,
+                                "case_sensitive": false
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "menu_link_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": true,
+                                "custom_storage": false,
+                                "unique_storage_id": "menu_link_content-title",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "max_length": 255,
+                                    "is_ascii": false,
+                                    "case_sensitive": false
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "varchar",
+                                            "length": 255,
+                                            "binary": false
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "description",
+                            "kind": "BaseFieldDefinition",
+                            "type": "string",
+                            "label": "Description",
+                            "description": "Shown when hovering over the menu link.",
+                            "required": false,
+                            "translatable": true,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "max_length": 255,
+                                "is_ascii": false,
+                                "case_sensitive": false
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "menu_link_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": true,
+                                "custom_storage": false,
+                                "unique_storage_id": "menu_link_content-description",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "max_length": 255,
+                                    "is_ascii": false,
+                                    "case_sensitive": false
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "varchar",
+                                            "length": 255,
+                                            "binary": false
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "menu_name",
+                            "kind": "BaseFieldDefinition",
+                            "type": "string",
+                            "label": "Menu name",
+                            "description": "The menu name. All links with the same menu name (such as \"tools\") are part of the same menu.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "max_length": 255,
+                                "is_ascii": true,
+                                "case_sensitive": false
+                            },
+                            "default_value": [
+                                {
+                                    "value": "tools"
+                                }
+                            ],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "menu_link_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "menu_link_content-menu_name",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "max_length": 255,
+                                    "is_ascii": true,
+                                    "case_sensitive": false
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "varchar_ascii",
+                                            "length": 255,
+                                            "binary": false
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "link",
+                            "kind": "BaseFieldDefinition",
+                            "type": "link",
+                            "label": "Link",
+                            "description": null,
+                            "required": true,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "title": 0,
+                                "link_type": 17
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "menu_link_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "menu_link_content-link",
+                                "main_property": "uri",
+                                "property_names": [
+                                    "uri",
+                                    "resolvable_uri",
+                                    "title",
+                                    "options"
+                                ],
+                                "settings": {
+                                    "title": 0,
+                                    "link_type": 17
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "uri": {
+                                            "description": "The URI of the link.",
+                                            "type": "varchar",
+                                            "length": 2048
+                                        },
+                                        "title": {
+                                            "description": "The link text.",
+                                            "type": "varchar",
+                                            "length": 255
+                                        },
+                                        "options": {
+                                            "description": "Serialized array of options for the link.",
+                                            "type": "blob",
+                                            "size": "big",
+                                            "serialize": true
+                                        }
+                                    },
+                                    "indexes": {
+                                        "uri": [
+                                            [
+                                                "uri",
+                                                30
+                                            ]
+                                        ]
+                                    },
+                                    "unique keys": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "external",
+                            "kind": "BaseFieldDefinition",
+                            "type": "boolean",
+                            "label": "External",
+                            "description": "A flag to indicate if the link points to a full URL starting with a protocol, like http:// (1 = external, 0 = internal).",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "on_label": "On",
+                                "off_label": "Off"
+                            },
+                            "default_value": [
+                                {
+                                    "value": false
+                                }
+                            ],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "menu_link_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "menu_link_content-external",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "on_label": "On",
+                                    "off_label": "Off"
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int",
+                                            "size": "tiny"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "rediscover",
+                            "kind": "BaseFieldDefinition",
+                            "type": "boolean",
+                            "label": "Indicates whether the menu link should be rediscovered",
+                            "description": null,
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "on_label": "On",
+                                "off_label": "Off"
+                            },
+                            "default_value": [
+                                {
+                                    "value": false
+                                }
+                            ],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "menu_link_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "menu_link_content-rediscover",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "on_label": "On",
+                                    "off_label": "Off"
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int",
+                                            "size": "tiny"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "weight",
+                            "kind": "BaseFieldDefinition",
+                            "type": "integer",
+                            "label": "Weight",
+                            "description": "Link weight among links in the same menu at the same depth. In the menu, the links with high weight will sink and links with a low weight will be positioned nearer the top.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "unsigned": false,
+                                "size": "normal",
+                                "min": "",
+                                "max": "",
+                                "prefix": "",
+                                "suffix": ""
+                            },
+                            "default_value": [
+                                {
+                                    "value": 0
+                                }
+                            ],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "menu_link_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "menu_link_content-weight",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "unsigned": false,
+                                    "size": "normal",
+                                    "min": "",
+                                    "max": "",
+                                    "prefix": "",
+                                    "suffix": ""
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int",
+                                            "unsigned": false,
+                                            "size": "normal"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "expanded",
+                            "kind": "BaseFieldDefinition",
+                            "type": "boolean",
+                            "label": "Show as expanded",
+                            "description": "If selected and this menu link has children, the menu will always appear expanded. This option may be overridden for the entire menu tree when placing a menu block.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "on_label": "On",
+                                "off_label": "Off"
+                            },
+                            "default_value": [
+                                {
+                                    "value": false
+                                }
+                            ],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "menu_link_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "menu_link_content-expanded",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "on_label": "On",
+                                    "off_label": "Off"
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int",
+                                            "size": "tiny"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "parent",
+                            "kind": "BaseFieldDefinition",
+                            "type": "string",
+                            "label": "Parent plugin ID",
+                            "description": "The ID of the parent menu link plugin, or empty string when at the top level of the hierarchy.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "max_length": 255,
+                                "is_ascii": false,
+                                "case_sensitive": false
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "menu_link_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "menu_link_content-parent",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "max_length": 255,
+                                    "is_ascii": false,
+                                    "case_sensitive": false
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "varchar",
+                                            "length": 255,
+                                            "binary": false
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "changed",
+                            "kind": "BaseFieldDefinition",
+                            "type": "changed",
+                            "label": "Changed",
+                            "description": "The time that the menu link was last edited.",
+                            "required": false,
+                            "translatable": true,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": [],
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "menu_link_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": true,
+                                "custom_storage": false,
+                                "unique_storage_id": "menu_link_content-changed",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": [],
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "default_langcode",
+                            "kind": "BaseFieldDefinition",
+                            "type": "boolean",
+                            "label": "Default translation",
+                            "description": "A flag indicating whether this is the default translation.",
+                            "required": false,
+                            "translatable": true,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "on_label": "On",
+                                "off_label": "Off"
+                            },
+                            "default_value": [
+                                {
+                                    "value": true
+                                }
+                            ],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "menu_link_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": true,
+                                "custom_storage": false,
+                                "unique_storage_id": "menu_link_content-default_langcode",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "on_label": "On",
+                                    "off_label": "Off"
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int",
+                                            "size": "tiny"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "revision_default",
+                            "kind": "BaseFieldDefinition",
+                            "type": "boolean",
+                            "label": "Default revision",
+                            "description": "A flag indicating whether this was a default revision when it was saved.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "on_label": "On",
+                                "off_label": "Off"
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "menu_link_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "menu_link_content-revision_default",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "on_label": "On",
+                                    "off_label": "Off"
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int",
+                                            "size": "tiny"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "revision_translation_affected",
+                            "kind": "BaseFieldDefinition",
+                            "type": "boolean",
+                            "label": "Revision translation affected",
+                            "description": "Indicates if the last edit of a translation belongs to current revision.",
+                            "required": false,
+                            "translatable": true,
+                            "computed": false,
+                            "read_only": true,
+                            "target_bundle": null,
+                            "settings": {
+                                "on_label": "On",
+                                "off_label": "Off"
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "menu_link_content",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": true,
+                                "custom_storage": false,
+                                "unique_storage_id": "menu_link_content-revision_translation_affected",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "on_label": "On",
+                                    "off_label": "Off"
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int",
+                                            "size": "tiny"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "node",
+            "bundles": []
+        },
+        {
+            "id": "path_alias",
+            "bundles": [
+                {
+                    "bundle": "path_alias",
+                    "fields": [
+                        {
+                            "name": "id",
+                            "kind": "BaseFieldDefinition",
+                            "type": "integer",
+                            "label": "ID",
+                            "description": null,
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": true,
+                            "target_bundle": null,
+                            "settings": {
+                                "unsigned": true,
+                                "size": "normal",
+                                "min": "",
+                                "max": "",
+                                "prefix": "",
+                                "suffix": ""
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "path_alias",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "path_alias-id",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "unsigned": true,
+                                    "size": "normal",
+                                    "min": "",
+                                    "max": "",
+                                    "prefix": "",
+                                    "suffix": ""
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int",
+                                            "unsigned": true,
+                                            "size": "normal"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "uuid",
+                            "kind": "BaseFieldDefinition",
+                            "type": "uuid",
+                            "label": "UUID",
+                            "description": null,
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": true,
+                            "target_bundle": null,
+                            "settings": {
+                                "max_length": 128,
+                                "is_ascii": true,
+                                "case_sensitive": false
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "path_alias",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "path_alias-uuid",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "max_length": 128,
+                                    "is_ascii": true,
+                                    "case_sensitive": false
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "varchar_ascii",
+                                            "length": 128,
+                                            "binary": false
+                                        }
+                                    },
+                                    "unique keys": {
+                                        "value": [
+                                            "value"
+                                        ]
+                                    },
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "revision_id",
+                            "kind": "BaseFieldDefinition",
+                            "type": "integer",
+                            "label": "Revision ID",
+                            "description": null,
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": true,
+                            "target_bundle": null,
+                            "settings": {
+                                "unsigned": true,
+                                "size": "normal",
+                                "min": "",
+                                "max": "",
+                                "prefix": "",
+                                "suffix": ""
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "path_alias",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "path_alias-revision_id",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "unsigned": true,
+                                    "size": "normal",
+                                    "min": "",
+                                    "max": "",
+                                    "prefix": "",
+                                    "suffix": ""
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int",
+                                            "unsigned": true,
+                                            "size": "normal"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "langcode",
+                            "kind": "BaseFieldDefinition",
+                            "type": "language",
+                            "label": "Language",
+                            "description": null,
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": [],
+                            "default_value": [
+                                {
+                                    "value": "und"
+                                }
+                            ],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "path_alias",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "path_alias-langcode",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value",
+                                    "language"
+                                ],
+                                "settings": [],
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "varchar_ascii",
+                                            "length": 12
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "path",
+                            "kind": "BaseFieldDefinition",
+                            "type": "string",
+                            "label": "System path",
+                            "description": "The path that this alias belongs to.",
+                            "required": true,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "max_length": 255,
+                                "is_ascii": false,
+                                "case_sensitive": false
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "path_alias",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "path_alias-path",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "max_length": 255,
+                                    "is_ascii": false,
+                                    "case_sensitive": false
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "varchar",
+                                            "length": 255,
+                                            "binary": false
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "alias",
+                            "kind": "BaseFieldDefinition",
+                            "type": "string",
+                            "label": "URL alias",
+                            "description": "An alias used with this path.",
+                            "required": true,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "max_length": 255,
+                                "is_ascii": false,
+                                "case_sensitive": false
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "path_alias",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "path_alias-alias",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "max_length": 255,
+                                    "is_ascii": false,
+                                    "case_sensitive": false
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "varchar",
+                                            "length": 255,
+                                            "binary": false
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "status",
+                            "kind": "BaseFieldDefinition",
+                            "type": "boolean",
+                            "label": "Published",
+                            "description": null,
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "on_label": "On",
+                                "off_label": "Off"
+                            },
+                            "default_value": [
+                                {
+                                    "value": true
+                                }
+                            ],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "path_alias",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "path_alias-status",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "on_label": "On",
+                                    "off_label": "Off"
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int",
+                                            "size": "tiny"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "revision_default",
+                            "kind": "BaseFieldDefinition",
+                            "type": "boolean",
+                            "label": "Default revision",
+                            "description": "A flag indicating whether this was a default revision when it was saved.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "on_label": "On",
+                                "off_label": "Off"
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "path_alias",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "path_alias-revision_default",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "on_label": "On",
+                                    "off_label": "Off"
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int",
+                                            "size": "tiny"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "taxonomy_term",
+            "bundles": []
+        },
+        {
+            "id": "user",
+            "bundles": [
+                {
+                    "bundle": "user",
+                    "fields": [
+                        {
+                            "name": "uid",
+                            "kind": "BaseFieldDefinition",
+                            "type": "integer",
+                            "label": "User ID",
+                            "description": "The user ID.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": true,
+                            "target_bundle": null,
+                            "settings": {
+                                "unsigned": true,
+                                "size": "normal",
+                                "min": "",
+                                "max": "",
+                                "prefix": "",
+                                "suffix": ""
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "user",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "user-uid",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "unsigned": true,
+                                    "size": "normal",
+                                    "min": "",
+                                    "max": "",
+                                    "prefix": "",
+                                    "suffix": ""
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int",
+                                            "unsigned": true,
+                                            "size": "normal"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "uuid",
+                            "kind": "BaseFieldDefinition",
+                            "type": "uuid",
+                            "label": "UUID",
+                            "description": "The user UUID.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": true,
+                            "target_bundle": null,
+                            "settings": {
+                                "max_length": 128,
+                                "is_ascii": true,
+                                "case_sensitive": false
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "user",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "user-uuid",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "max_length": 128,
+                                    "is_ascii": true,
+                                    "case_sensitive": false
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "varchar_ascii",
+                                            "length": 128,
+                                            "binary": false
+                                        }
+                                    },
+                                    "unique keys": {
+                                        "value": [
+                                            "value"
+                                        ]
+                                    },
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "langcode",
+                            "kind": "BaseFieldDefinition",
+                            "type": "language",
+                            "label": "Language code",
+                            "description": "The user language code.",
+                            "required": false,
+                            "translatable": true,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": [],
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "user",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": true,
+                                "custom_storage": false,
+                                "unique_storage_id": "user-langcode",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value",
+                                    "language"
+                                ],
+                                "settings": [],
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "varchar_ascii",
+                                            "length": 12
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "preferred_langcode",
+                            "kind": "BaseFieldDefinition",
+                            "type": "language",
+                            "label": "Preferred language code",
+                            "description": "The user's preferred language code for receiving emails and viewing the site.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": [],
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "user",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "user-preferred_langcode",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value",
+                                    "language"
+                                ],
+                                "settings": [],
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "varchar_ascii",
+                                            "length": 12
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "preferred_admin_langcode",
+                            "kind": "BaseFieldDefinition",
+                            "type": "language",
+                            "label": "Preferred admin language code",
+                            "description": "The user's preferred language code for viewing administration pages.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": [],
+                            "default_value": [
+                                {
+                                    "value": null
+                                }
+                            ],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "user",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "user-preferred_admin_langcode",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value",
+                                    "language"
+                                ],
+                                "settings": [],
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "varchar_ascii",
+                                            "length": 12
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "name",
+                            "kind": "BaseFieldDefinition",
+                            "type": "string",
+                            "label": "Name",
+                            "description": "The name of this user.",
+                            "required": true,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "max_length": 255,
+                                "is_ascii": false,
+                                "case_sensitive": false
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "user",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "user-name",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "max_length": 255,
+                                    "is_ascii": false,
+                                    "case_sensitive": false
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "varchar",
+                                            "length": 255,
+                                            "binary": false
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "pass",
+                            "kind": "BaseFieldDefinition",
+                            "type": "password",
+                            "label": "Password",
+                            "description": "The password of this user (hashed).",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "max_length": 255,
+                                "is_ascii": false,
+                                "case_sensitive": false
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "user",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "user-pass",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value",
+                                    "existing",
+                                    "pre_hashed"
+                                ],
+                                "settings": {
+                                    "max_length": 255,
+                                    "is_ascii": false,
+                                    "case_sensitive": false
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "varchar",
+                                            "length": 255,
+                                            "binary": false
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "mail",
+                            "kind": "BaseFieldDefinition",
+                            "type": "email",
+                            "label": "Email",
+                            "description": "The email of this user.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": [],
+                            "default_value": [
+                                {
+                                    "value": ""
+                                }
+                            ],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "user",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "user-mail",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": [],
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "varchar",
+                                            "length": 254
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "timezone",
+                            "kind": "BaseFieldDefinition",
+                            "type": "string",
+                            "label": "Timezone",
+                            "description": "The timezone of this user.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "max_length": 32,
+                                "is_ascii": false,
+                                "case_sensitive": false
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "user",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "user-timezone",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "max_length": 32,
+                                    "is_ascii": false,
+                                    "case_sensitive": false
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "varchar",
+                                            "length": 32,
+                                            "binary": false
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "status",
+                            "kind": "BaseFieldDefinition",
+                            "type": "boolean",
+                            "label": "User status",
+                            "description": "Whether the user is active or blocked.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "on_label": "On",
+                                "off_label": "Off"
+                            },
+                            "default_value": [
+                                {
+                                    "value": false
+                                }
+                            ],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "user",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "user-status",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "on_label": "On",
+                                    "off_label": "Off"
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int",
+                                            "size": "tiny"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "created",
+                            "kind": "BaseFieldDefinition",
+                            "type": "created",
+                            "label": "Created",
+                            "description": "The time that the user was created.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": [],
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "user",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "user-created",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": [],
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "changed",
+                            "kind": "BaseFieldDefinition",
+                            "type": "changed",
+                            "label": "Changed",
+                            "description": "The time that the user was last edited.",
+                            "required": false,
+                            "translatable": true,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": [],
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "user",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": true,
+                                "custom_storage": false,
+                                "unique_storage_id": "user-changed",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": [],
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "access",
+                            "kind": "BaseFieldDefinition",
+                            "type": "timestamp",
+                            "label": "Last access",
+                            "description": "The time that the user last accessed the site.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": [],
+                            "default_value": [
+                                {
+                                    "value": 0
+                                }
+                            ],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "user",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "user-access",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": [],
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "login",
+                            "kind": "BaseFieldDefinition",
+                            "type": "timestamp",
+                            "label": "Last login",
+                            "description": "The time that the user last logged in.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": [],
+                            "default_value": [
+                                {
+                                    "value": 0
+                                }
+                            ],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "user",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "user-login",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": [],
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "init",
+                            "kind": "BaseFieldDefinition",
+                            "type": "email",
+                            "label": "Initial email",
+                            "description": "The email address used for initial account creation.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": [],
+                            "default_value": [
+                                {
+                                    "value": ""
+                                }
+                            ],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "user",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": false,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "user-init",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": [],
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "varchar",
+                                            "length": 254
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "roles",
+                            "kind": "BaseFieldDefinition",
+                            "type": "entity_reference",
+                            "label": "Roles",
+                            "description": "The roles the user has.",
+                            "required": false,
+                            "translatable": false,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "target_type": "user_role",
+                                "handler": "default",
+                                "handler_settings": []
+                            },
+                            "default_value": [],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "user",
+                                "base_field": true,
+                                "cardinality": -1,
+                                "revisionable": true,
+                                "translatable": false,
+                                "custom_storage": false,
+                                "unique_storage_id": "user-roles",
+                                "main_property": "target_id",
+                                "property_names": [
+                                    "target_id",
+                                    "entity"
+                                ],
+                                "settings": {
+                                    "target_type": "user_role",
+                                    "handler": "default",
+                                    "handler_settings": []
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "target_id": {
+                                            "description": "The ID of the target entity.",
+                                            "type": "varchar_ascii",
+                                            "length": 255
+                                        }
+                                    },
+                                    "indexes": {
+                                        "target_id": [
+                                            "target_id"
+                                        ]
+                                    },
+                                    "unique keys": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "default_langcode",
+                            "kind": "BaseFieldDefinition",
+                            "type": "boolean",
+                            "label": "Default translation",
+                            "description": "A flag indicating whether this is the default translation.",
+                            "required": false,
+                            "translatable": true,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": null,
+                            "settings": {
+                                "on_label": "On",
+                                "off_label": "Off"
+                            },
+                            "default_value": [
+                                {
+                                    "value": true
+                                }
+                            ],
+                            "default_value_callback": null,
+                            "storage": {
+                                "provider": "user",
+                                "base_field": true,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": true,
+                                "custom_storage": false,
+                                "unique_storage_id": "user-default_langcode",
+                                "main_property": "value",
+                                "property_names": [
+                                    "value"
+                                ],
+                                "settings": {
+                                    "on_label": "On",
+                                    "off_label": "Off"
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "value": {
+                                            "type": "int",
+                                            "size": "tiny"
+                                        }
+                                    },
+                                    "unique keys": [],
+                                    "indexes": [],
+                                    "foreign keys": []
+                                }
+                            }
+                        },
+                        {
+                            "name": "user_picture",
+                            "kind": "FieldConfig",
+                            "type": "image",
+                            "label": "Picture",
+                            "description": "Your virtual face or picture.",
+                            "required": false,
+                            "translatable": true,
+                            "computed": false,
+                            "read_only": false,
+                            "target_bundle": "user",
+                            "settings": {
+                                "handler": "default:file",
+                                "handler_settings": [],
+                                "file_directory": "pictures/[date:custom:Y]-[date:custom:m]",
+                                "file_extensions": "png gif jpg jpeg webp",
+                                "max_filesize": "",
+                                "max_resolution": "",
+                                "min_resolution": "",
+                                "alt_field": false,
+                                "alt_field_required": false,
+                                "title_field": false,
+                                "title_field_required": false,
+                                "default_image": {
+                                    "uuid": null,
+                                    "alt": "",
+                                    "title": "",
+                                    "width": null,
+                                    "height": null
+                                },
+                                "target_type": "file",
+                                "display_field": false,
+                                "display_default": false,
+                                "uri_scheme": "public"
+                            },
+                            "default_value": [],
+                            "default_value_callback": "",
+                            "storage": {
+                                "provider": "field",
+                                "base_field": false,
+                                "cardinality": 1,
+                                "revisionable": true,
+                                "translatable": true,
+                                "custom_storage": false,
+                                "unique_storage_id": "677dab18-d51b-4249-a959-e0849f9a1525",
+                                "main_property": "target_id",
+                                "property_names": [
+                                    "target_id",
+                                    "entity",
+                                    "alt",
+                                    "title",
+                                    "width",
+                                    "height"
+                                ],
+                                "settings": {
+                                    "target_type": "file",
+                                    "display_field": false,
+                                    "display_default": false,
+                                    "uri_scheme": "public",
+                                    "default_image": {
+                                        "uuid": null,
+                                        "alt": "",
+                                        "title": "",
+                                        "width": null,
+                                        "height": null
+                                    }
+                                },
+                                "schema": {
+                                    "columns": {
+                                        "target_id": {
+                                            "description": "The ID of the file entity.",
+                                            "type": "int",
+                                            "unsigned": true
+                                        },
+                                        "alt": {
+                                            "description": "Alternative image text, for the image's 'alt' attribute.",
+                                            "type": "varchar",
+                                            "length": 512
+                                        },
+                                        "title": {
+                                            "description": "Image title text, for the image's 'title' attribute.",
+                                            "type": "varchar",
+                                            "length": 1024
+                                        },
+                                        "width": {
+                                            "description": "The width of the image in pixels.",
+                                            "type": "int",
+                                            "unsigned": true
+                                        },
+                                        "height": {
+                                            "description": "The height of the image in pixels.",
+                                            "type": "int",
+                                            "unsigned": true
+                                        }
+                                    },
+                                    "indexes": {
+                                        "target_id": [
+                                            "target_id"
+                                        ]
+                                    },
+                                    "foreign keys": {
+                                        "target_id": {
+                                            "table": "file_managed",
+                                            "columns": {
+                                                "target_id": "fid"
+                                            }
+                                        }
+                                    },
+                                    "unique keys": []
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

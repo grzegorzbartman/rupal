@@ -1,0 +1,38 @@
+[package]
+name = "rupal-entity"
+description = "Rupal Entity API: content entity types, base fields, field types, table mapping and SQL storage in the Drupal table layout."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+rupal-php-compat = { path = "../rupal-php-compat" }
+rupal-access = { path = "../rupal-access" }
+rupal-cache = { path = "../rupal-cache" }
+rupal-hook = { path = "../rupal-hook" }
+rupal-session = { path = "../rupal-session" }
+sha2 = "0.10"
+rupal-plugin = { path = "../rupal-plugin" }
+rupal-typed-data = { path = "../rupal-typed-data" }
+rupal-database = { path = "../rupal-database" }
+rupal-kernel = { path = "../rupal-kernel" }
+rupal-keyvalue = { path = "../rupal-keyvalue" }
+serde_json = { workspace = true, features = ["preserve_order"] }
+rupal-component = { workspace = true }
+# Time zone list for User::getAllowedTimezones() (same features as rupal-component).
+jiff = { version = "1.1", default-features = false, features = ["std", "tz-fat", "tzdb-bundle-always", "perf-inline"] }
+inventory = "0.3"
+thiserror.workspace = true
+tokio = { version = "1", features = ["rt"] }
+
+[dev-dependencies]
+rupal-test-support = { path = "../rupal-test-support" }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+rupal-yaml = { path = "../rupal-yaml" }
+serde_json = { workspace = true, features = ["preserve_order"] }

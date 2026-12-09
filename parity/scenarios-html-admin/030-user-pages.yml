@@ -1,0 +1,12 @@
+# The user module pages after a login through the real login form on both
+# sites (POST /user/login, 303); the harness logs out with the logout
+# confirm form at the end (docs/guides/modules/user.md).
+name: user-admin
+user: admin
+requests:
+  - GET /user/1
+  - GET /user/login
+  - GET /user/password
+  - GET /user
+  - GET /user/logout
+  - GET /user/logout/confirm

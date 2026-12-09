@@ -1,0 +1,40 @@
+# A synthetic active theme for libraries.json.gz ("synthetic"): the info of
+# core/themes/stark replaced by this, with default_admin as its base theme.
+# It exercises the cases that the real themes do not: moved_files (system/base),
+# a whole-library override with a library of the base theme, a removal of a
+# library that the base theme extends, URL and absolute replacements, a
+# missing original, and libraries-extend merged with the base theme's.
+name: Synthetic
+type: theme
+base theme: default_admin
+libraries-override:
+  system/base:
+    css:
+      component:
+        css/components/align.module.css: false
+        css/components/clearfix.module.css: css/clearfix-new.css
+  core/drupal.collapse: false
+  core/drupal.progress: default_admin/progress
+  core/once:
+    js:
+      assets/vendor/once/once.min.js: https://cdn.example.com/once.js
+  node/drupal.node:
+    js:
+      node.js: /core/misc/replaced-node.js
+  core/drupal.message:
+    css:
+      component:
+        missing.css: replaced.css
+  core/drupal.dropbutton:
+    css:
+      component:
+        css/components/dropbutton.css: css/dropbutton-synthetic.css
+libraries-extend:
+  core/drupal.dropbutton:
+    - system/admin
+  # An extend inside the same extension (core/jquery: [core/once]) makes
+  # PHP recurse forever; Rupal returns AssetError::Recursion.
+  node/drupal.node:
+    - system/base
+  core/drupal.checkbox:
+    - system/admin

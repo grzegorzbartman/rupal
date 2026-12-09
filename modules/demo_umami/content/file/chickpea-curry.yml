@@ -1,0 +1,21 @@
+_meta:
+  version: '1.0'
+  entity_type: 'file'
+  uuid: '7e27c099-ef71-5f6d-8534-6daf825ab181'
+  default_langcode: 'en'
+default:
+  filename:
+    -
+      value: 'chickpea-curry.jpg'
+  uri:
+    -
+      value: 'public://demo/chickpea-curry.jpg'
+  status:
+    -
+      value: true
+  filemime:
+    -
+      value: 'image/jpeg'
+  filesize:
+    -
+      value: 40374

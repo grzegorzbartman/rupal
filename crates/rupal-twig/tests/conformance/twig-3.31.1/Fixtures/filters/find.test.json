@@ -1,0 +1,28 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "it": {
+                    "a": 1,
+                    "b": 2,
+                    "c": 5,
+                    "d": 8
+                },
+                "ita": {
+                    "__php_object": "Twig\\Tests\\IteratorAggregateStub"
+                },
+                "xml": {
+                    "__php_object": "SimpleXMLElement"
+                }
+            },
+            "config": {},
+            "objects": [
+                "ArrayIterator (as array)",
+                "Twig\\Tests\\IteratorAggregateStub",
+                "SimpleXMLElement"
+            ],
+            "skip": "php-object: Twig\\Tests\\IteratorAggregateStub"
+        }
+    ]
+}

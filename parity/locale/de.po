@@ -1,0 +1,56 @@
+# German interface strings for the locale parity site.
+# Handcrafted: a few strings of the pages in parity/locale/scenarios, a
+# plural item, a context item, an item with disallowed HTML (skipped by the
+# import) and an item with an empty translation (not imported).
+msgid ""
+msgstr ""
+"Project-Id-Version: Rupal locale parity\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n!=1);\n"
+
+msgid "Skip to main content"
+msgstr "Direkt zum Inhalt"
+
+msgid "Log in"
+msgstr "Anmelden"
+
+msgid "Username"
+msgstr "Benutzername"
+
+msgid "Password"
+msgstr "Passwort"
+
+msgid "Reset your password"
+msgstr "Passwort zurücksetzen"
+
+msgid "Primary tabs"
+msgstr "Primäre Reiter"
+
+msgid "Send password reset instructions via email."
+msgstr "Anweisungen zum Zurücksetzen des Passworts per E-Mail senden."
+
+msgid "Submitted by @author_name on @date"
+msgstr "Verfasst von @author_name am @date"
+
+msgid "1 item"
+msgid_plural "@count items"
+msgstr[0] "1 Element"
+msgstr[1] "@count Elemente"
+
+msgctxt "Long month name"
+msgid "January"
+msgstr "Januar"
+
+msgid "Content"
+msgstr "Inhalt"
+
+msgid "Title"
+msgstr "Titel"
+
+msgid "Not translated here"
+msgstr ""
+
+msgid "Unsafe <em>string</em>"
+msgstr "Unsicher <script>alert(1)</script>"

@@ -1,0 +1,34 @@
+_meta:
+  version: '1.0'
+  entity_type: 'media'
+  uuid: '7bb4d72d-5778-588e-8b5e-3c5c2bef3264'
+  bundle: 'image'
+  default_langcode: 'en'
+  depends:
+    4468ae2b-0d40-57de-b179-9aa8875dd7ac: 'file'
+default:
+  name:
+    -
+      value: 'A dark frying pan full of colourful vegetables, seen from above'
+  status:
+    -
+      value: true
+  field_media_image:
+    -
+      entity: '4468ae2b-0d40-57de-b179-9aa8875dd7ac'
+      alt: 'A dark frying pan full of colourful vegetables, seen from above'
+      title: ''
+      width: 1200
+      height: 800
+translations:
+  es:
+    name:
+      -
+        value: 'Una sartén oscura llena de verduras de colores, vista desde arriba'
+    field_media_image:
+      -
+        entity: '4468ae2b-0d40-57de-b179-9aa8875dd7ac'
+        alt: 'Una sartén oscura llena de verduras de colores, vista desde arriba'
+        title: ''
+        width: 1200
+        height: 800

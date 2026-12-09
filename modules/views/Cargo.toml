@@ -1,0 +1,73 @@
+[package]
+name = "rupal-module-views"
+description = "Rupal port of the Drupal core module `views` (first part): view config, ViewsData, ViewExecutable (build, execute, render), the SQL query plugin, the handlers and plugins of the default views `content` and `promoted_content`, ViewPageController."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[features]
+# The legacy Drupal-theme path: the Twig render tests.
+drupal-themes = ["rupal-page/drupal-themes"]
+
+[dependencies]
+# Rupal's library map: the names of the attached core libraries.
+rupal-template = { path = "../../crates/rupal-template" }
+rupal-extension = { path = "../../crates/rupal-extension" }
+rupal-update = { path = "../../crates/rupal-update" }
+inventory = "0.3"
+rupal-access = { path = "../../crates/rupal-access" }
+rupal-component.workspace = true
+rupal-config = { path = "../../crates/rupal-config" }
+rupal-database = { path = "../../crates/rupal-database" }
+rupal-entity = { path = "../../crates/rupal-entity" }
+rupal-entity-form = { path = "../../crates/rupal-entity-form" }
+rupal-field = { path = "../../crates/rupal-field" }
+rupal-file = { path = "../../crates/rupal-file" }
+rupal-form = { path = "../../crates/rupal-form" }
+rupal-hook = { path = "../../crates/rupal-hook" }
+rupal-kernel = { path = "../../crates/rupal-kernel" }
+rupal-module-file = { path = "../file" }
+rupal-module-media = { path = "../media" }
+rupal-module-node = { path = "../node" }
+rupal-module-comment = { path = "../comment" }
+# rest's `rest_export` display, `serializer` style and `data_entity` row
+# : the entity normalizer and its environment.
+rupal-module-jsonapi = { path = "../jsonapi" }
+rupal-module-rest = { path = "../rest" }
+# The cancel bulk action stores its selection in the user module's tempstore.
+rupal-module-user = { path = "../user" }
+async-trait = "0.1"
+base64 = "0.22"
+sha2 = "0.10"
+rupal-keyvalue = { path = "../../crates/rupal-keyvalue" }
+rupal-page = { path = "../../crates/rupal-page" }
+rupal-php-compat = { path = "../../crates/rupal-php-compat" }
+rupal-plugin = { path = "../../crates/rupal-plugin" }
+rupal-render = { path = "../../crates/rupal-render" }
+rupal-routing = { path = "../../crates/rupal-routing" }
+rupal-session = { path = "../../crates/rupal-session" }
+rupal-string-translation = { path = "../../crates/rupal-string-translation" }
+rupal-theme = { path = "../../crates/rupal-theme" }
+rupal-token = { path = "../../crates/rupal-token" }
+rupal-typed-data = { path = "../../crates/rupal-typed-data" }
+rupal-yaml = { path = "../../crates/rupal-yaml" }
+serde_json = { workspace = true, features = ["preserve_order"] }
+thiserror.workspace = true
+
+[dev-dependencies]
+rupal-test-support = { path = "../../crates/rupal-test-support" }
+rupal-cache = { path = "../../crates/rupal-cache" }
+rupal-module-block = { path = "../block" }
+rupal-module-filter = { path = "../filter" }
+rupal-module-image = { path = "../image" }
+rupal-module-layout-discovery = { path = "../layout_discovery" }
+rupal-module-link = { path = "../link" }
+rupal-module-system = { path = "../system" }
+# `rupal-theme/tests/common` links the user module.
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }

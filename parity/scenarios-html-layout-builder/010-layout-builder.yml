@@ -1,0 +1,25 @@
+# The Layout Builder UI pages (no-JS) on the lb2-scratch site of
+# parity/layout_builder/run-ui.sh, from its
+# start dump: Layout Builder enabled on the article view display with
+# "allow_custom", no overrides yet. The component UUIDs are the ones of the
+# generated default section in that dump. A GET of a layout page writes its
+# tempstore row on both sides (PHP first, Rupal reads PHP's row).
+name: layout-builder
+user: admin
+requests:
+  - GET /admin/structure/types/manage/article/display/default
+  - GET /admin/structure/types/manage/article/display/default/layout
+  - GET /layout_builder/choose/section/defaults/node.article.default/0
+  - GET /layout_builder/configure/section/defaults/node.article.default/0/layout_twocol_section
+  - GET /layout_builder/configure/section/defaults/node.article.default/0
+  - GET /layout_builder/remove/section/defaults/node.article.default/0
+  - GET /layout_builder/choose/block/defaults/node.article.default/0/content
+  - GET /layout_builder/add/block/defaults/node.article.default/0/content/system_powered_by_block
+  - GET /layout_builder/remove/block/defaults/node.article.default/0/content/c1cfac36-7602-4daa-9859-128cebed4a3c
+  - GET /layout_builder/move/block/defaults/node.article.default/0/content/c1cfac36-7602-4daa-9859-128cebed4a3c
+  - GET /admin/structure/types/manage/article/display/default/layout/discard-changes
+  - GET /node/1/layout
+  - GET /layout_builder/choose/section/overrides/node.1/1
+  - GET /node/1/layout/discard-changes
+  - GET /node/1/layout/revert
+  - GET /node/1

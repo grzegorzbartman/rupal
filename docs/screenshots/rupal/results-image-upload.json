@@ -1,0 +1,29 @@
+[
+  {
+    "file": "47-editor-image-alt.png",
+    "name": "editor-image-alt",
+    "url": "/node/add/article",
+    "axe": 0,
+    "js": 0,
+    "core": 0,
+    "notes": "After the upload: the alternative text panel (a labelled field with its help, Insert, Cancel)."
+  },
+  {
+    "file": "48-editor-image-inserted.png",
+    "name": "editor-image-inserted",
+    "url": "/node/add/article",
+    "axe": 0,
+    "js": 0,
+    "core": 0,
+    "notes": "The uploaded image in the editor."
+  },
+  {
+    "file": "49-editor-image-saved.png",
+    "name": "editor-image-saved",
+    "url": "/node/2",
+    "axe": 0,
+    "js": 0,
+    "core": 0,
+    "notes": "The saved article in rupal_front: the uploaded image with loading=\"lazy\"."
+  }
+]

@@ -1,0 +1,67 @@
+_meta:
+  version: '1.0'
+  entity_type: 'node'
+  uuid: 'e22a5c9f-c165-541c-9970-cfc7e6091da3'
+  bundle: 'article'
+  default_langcode: 'en'
+  depends:
+    7bb4d72d-5778-588e-8b5e-3c5c2bef3264: 'media'
+    c7d7a402-b4bf-55d1-9489-c699afa9d74e: 'taxonomy_term'
+    9280c27c-2258-5e5c-801e-156ca29cd2b4: 'taxonomy_term'
+default:
+  title:
+    -
+      value: 'Why we love one-pan meals'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  created:
+    -
+      value: 1794556800
+  changed:
+    -
+      value: 1794556800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  moderation_state:
+    -
+      value: 'published'
+  path:
+    -
+      alias: '/articles/one-pan-meals'
+      langcode: 'en'
+  field_body:
+    -
+      value: '<p>Fewer dishes, more flavour: when everything cooks in one pan, the juices of each ingredient season the others.</p><p>Start with what takes longest (onions, potatoes, chicken), then add quick vegetables and finish with fresh herbs or a squeeze of lemon.</p><p>A wide, heavy pan is worth the money. It holds the heat, browns evenly and goes from the stove to the table.</p>'
+      format: 'basic_html'
+  field_media_image:
+    -
+      entity: '7bb4d72d-5778-588e-8b5e-3c5c2bef3264'
+  field_tags:
+    -
+      entity: 'c7d7a402-b4bf-55d1-9489-c699afa9d74e'
+    -
+      entity: '9280c27c-2258-5e5c-801e-156ca29cd2b4'
+translations:
+  es:
+    title:
+      -
+        value: 'Por qué nos encantan los platos de una sola sartén'
+    moderation_state:
+      -
+        value: 'published'
+    path:
+      -
+        alias: '/articulos/platos-de-una-sartén'
+        langcode: 'es'
+    field_body:
+      -
+        value: '<p>Menos platos y más sabor: cuando todo se cocina en la misma sartén, los jugos de cada ingrediente condimentan los demás.</p><p>Empieza por lo que más tarda (cebolla, patatas, pollo), añade después las verduras rápidas y termina con hierbas frescas o un chorro de limón.</p><p>Una sartén ancha y pesada merece la inversión. Mantiene el calor, dora por igual y pasa del fuego a la mesa.</p>'
+        format: 'basic_html'

@@ -1,0 +1,16 @@
+# Layout Builder full-page parity (docs/guides/modules/layout_builder.md) on the lb-scratch site
+# (parity/layout_builder/setup.php): node 1 is an article with an override
+# (two sections: field blocks, the links extra field block, an inline block,
+# a reusable content block), node 2 an article with the default layout,
+# node 3 a page with the default layout of the page type (two sections, a
+# system block), node 4 every core layout and a missing content block, node 5 an
+# empty body (parity/layout_builder/setup-layouts.php). Run with
+# parity/layout_builder/run.sh.
+name: layout-builder-anonymous
+user: anonymous
+requests:
+  - GET /node/1
+  - GET /node/2
+  - GET /node/3
+  - GET /node/4
+  - GET /node/5

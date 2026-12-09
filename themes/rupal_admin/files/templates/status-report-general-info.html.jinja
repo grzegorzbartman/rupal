@@ -1,0 +1,51 @@
+{#- The general information cards of the status report. Rupal's build and
+    memory rows come in the variables "php" and "php_memory_limit"
+. -#}
+{%- macro row(item, label) -%}
+  {%- if label %}<h4 class="r-status-info__subtitle">{{ label }}</h4>{% endif -%}
+  <div class="r-status-info__value">{{ item.value }}</div>
+  {%- if item.description %}<div class="r-status-info__description">{{ item.description }}</div>{% endif -%}
+{%- endmacro -%}
+<section class="r-status-panel r-status-info" aria-labelledby="r-status-info-title">
+  <h2 class="r-status-panel__header" id="r-status-info-title">{{ 'General System Information'|t }}</h2>
+  <div class="r-status-info__items">
+    <div class="r-status-info__item">
+      <span class="r-status-info__icon r-status-info__icon--rupal" aria-hidden="true"></span>
+      <div class="r-status-info__details">
+        <h3 class="r-status-info__title">{{ 'Rupal Version'|t }}</h3>
+        {{ row(drupal) }}
+      </div>
+    </div>
+    <div class="r-status-info__item">
+      <span class="r-status-info__icon r-status-info__icon--server" aria-hidden="true"></span>
+      <div class="r-status-info__details">
+        <h3 class="r-status-info__title">{{ 'Web Server'|t }}</h3>
+        {{ row(webserver) }}
+      </div>
+    </div>
+    <div class="r-status-info__item">
+      <span class="r-status-info__icon r-status-info__icon--clock" aria-hidden="true"></span>
+      <div class="r-status-info__details">
+        <h3 class="r-status-info__title">{{ 'Last Cron Run'|t }}</h3>
+        {{ row(cron) }}
+        {%- if cron.run_cron %}<div class="r-status-info__run-cron">{{ cron.run_cron }}</div>{% endif %}
+      </div>
+    </div>
+    <div class="r-status-info__item">
+      <span class="r-status-info__icon r-status-info__icon--runtime" aria-hidden="true"></span>
+      <div class="r-status-info__details">
+        <h3 class="r-status-info__title">{{ 'Runtime'|t }}</h3>
+        {{ row(php, 'Build'|t) }}
+        {{ row(php_memory_limit, 'Memory'|t) }}
+      </div>
+    </div>
+    <div class="r-status-info__item">
+      <span class="r-status-info__icon r-status-info__icon--database" aria-hidden="true"></span>
+      <div class="r-status-info__details">
+        <h3 class="r-status-info__title">{{ 'Database'|t }}</h3>
+        {{ row(database_system_version, 'Version'|t) }}
+        {{ row(database_system, 'System'|t) }}
+      </div>
+    </div>
+  </div>
+</section>

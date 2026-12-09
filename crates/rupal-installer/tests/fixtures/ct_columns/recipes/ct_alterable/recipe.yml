@@ -1,0 +1,23 @@
+name: 'Language settings of articles (ct_columns.sh)'
+description: 'Installs language, adds the article content type and makes its language alterable.'
+type: 'Content type'
+install:
+  - language
+  - node
+config:
+  actions:
+    node.type.article:
+      createIfNotExists:
+        type: article
+        name: Article
+        # NodeType's property defaults: Rupal's createIfNotExists does not
+        # apply them (PHP's entity class does).
+        new_revision: true
+        preview_mode: 1
+        display_submitted: true
+    language.content_settings.node.article:
+      createIfNotExists:
+        target_entity_type_id: node
+        target_bundle: article
+        default_langcode: site_default
+        language_alterable: true

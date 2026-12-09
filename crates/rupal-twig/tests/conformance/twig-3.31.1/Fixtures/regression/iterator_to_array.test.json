@@ -1,0 +1,13 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {},
+            "config": {
+                "use_yield": true
+            },
+            "objects": [],
+            "skip": null
+        }
+    ]
+}

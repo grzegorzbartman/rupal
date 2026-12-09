@@ -1,0 +1,19 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "foo": [],
+                "traversable": [],
+                "obj": {},
+                "val": "test"
+            },
+            "config": {},
+            "objects": [
+                "ArrayIterator (as array)",
+                "stdClass"
+            ],
+            "skip": null
+        }
+    ]
+}

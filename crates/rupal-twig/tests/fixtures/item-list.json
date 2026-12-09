@@ -1,0 +1,38 @@
+{
+ "source": "core/modules/system/templates/item-list.html.twig",
+ "vars": {
+  "context": {
+   "list_style": "comma-list"
+  },
+  "attributes": {
+   "__attribute": {
+    "class": [
+     "my-list"
+    ]
+   }
+  },
+  "title": "Items",
+  "list_type": "ul",
+  "items": [
+   {
+    "attributes": {
+     "__attribute": {}
+    },
+    "value": "a < b"
+   },
+   {
+    "attributes": {
+     "__attribute": {
+      "class": [
+       "last"
+      ]
+     }
+    },
+    "value": {
+     "__markup": "<em>c</em>"
+    }
+   }
+  ],
+  "empty": ""
+ }
+}

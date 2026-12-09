@@ -1,0 +1,21 @@
+_meta:
+  version: '1.0'
+  entity_type: 'file'
+  uuid: 'a154f834-d144-5307-80d9-72f7e5ccbf9a'
+  default_langcode: 'en'
+default:
+  filename:
+    -
+      value: 'autumn-market.jpg'
+  uri:
+    -
+      value: 'public://demo/autumn-market.jpg'
+  status:
+    -
+      value: true
+  filemime:
+    -
+      value: 'image/jpeg'
+  filesize:
+    -
+      value: 27412

@@ -1,0 +1,21 @@
+{#- Rupal Demo: a content block. A banner (a block with a title field: the
+    picture across the page, the text on a paper card) or plain text (the
+    footer's disclaimer). -#}
+{% if content.field_title %}
+  <section{{ attributes.addClass('d-banner') }} aria-labelledby="d-banner-title">
+    {{ title_prefix }}{{ title_suffix }}
+    <div class="d-banner__media">{{ content.field_media_image }}</div>
+    <div class="d-banner__text">
+      <h1 id="d-banner-title" class="d-banner__title">{{ content.field_title }}</h1>
+      <p class="d-banner__summary">{{ content.field_summary }}</p>
+      <div class="d-banner__link">{{ content.field_content_link }}</div>
+    </div>
+  </section>
+{% else %}
+  <div{{ attributes.addClass('r-block', 'd-text-block') }}>
+    {{ title_prefix }}
+    {% if label %}<h2{{ title_attributes.addClass('r-block__title') }}>{{ label }}</h2>{% endif %}
+    {{ title_suffix }}
+    {{ content }}
+  </div>
+{% endif %}

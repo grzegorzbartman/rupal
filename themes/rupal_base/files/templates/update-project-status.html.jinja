@@ -1,0 +1,40 @@
+{#
+  update_project_status: one project of the available updates report: title,
+  url, existing_version, install_type, datestamp, versions, status (label,
+  reason), extras, includes, disabled. The status icon is a CSS icon of the
+  theme (the `status.icon` image points below /core/ and is not printed).
+#}
+<div class="r-project-update">
+  <div class="r-project-update__head">
+    <h3 class="r-project-update__title">
+      {% if url %}<a href="{{ url }}">{{ title }}</a>{% else %}{{ title }}{% endif %}
+      {{ existing_version }}
+      {% if install_type == 'dev' and datestamp %}<span class="r-project-update__datestamp">({{ datestamp }})</span>{% endif %}
+    </h3>
+    {% if status.label or status.reason %}
+      <span class="r-project-update__status">{{ status.label if status.label else status.reason }}</span>
+    {% endif %}
+  </div>
+  {% if status.label and status.reason %}<p class="r-project-update__reason">{{ status.reason }}</p>{% endif %}
+  {% if versions %}
+    <div class="r-project-update__versions">
+      {% for version in versions|values %}{{ version }}{% endfor %}
+    </div>
+  {% endif %}
+  {% if extras %}
+    <div class="r-project-update__extra">
+      {% for extra in extras|values %}<div{{ extra.attributes }}>{{ extra.label }}: {{ extra.data }}</div>{% endfor %}
+    </div>
+  {% endif %}
+  <div class="r-project-update__includes">
+    {% if disabled %}
+      {{ 'Includes:'|t }}
+      <ul>
+        <li>{{ 'Enabled: %includes'|t({'%includes': includes|safe_join(', ')}) }}</li>
+        <li>{{ 'Disabled: %disabled'|t({'%disabled': disabled|safe_join(', ')}) }}</li>
+      </ul>
+    {% elif includes %}
+      {{ 'Includes: %includes'|t({'%includes': includes|safe_join(', ')}) }}
+    {% endif %}
+  </div>
+</div>

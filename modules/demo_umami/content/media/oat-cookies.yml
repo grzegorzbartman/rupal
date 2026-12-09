@@ -1,0 +1,34 @@
+_meta:
+  version: '1.0'
+  entity_type: 'media'
+  uuid: '361890f5-1620-5b4f-bce8-dec6e8647537'
+  bundle: 'image'
+  default_langcode: 'en'
+  depends:
+    fc3c0761-4eef-5725-be14-b074369122e4: 'file'
+default:
+  name:
+    -
+      value: 'Chocolate oat cookies on a white plate with a glass of milk'
+  status:
+    -
+      value: true
+  field_media_image:
+    -
+      entity: 'fc3c0761-4eef-5725-be14-b074369122e4'
+      alt: 'Chocolate oat cookies on a white plate with a glass of milk'
+      title: ''
+      width: 1200
+      height: 800
+translations:
+  es:
+    name:
+      -
+        value: 'Galletas de avena con chocolate en un plato blanco y un vaso de leche'
+    field_media_image:
+      -
+        entity: 'fc3c0761-4eef-5725-be14-b074369122e4'
+        alt: 'Galletas de avena con chocolate en un plato blanco y un vaso de leche'
+        title: ''
+        width: 1200
+        height: 800

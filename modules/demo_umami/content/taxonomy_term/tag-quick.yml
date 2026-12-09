@@ -1,0 +1,21 @@
+_meta:
+  version: '1.0'
+  entity_type: 'taxonomy_term'
+  uuid: 'c7d7a402-b4bf-55d1-9489-c699afa9d74e'
+  bundle: 'tags'
+  default_langcode: 'en'
+default:
+  name:
+    -
+      value: 'Quick'
+  weight:
+    -
+      value: 2
+  status:
+    -
+      value: true
+translations:
+  es:
+    name:
+      -
+        value: 'Rápido'

@@ -1,0 +1,19 @@
+# The comment admin pages on the comment
+# scratch site (docs/guides/modules/comment.md, "Scratch site", after
+# parity/journeys/comment/seed.py and seed_admin.py): the `comment` view's
+# two page displays with filters and click sorts, full HTML and cache
+# headers, logged in as admin. Run:
+#   PHP_URL=http://127.0.0.1:<web port> SITE_URI=http://cmt4-scratch \
+#   RUPAL_PARITY_HOST=cmt4-scratch RUPAL_DB=cmt4_scratch \
+#   SCENARIOS=parity/scenarios-html-comment RUPAL_URL=http://127.0.0.1:<port> \
+#   scripts/parity-html-admin.sh
+name: comment-admin-views
+user: admin
+requests:
+  - GET /admin/content/comment
+  - GET /admin/content/comment?subject=admin
+  - GET /admin/content/comment?author_name=visit&order=subject&sort=asc
+  - GET /admin/content/comment?order=changed&sort=asc
+  - GET /admin/content/comment?subject=zzz
+  - GET /admin/content/comment/approval
+  - GET /admin/content/comment/approval?author_name=guest

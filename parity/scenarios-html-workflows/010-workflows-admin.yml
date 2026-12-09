@@ -1,0 +1,19 @@
+# The workflows admin UI on the content moderation scratch site
+# (parity/journeys/content_moderation/scratch.sh).
+name: workflows-admin
+user: admin
+requests:
+  - GET /admin/config/workflow/workflows
+  - GET /admin/config/workflow/workflows/manage/editorial
+  - GET /admin/config/workflow/workflows/add
+  - GET /admin/config/workflow/workflows/manage/editorial/add_state
+  - GET /admin/config/workflow/workflows/manage/editorial/state/draft
+  - GET /admin/config/workflow/workflows/manage/editorial/state/archived
+  - GET /admin/config/workflow/workflows/manage/editorial/state/archived/delete
+  - GET /admin/config/workflow/workflows/manage/editorial/add_transition
+  - GET /admin/config/workflow/workflows/manage/editorial/transition/publish
+  - GET /admin/config/workflow/workflows/manage/editorial/transition/archive/delete
+  - GET /admin/config/workflow/workflows/manage/editorial/delete
+  - GET /admin/config/workflow/workflows/manage/editorial/type/node
+  - GET /admin/config/workflow
+  - GET /admin/content/moderated

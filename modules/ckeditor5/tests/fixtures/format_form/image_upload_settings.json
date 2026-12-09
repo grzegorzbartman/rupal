@@ -1,0 +1,357 @@
+{
+    "editor.editor.basic_html": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+            "config": [
+                "filter.format.basic_html"
+            ],
+            "module": [
+                "ckeditor5"
+            ]
+        },
+        "_core": {
+            "default_config_hash": "kHvBVwQ5CZNp84eT4XgTjcnx0C-kqN0SXCUFI0ejvyk"
+        },
+        "format": "basic_html",
+        "editor": "ckeditor5",
+        "settings": {
+            "toolbar": {
+                "items": [
+                    "bold",
+                    "italic",
+                    "|",
+                    "link",
+                    "|",
+                    "bulletedList",
+                    "numberedList",
+                    "|",
+                    "blockQuote",
+                    "drupalInsertImage",
+                    "|",
+                    "heading",
+                    "code",
+                    "codeBlock",
+                    "|",
+                    "sourceEditing"
+                ]
+            },
+            "plugins": {
+                "ckeditor5_codeBlock": {
+                    "languages": [
+                        {
+                            "label": "PHP",
+                            "language": "php"
+                        },
+                        {
+                            "label": "Rust",
+                            "language": "rust"
+                        },
+                        {
+                            "label": "Plain text",
+                            "language": "plaintext"
+                        }
+                    ]
+                },
+                "ckeditor5_heading": {
+                    "enabled_headings": [
+                        "heading2",
+                        "heading3",
+                        "heading4"
+                    ]
+                },
+                "ckeditor5_imageResize": {
+                    "allow_resize": true
+                },
+                "ckeditor5_list": {
+                    "properties": {
+                        "reversed": true,
+                        "startIndex": true,
+                        "styles": true
+                    },
+                    "multiBlock": true
+                },
+                "ckeditor5_sourceEditing": {
+                    "allowed_tags": [
+                        "<a hreflang>",
+                        "<abbr title>",
+                        "<blockquote cite>",
+                        "<cite>",
+                        "<dd>",
+                        "<dl>",
+                        "<dt>",
+                        "<h2 id>",
+                        "<h3 id>",
+                        "<h4 id>",
+                        "<h5 id>",
+                        "<h6 id>"
+                    ]
+                }
+            }
+        },
+        "image_upload": {
+            "status": true,
+            "scheme": "public",
+            "directory": "inline-images/journey",
+            "max_size": "2 MB",
+            "max_dimensions": {
+                "width": 800,
+                "height": 600
+            }
+        }
+    },
+    "editor.editor.full_html": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+            "config": [
+                "filter.format.full_html"
+            ],
+            "module": [
+                "ckeditor5"
+            ]
+        },
+        "_core": {
+            "default_config_hash": "4mmJmN8kEiUf9aytnx0QPOORBNL5JaF_ijXRwOm2stg"
+        },
+        "format": "full_html",
+        "editor": "ckeditor5",
+        "settings": {
+            "toolbar": {
+                "items": [
+                    "bold",
+                    "italic",
+                    "strikethrough",
+                    "superscript",
+                    "subscript",
+                    "removeFormat",
+                    "|",
+                    "link",
+                    "|",
+                    "bulletedList",
+                    "numberedList",
+                    "|",
+                    "blockQuote",
+                    "drupalInsertImage",
+                    "insertTable",
+                    "horizontalLine",
+                    "|",
+                    "heading",
+                    "codeBlock",
+                    "|",
+                    "sourceEditing"
+                ]
+            },
+            "plugins": {
+                "ckeditor5_codeBlock": {
+                    "languages": [
+                        {
+                            "label": "Plain text",
+                            "language": "plaintext"
+                        },
+                        {
+                            "label": "C",
+                            "language": "c"
+                        },
+                        {
+                            "label": "C#",
+                            "language": "cs"
+                        },
+                        {
+                            "label": "C++",
+                            "language": "cpp"
+                        },
+                        {
+                            "label": "CSS",
+                            "language": "css"
+                        },
+                        {
+                            "label": "Diff",
+                            "language": "diff"
+                        },
+                        {
+                            "label": "HTML",
+                            "language": "html"
+                        },
+                        {
+                            "label": "Java",
+                            "language": "java"
+                        },
+                        {
+                            "label": "JavaScript",
+                            "language": "javascript"
+                        },
+                        {
+                            "label": "PHP",
+                            "language": "php"
+                        },
+                        {
+                            "label": "Python",
+                            "language": "python"
+                        },
+                        {
+                            "label": "Ruby",
+                            "language": "ruby"
+                        },
+                        {
+                            "label": "TypeScript",
+                            "language": "typescript"
+                        },
+                        {
+                            "label": "XML",
+                            "language": "xml"
+                        }
+                    ]
+                },
+                "ckeditor5_heading": {
+                    "enabled_headings": [
+                        "heading2",
+                        "heading3",
+                        "heading4",
+                        "heading5",
+                        "heading6"
+                    ]
+                },
+                "ckeditor5_imageResize": {
+                    "allow_resize": true
+                },
+                "ckeditor5_list": {
+                    "properties": {
+                        "reversed": true,
+                        "startIndex": true,
+                        "styles": true
+                    },
+                    "multiBlock": true
+                },
+                "ckeditor5_sourceEditing": {
+                    "allowed_tags": []
+                }
+            }
+        },
+        "image_upload": {
+            "status": true,
+            "scheme": "public",
+            "directory": "inline-images",
+            "max_size": null,
+            "max_dimensions": {
+                "width": null,
+                "height": null
+            }
+        }
+    },
+    "filter.format.basic_html": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+            "module": [
+                "editor"
+            ]
+        },
+        "_core": {
+            "default_config_hash": "T-YPVY5GnksXQ0qWaScosDDlHEWt01K_rXirB7ORQxg"
+        },
+        "name": "Basic HTML",
+        "format": "basic_html",
+        "weight": 0,
+        "filters": {
+            "editor_file_reference": {
+                "id": "editor_file_reference",
+                "provider": "editor",
+                "status": true,
+                "weight": 11,
+                "settings": []
+            },
+            "filter_align": {
+                "id": "filter_align",
+                "provider": "filter",
+                "status": true,
+                "weight": 7,
+                "settings": []
+            },
+            "filter_caption": {
+                "id": "filter_caption",
+                "provider": "filter",
+                "status": true,
+                "weight": 8,
+                "settings": []
+            },
+            "filter_html": {
+                "id": "filter_html",
+                "provider": "filter",
+                "status": true,
+                "weight": -10,
+                "settings": {
+                    "allowed_html": "<a hreflang href> <abbr title> <blockquote cite> <br> <cite> <code class=\"language-*\"> <dd> <dl> <dt> <em> <h2 id> <h3 id> <h4 id> <h5 id> <h6 id> <img src alt height width data-entity-uuid data-entity-type data-caption data-align> <li> <ol type reversed start> <p> <pre> <strong> <ul type>",
+                    "filter_html_help": false,
+                    "filter_html_nofollow": false
+                }
+            },
+            "filter_html_image_secure": {
+                "id": "filter_html_image_secure",
+                "provider": "filter",
+                "status": true,
+                "weight": 9,
+                "settings": []
+            },
+            "filter_image_lazy_load": {
+                "id": "filter_image_lazy_load",
+                "provider": "filter",
+                "status": true,
+                "weight": 15,
+                "settings": []
+            }
+        }
+    },
+    "filter.format.full_html": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+            "module": [
+                "editor"
+            ]
+        },
+        "_core": {
+            "default_config_hash": "vpZysv3RHJjhYzq7O_q5q8mVlHdrSzKELmXyiX6RtV0"
+        },
+        "name": "Full HTML",
+        "format": "full_html",
+        "weight": 2,
+        "filters": {
+            "editor_file_reference": {
+                "id": "editor_file_reference",
+                "provider": "editor",
+                "status": true,
+                "weight": 11,
+                "settings": []
+            },
+            "filter_align": {
+                "id": "filter_align",
+                "provider": "filter",
+                "status": true,
+                "weight": 8,
+                "settings": []
+            },
+            "filter_caption": {
+                "id": "filter_caption",
+                "provider": "filter",
+                "status": true,
+                "weight": 9,
+                "settings": []
+            },
+            "filter_htmlcorrector": {
+                "id": "filter_htmlcorrector",
+                "provider": "filter",
+                "status": true,
+                "weight": 10,
+                "settings": []
+            },
+            "filter_image_lazy_load": {
+                "id": "filter_image_lazy_load",
+                "provider": "filter",
+                "status": true,
+                "weight": 15,
+                "settings": []
+            }
+        }
+    }
+}

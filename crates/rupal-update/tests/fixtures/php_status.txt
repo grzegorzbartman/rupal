@@ -1,0 +1,19 @@
+ -------- ----------------------------------- --------------- --------------------------------------------------------------------------- 
+  Module   Update ID                           Type            Description                                                                
+ -------- ----------------------------------- --------------- --------------------------------------------------------------------------- 
+  system   12000                               hook_update_n   12000 - Remove the deprecated sequences table.                             
+  system   12001                               hook_update_n   12001 - Equivalent update to 11102.                                        
+  system   12002                               hook_update_n   12002 - Install new design token entity type.                              
+  text     11001                               hook_update_n   11001 - Install text_with_summary module.                                  
+  block    remove_syndicate_blocks             post-update     Delete blocks placed using the removed Syndicate block plugin.             
+  field    clear_purge_batch_size              post-update     Removes the purge_batch_size config.                                       
+  filter   sort_allowed_html                   post-update     Sort allowed_html config in filter formats.                                
+  system   clear_admin_compact_mode_config     post-update     Remove the admin_compact_mode config.                                      
+  system   mark_installation_finished          post-update     Mark the installation as finished on sites with incomplete install state.  
+  system   migrate_compress_setting            post-update     Migrate to new compress setting.                                           
+  system   remove_non_admin_routes_state       post-update     Remove non-admin routes state key.                                         
+  text     update_field_storage_dependencies   post-update     Update field storage dependencies after text_with_summary install.         
+  text     update_view_dependencies            post-update     Update view dependencies after text_with_summary install.                  
+  update   clear_disk_cache_again              post-update     Removes the legacy 'Update Manager' disk cache (again).                    
+  user     add_created_to_display              post-update     Add hidden 'created' field to user entity view displays.                   
+ -------- ----------------------------------- --------------- --------------------------------------------------------------------------- 

@@ -1,0 +1,27 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "a": "a"
+            },
+            "config": {},
+            "objects": [],
+            "skip": null
+        },
+        {
+            "data": {
+                "b": "b"
+            },
+            "config": {},
+            "objects": [],
+            "skip": null
+        },
+        {
+            "data": {},
+            "config": {},
+            "objects": [],
+            "skip": null
+        }
+    ]
+}

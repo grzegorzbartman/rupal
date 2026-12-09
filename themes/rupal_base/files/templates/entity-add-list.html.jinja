@@ -1,0 +1,13 @@
+{# The bundles of an entity type to add one of (`EntityController::addPage()`): `bundles` (label, description, add_link with text and url), `add_bundle_message`. #}
+{% if bundles %}
+  <dl class="r-admin-list">
+    {% for key, bundle in bundles|items %}
+      <div class="r-admin-list__item">
+        <dt class="r-admin-list__title">{{ link(bundle.add_link.text, bundle.add_link.url) }}</dt>
+        {% if bundle.description %}<dd class="r-admin-list__description">{{ bundle.description }}</dd>{% endif %}
+      </div>
+    {% endfor %}
+  </dl>
+{% elif add_bundle_message %}
+  <p>{{ add_bundle_message }}</p>
+{% endif %}

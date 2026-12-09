@@ -1,0 +1,34 @@
+_meta:
+  version: '1.0'
+  entity_type: 'media'
+  uuid: 'e200b89d-8938-5c9e-8709-cbd56663d777'
+  bundle: 'image'
+  default_langcode: 'en'
+  depends:
+    6049cd9c-ba01-553c-ab58-09d0b7055ca6: 'file'
+default:
+  name:
+    -
+      value: 'Bunches of green herbs and a lemon on a linen cloth'
+  status:
+    -
+      value: true
+  field_media_image:
+    -
+      entity: '6049cd9c-ba01-553c-ab58-09d0b7055ca6'
+      alt: 'Bunches of green herbs and a lemon on a linen cloth'
+      title: ''
+      width: 1200
+      height: 800
+translations:
+  es:
+    name:
+      -
+        value: 'Manojos de hierbas verdes y un limón sobre un paño de lino'
+    field_media_image:
+      -
+        entity: '6049cd9c-ba01-553c-ab58-09d0b7055ca6'
+        alt: 'Manojos de hierbas verdes y un limón sobre un paño de lino'
+        title: ''
+        width: 1200
+        height: 800

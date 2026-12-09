@@ -1,0 +1,4 @@
+<div{{ attributes.addClass('r-image-widget') }}>
+  {% if data.preview %}<div class="r-image-widget__preview">{{ data.preview }}</div>{% endif %}
+  <div class="r-image-widget__data">{{ data|without('preview') }}</div>
+</div>

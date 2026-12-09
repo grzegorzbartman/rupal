@@ -1,0 +1,22 @@
+id: rmt_vocabulary
+label: 'RMT vocabulary'
+migration_tags:
+  - rmt
+source:
+  plugin: embedded_data
+  data_rows:
+    -
+      vid: rmt_colors
+      name: Colors
+      description: ''
+      weight: 5
+  ids:
+    vid:
+      type: string
+process:
+  vid: vid
+  name: name
+  description: description
+  weight: weight
+destination:
+  plugin: 'entity:taxonomy_vocabulary'

@@ -1,0 +1,5 @@
+{#- The `unformatted_summary` style of an argument summary: the `rows` inline (`options.inline`) or one per line, after the
+    first each with the `separator`; the `count` with `options.count`. -#}
+<div class="r-view-summary r-view-summary--unformatted">
+{% for key, row in rows|items %}{% if options.inline %}<span class="r-view-summary__item">{% else %}<div class="r-view-summary__item">{% endif %}{% if row.separator %}{{ row.separator }}{% endif %}{{ row.link }}{% if options.count %} <span class="r-view-summary__count">({{ row.count }})</span>{% endif %}{% if options.inline %}</span>{% else %}</div>{% endif %}
+{% endfor %}</div>

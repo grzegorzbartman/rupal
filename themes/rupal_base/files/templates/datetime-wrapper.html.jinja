@@ -1,0 +1,4 @@
+{% if title %}<h4{{ title_attributes.addClass('r-label', 'r-label--required' if required) }}>{{ title }}</h4>{% endif %}
+{{ content }}
+{% if errors %}<div class="r-form-item__error" role="alert">{{ errors }}</div>{% endif %}
+{% if description %}<div{{ description_attributes.addClass('r-description') }}>{{ description }}</div>{% endif %}

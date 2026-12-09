@@ -1,0 +1,34 @@
+_meta:
+  version: '1.0'
+  entity_type: 'media'
+  uuid: '476ff4e4-8c85-5235-a4dd-eec57742b09c'
+  bundle: 'image'
+  default_langcode: 'en'
+  depends:
+    2abcd4eb-69f2-5813-9ec8-0ce863015341: 'file'
+default:
+  name:
+    -
+      value: 'A golden loaf of bread on a wooden board'
+  status:
+    -
+      value: true
+  field_media_image:
+    -
+      entity: '2abcd4eb-69f2-5813-9ec8-0ce863015341'
+      alt: 'A golden loaf of bread on a wooden board'
+      title: ''
+      width: 1200
+      height: 800
+translations:
+  es:
+    name:
+      -
+        value: 'Una hogaza de pan dorado sobre una tabla de madera'
+    field_media_image:
+      -
+        entity: '2abcd4eb-69f2-5813-9ec8-0ce863015341'
+        alt: 'Una hogaza de pan dorado sobre una tabla de madera'
+        title: ''
+        width: 1200
+        height: 800

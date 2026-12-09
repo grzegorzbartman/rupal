@@ -1,0 +1,11 @@
+(function ($, Drupal, once) {
+  'use strict';
+  Drupal.behaviors.x = {
+    attach(context, settings) {
+      once('x', '.a', context).forEach((el) => { el.textContent = `a${1 + 2}b`; });
+      const r = /ab+c/gi; let y = a ? b : c ?? d?.e;
+      label: for (var i = 0; i < 3; i++) { if (i) continue label; }
+      class A extends B { static #p = 1; get x() { return super.x; } async *g() { yield* await z; } }
+    }
+  };
+})(jQuery, Drupal, once);

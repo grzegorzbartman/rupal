@@ -1,0 +1,32 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "items": {
+                    "foo": "bar"
+                },
+                "numerics": [
+                    1,
+                    2,
+                    3
+                ],
+                "traversable": {
+                    "a": [
+                        1,
+                        2,
+                        3
+                    ],
+                    "b": {
+                        "a": "b"
+                    }
+                }
+            },
+            "config": {},
+            "objects": [
+                "ArrayObject (as array)"
+            ],
+            "skip": null
+        }
+    ]
+}

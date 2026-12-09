@@ -1,0 +1,995 @@
+{
+ "comment": "Entity query parity cases. PHP: query.php (\\Drupal::entityQuery()->accessCheck(FALSE)); Rust: tests/live_query.rs. Cases without a sort compare as sets. Made by gen_query_cases.py.",
+ "cases": [
+  {
+   "name": "node/all",
+   "entity_type": "node",
+   "conditions": [],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/all_unsorted",
+   "entity_type": "node",
+   "conditions": [],
+   "sort": []
+  },
+  {
+   "name": "node/published",
+   "entity_type": "node",
+   "conditions": [
+    [
+     "status",
+     1
+    ]
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/unpublished",
+   "entity_type": "node",
+   "conditions": [
+    [
+     "status",
+     0
+    ]
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/type",
+   "entity_type": "node",
+   "conditions": [
+    [
+     "type",
+     "article"
+    ]
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/title_eq_case",
+   "entity_type": "node",
+   "conditions": [
+    [
+     "title",
+     "first (edited)"
+    ]
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/title_eq_ref",
+   "entity_type": "node",
+   "conditions": [
+    [
+     "title",
+     "S3 PHP node"
+    ]
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/title_contains",
+   "entity_type": "node",
+   "conditions": [
+    [
+     "title",
+     "ra",
+     "CONTAINS"
+    ]
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/title_starts",
+   "entity_type": "node",
+   "conditions": [
+    [
+     "title",
+     "f",
+     "STARTS_WITH"
+    ]
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/title_ends",
+   "entity_type": "node",
+   "conditions": [
+    [
+     "title",
+     "T",
+     "ENDS_WITH"
+    ]
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/title_neq",
+   "entity_type": "node",
+   "conditions": [
+    [
+     "title",
+     "Draft",
+     "<>"
+    ]
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/title_in",
+   "entity_type": "node",
+   "conditions": [
+    [
+     "title",
+     [
+      "Draft",
+      "First (edited)",
+      "S3 PHP node"
+     ],
+     "IN"
+    ]
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/title_not_in",
+   "entity_type": "node",
+   "conditions": [
+    [
+     "title",
+     [
+      "Draft"
+     ],
+     "NOT IN"
+    ]
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/nid_gt",
+   "entity_type": "node",
+   "conditions": [
+    [
+     "nid",
+     1,
+     ">"
+    ]
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/nid_between",
+   "entity_type": "node",
+   "conditions": [
+    [
+     "nid",
+     [
+      1,
+      2
+     ],
+     "BETWEEN"
+    ]
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/uid",
+   "entity_type": "node",
+   "conditions": [
+    [
+     "uid",
+     1
+    ]
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/uid_target_id",
+   "entity_type": "node",
+   "conditions": [
+    [
+     "uid.target_id",
+     2
+    ]
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/tag_target_id",
+   "entity_type": "node",
+   "conditions": [
+    [
+     "field_tags.target_id",
+     3
+    ]
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/tag_main",
+   "entity_type": "node",
+   "conditions": [
+    [
+     "field_tags",
+     2
+    ]
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/tag_in",
+   "entity_type": "node",
+   "conditions": [
+    [
+     "field_tags.target_id",
+     [
+      1,
+      2,
+      3
+     ],
+     "IN"
+    ]
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/tags_exist",
+   "entity_type": "node",
+   "conditions": [
+    {
+     "exists": "field_tags"
+    }
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/tags_not_exist",
+   "entity_type": "node",
+   "conditions": [
+    {
+     "notExists": "field_tags"
+    }
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/image_exists",
+   "entity_type": "node",
+   "conditions": [
+    {
+     "exists": "field_image"
+    }
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/body_not_exists",
+   "entity_type": "node",
+   "conditions": [
+    {
+     "notExists": "body"
+    }
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/body_contains",
+   "entity_type": "node",
+   "conditions": [
+    [
+     "body.value",
+     "body",
+     "CONTAINS"
+    ]
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/body_format",
+   "entity_type": "node",
+   "conditions": [
+    [
+     "body.format",
+     "basic_html"
+    ]
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/or_status_sticky",
+   "entity_type": "node",
+   "conditions": [
+    {
+     "or": [
+      [
+       "status",
+       0
+      ],
+      [
+       "sticky",
+       1
+      ]
+     ]
+    }
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/or_tags",
+   "entity_type": "node",
+   "conditions": [
+    {
+     "or": [
+      [
+       "field_tags",
+       2
+      ],
+      [
+       "field_tags",
+       3
+      ]
+     ]
+    }
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/and_or",
+   "entity_type": "node",
+   "conditions": [
+    [
+     "type",
+     "article"
+    ],
+    {
+     "or": [
+      [
+       "title",
+       "D",
+       "STARTS_WITH"
+      ],
+      [
+       "promote",
+       1
+      ]
+     ]
+    }
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/nested",
+   "entity_type": "node",
+   "conditions": [
+    {
+     "or": [
+      {
+       "and": [
+        [
+         "status",
+         1
+        ],
+        [
+         "sticky",
+         1
+        ]
+       ]
+      },
+      {
+       "exists": "field_image"
+      }
+     ]
+    }
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/count_all",
+   "entity_type": "node",
+   "conditions": [],
+   "sort": [],
+   "count": true
+  },
+  {
+   "name": "node/count_tags",
+   "entity_type": "node",
+   "conditions": [
+    {
+     "exists": "field_tags"
+    }
+   ],
+   "sort": [],
+   "count": true
+  },
+  {
+   "name": "node/count_tag_in",
+   "entity_type": "node",
+   "conditions": [
+    [
+     "field_tags.target_id",
+     [
+      1,
+      2,
+      3
+     ],
+     "IN"
+    ]
+   ],
+   "sort": [],
+   "count": true
+  },
+  {
+   "name": "node/range_desc",
+   "entity_type": "node",
+   "conditions": [],
+   "sort": [
+    [
+     "nid",
+     "DESC"
+    ]
+   ],
+   "range": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "node/range_title",
+   "entity_type": "node",
+   "conditions": [],
+   "sort": [
+    [
+     "title",
+     "ASC"
+    ]
+   ],
+   "range": [
+    1,
+    5
+   ]
+  },
+  {
+   "name": "node/sort_two",
+   "entity_type": "node",
+   "conditions": [],
+   "sort": [
+    [
+     "created",
+     "DESC"
+    ],
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/sort_title",
+   "entity_type": "node",
+   "conditions": [],
+   "sort": [
+    [
+     "title",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/sort_tag_range",
+   "entity_type": "node",
+   "conditions": [
+    {
+     "exists": "field_tags"
+    }
+   ],
+   "sort": [
+    [
+     "field_tags.target_id",
+     "DESC"
+    ]
+   ],
+   "range": [
+    0,
+    10
+   ]
+  },
+  {
+   "name": "node/changed_gt",
+   "entity_type": "node",
+   "conditions": [
+    [
+     "changed",
+     1767225600,
+     ">"
+    ]
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/langcode",
+   "entity_type": "node",
+   "conditions": [
+    [
+     "langcode",
+     "en"
+    ]
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "node/uuid",
+   "entity_type": "node",
+   "conditions": [
+    [
+     "uuid",
+     "8c1f6a0e-0000-4000-8000-000000000005"
+    ]
+   ],
+   "sort": [
+    [
+     "nid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "user/all",
+   "entity_type": "user",
+   "conditions": [],
+   "sort": [
+    [
+     "uid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "user/name_case",
+   "entity_type": "user",
+   "conditions": [
+    [
+     "name",
+     "ADMIN"
+    ]
+   ],
+   "sort": [
+    [
+     "uid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "user/mail_contains",
+   "entity_type": "user",
+   "conditions": [
+    [
+     "mail",
+     "example",
+     "CONTAINS"
+    ]
+   ],
+   "sort": [
+    [
+     "uid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "user/active",
+   "entity_type": "user",
+   "conditions": [
+    [
+     "status",
+     1
+    ]
+   ],
+   "sort": [
+    [
+     "uid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "user/role_admin",
+   "entity_type": "user",
+   "conditions": [
+    [
+     "roles",
+     "administrator"
+    ]
+   ],
+   "sort": [
+    [
+     "uid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "user/role_editor",
+   "entity_type": "user",
+   "conditions": [
+    [
+     "roles.target_id",
+     "content_editor"
+    ]
+   ],
+   "sort": [
+    [
+     "uid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "user/no_roles",
+   "entity_type": "user",
+   "conditions": [
+    {
+     "notExists": "roles"
+    }
+   ],
+   "sort": [
+    [
+     "uid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "user/count_active",
+   "entity_type": "user",
+   "conditions": [
+    [
+     "status",
+     1
+    ]
+   ],
+   "sort": [],
+   "count": true
+  },
+  {
+   "name": "user/range_name",
+   "entity_type": "user",
+   "conditions": [
+    [
+     "uid",
+     0,
+     ">"
+    ]
+   ],
+   "sort": [
+    [
+     "name",
+     "DESC"
+    ]
+   ],
+   "range": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "term/tags",
+   "entity_type": "taxonomy_term",
+   "conditions": [
+    [
+     "vid",
+     "tags"
+    ]
+   ],
+   "sort": [
+    [
+     "tid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "term/name_starts",
+   "entity_type": "taxonomy_term",
+   "conditions": [
+    [
+     "name",
+     "r",
+     "STARTS_WITH"
+    ]
+   ],
+   "sort": [
+    [
+     "tid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "term/root",
+   "entity_type": "taxonomy_term",
+   "conditions": [
+    [
+     "parent",
+     0
+    ]
+   ],
+   "sort": [
+    [
+     "tid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "term/child_of_1",
+   "entity_type": "taxonomy_term",
+   "conditions": [
+    [
+     "parent.target_id",
+     1
+    ]
+   ],
+   "sort": [
+    [
+     "tid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "term/has_description",
+   "entity_type": "taxonomy_term",
+   "conditions": [
+    {
+     "exists": "description.value"
+    }
+   ],
+   "sort": [
+    [
+     "tid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "term/no_description",
+   "entity_type": "taxonomy_term",
+   "conditions": [
+    {
+     "notExists": "description"
+    }
+   ],
+   "sort": [
+    [
+     "tid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "term/weight_gt",
+   "entity_type": "taxonomy_term",
+   "conditions": [
+    [
+     "weight",
+     0,
+     ">"
+    ]
+   ],
+   "sort": [
+    [
+     "tid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "term/count",
+   "entity_type": "taxonomy_term",
+   "conditions": [
+    [
+     "vid",
+     "tags"
+    ]
+   ],
+   "sort": [],
+   "count": true
+  },
+  {
+   "name": "term/or_name_parent",
+   "entity_type": "taxonomy_term",
+   "conditions": [
+    {
+     "or": [
+      [
+       "name",
+       "PHP"
+      ],
+      [
+       "parent",
+       1
+      ]
+     ]
+    }
+   ],
+   "sort": [
+    [
+     "tid",
+     "ASC"
+    ]
+   ]
+  },
+  {
+   "name": "term/sort_weight_name",
+   "entity_type": "taxonomy_term",
+   "conditions": [],
+   "sort": [
+    [
+     "weight",
+     "DESC"
+    ],
+    [
+     "name",
+     "ASC"
+    ]
+   ]
+  }
+ ]
+}

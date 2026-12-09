@@ -1,0 +1,21 @@
+_meta:
+  version: '1.0'
+  entity_type: 'file'
+  uuid: 'c3b31a3d-7efb-5c17-899d-b7ee2683fb2a'
+  default_langcode: 'en'
+default:
+  filename:
+    -
+      value: 'banner-kitchen.jpg'
+  uri:
+    -
+      value: 'public://demo/banner-kitchen.jpg'
+  status:
+    -
+      value: true
+  filemime:
+    -
+      value: 'image/jpeg'
+  filesize:
+    -
+      value: 62162

@@ -1,0 +1,23 @@
+{# Loops, loop variable, maps, set scoping. #}
+<ul>
+{% for key, value in map %}
+  <li data-i="{{ loop.index }}" data-first="{{ loop.first ? 1 : 0 }}" data-last="{{ loop.last ? 1 : 0 }}">{{ key }}={{ value }} of {{ loop.length }}</li>
+{% endfor %}
+</ul>
+{% for i, v in list %}{{ i }}:{{ v }} {% endfor %}
+{% for v in empty_list %}never{% else %}empty-else{% endfor %}
+{% set total = 0 %}
+{% for n in [1, 2, 3] %}{% set total = total + n %}{% endfor %}
+total={{ total }}
+{% set inner_only = 'outer' %}
+{% for n in [1] %}{% set created_in_loop = 'x' %}{% endfor %}
+created={{ created_in_loop ?? 'none' }}
+{% set captured %}<b>{{ map.a }}</b>{% endset %}
+captured={{ captured }}
+{% set a, b = 'A', 'B' %}{{ a }}{{ b }}
+{% for row in rows %}
+  {% for cell in row %}{{ loop.parent.loop.index ?? '' }}{{ cell }}{% endfor %}
+{% endfor %}
+{% if map.a == 'A' %}if{% elseif map.b %}elseif{% else %}else{% endif %}
+{% apply upper %}applied {{ map.a }}{% endapply %}
+{% with {w: 'with-value'} only %}{{ w }}{{ map.a ?? '-' }}{% endwith %}

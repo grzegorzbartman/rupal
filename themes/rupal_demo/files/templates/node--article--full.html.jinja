@@ -1,0 +1,16 @@
+{#- Rupal Demo: an article page. Byline, a wide picture, a reading column
+    with a large first paragraph, the tags. -#}
+<article{{ attributes.addClass('d-node', 'd-node--article', 'd-read', 'd-article', 'd-node--unpublished' if not node.isPublished()) }}>
+  {{ title_prefix }}{{ title_suffix }}
+  {% if not node.isPublished() %}<p class="r-badge r-badge--warning">{{ 'Unpublished'|t }}</p>{% endif %}
+  {{ content.content_moderation_control }}
+  <p class="d-byline">{{ 'By @name'|t({'@name': author_name}) }} · {{ date }}</p>
+  {% set picture = content.field_media_image|render %}
+  {% if picture|trim %}<figure class="d-read__media">{{ picture }}</figure>{% endif %}
+  <div{{ content_attributes.addClass('d-read__content', 'd-prose', 'd-article__text') }}>
+    {{ content|without('field_media_image', 'field_tags', 'links', 'langcode', 'content_moderation_control') }}
+  </div>
+  {% set tags = content.field_tags|render %}
+  {% if tags|trim %}<div class="d-tags">{{ tags }}</div>{% endif %}
+  {{ content.links }}
+</article>

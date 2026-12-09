@@ -1,0 +1,19 @@
+{# include, embed, extends, trans with plural, arrow filter, macros with defaults. #}
+{% macro badge(text, kind = 'info') %}<span class="badge badge--{{ kind }}">{{ text }}</span>{% endmacro %}
+{% import _self as m %}
+{{ m.badge('One') }}{{ m.badge('Two', 'warn') }}
+{% include 's1-part.html.twig' %}
+{% include 's1-part.html.twig' with {label: 'with'} %}
+{% include 's1-part.html.twig' with {label: 'only'} only %}
+{{ include('s1-part.html.twig', {label: 'func'}) }}
+{{ include('s1-part.html.twig', {label: 'func-noctx'}, with_context = false) }}
+{% include 's1-missing.html.twig' ignore missing %}
+{% embed 's1-part.html.twig' with {label: 'embedded'} %}
+  {% block extra %}[override {{ label }} {{ outer }}]{% endblock %}
+{% endembed %}
+{% for count in [1, 3] %}
+  {% trans %}One item for {{ outer }}{% plural count %}{{ count }} items for {{ outer|placeholder }}{% endtrans %}
+{% endfor %}
+{% trans with {'context': 'x'} %}Context {{ outer }}{% endtrans %}
+{{ [1, null, 2, false, 3]|filter(v => v is not null)|join(',') }}
+{{ [1, 2, 3]|map(v => v * 10)|join(',') }}

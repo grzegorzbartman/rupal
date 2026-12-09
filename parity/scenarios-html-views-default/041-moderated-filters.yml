@@ -1,0 +1,10 @@
+# Exposed filters of `moderated_content` (see 040-moderated.yml). An
+# illegal state (`editorial-published`) is not here: PHP shows the form
+# error only on a cold render cache (the view output with the error is
+# cached), Rupal on every request; the abort is in the query golden.
+name: views-default-moderated-filters
+user: admin
+requests:
+  - GET /admin/content/moderated?moderation_state=editorial-draft
+  - GET /admin/content/moderated?moderation_state=editorial-archived&title=&type=All&langcode=All
+  - GET /admin/content/moderated?title=new+draft&type=article

@@ -1,0 +1,17 @@
+# Default config of `locale` (Rupal): `install` is
+# installed with the extension, `optional` when its dependencies are met.
+# Config names and keys are Drupal's.
+install:
+  locale.settings:
+    cache_strings: true
+    translate_english: false
+    javascript:
+      directory: languages
+    translation:
+      use_source: remote_and_local
+      default_filename: '%project-%version.%language.po'
+      default_server_pattern: 'https://ftp.drupal.org/files/translations/%core/%project/%project-%version.%language.po'
+      overwrite_customized: false
+      overwrite_not_customized: true
+      update_interval_days: 0
+      import_enabled: true

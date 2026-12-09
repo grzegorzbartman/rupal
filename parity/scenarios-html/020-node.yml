@@ -1,0 +1,14 @@
+# Node pages (milestone M2, docs/guides/modules/node.md).
+# The article display comes from scripts/ref-node-setup.sh (body, image,
+# tags, links); node 1 is the spike S3 node (body in basic_html, two tags,
+# a 1x1 image with the "wide" style). Run with scripts/parity-html.sh;
+# Rupal needs RUPAL_HASH_SALT of settings.ddev.php for the image
+# style tokens.
+name: node
+user: anonymous
+requests:
+# The front page (system.site page.front: /node) as scripts/screenshots.js
+# opens it.
+  - GET /
+  - GET /node/1
+  - GET /node/2

@@ -1,0 +1,26 @@
+multipart/form-data; boundary=----WebKitFormBoundaryAbC123
+------WebKitFormBoundaryAbC123
+Content-Disposition: form-data; name="title[0][value]"
+
+Hello
+------WebKitFormBoundaryAbC123
+Content-Disposition: form-data; name="MAX_FILE_SIZE"
+
+100
+------WebKitFormBoundaryAbC123
+Content-Disposition: form-data; name="files[user_picture_0]"; filename="C:\dir\pic.png"
+Content-Type: image/png
+
+‰PNG
+
+xyz
+------WebKitFormBoundaryAbC123
+Content-Disposition: form-data; name="files[x][]"; filename=""
+Content-Type: application/octet-stream
+
+
+------WebKitFormBoundaryAbC123
+Content-Disposition: form-data; name=op
+
+Save
+------WebKitFormBoundaryAbC123--

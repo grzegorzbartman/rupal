@@ -1,0 +1,9 @@
+# Multilingual anonymous form pages: form actions,
+# destinations and links with the language prefix.
+name: language-anonymous-forms
+user: anonymous
+requests:
+  - GET /de/user/login
+  - GET /pl/user/password
+  - GET /pl/node/2
+  - GET /de/user/1

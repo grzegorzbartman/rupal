@@ -1,0 +1,22 @@
+{#- Rupal Front: one comment. Replies are wrapped in `.indented` by the
+    comment formatter; the stylesheet indents them. -#}
+{% set portrait = user_picture|render %}
+<article{{ attributes.addClass('r-comment', 'r-comment--anonymous' if comment.owner.anonymous, 'r-comment--unpublished' if status == 'unpublished', 'r-comment--preview' if status == 'preview', 'r-comment--reply' if parent) }}>
+  <header class="r-comment__header">
+    {% if portrait|trim %}<div class="r-comment__portrait">{{ portrait }}</div>{% else %}<span class="r-comment__avatar" aria-hidden="true"></span>{% endif %}
+    <p class="r-comment__meta">
+      <span class="r-comment__author">{{ author }}</span>
+      <span class="r-comment__time">{{ created }}</span>
+    </p>
+  </header>
+  {% if status == 'unpublished' %}<p class="r-badge r-badge--warning">{{ 'Unpublished'|t }}</p>{% endif %}
+  {% if parent %}<p class="r-visually-hidden">{{ parent }}</p>{% endif %}
+  <div{{ content_attributes.addClass('r-comment__content') }}>
+    {{ title_prefix }}
+    {% if title %}<h3{{ title_attributes.addClass('r-comment__title') }}>{{ title }}</h3>{% endif %}
+    {{ title_suffix }}
+    {{ content|without('links') }}
+  </div>
+  {% set links = content.links|render %}
+  {% if links|trim %}<div class="r-comment__links">{{ links }}</div>{% endif %}
+</article>

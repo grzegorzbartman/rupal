@@ -1,0 +1,4361 @@
+[
+    {
+        "name": "markup_plain",
+        "input": {
+            "#markup": "Hello"
+        },
+        "output": "Hello",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_safe_plain",
+        "input": {
+            "#markup": {
+                "__markup": "Hello"
+            }
+        },
+        "output": "Hello",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_admin_tags",
+        "input": {
+            "#markup": "<p>Para <em>em</em> <strong>s</strong> <a href=\"/x\">a</a></p>"
+        },
+        "output": "<p>Para <em>em</em> <strong>s</strong> <a href=\"/x\">a</a></p>",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_safe_admin_tags",
+        "input": {
+            "#markup": {
+                "__markup": "<p>Para <em>em</em> <strong>s</strong> <a href=\"/x\">a</a></p>"
+            }
+        },
+        "output": "<p>Para <em>em</em> <strong>s</strong> <a href=\"/x\">a</a></p>",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_script",
+        "input": {
+            "#markup": "<script>alert(1)</script>ok"
+        },
+        "output": "alert(1)ok",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_safe_script",
+        "input": {
+            "#markup": {
+                "__markup": "<script>alert(1)</script>ok"
+            }
+        },
+        "output": "<script>alert(1)</script>ok",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_onclick",
+        "input": {
+            "#markup": "<div onclick=\"x()\">d</div>"
+        },
+        "output": "<div>d</div>",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_safe_onclick",
+        "input": {
+            "#markup": {
+                "__markup": "<div onclick=\"x()\">d</div>"
+            }
+        },
+        "output": "<div onclick=\"x()\">d</div>",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_js_url",
+        "input": {
+            "#markup": "<a href=\"javascript:alert(1)\">j</a>"
+        },
+        "output": "<a href=\"alert(1)\">j</a>",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_safe_js_url",
+        "input": {
+            "#markup": {
+                "__markup": "<a href=\"javascript:alert(1)\">j</a>"
+            }
+        },
+        "output": "<a href=\"javascript:alert(1)\">j</a>",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_main_tag",
+        "input": {
+            "#markup": "<main>m</main>"
+        },
+        "output": "m",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_safe_main_tag",
+        "input": {
+            "#markup": {
+                "__markup": "<main>m</main>"
+            }
+        },
+        "output": "<main>m</main>",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_entities",
+        "input": {
+            "#markup": "A &amp; B &lt; C"
+        },
+        "output": "A &amp; B &lt; C",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_safe_entities",
+        "input": {
+            "#markup": {
+                "__markup": "A &amp; B &lt; C"
+            }
+        },
+        "output": "A &amp; B &lt; C",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_ampersand",
+        "input": {
+            "#markup": "A & B"
+        },
+        "output": "A &amp; B",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_safe_ampersand",
+        "input": {
+            "#markup": {
+                "__markup": "A & B"
+            }
+        },
+        "output": "A & B",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_unicode",
+        "input": {
+            "#markup": "Žluťoučký kůň ü €"
+        },
+        "output": "Žluťoučký kůň ü €",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_safe_unicode",
+        "input": {
+            "#markup": {
+                "__markup": "Žluťoučký kůň ü €"
+            }
+        },
+        "output": "Žluťoučký kůň ü €",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_style_tag",
+        "input": {
+            "#markup": "<style>a{}</style><span>s</span>"
+        },
+        "output": "a{}<span>s</span>",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_safe_style_tag",
+        "input": {
+            "#markup": {
+                "__markup": "<style>a{}</style><span>s</span>"
+            }
+        },
+        "output": "<style>a{}</style><span>s</span>",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_img",
+        "input": {
+            "#markup": "<img src=\"/a.png\" alt=\"x\" onerror=\"y\">"
+        },
+        "output": "<img src=\"/a.png\" alt=\"x\">",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_safe_img",
+        "input": {
+            "#markup": {
+                "__markup": "<img src=\"/a.png\" alt=\"x\" onerror=\"y\">"
+            }
+        },
+        "output": "<img src=\"/a.png\" alt=\"x\" onerror=\"y\">",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_table",
+        "input": {
+            "#markup": "<table><tr><td>c</td></tr></table>"
+        },
+        "output": "<table><tr><td>c</td></tr></table>",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_safe_table",
+        "input": {
+            "#markup": {
+                "__markup": "<table><tr><td>c</td></tr></table>"
+            }
+        },
+        "output": "<table><tr><td>c</td></tr></table>",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_comment",
+        "input": {
+            "#markup": "<!-- c --><p>x</p>"
+        },
+        "output": "<p>x</p>",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_safe_comment",
+        "input": {
+            "#markup": {
+                "__markup": "<!-- c --><p>x</p>"
+            }
+        },
+        "output": "<!-- c --><p>x</p>",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_empty",
+        "input": {
+            "#markup": ""
+        },
+        "output": "",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_safe_empty",
+        "input": {
+            "#markup": ""
+        },
+        "output": "",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_zero",
+        "input": {
+            "#markup": "0"
+        },
+        "output": "0",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_safe_zero",
+        "input": {
+            "#markup": {
+                "__markup": "0"
+            }
+        },
+        "output": "0",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_nested_bad",
+        "input": {
+            "#markup": "<<script>script>alert(1)<</script>/script>"
+        },
+        "output": "&lt;script&gt;alert(1)&lt;/script&gt;",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_safe_nested_bad",
+        "input": {
+            "#markup": {
+                "__markup": "<<script>script>alert(1)<</script>/script>"
+            }
+        },
+        "output": "<<script>script>alert(1)<</script>/script>",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_allowed_tags",
+        "input": {
+            "#markup": "<main>m</main><p>p</p><b>b</b>",
+            "#allowed_tags": [
+                "main",
+                "b"
+            ]
+        },
+        "output": "<main>m</main>p<b>b</b>",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_allowed_tags_empty",
+        "input": {
+            "#markup": "<p>p</p>",
+            "#allowed_tags": []
+        },
+        "output": "p",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "markup_int",
+        "input": {
+            "#markup": 42
+        },
+        "output": "42",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "plain_text_0",
+        "input": {
+            "#plain_text": "<b>x</b>"
+        },
+        "output": "&lt;b&gt;x&lt;/b&gt;",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "plain_text_1",
+        "input": {
+            "#plain_text": "a & \"b\" 'c'"
+        },
+        "output": "a &amp; &quot;b&quot; &#039;c&#039;",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "plain_text_2",
+        "input": {
+            "#plain_text": "plain"
+        },
+        "output": "plain",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "plain_text_3",
+        "input": {
+            "#plain_text": ""
+        },
+        "output": "",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "plain_text_4",
+        "input": {
+            "#plain_text": "Žluť <>"
+        },
+        "output": "Žluť &lt;&gt;",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "plain_text_wins_over_markup",
+        "input": {
+            "#plain_text": "<i>p</i>",
+            "#markup": "<b>m</b>"
+        },
+        "output": "&lt;i&gt;p&lt;/i&gt;",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "plain_text_markup_object",
+        "input": {
+            "#plain_text": {
+                "__markup": "<i>p</i>"
+            }
+        },
+        "output": "&lt;i&gt;p&lt;/i&gt;",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "prefix_suffix",
+        "input": {
+            "#prefix": "<div class=\"a\">",
+            "#markup": "x",
+            "#suffix": "</div>"
+        },
+        "output": "<div class=\"a\">x</div>",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "prefix_suffix_xss",
+        "input": {
+            "#prefix": "<script>p</script><div>",
+            "#markup": "x",
+            "#suffix": "</div><script>s</script>"
+        },
+        "output": "p<div>x</div>s",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "prefix_suffix_safe",
+        "input": {
+            "#prefix": {
+                "__markup": "<script>p</script>"
+            },
+            "#markup": "x",
+            "#suffix": {
+                "__markup": "<main>"
+            }
+        },
+        "output": "<script>p</script>x<main>",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "prefix_only_no_content",
+        "input": {
+            "#prefix": "<p>",
+            "#suffix": "</p>"
+        },
+        "output": "<p></p>",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "prefix_on_child",
+        "input": {
+            "c": {
+                "#prefix": "[",
+                "#markup": "c",
+                "#suffix": "]"
+            },
+            "#prefix": "{",
+            "#suffix": "}"
+        },
+        "output": "{[c]}",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "children_no_weights",
+        "input": {
+            "a": {
+                "#markup": "A"
+            },
+            "b": {
+                "#markup": "B"
+            },
+            "c": {
+                "#markup": "C"
+            }
+        },
+        "output": "ABC",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "children_weights",
+        "input": {
+            "a": {
+                "#markup": "A",
+                "#weight": 2
+            },
+            "b": {
+                "#markup": "B",
+                "#weight": -1
+            },
+            "c": {
+                "#markup": "C"
+            }
+        },
+        "output": "BCA",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "children_equal_weights",
+        "input": {
+            "a": {
+                "#markup": "A",
+                "#weight": 1
+            },
+            "b": {
+                "#markup": "B",
+                "#weight": 1
+            },
+            "c": {
+                "#markup": "C",
+                "#weight": 1
+            },
+            "d": {
+                "#markup": "D"
+            }
+        },
+        "output": "DABC",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "children_float_weights",
+        "input": {
+            "a": {
+                "#markup": "A",
+                "#weight": 0.5
+            },
+            "b": {
+                "#markup": "B",
+                "#weight": 0.25
+            },
+            "c": {
+                "#markup": "C",
+                "#weight": 0.0005
+            },
+            "d": {
+                "#markup": "D",
+                "#weight": 0.0001
+            },
+            "e": {
+                "#markup": "E"
+            }
+        },
+        "output": "CDEBA",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "children_negative_float",
+        "input": {
+            "a": {
+                "#markup": "A",
+                "#weight": -0.0001
+            },
+            "b": {
+                "#markup": "B"
+            },
+            "c": {
+                "#markup": "C",
+                "#weight": -0.001
+            }
+        },
+        "output": "ACB",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "children_string_weights",
+        "input": {
+            "a": {
+                "#markup": "A",
+                "#weight": "10"
+            },
+            "b": {
+                "#markup": "B",
+                "#weight": "9"
+            },
+            "c": {
+                "#markup": "C",
+                "#weight": "-2.5"
+            }
+        },
+        "output": "CBA",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "children_int_keys",
+        "input": {
+            "3": {
+                "#markup": "3"
+            },
+            "1": {
+                "#markup": "1",
+                "#weight": 5
+            },
+            "2": {
+                "#markup": "2"
+            }
+        },
+        "output": "321",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "children_mixed_keys",
+        "input": {
+            "#markup": "M",
+            "x": {
+                "#markup": "X"
+            },
+            "0": {
+                "#markup": "0",
+                "#weight": -1
+            },
+            "y": {
+                "#markup": "Y",
+                "#weight": -1
+            }
+        },
+        "output": "M0YX",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "children_sorted_true",
+        "input": {
+            "#sorted": true,
+            "a": {
+                "#markup": "A",
+                "#weight": 2
+            },
+            "b": {
+                "#markup": "B",
+                "#weight": -1
+            }
+        },
+        "output": "AB",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "children_sorted_false",
+        "input": {
+            "#sorted": false,
+            "a": {
+                "#markup": "A",
+                "#weight": 2
+            },
+            "b": {
+                "#markup": "B",
+                "#weight": -1
+            }
+        },
+        "output": "BA",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "children_null_child",
+        "input": {
+            "a": {
+                "#markup": "A"
+            },
+            "b": null,
+            "c": {
+                "#markup": "C"
+            }
+        },
+        "output": "AC",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "children_empty_child",
+        "input": {
+            "a": {
+                "#markup": "A"
+            },
+            "b": [],
+            "c": {
+                "#markup": "C"
+            }
+        },
+        "output": "AC",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "children_with_markup",
+        "input": {
+            "#markup": "<p>own</p>",
+            "a": {
+                "#markup": "A"
+            }
+        },
+        "output": "<p>own</p>A",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "children_big_weights",
+        "input": {
+            "a": {
+                "#markup": "A",
+                "#weight": 1000000
+            },
+            "b": {
+                "#markup": "B",
+                "#weight": -1000000
+            },
+            "c": {
+                "#markup": "C",
+                "#weight": 999999.9999
+            }
+        },
+        "output": "BCA",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "children_deep",
+        "input": {
+            "l1": {
+                "l2": {
+                    "l3": {
+                        "#markup": "deep",
+                        "#weight": 1
+                    },
+                    "l3b": {
+                        "#markup": "b"
+                    }
+                },
+                "#markup": "l1:"
+            }
+        },
+        "output": "l1:bdeep",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "children_many",
+        "input": {
+            "k0": {
+                "#markup": "0,",
+                "#weight": -2
+            },
+            "k1": {
+                "#markup": "1,",
+                "#weight": 0
+            },
+            "k2": {
+                "#markup": "2,",
+                "#weight": 2
+            },
+            "k3": {
+                "#markup": "3,",
+                "#weight": -1
+            },
+            "k4": {
+                "#markup": "4,",
+                "#weight": 1
+            },
+            "k5": {
+                "#markup": "5,",
+                "#weight": -2
+            },
+            "k6": {
+                "#markup": "6,",
+                "#weight": 0
+            },
+            "k7": {
+                "#markup": "7,",
+                "#weight": 2
+            },
+            "k8": {
+                "#markup": "8,",
+                "#weight": -1
+            },
+            "k9": {
+                "#markup": "9,",
+                "#weight": 1
+            },
+            "k10": {
+                "#markup": "10,",
+                "#weight": -2
+            },
+            "k11": {
+                "#markup": "11,",
+                "#weight": 0
+            }
+        },
+        "output": "0,5,10,3,8,1,6,11,4,9,2,7,",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "children_weight_true",
+        "input": {
+            "a": {
+                "#markup": "A",
+                "#weight": true
+            },
+            "b": {
+                "#markup": "B"
+            }
+        },
+        "output": "BA",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "access_false",
+        "input": {
+            "#access": false,
+            "#markup": "hidden"
+        },
+        "output": "",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ]
+        },
+        "attached": null
+    },
+    {
+        "name": "access_true",
+        "input": {
+            "#access": true,
+            "#markup": "shown"
+        },
+        "output": "shown",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "access_child_false",
+        "input": {
+            "a": {
+                "#markup": "A"
+            },
+            "b": {
+                "#markup": "B",
+                "#access": false,
+                "#cache": {
+                    "tags": [
+                        "hidden_tag"
+                    ]
+                }
+            }
+        },
+        "output": "A",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "access_result_allowed",
+        "input": {
+            "#access": {
+                "__access": "allowed",
+                "contexts": [
+                    "user.roles"
+                ],
+                "tags": [
+                    "acc"
+                ],
+                "max-age": -1
+            },
+            "#markup": "ok"
+        },
+        "output": "ok",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions",
+                "user.roles"
+            ],
+            "tags": [
+                "acc"
+            ],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "access_result_forbidden",
+        "input": {
+            "#access": {
+                "__access": "forbidden",
+                "contexts": [
+                    "user.roles"
+                ],
+                "tags": [
+                    "acc"
+                ],
+                "max-age": -1
+            },
+            "#markup": "no"
+        },
+        "output": "",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions",
+                "user.roles"
+            ],
+            "tags": [
+                "acc"
+            ],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "access_result_neutral",
+        "input": {
+            "#access": {
+                "__access": "neutral",
+                "contexts": [],
+                "tags": [],
+                "max-age": 30
+            },
+            "#markup": "no"
+        },
+        "output": "",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": 30
+        },
+        "attached": []
+    },
+    {
+        "name": "access_result_child_forbidden",
+        "input": {
+            "a": {
+                "#markup": "A",
+                "#cache": {
+                    "tags": [
+                        "a"
+                    ]
+                }
+            },
+            "b": {
+                "#access": {
+                    "__access": "forbidden",
+                    "contexts": [],
+                    "tags": [
+                        "b_acc"
+                    ],
+                    "max-age": 60
+                },
+                "#markup": "B",
+                "#cache": {
+                    "tags": [
+                        "b_own"
+                    ]
+                }
+            }
+        },
+        "output": "A",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [
+                "b_own",
+                "b_acc",
+                "a"
+            ],
+            "max-age": 60
+        },
+        "attached": []
+    },
+    {
+        "name": "access_result_child_allowed",
+        "input": {
+            "b": {
+                "#access": {
+                    "__access": "allowed",
+                    "contexts": [],
+                    "tags": [
+                        "b_acc"
+                    ],
+                    "max-age": -1
+                },
+                "#markup": "B",
+                "#cache": {
+                    "tags": [
+                        "b_own"
+                    ]
+                }
+            }
+        },
+        "output": "B",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [
+                "b_own",
+                "b_acc"
+            ],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "printed_root",
+        "input": {
+            "#printed": true,
+            "#markup": "x"
+        },
+        "output": "",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ]
+        },
+        "attached": null
+    },
+    {
+        "name": "printed_child",
+        "input": {
+            "a": {
+                "#printed": true,
+                "#markup": "A",
+                "#cache": {
+                    "tags": [
+                        "printed"
+                    ]
+                }
+            },
+            "b": {
+                "#markup": "B"
+            }
+        },
+        "output": "B",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "printed_by_pre_render",
+        "input": {
+            "#pre_render": [
+                "RupalRenderTest::preRenderPrinted"
+            ],
+            "#markup": "x",
+            "#cache": {
+                "tags": [
+                    "pp"
+                ]
+            },
+            "#attached": {
+                "library": [
+                    "core/a"
+                ]
+            }
+        },
+        "output": "",
+        "cache": {
+            "tags": [
+                "pp"
+            ],
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "max-age": -1
+        },
+        "attached": {
+            "library": [
+                "core/a"
+            ]
+        }
+    },
+    {
+        "name": "printed_by_pre_render_child",
+        "input": {
+            "a": {
+                "#pre_render": [
+                    "RupalRenderTest::preRenderPrinted"
+                ],
+                "#markup": "x",
+                "#cache": {
+                    "tags": [
+                        "pp"
+                    ]
+                }
+            },
+            "b": {
+                "#markup": "B"
+            }
+        },
+        "output": "B",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [
+                "pp"
+            ],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "pre_render_upper",
+        "input": {
+            "#pre_render": [
+                "RupalRenderTest::preRenderUpper"
+            ],
+            "#markup": "abc<b>x</b>"
+        },
+        "output": "ABC<B>X</B>",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "pre_render_upper_safe",
+        "input": {
+            "#pre_render": [
+                "RupalRenderTest::preRenderUpper"
+            ],
+            "#markup": {
+                "__markup": "abc<main>x</main>"
+            }
+        },
+        "output": "ABCX",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "pre_render_add_child",
+        "input": {
+            "#pre_render": [
+                "RupalRenderTest::preRenderAddChild"
+            ],
+            "a": {
+                "#markup": "A"
+            }
+        },
+        "output": "[added]A",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "pre_render_attach",
+        "input": {
+            "#pre_render": [
+                "RupalRenderTest::preRenderAttach"
+            ],
+            "#markup": "x",
+            "#cache": {
+                "tags": [
+                    "own"
+                ]
+            }
+        },
+        "output": "x",
+        "cache": {
+            "tags": [
+                "own",
+                "pre_render_tag"
+            ],
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "max-age": -1
+        },
+        "attached": {
+            "library": [
+                "core/drupal"
+            ]
+        }
+    },
+    {
+        "name": "pre_render_chain",
+        "input": {
+            "#pre_render": [
+                "RupalRenderTest::preRenderSetMarkup",
+                "RupalRenderTest::preRenderUpper"
+            ],
+            "#markup": "x"
+        },
+        "output": "<EM>PRE</EM>X",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "pre_render_set_markup",
+        "input": {
+            "#pre_render": [
+                "RupalRenderTest::preRenderSetMarkup"
+            ]
+        },
+        "output": "<em>pre</em><script>x</script>",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "post_render_wrap",
+        "input": {
+            "#post_render": [
+                "RupalRenderTest::postRenderWrap"
+            ],
+            "#markup": "x",
+            "#prefix": "P",
+            "#suffix": "S"
+        },
+        "output": "P<div class=\"post\">x</div>S",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "post_render_chain",
+        "input": {
+            "#post_render": [
+                "RupalRenderTest::postRenderWrap",
+                "RupalRenderTest::postRenderUpper"
+            ],
+            "a": {
+                "#markup": "a"
+            }
+        },
+        "output": "<DIV CLASS=\"POST\">A</DIV>",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "post_render_child",
+        "input": {
+            "a": {
+                "#post_render": [
+                    "RupalRenderTest::postRenderWrap"
+                ],
+                "#markup": "<script>x</script>y"
+            }
+        },
+        "output": "<div class=\"post\">xy</div>",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "pre_and_post",
+        "input": {
+            "#pre_render": [
+                "RupalRenderTest::preRenderAddChild"
+            ],
+            "#post_render": [
+                "RupalRenderTest::postRenderUpper"
+            ],
+            "a": {
+                "#markup": "a"
+            }
+        },
+        "output": "[ADDED]A",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "html_tag_div",
+        "input": {
+            "#type": "html_tag",
+            "#tag": "div",
+            "#value": "x"
+        },
+        "output": "<div>x</div>\n",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "html_tag_attributes",
+        "input": {
+            "#type": "html_tag",
+            "#tag": "p",
+            "#attributes": {
+                "class": [
+                    "a",
+                    "b",
+                    "a"
+                ],
+                "id": "i\"d",
+                "data-x": "y&z",
+                "hidden": true,
+                "off": false
+            },
+            "#value": "v"
+        },
+        "output": "<p class=\"a b\" id=\"i&quot;d\" data-x=\"y&amp;z\" hidden>v</p>\n",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "html_tag_void",
+        "input": {
+            "#type": "html_tag",
+            "#tag": "meta",
+            "#attributes": {
+                "name": "n",
+                "content": "c"
+            }
+        },
+        "output": "<meta name=\"n\" content=\"c\" />\n",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "html_tag_void_value",
+        "input": {
+            "#type": "html_tag",
+            "#tag": "br",
+            "#value": "ignored"
+        },
+        "output": "<br />\n",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "html_tag_null_value",
+        "input": {
+            "#type": "html_tag",
+            "#tag": "span"
+        },
+        "output": "<span></span>\n",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "html_tag_xss_value",
+        "input": {
+            "#type": "html_tag",
+            "#tag": "span",
+            "#value": "<script>x</script><em>e</em>"
+        },
+        "output": "<span>x<em>e</em></span>\n",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "html_tag_safe_value",
+        "input": {
+            "#type": "html_tag",
+            "#tag": "script",
+            "#value": {
+                "__markup": "var a = 1 < 2;"
+            }
+        },
+        "output": "<script>var a = 1 < 2;</script>\n",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "html_tag_noscript",
+        "input": {
+            "#type": "html_tag",
+            "#tag": "img",
+            "#noscript": true,
+            "#attributes": {
+                "src": "/x.png"
+            }
+        },
+        "output": "<noscript><img src=\"/x.png\" />\n</noscript>",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "html_tag_prefix_suffix",
+        "input": {
+            "#type": "html_tag",
+            "#tag": "b",
+            "#value": "v",
+            "#prefix": "<i>",
+            "#suffix": "</i>"
+        },
+        "output": "<i><b>v</b>\n</i>",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "html_tag_children",
+        "input": {
+            "#type": "html_tag",
+            "#tag": "ul",
+            "a": {
+                "#type": "html_tag",
+                "#tag": "li",
+                "#value": "one"
+            },
+            "b": {
+                "#type": "html_tag",
+                "#tag": "li",
+                "#value": "two",
+                "#weight": -1
+            }
+        },
+        "output": "<ul><li>two</li>\n<li>one</li>\n</ul>\n",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "html_tag_escaped_tag",
+        "input": {
+            "#type": "html_tag",
+            "#tag": "x\"y",
+            "#value": "v"
+        },
+        "output": "<x&quot;y>v</x&quot;y>\n",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "html_tag_attached",
+        "input": {
+            "#type": "html_tag",
+            "#tag": "div",
+            "#value": "x",
+            "#attached": {
+                "library": [
+                    "core/drupal"
+                ]
+            }
+        },
+        "output": "<div>x</div>\n",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": {
+            "library": [
+                "core/drupal"
+            ]
+        }
+    },
+    {
+        "name": "html_tag_attr_int",
+        "input": {
+            "#type": "html_tag",
+            "#tag": "td",
+            "#attributes": {
+                "colspan": 2,
+                "class": "single"
+            },
+            "#value": "0"
+        },
+        "output": "<td colspan=\"2\" class=\"single\">0</td>\n",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "html_tag_empty_attrs",
+        "input": {
+            "#type": "html_tag",
+            "#tag": "div",
+            "#attributes": [],
+            "#value": ""
+        },
+        "output": "<div></div>\n",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "container_empty",
+        "input": {
+            "#type": "container"
+        },
+        "output": "<div></div>\n",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "container_children",
+        "input": {
+            "#type": "container",
+            "a": {
+                "#markup": "A"
+            },
+            "b": {
+                "#markup": "B",
+                "#weight": -1
+            }
+        },
+        "output": "<div>BA</div>\n",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "container_attributes",
+        "input": {
+            "#type": "container",
+            "#attributes": {
+                "class": [
+                    "wrap"
+                ],
+                "id": "w"
+            },
+            "a": {
+                "#markup": "A"
+            }
+        },
+        "output": "<div class=\"wrap\" id=\"w\">A</div>\n",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "container_nested",
+        "input": {
+            "#type": "container",
+            "inner": {
+                "#type": "container",
+                "#attributes": {
+                    "class": [
+                        "in"
+                    ]
+                },
+                "x": {
+                    "#plain_text": "<x>"
+                }
+            }
+        },
+        "output": "<div><div class=\"in\">&lt;x&gt;</div>\n</div>\n",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "container_optional_empty",
+        "input": {
+            "#type": "container",
+            "#optional": true
+        },
+        "output": "",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "container_optional_hidden_child",
+        "input": {
+            "#type": "container",
+            "#optional": true,
+            "a": {
+                "#markup": "A",
+                "#access": false
+            }
+        },
+        "output": "",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "container_optional_child",
+        "input": {
+            "#type": "container",
+            "#optional": true,
+            "a": {
+                "#markup": "A"
+            }
+        },
+        "output": "<div>A</div>\n",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "container_markup",
+        "input": {
+            "#type": "container",
+            "#markup": "own"
+        },
+        "output": "<div>own</div>\n",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "container_prefix",
+        "input": {
+            "#type": "container",
+            "#prefix": "<section>",
+            "#suffix": "</section>",
+            "a": {
+                "#markup": "A"
+            }
+        },
+        "output": "<section><div>A</div>\n</section>",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "theme_wrappers_container_override",
+        "input": {
+            "#theme_wrappers": {
+                "container": {
+                    "#attributes": {
+                        "class": [
+                            "over"
+                        ]
+                    }
+                }
+            },
+            "#attributes": {
+                "class": [
+                    "orig"
+                ]
+            },
+            "a": {
+                "#markup": "A"
+            }
+        },
+        "output": "<div class=\"over\">A</div>\n",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "theme_wrappers_double",
+        "input": {
+            "#theme_wrappers": [
+                "container",
+                "container"
+            ],
+            "a": {
+                "#markup": "A"
+            }
+        },
+        "output": "<div><div>A</div>\n</div>\n",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "container_deep_cache",
+        "input": {
+            "#type": "container",
+            "a": {
+                "#type": "container",
+                "b": {
+                    "#markup": "B",
+                    "#cache": {
+                        "tags": [
+                            "deep"
+                        ],
+                        "contexts": [
+                            "url.path"
+                        ],
+                        "max-age": 300
+                    }
+                }
+            },
+            "#cache": {
+                "tags": [
+                    "top"
+                ]
+            }
+        },
+        "output": "<div><div>B</div>\n</div>\n",
+        "cache": {
+            "tags": [
+                "top",
+                "deep"
+            ],
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions",
+                "url.path"
+            ],
+            "max-age": 300
+        },
+        "attached": []
+    },
+    {
+        "name": "cache_tags_root",
+        "input": {
+            "#markup": "x",
+            "#cache": {
+                "tags": [
+                    "b",
+                    "a",
+                    "b"
+                ]
+            }
+        },
+        "output": "x",
+        "cache": {
+            "tags": [
+                "b",
+                "a",
+                "b"
+            ],
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "cache_tags_children",
+        "input": {
+            "#cache": {
+                "tags": [
+                    "root"
+                ]
+            },
+            "a": {
+                "#markup": "A",
+                "#cache": {
+                    "tags": [
+                        "ta",
+                        "shared"
+                    ]
+                }
+            },
+            "b": {
+                "#markup": "B",
+                "#cache": {
+                    "tags": [
+                        "shared",
+                        "tb"
+                    ]
+                }
+            }
+        },
+        "output": "AB",
+        "cache": {
+            "tags": [
+                "root",
+                "shared",
+                "tb",
+                "ta"
+            ],
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "cache_contexts_children",
+        "input": {
+            "a": {
+                "#markup": "A",
+                "#cache": {
+                    "contexts": [
+                        "url.path",
+                        "user.roles"
+                    ]
+                }
+            },
+            "b": {
+                "#markup": "B",
+                "#cache": {
+                    "contexts": [
+                        "theme",
+                        "url.query_args"
+                    ]
+                }
+            }
+        },
+        "output": "AB",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions",
+                "url.query_args",
+                "url.path",
+                "user.roles"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "cache_max_age_min",
+        "input": {
+            "a": {
+                "#markup": "A",
+                "#cache": {
+                    "max-age": 600
+                }
+            },
+            "b": {
+                "#markup": "B",
+                "#cache": {
+                    "max-age": 60
+                }
+            },
+            "c": {
+                "#markup": "C"
+            }
+        },
+        "output": "ABC",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": 60
+        },
+        "attached": []
+    },
+    {
+        "name": "cache_max_age_0_child",
+        "input": {
+            "a": {
+                "#markup": "A",
+                "#cache": {
+                    "max-age": 0
+                }
+            },
+            "b": {
+                "#markup": "B",
+                "#cache": {
+                    "max-age": 60
+                }
+            }
+        },
+        "output": "AB",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": 0
+        },
+        "attached": []
+    },
+    {
+        "name": "cache_max_age_root_0",
+        "input": {
+            "#cache": {
+                "max-age": 0
+            },
+            "a": {
+                "#markup": "A",
+                "#cache": {
+                    "max-age": 60
+                }
+            }
+        },
+        "output": "A",
+        "cache": {
+            "max-age": 0,
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": []
+        },
+        "attached": []
+    },
+    {
+        "name": "cache_permanent_explicit",
+        "input": {
+            "#markup": "x",
+            "#cache": {
+                "max-age": -1,
+                "tags": []
+            }
+        },
+        "output": "x",
+        "cache": {
+            "max-age": -1,
+            "tags": [],
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ]
+        },
+        "attached": []
+    },
+    {
+        "name": "cache_hidden_child_no_bubble",
+        "input": {
+            "a": {
+                "#markup": "A",
+                "#access": false,
+                "#cache": {
+                    "tags": [
+                        "nob"
+                    ],
+                    "max-age": 0
+                }
+            }
+        },
+        "output": "",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "cache_deep_mixed",
+        "input": {
+            "#cache": {
+                "contexts": [
+                    "url.path"
+                ]
+            },
+            "a": {
+                "b": {
+                    "c": {
+                        "#markup": "c",
+                        "#cache": {
+                            "tags": [
+                                "c"
+                            ],
+                            "contexts": [
+                                "user"
+                            ],
+                            "max-age": 5
+                        }
+                    },
+                    "#cache": {
+                        "tags": [
+                            "b"
+                        ]
+                    }
+                },
+                "#cache": {
+                    "contexts": [
+                        "user.roles"
+                    ],
+                    "max-age": 50
+                }
+            }
+        },
+        "output": "c",
+        "cache": {
+            "contexts": [
+                "url.path",
+                "languages:language_interface",
+                "theme",
+                "user.permissions",
+                "user.roles",
+                "user"
+            ],
+            "tags": [
+                "b",
+                "c"
+            ],
+            "max-age": 5
+        },
+        "attached": []
+    },
+    {
+        "name": "cache_contexts_dupes",
+        "input": {
+            "#cache": {
+                "contexts": [
+                    "theme",
+                    "theme"
+                ]
+            },
+            "a": {
+                "#markup": "A",
+                "#cache": {
+                    "contexts": [
+                        "theme",
+                        "url.path"
+                    ]
+                }
+            }
+        },
+        "output": "A",
+        "cache": {
+            "contexts": [
+                "theme",
+                "languages:language_interface",
+                "user.permissions",
+                "url.path"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "attached_library",
+        "input": {
+            "#markup": "x",
+            "#attached": {
+                "library": [
+                    "core/drupal",
+                    "core/once"
+                ]
+            }
+        },
+        "output": "x",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": {
+            "library": [
+                "core/drupal",
+                "core/once"
+            ]
+        }
+    },
+    {
+        "name": "attached_library_children",
+        "input": {
+            "#attached": {
+                "library": [
+                    "core/a"
+                ]
+            },
+            "a": {
+                "#markup": "A",
+                "#attached": {
+                    "library": [
+                        "core/b",
+                        "core/a"
+                    ]
+                }
+            },
+            "b": {
+                "#markup": "B",
+                "#attached": {
+                    "library": [
+                        "core/c"
+                    ]
+                }
+            }
+        },
+        "output": "AB",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": {
+            "library": [
+                "core/a",
+                "core/c",
+                "core/b",
+                "core/a"
+            ]
+        }
+    },
+    {
+        "name": "attached_settings",
+        "input": {
+            "#attached": {
+                "drupalSettings": {
+                    "x": {
+                        "a": 1,
+                        "list": [
+                            1,
+                            2
+                        ]
+                    }
+                }
+            },
+            "a": {
+                "#markup": "A",
+                "#attached": {
+                    "drupalSettings": {
+                        "x": {
+                            "b": 2,
+                            "list": [
+                                3
+                            ]
+                        },
+                        "y": "z"
+                    }
+                }
+            }
+        },
+        "output": "A",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": {
+            "drupalSettings": {
+                "x": {
+                    "a": 1,
+                    "list": [
+                        3,
+                        2
+                    ],
+                    "b": 2
+                },
+                "y": "z"
+            }
+        }
+    },
+    {
+        "name": "attached_settings_overwrite",
+        "input": {
+            "#attached": {
+                "drupalSettings": {
+                    "k": "root"
+                }
+            },
+            "a": {
+                "#markup": "A",
+                "#attached": {
+                    "drupalSettings": {
+                        "k": "child"
+                    }
+                }
+            }
+        },
+        "output": "A",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": {
+            "drupalSettings": {
+                "k": "child"
+            }
+        }
+    },
+    {
+        "name": "attached_settings_int_keys",
+        "input": {
+            "#attached": {
+                "drupalSettings": {
+                    "l": {
+                        "5": "a",
+                        "7": "b"
+                    }
+                }
+            },
+            "a": {
+                "#markup": "A",
+                "#attached": {
+                    "drupalSettings": {
+                        "l": {
+                            "5": "c",
+                            "9": "d"
+                        }
+                    }
+                }
+            }
+        },
+        "output": "A",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": {
+            "drupalSettings": {
+                "l": {
+                    "5": "c",
+                    "7": "b",
+                    "9": "d"
+                }
+            }
+        }
+    },
+    {
+        "name": "attached_other_keys",
+        "input": {
+            "#attached": {
+                "html_head": [
+                    [
+                        {
+                            "#tag": "meta"
+                        },
+                        "m1"
+                    ]
+                ],
+                "http_header": [
+                    [
+                        "X-A",
+                        "a"
+                    ]
+                ]
+            },
+            "a": {
+                "#markup": "A",
+                "#attached": {
+                    "html_head": [
+                        [
+                            {
+                                "#tag": "link"
+                            },
+                            "m2"
+                        ]
+                    ],
+                    "http_header": [
+                        [
+                            "X-B",
+                            "b"
+                        ]
+                    ],
+                    "feed": [
+                        [
+                            "/rss",
+                            "RSS"
+                        ]
+                    ]
+                }
+            }
+        },
+        "output": "A",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": {
+            "html_head": [
+                [
+                    {
+                        "#tag": "meta"
+                    },
+                    "m1"
+                ],
+                [
+                    {
+                        "#tag": "link"
+                    },
+                    "m2"
+                ]
+            ],
+            "http_header": [
+                [
+                    "X-A",
+                    "a"
+                ],
+                [
+                    "X-B",
+                    "b"
+                ]
+            ],
+            "feed": [
+                [
+                    "/rss",
+                    "RSS"
+                ]
+            ]
+        }
+    },
+    {
+        "name": "attached_merge_recursive_strings",
+        "input": {
+            "#attached": {
+                "custom": {
+                    "k": "v1"
+                }
+            },
+            "a": {
+                "#markup": "A",
+                "#attached": {
+                    "custom": {
+                        "k": "v2"
+                    }
+                }
+            }
+        },
+        "output": "A",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": {
+            "custom": {
+                "k": [
+                    "v1",
+                    "v2"
+                ]
+            }
+        }
+    },
+    {
+        "name": "attached_page_regions",
+        "input": {
+            "#attached": {
+                "page_top": {
+                    "a": {
+                        "#markup": "top"
+                    }
+                }
+            },
+            "a": {
+                "#markup": "A",
+                "#attached": {
+                    "page_bottom": {
+                        "b": {
+                            "#markup": "bot"
+                        }
+                    },
+                    "page_top": {
+                        "c": {
+                            "#markup": "top2"
+                        }
+                    }
+                }
+            }
+        },
+        "output": "A",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": {
+            "page_top": {
+                "a": {
+                    "#markup": "top"
+                },
+                "c": {
+                    "#markup": "top2"
+                }
+            },
+            "page_bottom": {
+                "b": {
+                    "#markup": "bot"
+                }
+            }
+        }
+    },
+    {
+        "name": "attached_child_only",
+        "input": {
+            "a": {
+                "#markup": "A",
+                "#attached": {
+                    "library": [
+                        "core/x"
+                    ],
+                    "drupalSettings": {
+                        "s": 1
+                    }
+                }
+            }
+        },
+        "output": "A",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": {
+            "library": [
+                "core/x"
+            ],
+            "drupalSettings": {
+                "s": 1
+            }
+        }
+    },
+    {
+        "name": "attached_empty_child_attached",
+        "input": {
+            "#attached": {
+                "library": [
+                    "core/r"
+                ]
+            },
+            "a": {
+                "#markup": "A",
+                "#attached": []
+            }
+        },
+        "output": "A",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": {
+            "library": [
+                "core/r"
+            ]
+        }
+    },
+    {
+        "name": "lazy_simple",
+        "input": {
+            "#lazy_builder": [
+                "RupalRenderTest::lazyText",
+                [
+                    "hello",
+                    3
+                ]
+            ]
+        },
+        "output": "hello x 3",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "lazy_args_types",
+        "input": {
+            "#lazy_builder": [
+                "RupalRenderTest::lazyText",
+                [
+                    "a&b",
+                    true
+                ]
+            ]
+        },
+        "output": "a&amp;b x true",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "lazy_null_arg",
+        "input": {
+            "#lazy_builder": [
+                "RupalRenderTest::lazyText",
+                [
+                    "n",
+                    null
+                ]
+            ]
+        },
+        "output": "n x NULL",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "lazy_float_arg",
+        "input": {
+            "#lazy_builder": [
+                "RupalRenderTest::lazyText",
+                [
+                    "f",
+                    1.5
+                ]
+            ]
+        },
+        "output": "f x 1.5",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "lazy_meta",
+        "input": {
+            "#lazy_builder": [
+                "RupalRenderTest::lazyMeta",
+                [
+                    "t1"
+                ]
+            ],
+            "#cache": {
+                "tags": [
+                    "outer"
+                ]
+            }
+        },
+        "output": "<b>meta t1</b>",
+        "cache": {
+            "tags": [
+                "outer",
+                "t1",
+                "lazy"
+            ],
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions",
+                "url.query_args"
+            ],
+            "max-age": -1
+        },
+        "attached": {
+            "library": [
+                "core/once"
+            ],
+            "drupalSettings": {
+                "lazy": {
+                    "t1": true
+                }
+            }
+        }
+    },
+    {
+        "name": "lazy_in_children",
+        "input": {
+            "a": {
+                "#markup": "A",
+                "#attached": {
+                    "library": [
+                        "core/a"
+                    ]
+                }
+            },
+            "b": {
+                "#lazy_builder": [
+                    "RupalRenderTest::lazyMeta",
+                    [
+                        "t2"
+                    ]
+                ]
+            },
+            "c": {
+                "#markup": "C",
+                "#attached": {
+                    "library": [
+                        "core/c"
+                    ]
+                }
+            }
+        },
+        "output": "A<b>meta t2</b>C",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions",
+                "url.query_args"
+            ],
+            "tags": [
+                "t2",
+                "lazy"
+            ],
+            "max-age": -1
+        },
+        "attached": {
+            "library": [
+                "core/c",
+                "core/once",
+                "core/a"
+            ],
+            "drupalSettings": {
+                "lazy": {
+                    "t2": true
+                }
+            }
+        }
+    },
+    {
+        "name": "lazy_max_age_0_auto",
+        "input": {
+            "a": {
+                "#markup": "A",
+                "#attached": {
+                    "library": [
+                        "core/a"
+                    ]
+                }
+            },
+            "b": {
+                "#lazy_builder": [
+                    "RupalRenderTest::lazyText",
+                    [
+                        "m",
+                        0
+                    ]
+                ],
+                "#cache": {
+                    "max-age": 0
+                }
+            },
+            "c": {
+                "#markup": "C",
+                "#attached": {
+                    "library": [
+                        "core/c"
+                    ]
+                }
+            }
+        },
+        "output": "Am x 0C",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": 0
+        },
+        "attached": {
+            "library": [
+                "core/c",
+                "core/a"
+            ],
+            "placeholders": []
+        }
+    },
+    {
+        "name": "lazy_returns_max_age_0",
+        "input": {
+            "a": {
+                "#markup": "A"
+            },
+            "b": {
+                "#lazy_builder": [
+                    "RupalRenderTest::lazyMaxAge0",
+                    [
+                        "x"
+                    ]
+                ]
+            },
+            "c": {
+                "#markup": "C",
+                "#attached": {
+                    "library": [
+                        "core/c"
+                    ]
+                }
+            }
+        },
+        "output": "Anow:xC",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [
+                "t:x"
+            ],
+            "max-age": 0
+        },
+        "attached": {
+            "library": [
+                "core/c",
+                "core/libx"
+            ]
+        }
+    },
+    {
+        "name": "lazy_user_context_auto",
+        "input": {
+            "a": {
+                "#markup": "A",
+                "#attached": {
+                    "library": [
+                        "core/a"
+                    ]
+                }
+            },
+            "b": {
+                "#lazy_builder": [
+                    "RupalRenderTest::lazyMeta",
+                    [
+                        "u"
+                    ]
+                ],
+                "#cache": {
+                    "contexts": [
+                        "user"
+                    ]
+                }
+            },
+            "c": {
+                "#markup": "C",
+                "#attached": {
+                    "library": [
+                        "core/c"
+                    ]
+                }
+            }
+        },
+        "output": "A<b>meta u</b>C",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions",
+                "user",
+                "url.query_args"
+            ],
+            "tags": [
+                "u",
+                "lazy"
+            ],
+            "max-age": -1
+        },
+        "attached": {
+            "library": [
+                "core/c",
+                "core/a",
+                "core/once"
+            ],
+            "placeholders": [],
+            "drupalSettings": {
+                "lazy": {
+                    "u": true
+                }
+            }
+        }
+    },
+    {
+        "name": "lazy_session_context_auto",
+        "input": {
+            "b": {
+                "#lazy_builder": [
+                    "RupalRenderTest::lazySession",
+                    []
+                ],
+                "#cache": {
+                    "contexts": [
+                        "session"
+                    ]
+                }
+            },
+            "c": {
+                "#markup": "C",
+                "#cache": {
+                    "tags": [
+                        "c"
+                    ]
+                }
+            }
+        },
+        "output": "&lt;session&gt;C",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions",
+                "session"
+            ],
+            "tags": [
+                "c"
+            ],
+            "max-age": -1
+        },
+        "attached": {
+            "placeholders": []
+        }
+    },
+    {
+        "name": "lazy_user_roles_no_auto",
+        "input": {
+            "b": {
+                "#lazy_builder": [
+                    "RupalRenderTest::lazyMeta",
+                    [
+                        "r"
+                    ]
+                ],
+                "#cache": {
+                    "contexts": [
+                        "user.roles"
+                    ]
+                }
+            },
+            "c": {
+                "#markup": "C",
+                "#attached": {
+                    "library": [
+                        "core/c"
+                    ]
+                }
+            }
+        },
+        "output": "<b>meta r</b>C",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions",
+                "user.roles",
+                "url.query_args"
+            ],
+            "tags": [
+                "r",
+                "lazy"
+            ],
+            "max-age": -1
+        },
+        "attached": {
+            "library": [
+                "core/c",
+                "core/once"
+            ],
+            "drupalSettings": {
+                "lazy": {
+                    "r": true
+                }
+            }
+        }
+    },
+    {
+        "name": "lazy_user_and_permissions",
+        "input": {
+            "b": {
+                "#lazy_builder": [
+                    "RupalRenderTest::lazyMeta",
+                    [
+                        "p"
+                    ]
+                ],
+                "#cache": {
+                    "contexts": [
+                        "user.permissions",
+                        "user"
+                    ]
+                }
+            },
+            "c": {
+                "#markup": "C",
+                "#attached": {
+                    "library": [
+                        "core/c"
+                    ]
+                }
+            }
+        },
+        "output": "<b>meta p</b>C",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions",
+                "user",
+                "url.query_args"
+            ],
+            "tags": [
+                "p",
+                "lazy"
+            ],
+            "max-age": -1
+        },
+        "attached": {
+            "library": [
+                "core/c",
+                "core/once"
+            ],
+            "placeholders": [],
+            "drupalSettings": {
+                "lazy": {
+                    "p": true
+                }
+            }
+        }
+    },
+    {
+        "name": "lazy_create_placeholder_true",
+        "input": {
+            "a": {
+                "#markup": "A",
+                "#attached": {
+                    "library": [
+                        "core/a"
+                    ]
+                }
+            },
+            "b": {
+                "#lazy_builder": [
+                    "RupalRenderTest::lazyMeta",
+                    [
+                        "cp"
+                    ]
+                ],
+                "#create_placeholder": true
+            },
+            "c": {
+                "#markup": "C",
+                "#attached": {
+                    "library": [
+                        "core/c"
+                    ]
+                }
+            }
+        },
+        "output": "A<b>meta cp</b>C",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions",
+                "url.query_args"
+            ],
+            "tags": [
+                "cp",
+                "lazy"
+            ],
+            "max-age": -1
+        },
+        "attached": {
+            "library": [
+                "core/c",
+                "core/a",
+                "core/once"
+            ],
+            "placeholders": [],
+            "drupalSettings": {
+                "lazy": {
+                    "cp": true
+                }
+            }
+        }
+    },
+    {
+        "name": "lazy_create_placeholder_false",
+        "input": {
+            "a": {
+                "#markup": "A",
+                "#attached": {
+                    "library": [
+                        "core/a"
+                    ]
+                }
+            },
+            "b": {
+                "#lazy_builder": [
+                    "RupalRenderTest::lazyMeta",
+                    [
+                        "nf"
+                    ]
+                ],
+                "#create_placeholder": false,
+                "#cache": {
+                    "max-age": 0
+                }
+            },
+            "c": {
+                "#markup": "C",
+                "#attached": {
+                    "library": [
+                        "core/c"
+                    ]
+                }
+            }
+        },
+        "output": "A<b>meta nf</b>C",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions",
+                "url.query_args"
+            ],
+            "tags": [
+                "nf",
+                "lazy"
+            ],
+            "max-age": 0
+        },
+        "attached": {
+            "library": [
+                "core/c",
+                "core/once",
+                "core/a"
+            ],
+            "drupalSettings": {
+                "lazy": {
+                    "nf": true
+                }
+            }
+        }
+    },
+    {
+        "name": "lazy_nested",
+        "input": {
+            "#lazy_builder": [
+                "RupalRenderTest::lazyNested",
+                [
+                    2
+                ]
+            ]
+        },
+        "output": "d2:d1:leafnow:n1now:n2",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [
+                "t:n2",
+                "t:n1",
+                "leaf"
+            ],
+            "max-age": 0
+        },
+        "attached": {
+            "library": [
+                "core/libn2",
+                "core/libn1"
+            ]
+        }
+    },
+    {
+        "name": "lazy_nested_placeholder",
+        "input": {
+            "x": {
+                "#markup": "X"
+            },
+            "n": {
+                "#lazy_builder": [
+                    "RupalRenderTest::lazyNested",
+                    [
+                        1
+                    ]
+                ],
+                "#create_placeholder": true
+            }
+        },
+        "output": "Xd1:leafnow:n1",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [
+                "t:n1",
+                "leaf"
+            ],
+            "max-age": 0
+        },
+        "attached": {
+            "placeholders": [],
+            "library": [
+                "core/libn1"
+            ]
+        }
+    },
+    {
+        "name": "lazy_user_returned",
+        "input": {
+            "a": {
+                "#markup": "A"
+            },
+            "b": {
+                "#lazy_builder": [
+                    "RupalRenderTest::lazyUser",
+                    []
+                ]
+            }
+        },
+        "output": "Auser-specific",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions",
+                "user"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "lazy_empty_result",
+        "input": {
+            "a": {
+                "#markup": "A"
+            },
+            "b": {
+                "#lazy_builder": [
+                    "RupalRenderTest::lazyEmpty",
+                    []
+                ],
+                "#create_placeholder": true
+            }
+        },
+        "output": "A",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": {
+            "placeholders": []
+        }
+    },
+    {
+        "name": "lazy_two_placeholders_settings",
+        "input": {
+            "a": {
+                "#lazy_builder": [
+                    "RupalRenderTest::lazySettings",
+                    [
+                        "one"
+                    ]
+                ],
+                "#create_placeholder": true
+            },
+            "b": {
+                "#lazy_builder": [
+                    "RupalRenderTest::lazySettings",
+                    [
+                        "two"
+                    ]
+                ],
+                "#create_placeholder": true
+            },
+            "#attached": {
+                "drupalSettings": {
+                    "root": true,
+                    "list": [
+                        "r"
+                    ]
+                }
+            }
+        },
+        "output": "s:ones:two",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": {
+            "placeholders": [],
+            "drupalSettings": {
+                "root": true,
+                "list": [
+                    "one"
+                ],
+                "ph": {
+                    "two": 1,
+                    "one": 1
+                }
+            }
+        }
+    },
+    {
+        "name": "lazy_same_placeholder_twice",
+        "input": {
+            "a": {
+                "#lazy_builder": [
+                    "RupalRenderTest::lazyText",
+                    [
+                        "same",
+                        1
+                    ]
+                ],
+                "#create_placeholder": true
+            },
+            "b": {
+                "#lazy_builder": [
+                    "RupalRenderTest::lazyText",
+                    [
+                        "same",
+                        1
+                    ]
+                ],
+                "#create_placeholder": true
+            }
+        },
+        "output": "same x 1same x 1",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": {
+            "placeholders": []
+        }
+    },
+    {
+        "name": "lazy_weight",
+        "input": {
+            "a": {
+                "#markup": "A"
+            },
+            "b": {
+                "#lazy_builder": [
+                    "RupalRenderTest::lazyText",
+                    [
+                        "w",
+                        2
+                    ]
+                ],
+                "#weight": -5
+            }
+        },
+        "output": "w x 2A",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    },
+    {
+        "name": "lazy_root_max_age_0",
+        "input": {
+            "#lazy_builder": [
+                "RupalRenderTest::lazyText",
+                [
+                    "root",
+                    0
+                ]
+            ],
+            "#cache": {
+                "max-age": 0
+            }
+        },
+        "output": "root x 0",
+        "cache": {
+            "tags": [],
+            "max-age": 0,
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ]
+        },
+        "attached": {
+            "placeholders": []
+        }
+    },
+    {
+        "name": "lazy_in_container",
+        "input": {
+            "#type": "container",
+            "b": {
+                "#lazy_builder": [
+                    "RupalRenderTest::lazyMeta",
+                    [
+                        "ct"
+                    ]
+                ],
+                "#create_placeholder": true
+            }
+        },
+        "output": "<div><b>meta ct</b></div>\n",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions",
+                "url.query_args"
+            ],
+            "tags": [
+                "ct",
+                "lazy"
+            ],
+            "max-age": -1
+        },
+        "attached": {
+            "placeholders": [],
+            "library": [
+                "core/once"
+            ],
+            "drupalSettings": {
+                "lazy": {
+                    "ct": true
+                }
+            }
+        }
+    },
+    {
+        "name": "lazy_with_prefix_parent",
+        "input": {
+            "#prefix": "<div>",
+            "#suffix": "</div>",
+            "b": {
+                "#lazy_builder": [
+                    "RupalRenderTest::lazyMaxAge0",
+                    [
+                        "pp"
+                    ]
+                ]
+            }
+        },
+        "output": "<div>now:pp</div>",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [
+                "t:pp"
+            ],
+            "max-age": 0
+        },
+        "attached": {
+            "library": [
+                "core/libpp"
+            ]
+        }
+    },
+    {
+        "name": "status_messages_empty",
+        "input": {
+            "#type": "status_messages"
+        },
+        "output": "",
+        "cache": {
+            "tags": [],
+            "max-age": -1,
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ]
+        },
+        "attached": {
+            "placeholders": []
+        }
+    },
+    {
+        "name": "mixed_page_like",
+        "input": {
+            "#cache": {
+                "tags": [
+                    "page"
+                ]
+            },
+            "header": {
+                "#type": "html_tag",
+                "#tag": "header",
+                "#value": "H",
+                "#weight": -10,
+                "#attached": {
+                    "library": [
+                        "core/h"
+                    ]
+                }
+            },
+            "content": {
+                "#type": "container",
+                "#attributes": {
+                    "class": [
+                        "content"
+                    ]
+                },
+                "body": {
+                    "#markup": "<p>Body <script>x</script></p>",
+                    "#cache": {
+                        "tags": [
+                            "node:1"
+                        ],
+                        "contexts": [
+                            "url.path"
+                        ]
+                    }
+                },
+                "lazy": {
+                    "#lazy_builder": [
+                        "RupalRenderTest::lazyMeta",
+                        [
+                            "side"
+                        ]
+                    ],
+                    "#create_placeholder": true
+                },
+                "secret": {
+                    "#markup": "S",
+                    "#access": false
+                }
+            },
+            "footer": {
+                "#plain_text": "© <2026>",
+                "#weight": 10,
+                "#cache": {
+                    "max-age": 3600
+                }
+            }
+        },
+        "output": "<header>H</header>\n<div class=\"content\"><p>Body x</p><b>meta side</b></div>\n© &lt;2026&gt;",
+        "cache": {
+            "tags": [
+                "page",
+                "node:1",
+                "side",
+                "lazy"
+            ],
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions",
+                "url.path",
+                "url.query_args"
+            ],
+            "max-age": 3600
+        },
+        "attached": {
+            "placeholders": [],
+            "library": [
+                "core/h",
+                "core/once"
+            ],
+            "drupalSettings": {
+                "lazy": {
+                    "side": true
+                }
+            }
+        }
+    },
+    {
+        "name": "mixed_weights_and_access",
+        "input": {
+            "a": {
+                "#markup": "A",
+                "#weight": 3
+            },
+            "b": {
+                "#markup": "B",
+                "#weight": 1,
+                "#access": false
+            },
+            "c": {
+                "#markup": "C",
+                "#weight": 2,
+                "#prefix": "(",
+                "#suffix": ")"
+            }
+        },
+        "output": "(C)A",
+        "cache": {
+            "contexts": [
+                "languages:language_interface",
+                "theme",
+                "user.permissions"
+            ],
+            "tags": [],
+            "max-age": -1
+        },
+        "attached": []
+    }
+]

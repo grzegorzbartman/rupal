@@ -1,0 +1,225 @@
+# Default config of `system` (Rupal): `install` is
+# installed with the extension, `optional` when its dependencies are met.
+# Config names and keys are Drupal's.
+install:
+  core.date_format.fallback:
+    langcode: en
+    status: true
+    dependencies: {}
+    id: fallback
+    label: 'Fallback date format'
+    locked: true
+    pattern: 'D, j M Y - H:i'
+  core.date_format.html_date:
+    langcode: en
+    status: true
+    dependencies: {}
+    id: html_date
+    label: 'HTML Date'
+    locked: true
+    pattern: Y-m-d
+  core.date_format.html_datetime:
+    langcode: en
+    status: true
+    dependencies: {}
+    id: html_datetime
+    label: 'HTML Datetime'
+    locked: true
+    pattern: 'Y-m-d\TH:i:sO'
+  core.date_format.html_month:
+    langcode: en
+    status: true
+    dependencies: {}
+    id: html_month
+    label: 'HTML Month'
+    locked: true
+    pattern: Y-m
+  core.date_format.html_time:
+    langcode: en
+    status: true
+    dependencies: {}
+    id: html_time
+    label: 'HTML Time'
+    locked: true
+    pattern: 'H:i:s'
+  core.date_format.html_week:
+    langcode: en
+    status: true
+    dependencies: {}
+    id: html_week
+    label: 'HTML Week'
+    locked: true
+    pattern: Y-\WW
+  core.date_format.html_year:
+    langcode: en
+    status: true
+    dependencies: {}
+    id: html_year
+    label: 'HTML Year'
+    locked: true
+    pattern: 'Y'
+  core.date_format.html_yearless_date:
+    langcode: en
+    status: true
+    dependencies: {}
+    id: html_yearless_date
+    label: 'HTML Yearless date'
+    locked: true
+    pattern: m-d
+  core.date_format.long:
+    langcode: en
+    status: true
+    dependencies: {}
+    id: long
+    label: 'Default long date'
+    locked: false
+    pattern: 'l, j F Y - H:i'
+  core.date_format.medium:
+    langcode: en
+    status: true
+    dependencies: {}
+    id: medium
+    label: 'Default medium date'
+    locked: false
+    pattern: 'D, j M Y - H:i'
+  core.date_format.short:
+    langcode: en
+    status: true
+    dependencies: {}
+    id: short
+    label: 'Default short date'
+    locked: false
+    pattern: 'j M Y - H:i'
+  system.advisories:
+    enabled: true
+    interval_hours: 6
+  system.cron:
+    threshold:
+      requirements_warning: 172800
+      requirements_error: 1209600
+    logging: true
+  system.date:
+    first_day: 0
+    country:
+      default: null
+    timezone:
+      default: null
+      user:
+        configurable: true
+        default: 0
+        warn: false
+  system.diff:
+    context:
+      lines_leading: 2
+      lines_trailing: 2
+  system.feature_flags:
+    linkset_endpoint: false
+  system.file:
+    allow_insecure_uploads: false
+    default_scheme: public
+    temporary_maximum_age: 21600
+  system.image.gd:
+    jpeg_quality: 75
+  system.image:
+    toolkit: gd
+  system.logging:
+    error_level: hide
+  system.mail:
+    interface:
+      default: php_mail
+    mailer_dsn:
+      scheme: sendmail
+      host: default
+      user: null
+      password: null
+      port: null
+      options: {}
+  system.maintenance:
+    langcode: en
+    message: '@site is currently under maintenance. We should be back shortly. Thank you for your patience.'
+  system.menu.account:
+    langcode: en
+    status: true
+    dependencies: {}
+    id: account
+    label: 'User account menu'
+    description: 'Links related to the active user account'
+    locked: true
+  system.menu.admin:
+    langcode: en
+    status: true
+    dependencies: {}
+    id: admin
+    label: Administration
+    description: 'Administrative task links'
+    locked: true
+  system.menu.footer:
+    langcode: en
+    status: true
+    dependencies: {}
+    id: footer
+    label: Footer
+    description: 'Site information links'
+    locked: true
+  system.menu.main:
+    langcode: en
+    status: true
+    dependencies: {}
+    id: main
+    label: 'Main navigation'
+    description: 'Site section links'
+    locked: true
+  system.menu.tools:
+    langcode: en
+    status: true
+    dependencies: {}
+    id: tools
+    label: Tools
+    description: 'User tool links, often added by modules'
+    locked: true
+  system.performance:
+    cache:
+      page:
+        max_age: 0
+    css:
+      preprocess: true
+      compress: true
+    fast_404:
+      enabled: true
+      paths: '/\.(?:txt|png|gif|jpe?g|css|js|ico|swf|flv|cgi|bat|pl|dll|exe|asp)$/i'
+      exclude_paths: '/\/(?:styles|imagecache)\//'
+      html: '<!DOCTYPE html><html><head><title>404 Not Found</title></head><body><h1>Not Found</h1><p>The requested URL "@path" was not found on this server.</p></body></html>'
+    js:
+      preprocess: true
+      compress: true
+  system.site:
+    langcode: en
+    uuid: ''
+    name: ''
+    mail: ''
+    slogan: ''
+    page:
+      403: ''
+      404: ''
+      front: /user/login
+    weight_select_max: 100
+    default_langcode: en
+    mail_notification: null
+  system.theme.global:
+    favicon:
+      mimetype: image/vnd.microsoft.icon
+      path: ''
+      url: ''
+      use_default: true
+    features:
+      comment_user_picture: true
+      comment_user_verification: true
+      favicon: true
+      node_user_picture: true
+    logo:
+      path: ''
+      url: null
+      use_default: true
+  system.theme:
+    admin: ''
+    default: stark

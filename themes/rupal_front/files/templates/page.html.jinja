@@ -1,0 +1,47 @@
+{#- Rupal Front: the public page layout. The navigation (main and account
+    menus) is always in the markup; on narrow screens front.js turns it
+    into a disclosure behind the "Menu" button (without JS it stays open).
+
+    For a user with "access navigation" (`navigation_sidebar`), the
+    Navigation sidebar of the admin theme is on the left
+    (navigation-sidebar.html.jinja of rupal_base with the regions
+    `navigation` and `navigation_footer`).
+    A site without blocks in `navigation` (rupal_front installed before
+    revision 20) shows no sidebar. -#}
+{%- set navigation_sidebar = navigation_sidebar and page.navigation -%}
+{% if navigation_sidebar %}<div class="r-sidebar-frame">
+  {%- with sidebar_menus = page.navigation, sidebar_footer = page.navigation_footer %}{% include "navigation-sidebar.html.jinja" %}{% endwith %}
+{% endif -%}
+<div class="r-site{% if navigation_sidebar %} r-sidebar-page{% endif %}">
+  <header class="r-site-header" role="banner">
+    <div class="r-container r-site-header__bar">
+      <div class="r-site-header__brand">{{ page.header }}</div>
+      {% if page.primary_menu or page.secondary_menu %}
+        <button type="button" class="r-nav-toggle" aria-expanded="false" aria-controls="r-site-nav" hidden>
+          <span class="r-nav-toggle__icon" aria-hidden="true"></span>
+          <span class="r-nav-toggle__label">{{ 'Menu'|t }}</span>
+        </button>
+        <div id="r-site-nav" class="r-site-nav">
+          {% if page.primary_menu %}<div class="r-site-nav__primary">{{ page.primary_menu }}</div>{% endif %}
+          {% if page.secondary_menu %}<div class="r-site-nav__secondary">{{ page.secondary_menu }}</div>{% endif %}
+        </div>
+      {% endif %}
+    </div>
+  </header>
+  {% if page.breadcrumb %}
+    <div class="r-site-breadcrumb"><div class="r-container">{{ page.breadcrumb }}</div></div>
+  {% endif %}
+  <div class="r-container r-site-body{% if page.sidebar %} r-site-body--sidebar{% endif %}">
+    <main id="main-content" class="r-site-main" tabindex="-1">
+      {{ page.highlighted }}
+      {{ page.content_above }}
+      {{ page.help }}
+      {{ page.content }}
+    </main>
+    {% if page.sidebar %}<aside class="r-site-sidebar" aria-label="{{ 'Sidebar'|t }}">{{ page.sidebar }}</aside>{% endif %}
+  </div>
+  <footer class="r-site-footer" role="contentinfo">
+    <div class="r-container r-site-footer__inner">{{ page.footer }}</div>
+  </footer>
+</div>
+{% if navigation_sidebar %}</div>{% endif %}

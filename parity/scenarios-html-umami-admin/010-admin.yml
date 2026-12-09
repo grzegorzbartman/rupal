@@ -1,0 +1,24 @@
+# Admin pages of a demo_umami scratch site (multilingual en/es, the editorial
+# workflow): the pages of the import agent's umami admin scenarios
+# (crates/rupal-import/tests/fixtures/scenarios-umami-admin) and the pages of
+# the recipe form widgets, the views menu links, config_translation and
+# content_translation. Run with
+# `import_sites.sh parity umami <this dir> <port>` (IMP_PREFIX=<name>).
+name: umami-admin
+user: admin
+requests:
+  - GET /node/1
+  - GET /en/recipes/deep-mediterranean-quiche
+  - GET /node/1/edit
+  - GET /admin/config/workflow/workflows
+  - GET /admin/config/workflow/workflows/manage/editorial
+  - GET /admin/structure
+  - GET /admin/config
+  - GET /admin/content
+  - GET /admin/people
+  - GET /admin/structure/types
+  - GET /es/node/1/edit
+  - GET /node/add/recipe
+  - GET /es/admin/content
+  - GET /admin/structure/menu
+  - GET /admin/structure/menu/manage/main

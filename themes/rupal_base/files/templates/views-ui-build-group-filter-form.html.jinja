@@ -1,0 +1,48 @@
+{#- Views UI: the options of a grouped exposed filter
+    (`views_ui_build_group_filter_form`). The buttons, the
+    filter's identifier, label and widget settings, then one table row per
+    group item (label, operator, value, remove, weight), the default group
+    and "Add another item". -#}
+<div class="r-expose-filter r-group-filter">
+  {{ form.form_description }}
+  <div class="r-expose-filter__buttons">{{ form.expose_button }}{{ form.group_button }}</div>
+  <div class="r-expose-filter__main">
+    {{ form.identifier }}
+    {{ form.label }}
+    {{ form.description }}
+  </div>
+  <div class="r-expose-filter__settings">
+    {{ form.optional }}
+    {{ form.multiple }}
+    {{ form.widget }}
+    {{ form.remember }}
+  </div>
+  <table class="r-group-filter__items" id="views-filter-groups">
+    <caption>{{ t('Group items') }}</caption>
+    <thead>
+      <tr>
+        <th scope="col">{{ t('Label') }}</th>
+        <th scope="col">{{ t('Operator') }}</th>
+        <th scope="col">{{ t('Value') }}</th>
+        <th scope="col">{{ t('Remove') }}</th>
+        <th scope="col">{{ t('Weight') }}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for row in rows|values %}
+        <tr id="views-row-{{ row.id }}">
+          <td>{{ row.title }}</td>
+          <td>{{ row.operator }}</td>
+          <td>{{ row.value }}</td>
+          <td>{{ row.remove }}</td>
+          <td>{{ row.weight }}</td>
+        </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {{ form.default_group }}
+  {{ form.default_group_multiple }}
+  {{ form.add_group }}
+  {{ form|without('form_description', 'expose_button', 'group_button', 'identifier', 'label', 'description', 'optional', 'multiple', 'widget', 'remember', 'group_items', 'group_info', 'default_group', 'default_group_multiple', 'add_group', 'more') }}
+  {{ form.more }}
+</div>

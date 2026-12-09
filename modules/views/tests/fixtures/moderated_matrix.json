@@ -1,0 +1,1189 @@
+[
+    {
+        "name": "moderated-default",
+        "view": "moderated_content",
+        "display": "moderated_content",
+        "uid": 1,
+        "query": {},
+        "items_per_page": null,
+        "sql": "SELECT \"node_field_revision\".\"vid\" AS \"vid\", \"node_field_data_node_field_revision\".\"nid\" AS \"node_field_data_node_field_revision_nid\", \"users_field_data_node_field_revision\".\"uid\" AS \"users_field_data_node_field_revision_uid\"\nFROM\n{node_field_revision} \"node_field_revision\"\nLEFT JOIN {node_field_data} \"node_field_data_node_field_revision\" ON node_field_revision.nid = node_field_data_node_field_revision.nid AND node_field_data_node_field_revision.langcode = node_field_revision.langcode\nLEFT JOIN {users_field_data} \"users_field_data_node_field_revision\" ON node_field_revision.uid = users_field_data_node_field_revision.uid\nINNER JOIN (SELECT \"base_table\".\"nid\" AS \"nid\", \"base_table\".\"langcode\" AS \"langcode\", MAX(base_table.vid) AS \"vid\"\nFROM\n{node_field_revision} \"base_table\"\nWHERE \"base_table\".\"revision_translation_affected\" = :db_condition_placeholder_10\nGROUP BY \"base_table\".\"nid\", \"base_table\".\"langcode\") \"node_field_revision2\" ON node_field_revision.nid = node_field_revision2.nid AND (node_field_revision2.vid = node_field_revision.vid AND node_field_revision2.langcode = node_field_revision.langcode)\nLEFT JOIN {content_moderation_state_field_revision} \"content_moderation_state\" ON node_field_revision.vid = content_moderation_state.content_entity_revision_id AND (content_moderation_state.content_entity_type_id = :views_join_condition_3 AND content_moderation_state.content_entity_id = node_field_revision.nid AND content_moderation_state.langcode = node_field_revision.langcode)\nINNER JOIN {node} \"node\" ON node_field_revision.nid = node.nid\nWHERE (\"node_field_revision\".\"revision_translation_affected\" = :db_condition_placeholder_6) AND ((\"node\".\"type\" IN (:db_condition_placeholder_7)) AND ((\"content_moderation_state\".\"workflow\" = :db_condition_placeholder_8) AND (\"content_moderation_state\".\"moderation_state\" <> :db_condition_placeholder_9)))\nORDER BY \"node_field_revision\".\"changed\" DESC\nLIMIT 50 OFFSET 0",
+        "args": {
+            ":db_condition_placeholder_6": "1",
+            ":db_condition_placeholder_7": "article",
+            ":db_condition_placeholder_8": "editorial",
+            ":db_condition_placeholder_9": "published",
+            ":db_condition_placeholder_10": "1",
+            ":views_join_condition_3": "node"
+        },
+        "count_sql": "SELECT \"node_field_revision\".\"vid\" AS \"vid\", \"node_field_data_node_field_revision\".\"nid\" AS \"node_field_data_node_field_revision_nid\", \"users_field_data_node_field_revision\".\"uid\" AS \"users_field_data_node_field_revision_uid\"\nFROM\n{node_field_revision} \"node_field_revision\"\nLEFT JOIN {node_field_data} \"node_field_data_node_field_revision\" ON node_field_revision.nid = node_field_data_node_field_revision.nid AND node_field_data_node_field_revision.langcode = node_field_revision.langcode\nLEFT JOIN {users_field_data} \"users_field_data_node_field_revision\" ON node_field_revision.uid = users_field_data_node_field_revision.uid\nINNER JOIN (SELECT \"base_table\".\"nid\" AS \"nid\", \"base_table\".\"langcode\" AS \"langcode\", MAX(base_table.vid) AS \"vid\"\nFROM\n{node_field_revision} \"base_table\"\nWHERE \"base_table\".\"revision_translation_affected\" = :db_condition_placeholder_10\nGROUP BY \"base_table\".\"nid\", \"base_table\".\"langcode\") \"node_field_revision2\" ON node_field_revision.nid = node_field_revision2.nid AND (node_field_revision2.vid = node_field_revision.vid AND node_field_revision2.langcode = node_field_revision.langcode)\nLEFT JOIN {content_moderation_state_field_revision} \"content_moderation_state\" ON node_field_revision.vid = content_moderation_state.content_entity_revision_id AND (content_moderation_state.content_entity_type_id = :views_join_condition_3 AND content_moderation_state.content_entity_id = node_field_revision.nid AND content_moderation_state.langcode = node_field_revision.langcode)\nINNER JOIN {node} \"node\" ON node_field_revision.nid = node.nid\nWHERE (\"node_field_revision\".\"revision_translation_affected\" = :db_condition_placeholder_6) AND ((\"node\".\"type\" IN (:db_condition_placeholder_7)) AND ((\"content_moderation_state\".\"workflow\" = :db_condition_placeholder_8) AND (\"content_moderation_state\".\"moderation_state\" <> :db_condition_placeholder_9)))\nORDER BY \"node_field_revision\".\"changed\" DESC",
+        "count_args": {
+            ":db_condition_placeholder_6": "1",
+            ":db_condition_placeholder_7": "article",
+            ":db_condition_placeholder_8": "editorial",
+            ":db_condition_placeholder_9": "published",
+            ":db_condition_placeholder_10": "1",
+            ":views_join_condition_3": "node"
+        },
+        "view_args": [],
+        "abort": false,
+        "fail": false,
+        "row_ids": [
+            14,
+            13,
+            9,
+            6,
+            4,
+            2
+        ],
+        "raw_rows": [
+            {
+                "index": 0,
+                "vid": "14",
+                "node_field_data_node_field_revision_nid": "5",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 1,
+                "vid": "13",
+                "node_field_data_node_field_revision_nid": "3",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 2,
+                "vid": "9",
+                "node_field_data_node_field_revision_nid": "9",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 3,
+                "vid": "6",
+                "node_field_data_node_field_revision_nid": "6",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 4,
+                "vid": "4",
+                "node_field_data_node_field_revision_nid": "4",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 5,
+                "vid": "2",
+                "node_field_data_node_field_revision_nid": "2",
+                "users_field_data_node_field_revision_uid": "1"
+            }
+        ],
+        "total_rows": "6",
+        "current_page": 0,
+        "exposed_input": {},
+        "pager_build": {
+            "#theme": [
+                "pager__moderated_content__moderated_content",
+                "pager__moderated_content",
+                "pager__moderated_content__page",
+                "pager__page",
+                "pager__moderated_content",
+                "pager"
+            ],
+            "#tags": {
+                "0": "« First",
+                "1": "‹ Previous",
+                "3": "Next ›",
+                "4": "Last »"
+            },
+            "#element": 0,
+            "#pagination_heading_level": "h4",
+            "#parameters": [],
+            "#quantity": 9,
+            "#route_name": "<none>"
+        },
+        "pager_html": ""
+    },
+    {
+        "name": "moderated-draft",
+        "view": "moderated_content",
+        "display": "moderated_content",
+        "uid": 1,
+        "query": {
+            "moderation_state": "editorial-draft"
+        },
+        "items_per_page": null,
+        "sql": "SELECT \"node_field_revision\".\"vid\" AS \"vid\", \"node_field_data_node_field_revision\".\"nid\" AS \"node_field_data_node_field_revision_nid\", \"users_field_data_node_field_revision\".\"uid\" AS \"users_field_data_node_field_revision_uid\"\nFROM\n{node_field_revision} \"node_field_revision\"\nLEFT JOIN {node_field_data} \"node_field_data_node_field_revision\" ON node_field_revision.nid = node_field_data_node_field_revision.nid AND node_field_data_node_field_revision.langcode = node_field_revision.langcode\nLEFT JOIN {users_field_data} \"users_field_data_node_field_revision\" ON node_field_revision.uid = users_field_data_node_field_revision.uid\nINNER JOIN (SELECT \"base_table\".\"nid\" AS \"nid\", \"base_table\".\"langcode\" AS \"langcode\", MAX(base_table.vid) AS \"vid\"\nFROM\n{node_field_revision} \"base_table\"\nWHERE \"base_table\".\"revision_translation_affected\" = :db_condition_placeholder_16\nGROUP BY \"base_table\".\"nid\", \"base_table\".\"langcode\") \"node_field_revision2\" ON node_field_revision.nid = node_field_revision2.nid AND (node_field_revision2.vid = node_field_revision.vid AND node_field_revision2.langcode = node_field_revision.langcode)\nLEFT JOIN {content_moderation_state_field_revision} \"content_moderation_state\" ON node_field_revision.vid = content_moderation_state.content_entity_revision_id AND (content_moderation_state.content_entity_type_id = :views_join_condition_3 AND content_moderation_state.content_entity_id = node_field_revision.nid AND content_moderation_state.langcode = node_field_revision.langcode)\nINNER JOIN {node} \"node\" ON node_field_revision.nid = node.nid\nLEFT JOIN {content_moderation_state_field_revision} \"content_moderation_state_1\" ON node_field_revision.vid = content_moderation_state_1.content_entity_revision_id AND (content_moderation_state_1.content_entity_type_id = :views_join_condition_6 AND content_moderation_state_1.content_entity_id = node_field_revision.nid AND content_moderation_state_1.langcode = node_field_revision.langcode)\nINNER JOIN {node} \"node_1\" ON node_field_revision.nid = node_1.nid\nWHERE (\"node_field_revision\".\"revision_translation_affected\" = :db_condition_placeholder_9) AND ((\"node\".\"type\" IN (:db_condition_placeholder_10)) AND ((\"content_moderation_state\".\"workflow\" = :db_condition_placeholder_11) AND (\"content_moderation_state\".\"moderation_state\" = :db_condition_placeholder_12))) AND ((\"node_1\".\"type\" IN (:db_condition_placeholder_13)) AND ((\"content_moderation_state_1\".\"workflow\" = :db_condition_placeholder_14) AND (\"content_moderation_state_1\".\"moderation_state\" <> :db_condition_placeholder_15)))\nORDER BY \"node_field_revision\".\"changed\" DESC\nLIMIT 50 OFFSET 0",
+        "args": {
+            ":db_condition_placeholder_9": "1",
+            ":db_condition_placeholder_10": "article",
+            ":db_condition_placeholder_11": "editorial",
+            ":db_condition_placeholder_12": "draft",
+            ":db_condition_placeholder_13": "article",
+            ":db_condition_placeholder_14": "editorial",
+            ":db_condition_placeholder_15": "published",
+            ":db_condition_placeholder_16": "1",
+            ":views_join_condition_3": "node",
+            ":views_join_condition_6": "node"
+        },
+        "count_sql": "SELECT \"node_field_revision\".\"vid\" AS \"vid\", \"node_field_data_node_field_revision\".\"nid\" AS \"node_field_data_node_field_revision_nid\", \"users_field_data_node_field_revision\".\"uid\" AS \"users_field_data_node_field_revision_uid\"\nFROM\n{node_field_revision} \"node_field_revision\"\nLEFT JOIN {node_field_data} \"node_field_data_node_field_revision\" ON node_field_revision.nid = node_field_data_node_field_revision.nid AND node_field_data_node_field_revision.langcode = node_field_revision.langcode\nLEFT JOIN {users_field_data} \"users_field_data_node_field_revision\" ON node_field_revision.uid = users_field_data_node_field_revision.uid\nINNER JOIN (SELECT \"base_table\".\"nid\" AS \"nid\", \"base_table\".\"langcode\" AS \"langcode\", MAX(base_table.vid) AS \"vid\"\nFROM\n{node_field_revision} \"base_table\"\nWHERE \"base_table\".\"revision_translation_affected\" = :db_condition_placeholder_16\nGROUP BY \"base_table\".\"nid\", \"base_table\".\"langcode\") \"node_field_revision2\" ON node_field_revision.nid = node_field_revision2.nid AND (node_field_revision2.vid = node_field_revision.vid AND node_field_revision2.langcode = node_field_revision.langcode)\nLEFT JOIN {content_moderation_state_field_revision} \"content_moderation_state\" ON node_field_revision.vid = content_moderation_state.content_entity_revision_id AND (content_moderation_state.content_entity_type_id = :views_join_condition_3 AND content_moderation_state.content_entity_id = node_field_revision.nid AND content_moderation_state.langcode = node_field_revision.langcode)\nINNER JOIN {node} \"node\" ON node_field_revision.nid = node.nid\nLEFT JOIN {content_moderation_state_field_revision} \"content_moderation_state_1\" ON node_field_revision.vid = content_moderation_state_1.content_entity_revision_id AND (content_moderation_state_1.content_entity_type_id = :views_join_condition_6 AND content_moderation_state_1.content_entity_id = node_field_revision.nid AND content_moderation_state_1.langcode = node_field_revision.langcode)\nINNER JOIN {node} \"node_1\" ON node_field_revision.nid = node_1.nid\nWHERE (\"node_field_revision\".\"revision_translation_affected\" = :db_condition_placeholder_9) AND ((\"node\".\"type\" IN (:db_condition_placeholder_10)) AND ((\"content_moderation_state\".\"workflow\" = :db_condition_placeholder_11) AND (\"content_moderation_state\".\"moderation_state\" = :db_condition_placeholder_12))) AND ((\"node_1\".\"type\" IN (:db_condition_placeholder_13)) AND ((\"content_moderation_state_1\".\"workflow\" = :db_condition_placeholder_14) AND (\"content_moderation_state_1\".\"moderation_state\" <> :db_condition_placeholder_15)))\nORDER BY \"node_field_revision\".\"changed\" DESC",
+        "count_args": {
+            ":db_condition_placeholder_9": "1",
+            ":db_condition_placeholder_10": "article",
+            ":db_condition_placeholder_11": "editorial",
+            ":db_condition_placeholder_12": "draft",
+            ":db_condition_placeholder_13": "article",
+            ":db_condition_placeholder_14": "editorial",
+            ":db_condition_placeholder_15": "published",
+            ":db_condition_placeholder_16": "1",
+            ":views_join_condition_3": "node",
+            ":views_join_condition_6": "node"
+        },
+        "view_args": [],
+        "abort": false,
+        "fail": false,
+        "row_ids": [
+            14,
+            13,
+            9,
+            6,
+            2
+        ],
+        "raw_rows": [
+            {
+                "index": 0,
+                "vid": "14",
+                "node_field_data_node_field_revision_nid": "5",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 1,
+                "vid": "13",
+                "node_field_data_node_field_revision_nid": "3",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 2,
+                "vid": "9",
+                "node_field_data_node_field_revision_nid": "9",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 3,
+                "vid": "6",
+                "node_field_data_node_field_revision_nid": "6",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 4,
+                "vid": "2",
+                "node_field_data_node_field_revision_nid": "2",
+                "users_field_data_node_field_revision_uid": "1"
+            }
+        ],
+        "total_rows": "5",
+        "current_page": 0,
+        "exposed_input": {
+            "moderation_state": "editorial-draft"
+        },
+        "pager_build": {
+            "#theme": [
+                "pager__moderated_content__moderated_content",
+                "pager__moderated_content",
+                "pager__moderated_content__page",
+                "pager__page",
+                "pager__moderated_content",
+                "pager"
+            ],
+            "#tags": {
+                "0": "« First",
+                "1": "‹ Previous",
+                "3": "Next ›",
+                "4": "Last »"
+            },
+            "#element": 0,
+            "#pagination_heading_level": "h4",
+            "#parameters": {
+                "moderation_state": "editorial-draft"
+            },
+            "#quantity": 9,
+            "#route_name": "<none>"
+        },
+        "pager_html": ""
+    },
+    {
+        "name": "moderated-archived",
+        "view": "moderated_content",
+        "display": "moderated_content",
+        "uid": 1,
+        "query": {
+            "moderation_state": "editorial-archived",
+            "title": "",
+            "type": "All",
+            "langcode": "All"
+        },
+        "items_per_page": null,
+        "sql": "SELECT \"node_field_revision\".\"vid\" AS \"vid\", \"node_field_data_node_field_revision\".\"nid\" AS \"node_field_data_node_field_revision_nid\", \"users_field_data_node_field_revision\".\"uid\" AS \"users_field_data_node_field_revision_uid\"\nFROM\n{node_field_revision} \"node_field_revision\"\nLEFT JOIN {node_field_data} \"node_field_data_node_field_revision\" ON node_field_revision.nid = node_field_data_node_field_revision.nid AND node_field_data_node_field_revision.langcode = node_field_revision.langcode\nLEFT JOIN {users_field_data} \"users_field_data_node_field_revision\" ON node_field_revision.uid = users_field_data_node_field_revision.uid\nINNER JOIN (SELECT \"base_table\".\"nid\" AS \"nid\", \"base_table\".\"langcode\" AS \"langcode\", MAX(base_table.vid) AS \"vid\"\nFROM\n{node_field_revision} \"base_table\"\nWHERE \"base_table\".\"revision_translation_affected\" = :db_condition_placeholder_16\nGROUP BY \"base_table\".\"nid\", \"base_table\".\"langcode\") \"node_field_revision2\" ON node_field_revision.nid = node_field_revision2.nid AND (node_field_revision2.vid = node_field_revision.vid AND node_field_revision2.langcode = node_field_revision.langcode)\nLEFT JOIN {content_moderation_state_field_revision} \"content_moderation_state\" ON node_field_revision.vid = content_moderation_state.content_entity_revision_id AND (content_moderation_state.content_entity_type_id = :views_join_condition_3 AND content_moderation_state.content_entity_id = node_field_revision.nid AND content_moderation_state.langcode = node_field_revision.langcode)\nINNER JOIN {node} \"node\" ON node_field_revision.nid = node.nid\nLEFT JOIN {content_moderation_state_field_revision} \"content_moderation_state_1\" ON node_field_revision.vid = content_moderation_state_1.content_entity_revision_id AND (content_moderation_state_1.content_entity_type_id = :views_join_condition_6 AND content_moderation_state_1.content_entity_id = node_field_revision.nid AND content_moderation_state_1.langcode = node_field_revision.langcode)\nINNER JOIN {node} \"node_1\" ON node_field_revision.nid = node_1.nid\nWHERE (\"node_field_revision\".\"revision_translation_affected\" = :db_condition_placeholder_9) AND ((\"node\".\"type\" IN (:db_condition_placeholder_10)) AND ((\"content_moderation_state\".\"workflow\" = :db_condition_placeholder_11) AND (\"content_moderation_state\".\"moderation_state\" = :db_condition_placeholder_12))) AND ((\"node_1\".\"type\" IN (:db_condition_placeholder_13)) AND ((\"content_moderation_state_1\".\"workflow\" = :db_condition_placeholder_14) AND (\"content_moderation_state_1\".\"moderation_state\" <> :db_condition_placeholder_15)))\nORDER BY \"node_field_revision\".\"changed\" DESC\nLIMIT 50 OFFSET 0",
+        "args": {
+            ":db_condition_placeholder_9": "1",
+            ":db_condition_placeholder_10": "article",
+            ":db_condition_placeholder_11": "editorial",
+            ":db_condition_placeholder_12": "archived",
+            ":db_condition_placeholder_13": "article",
+            ":db_condition_placeholder_14": "editorial",
+            ":db_condition_placeholder_15": "published",
+            ":db_condition_placeholder_16": "1",
+            ":views_join_condition_3": "node",
+            ":views_join_condition_6": "node"
+        },
+        "count_sql": "SELECT \"node_field_revision\".\"vid\" AS \"vid\", \"node_field_data_node_field_revision\".\"nid\" AS \"node_field_data_node_field_revision_nid\", \"users_field_data_node_field_revision\".\"uid\" AS \"users_field_data_node_field_revision_uid\"\nFROM\n{node_field_revision} \"node_field_revision\"\nLEFT JOIN {node_field_data} \"node_field_data_node_field_revision\" ON node_field_revision.nid = node_field_data_node_field_revision.nid AND node_field_data_node_field_revision.langcode = node_field_revision.langcode\nLEFT JOIN {users_field_data} \"users_field_data_node_field_revision\" ON node_field_revision.uid = users_field_data_node_field_revision.uid\nINNER JOIN (SELECT \"base_table\".\"nid\" AS \"nid\", \"base_table\".\"langcode\" AS \"langcode\", MAX(base_table.vid) AS \"vid\"\nFROM\n{node_field_revision} \"base_table\"\nWHERE \"base_table\".\"revision_translation_affected\" = :db_condition_placeholder_16\nGROUP BY \"base_table\".\"nid\", \"base_table\".\"langcode\") \"node_field_revision2\" ON node_field_revision.nid = node_field_revision2.nid AND (node_field_revision2.vid = node_field_revision.vid AND node_field_revision2.langcode = node_field_revision.langcode)\nLEFT JOIN {content_moderation_state_field_revision} \"content_moderation_state\" ON node_field_revision.vid = content_moderation_state.content_entity_revision_id AND (content_moderation_state.content_entity_type_id = :views_join_condition_3 AND content_moderation_state.content_entity_id = node_field_revision.nid AND content_moderation_state.langcode = node_field_revision.langcode)\nINNER JOIN {node} \"node\" ON node_field_revision.nid = node.nid\nLEFT JOIN {content_moderation_state_field_revision} \"content_moderation_state_1\" ON node_field_revision.vid = content_moderation_state_1.content_entity_revision_id AND (content_moderation_state_1.content_entity_type_id = :views_join_condition_6 AND content_moderation_state_1.content_entity_id = node_field_revision.nid AND content_moderation_state_1.langcode = node_field_revision.langcode)\nINNER JOIN {node} \"node_1\" ON node_field_revision.nid = node_1.nid\nWHERE (\"node_field_revision\".\"revision_translation_affected\" = :db_condition_placeholder_9) AND ((\"node\".\"type\" IN (:db_condition_placeholder_10)) AND ((\"content_moderation_state\".\"workflow\" = :db_condition_placeholder_11) AND (\"content_moderation_state\".\"moderation_state\" = :db_condition_placeholder_12))) AND ((\"node_1\".\"type\" IN (:db_condition_placeholder_13)) AND ((\"content_moderation_state_1\".\"workflow\" = :db_condition_placeholder_14) AND (\"content_moderation_state_1\".\"moderation_state\" <> :db_condition_placeholder_15)))\nORDER BY \"node_field_revision\".\"changed\" DESC",
+        "count_args": {
+            ":db_condition_placeholder_9": "1",
+            ":db_condition_placeholder_10": "article",
+            ":db_condition_placeholder_11": "editorial",
+            ":db_condition_placeholder_12": "archived",
+            ":db_condition_placeholder_13": "article",
+            ":db_condition_placeholder_14": "editorial",
+            ":db_condition_placeholder_15": "published",
+            ":db_condition_placeholder_16": "1",
+            ":views_join_condition_3": "node",
+            ":views_join_condition_6": "node"
+        },
+        "view_args": [],
+        "abort": false,
+        "fail": false,
+        "row_ids": [
+            4
+        ],
+        "raw_rows": [
+            {
+                "index": 0,
+                "vid": "4",
+                "node_field_data_node_field_revision_nid": "4",
+                "users_field_data_node_field_revision_uid": "1"
+            }
+        ],
+        "total_rows": "1",
+        "current_page": 0,
+        "exposed_input": {
+            "moderation_state": "editorial-archived",
+            "title": "",
+            "type": "All",
+            "langcode": "All"
+        },
+        "pager_build": {
+            "#theme": [
+                "pager__moderated_content__moderated_content",
+                "pager__moderated_content",
+                "pager__moderated_content__page",
+                "pager__page",
+                "pager__moderated_content",
+                "pager"
+            ],
+            "#tags": {
+                "0": "« First",
+                "1": "‹ Previous",
+                "3": "Next ›",
+                "4": "Last »"
+            },
+            "#element": 0,
+            "#pagination_heading_level": "h4",
+            "#parameters": {
+                "moderation_state": "editorial-archived"
+            },
+            "#quantity": 9,
+            "#route_name": "<none>"
+        },
+        "pager_html": ""
+    },
+    {
+        "name": "moderated-published-illegal",
+        "view": "moderated_content",
+        "display": "moderated_content",
+        "uid": 1,
+        "query": {
+            "moderation_state": "editorial-published"
+        },
+        "items_per_page": null,
+        "sql": null,
+        "args": null,
+        "count_sql": null,
+        "count_args": null,
+        "view_args": [],
+        "abort": true,
+        "fail": false,
+        "row_ids": [],
+        "raw_rows": [],
+        "total_rows": null,
+        "current_page": null,
+        "exposed_input": {
+            "moderation_state": "editorial-published"
+        },
+        "pager_build": null,
+        "pager_html": null
+    },
+    {
+        "name": "moderated-title-type",
+        "view": "moderated_content",
+        "display": "moderated_content",
+        "uid": 1,
+        "query": {
+            "title": "new draft",
+            "type": "article"
+        },
+        "items_per_page": null,
+        "sql": "SELECT \"node_field_revision\".\"vid\" AS \"vid\", \"node_field_data_node_field_revision\".\"nid\" AS \"node_field_data_node_field_revision_nid\", \"users_field_data_node_field_revision\".\"uid\" AS \"users_field_data_node_field_revision_uid\"\nFROM\n{node_field_revision} \"node_field_revision\"\nLEFT JOIN {node_field_data} \"node_field_data_node_field_revision\" ON node_field_revision.nid = node_field_data_node_field_revision.nid AND node_field_data_node_field_revision.langcode = node_field_revision.langcode\nLEFT JOIN {users_field_data} \"users_field_data_node_field_revision\" ON node_field_revision.uid = users_field_data_node_field_revision.uid\nINNER JOIN (SELECT \"base_table\".\"nid\" AS \"nid\", \"base_table\".\"langcode\" AS \"langcode\", MAX(base_table.vid) AS \"vid\"\nFROM\n{node_field_revision} \"base_table\"\nWHERE \"base_table\".\"revision_translation_affected\" = :db_condition_placeholder_12\nGROUP BY \"base_table\".\"nid\", \"base_table\".\"langcode\") \"node_field_revision2\" ON node_field_revision.nid = node_field_revision2.nid AND (node_field_revision2.vid = node_field_revision.vid AND node_field_revision2.langcode = node_field_revision.langcode)\nLEFT JOIN {content_moderation_state_field_revision} \"content_moderation_state\" ON node_field_revision.vid = content_moderation_state.content_entity_revision_id AND (content_moderation_state.content_entity_type_id = :views_join_condition_3 AND content_moderation_state.content_entity_id = node_field_revision.nid AND content_moderation_state.langcode = node_field_revision.langcode)\nINNER JOIN {node} \"node\" ON node_field_revision.nid = node.nid\nWHERE (\"node_field_revision\".\"revision_translation_affected\" = :db_condition_placeholder_6) AND (\"node_field_revision\".\"title\" LIKE :db_condition_placeholder_7 ESCAPE '\\\\') AND (\"node_field_data_node_field_revision\".\"type\" IN (:db_condition_placeholder_8)) AND ((\"node\".\"type\" IN (:db_condition_placeholder_9)) AND ((\"content_moderation_state\".\"workflow\" = :db_condition_placeholder_10) AND (\"content_moderation_state\".\"moderation_state\" <> :db_condition_placeholder_11)))\nORDER BY \"node_field_revision\".\"changed\" DESC\nLIMIT 50 OFFSET 0",
+        "args": {
+            ":db_condition_placeholder_6": "1",
+            ":db_condition_placeholder_7": "%new draft%",
+            ":db_condition_placeholder_8": "article",
+            ":db_condition_placeholder_9": "article",
+            ":db_condition_placeholder_10": "editorial",
+            ":db_condition_placeholder_11": "published",
+            ":db_condition_placeholder_12": "1",
+            ":views_join_condition_3": "node"
+        },
+        "count_sql": "SELECT \"node_field_revision\".\"vid\" AS \"vid\", \"node_field_data_node_field_revision\".\"nid\" AS \"node_field_data_node_field_revision_nid\", \"users_field_data_node_field_revision\".\"uid\" AS \"users_field_data_node_field_revision_uid\"\nFROM\n{node_field_revision} \"node_field_revision\"\nLEFT JOIN {node_field_data} \"node_field_data_node_field_revision\" ON node_field_revision.nid = node_field_data_node_field_revision.nid AND node_field_data_node_field_revision.langcode = node_field_revision.langcode\nLEFT JOIN {users_field_data} \"users_field_data_node_field_revision\" ON node_field_revision.uid = users_field_data_node_field_revision.uid\nINNER JOIN (SELECT \"base_table\".\"nid\" AS \"nid\", \"base_table\".\"langcode\" AS \"langcode\", MAX(base_table.vid) AS \"vid\"\nFROM\n{node_field_revision} \"base_table\"\nWHERE \"base_table\".\"revision_translation_affected\" = :db_condition_placeholder_12\nGROUP BY \"base_table\".\"nid\", \"base_table\".\"langcode\") \"node_field_revision2\" ON node_field_revision.nid = node_field_revision2.nid AND (node_field_revision2.vid = node_field_revision.vid AND node_field_revision2.langcode = node_field_revision.langcode)\nLEFT JOIN {content_moderation_state_field_revision} \"content_moderation_state\" ON node_field_revision.vid = content_moderation_state.content_entity_revision_id AND (content_moderation_state.content_entity_type_id = :views_join_condition_3 AND content_moderation_state.content_entity_id = node_field_revision.nid AND content_moderation_state.langcode = node_field_revision.langcode)\nINNER JOIN {node} \"node\" ON node_field_revision.nid = node.nid\nWHERE (\"node_field_revision\".\"revision_translation_affected\" = :db_condition_placeholder_6) AND (\"node_field_revision\".\"title\" LIKE :db_condition_placeholder_7 ESCAPE '\\\\') AND (\"node_field_data_node_field_revision\".\"type\" IN (:db_condition_placeholder_8)) AND ((\"node\".\"type\" IN (:db_condition_placeholder_9)) AND ((\"content_moderation_state\".\"workflow\" = :db_condition_placeholder_10) AND (\"content_moderation_state\".\"moderation_state\" <> :db_condition_placeholder_11)))\nORDER BY \"node_field_revision\".\"changed\" DESC",
+        "count_args": {
+            ":db_condition_placeholder_6": "1",
+            ":db_condition_placeholder_7": "%new draft%",
+            ":db_condition_placeholder_8": "article",
+            ":db_condition_placeholder_9": "article",
+            ":db_condition_placeholder_10": "editorial",
+            ":db_condition_placeholder_11": "published",
+            ":db_condition_placeholder_12": "1",
+            ":views_join_condition_3": "node"
+        },
+        "view_args": [],
+        "abort": false,
+        "fail": false,
+        "row_ids": [
+            14,
+            13
+        ],
+        "raw_rows": [
+            {
+                "index": 0,
+                "vid": "14",
+                "node_field_data_node_field_revision_nid": "5",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 1,
+                "vid": "13",
+                "node_field_data_node_field_revision_nid": "3",
+                "users_field_data_node_field_revision_uid": "1"
+            }
+        ],
+        "total_rows": "2",
+        "current_page": 0,
+        "exposed_input": {
+            "title": "new draft",
+            "type": "article"
+        },
+        "pager_build": {
+            "#theme": [
+                "pager__moderated_content__moderated_content",
+                "pager__moderated_content",
+                "pager__moderated_content__page",
+                "pager__page",
+                "pager__moderated_content",
+                "pager"
+            ],
+            "#tags": {
+                "0": "« First",
+                "1": "‹ Previous",
+                "3": "Next ›",
+                "4": "Last »"
+            },
+            "#element": 0,
+            "#pagination_heading_level": "h4",
+            "#parameters": {
+                "title": "new draft",
+                "type": "article"
+            },
+            "#quantity": 9,
+            "#route_name": "<none>"
+        },
+        "pager_html": ""
+    },
+    {
+        "name": "moderated-order-title",
+        "view": "moderated_content",
+        "display": "moderated_content",
+        "uid": 1,
+        "query": {
+            "order": "title",
+            "sort": "asc"
+        },
+        "items_per_page": null,
+        "sql": "SELECT \"node_field_revision\".\"vid\" AS \"vid\", \"node_field_data_node_field_revision\".\"nid\" AS \"node_field_data_node_field_revision_nid\", \"users_field_data_node_field_revision\".\"uid\" AS \"users_field_data_node_field_revision_uid\"\nFROM\n{node_field_revision} \"node_field_revision\"\nLEFT JOIN {node_field_data} \"node_field_data_node_field_revision\" ON node_field_revision.nid = node_field_data_node_field_revision.nid AND node_field_data_node_field_revision.langcode = node_field_revision.langcode\nLEFT JOIN {users_field_data} \"users_field_data_node_field_revision\" ON node_field_revision.uid = users_field_data_node_field_revision.uid\nINNER JOIN (SELECT \"base_table\".\"nid\" AS \"nid\", \"base_table\".\"langcode\" AS \"langcode\", MAX(base_table.vid) AS \"vid\"\nFROM\n{node_field_revision} \"base_table\"\nWHERE \"base_table\".\"revision_translation_affected\" = :db_condition_placeholder_10\nGROUP BY \"base_table\".\"nid\", \"base_table\".\"langcode\") \"node_field_revision2\" ON node_field_revision.nid = node_field_revision2.nid AND (node_field_revision2.vid = node_field_revision.vid AND node_field_revision2.langcode = node_field_revision.langcode)\nLEFT JOIN {content_moderation_state_field_revision} \"content_moderation_state\" ON node_field_revision.vid = content_moderation_state.content_entity_revision_id AND (content_moderation_state.content_entity_type_id = :views_join_condition_3 AND content_moderation_state.content_entity_id = node_field_revision.nid AND content_moderation_state.langcode = node_field_revision.langcode)\nINNER JOIN {node} \"node\" ON node_field_revision.nid = node.nid\nWHERE (\"node_field_revision\".\"revision_translation_affected\" = :db_condition_placeholder_6) AND ((\"node\".\"type\" IN (:db_condition_placeholder_7)) AND ((\"content_moderation_state\".\"workflow\" = :db_condition_placeholder_8) AND (\"content_moderation_state\".\"moderation_state\" <> :db_condition_placeholder_9)))\nORDER BY \"node_field_revision\".\"title\" ASC\nLIMIT 50 OFFSET 0",
+        "args": {
+            ":db_condition_placeholder_6": "1",
+            ":db_condition_placeholder_7": "article",
+            ":db_condition_placeholder_8": "editorial",
+            ":db_condition_placeholder_9": "published",
+            ":db_condition_placeholder_10": "1",
+            ":views_join_condition_3": "node"
+        },
+        "count_sql": "SELECT \"node_field_revision\".\"vid\" AS \"vid\", \"node_field_data_node_field_revision\".\"nid\" AS \"node_field_data_node_field_revision_nid\", \"users_field_data_node_field_revision\".\"uid\" AS \"users_field_data_node_field_revision_uid\"\nFROM\n{node_field_revision} \"node_field_revision\"\nLEFT JOIN {node_field_data} \"node_field_data_node_field_revision\" ON node_field_revision.nid = node_field_data_node_field_revision.nid AND node_field_data_node_field_revision.langcode = node_field_revision.langcode\nLEFT JOIN {users_field_data} \"users_field_data_node_field_revision\" ON node_field_revision.uid = users_field_data_node_field_revision.uid\nINNER JOIN (SELECT \"base_table\".\"nid\" AS \"nid\", \"base_table\".\"langcode\" AS \"langcode\", MAX(base_table.vid) AS \"vid\"\nFROM\n{node_field_revision} \"base_table\"\nWHERE \"base_table\".\"revision_translation_affected\" = :db_condition_placeholder_10\nGROUP BY \"base_table\".\"nid\", \"base_table\".\"langcode\") \"node_field_revision2\" ON node_field_revision.nid = node_field_revision2.nid AND (node_field_revision2.vid = node_field_revision.vid AND node_field_revision2.langcode = node_field_revision.langcode)\nLEFT JOIN {content_moderation_state_field_revision} \"content_moderation_state\" ON node_field_revision.vid = content_moderation_state.content_entity_revision_id AND (content_moderation_state.content_entity_type_id = :views_join_condition_3 AND content_moderation_state.content_entity_id = node_field_revision.nid AND content_moderation_state.langcode = node_field_revision.langcode)\nINNER JOIN {node} \"node\" ON node_field_revision.nid = node.nid\nWHERE (\"node_field_revision\".\"revision_translation_affected\" = :db_condition_placeholder_6) AND ((\"node\".\"type\" IN (:db_condition_placeholder_7)) AND ((\"content_moderation_state\".\"workflow\" = :db_condition_placeholder_8) AND (\"content_moderation_state\".\"moderation_state\" <> :db_condition_placeholder_9)))\nORDER BY \"node_field_revision\".\"title\" ASC",
+        "count_args": {
+            ":db_condition_placeholder_6": "1",
+            ":db_condition_placeholder_7": "article",
+            ":db_condition_placeholder_8": "editorial",
+            ":db_condition_placeholder_9": "published",
+            ":db_condition_placeholder_10": "1",
+            ":views_join_condition_3": "node"
+        },
+        "view_args": [],
+        "abort": false,
+        "fail": false,
+        "row_ids": [
+            2,
+            13,
+            4,
+            14,
+            6,
+            9
+        ],
+        "raw_rows": [
+            {
+                "index": 0,
+                "vid": "2",
+                "node_field_data_node_field_revision_nid": "2",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 1,
+                "vid": "13",
+                "node_field_data_node_field_revision_nid": "3",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 2,
+                "vid": "4",
+                "node_field_data_node_field_revision_nid": "4",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 3,
+                "vid": "14",
+                "node_field_data_node_field_revision_nid": "5",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 4,
+                "vid": "6",
+                "node_field_data_node_field_revision_nid": "6",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 5,
+                "vid": "9",
+                "node_field_data_node_field_revision_nid": "9",
+                "users_field_data_node_field_revision_uid": "1"
+            }
+        ],
+        "total_rows": "6",
+        "current_page": 0,
+        "exposed_input": {
+            "order": "title",
+            "sort": "asc"
+        },
+        "pager_build": {
+            "#theme": [
+                "pager__moderated_content__moderated_content",
+                "pager__moderated_content",
+                "pager__moderated_content__page",
+                "pager__page",
+                "pager__moderated_content",
+                "pager"
+            ],
+            "#tags": {
+                "0": "« First",
+                "1": "‹ Previous",
+                "3": "Next ›",
+                "4": "Last »"
+            },
+            "#element": 0,
+            "#pagination_heading_level": "h4",
+            "#parameters": [],
+            "#quantity": 9,
+            "#route_name": "<none>"
+        },
+        "pager_html": ""
+    },
+    {
+        "name": "moderated-order-moderation-state",
+        "view": "moderated_content",
+        "display": "moderated_content",
+        "uid": 1,
+        "query": {
+            "order": "moderation_state",
+            "sort": "desc"
+        },
+        "items_per_page": null,
+        "sql": "SELECT \"node_field_revision\".\"vid\" AS \"vid\", \"node_field_data_node_field_revision\".\"nid\" AS \"node_field_data_node_field_revision_nid\", \"users_field_data_node_field_revision\".\"uid\" AS \"users_field_data_node_field_revision_uid\"\nFROM\n{node_field_revision} \"node_field_revision\"\nLEFT JOIN {node_field_data} \"node_field_data_node_field_revision\" ON node_field_revision.nid = node_field_data_node_field_revision.nid AND node_field_data_node_field_revision.langcode = node_field_revision.langcode\nLEFT JOIN {users_field_data} \"users_field_data_node_field_revision\" ON node_field_revision.uid = users_field_data_node_field_revision.uid\nINNER JOIN (SELECT \"base_table\".\"nid\" AS \"nid\", \"base_table\".\"langcode\" AS \"langcode\", MAX(base_table.vid) AS \"vid\"\nFROM\n{node_field_revision} \"base_table\"\nWHERE \"base_table\".\"revision_translation_affected\" = :db_condition_placeholder_13\nGROUP BY \"base_table\".\"nid\", \"base_table\".\"langcode\") \"node_field_revision2\" ON node_field_revision.nid = node_field_revision2.nid AND (node_field_revision2.vid = node_field_revision.vid AND node_field_revision2.langcode = node_field_revision.langcode)\nLEFT JOIN {content_moderation_state_field_revision} \"content_moderation_state\" ON node_field_revision.vid = content_moderation_state.content_entity_revision_id AND (content_moderation_state.content_entity_type_id = :views_join_condition_3 AND content_moderation_state.content_entity_id = node_field_revision.nid AND content_moderation_state.langcode = node_field_revision.langcode)\nINNER JOIN {node} \"node\" ON node_field_revision.nid = node.nid\nLEFT JOIN {content_moderation_state_field_revision} \"content_moderation_state_1\" ON node_field_revision.vid = content_moderation_state_1.content_entity_revision_id AND (content_moderation_state_1.content_entity_type_id = :views_join_condition_6 AND content_moderation_state_1.content_entity_id = node_field_revision.nid AND content_moderation_state_1.langcode = node_field_revision.langcode)\nWHERE (\"node_field_revision\".\"revision_translation_affected\" = :db_condition_placeholder_9) AND ((\"node\".\"type\" IN (:db_condition_placeholder_10)) AND ((\"content_moderation_state\".\"workflow\" = :db_condition_placeholder_11) AND (\"content_moderation_state\".\"moderation_state\" <> :db_condition_placeholder_12)))\nORDER BY \"content_moderation_state_1\".\"moderation_state\" DESC\nLIMIT 50 OFFSET 0",
+        "args": {
+            ":db_condition_placeholder_9": "1",
+            ":db_condition_placeholder_10": "article",
+            ":db_condition_placeholder_11": "editorial",
+            ":db_condition_placeholder_12": "published",
+            ":db_condition_placeholder_13": "1",
+            ":views_join_condition_3": "node",
+            ":views_join_condition_6": "node"
+        },
+        "count_sql": "SELECT \"node_field_revision\".\"vid\" AS \"vid\", \"node_field_data_node_field_revision\".\"nid\" AS \"node_field_data_node_field_revision_nid\", \"users_field_data_node_field_revision\".\"uid\" AS \"users_field_data_node_field_revision_uid\"\nFROM\n{node_field_revision} \"node_field_revision\"\nLEFT JOIN {node_field_data} \"node_field_data_node_field_revision\" ON node_field_revision.nid = node_field_data_node_field_revision.nid AND node_field_data_node_field_revision.langcode = node_field_revision.langcode\nLEFT JOIN {users_field_data} \"users_field_data_node_field_revision\" ON node_field_revision.uid = users_field_data_node_field_revision.uid\nINNER JOIN (SELECT \"base_table\".\"nid\" AS \"nid\", \"base_table\".\"langcode\" AS \"langcode\", MAX(base_table.vid) AS \"vid\"\nFROM\n{node_field_revision} \"base_table\"\nWHERE \"base_table\".\"revision_translation_affected\" = :db_condition_placeholder_13\nGROUP BY \"base_table\".\"nid\", \"base_table\".\"langcode\") \"node_field_revision2\" ON node_field_revision.nid = node_field_revision2.nid AND (node_field_revision2.vid = node_field_revision.vid AND node_field_revision2.langcode = node_field_revision.langcode)\nLEFT JOIN {content_moderation_state_field_revision} \"content_moderation_state\" ON node_field_revision.vid = content_moderation_state.content_entity_revision_id AND (content_moderation_state.content_entity_type_id = :views_join_condition_3 AND content_moderation_state.content_entity_id = node_field_revision.nid AND content_moderation_state.langcode = node_field_revision.langcode)\nINNER JOIN {node} \"node\" ON node_field_revision.nid = node.nid\nLEFT JOIN {content_moderation_state_field_revision} \"content_moderation_state_1\" ON node_field_revision.vid = content_moderation_state_1.content_entity_revision_id AND (content_moderation_state_1.content_entity_type_id = :views_join_condition_6 AND content_moderation_state_1.content_entity_id = node_field_revision.nid AND content_moderation_state_1.langcode = node_field_revision.langcode)\nWHERE (\"node_field_revision\".\"revision_translation_affected\" = :db_condition_placeholder_9) AND ((\"node\".\"type\" IN (:db_condition_placeholder_10)) AND ((\"content_moderation_state\".\"workflow\" = :db_condition_placeholder_11) AND (\"content_moderation_state\".\"moderation_state\" <> :db_condition_placeholder_12)))\nORDER BY \"content_moderation_state_1\".\"moderation_state\" DESC",
+        "count_args": {
+            ":db_condition_placeholder_9": "1",
+            ":db_condition_placeholder_10": "article",
+            ":db_condition_placeholder_11": "editorial",
+            ":db_condition_placeholder_12": "published",
+            ":db_condition_placeholder_13": "1",
+            ":views_join_condition_3": "node",
+            ":views_join_condition_6": "node"
+        },
+        "view_args": [],
+        "abort": false,
+        "fail": false,
+        "row_ids": [
+            2,
+            13,
+            14,
+            6,
+            9,
+            4
+        ],
+        "raw_rows": [
+            {
+                "index": 0,
+                "vid": "2",
+                "node_field_data_node_field_revision_nid": "2",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 1,
+                "vid": "13",
+                "node_field_data_node_field_revision_nid": "3",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 2,
+                "vid": "14",
+                "node_field_data_node_field_revision_nid": "5",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 3,
+                "vid": "6",
+                "node_field_data_node_field_revision_nid": "6",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 4,
+                "vid": "9",
+                "node_field_data_node_field_revision_nid": "9",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 5,
+                "vid": "4",
+                "node_field_data_node_field_revision_nid": "4",
+                "users_field_data_node_field_revision_uid": "1"
+            }
+        ],
+        "total_rows": "6",
+        "current_page": 0,
+        "exposed_input": {
+            "order": "moderation_state",
+            "sort": "desc"
+        },
+        "pager_build": {
+            "#theme": [
+                "pager__moderated_content__moderated_content",
+                "pager__moderated_content",
+                "pager__moderated_content__page",
+                "pager__page",
+                "pager__moderated_content",
+                "pager"
+            ],
+            "#tags": {
+                "0": "« First",
+                "1": "‹ Previous",
+                "3": "Next ›",
+                "4": "Last »"
+            },
+            "#element": 0,
+            "#pagination_heading_level": "h4",
+            "#parameters": [],
+            "#quantity": 9,
+            "#route_name": "<none>"
+        },
+        "pager_html": ""
+    },
+    {
+        "name": "moderated-order-type-ties",
+        "view": "moderated_content",
+        "display": "moderated_content",
+        "uid": 1,
+        "query": {
+            "order": "type",
+            "sort": "asc"
+        },
+        "items_per_page": null,
+        "sql": "SELECT \"node_field_revision\".\"vid\" AS \"vid\", \"node_field_data_node_field_revision\".\"nid\" AS \"node_field_data_node_field_revision_nid\", \"users_field_data_node_field_revision\".\"uid\" AS \"users_field_data_node_field_revision_uid\"\nFROM\n{node_field_revision} \"node_field_revision\"\nLEFT JOIN {node_field_data} \"node_field_data_node_field_revision\" ON node_field_revision.nid = node_field_data_node_field_revision.nid AND node_field_data_node_field_revision.langcode = node_field_revision.langcode\nLEFT JOIN {users_field_data} \"users_field_data_node_field_revision\" ON node_field_revision.uid = users_field_data_node_field_revision.uid\nINNER JOIN (SELECT \"base_table\".\"nid\" AS \"nid\", \"base_table\".\"langcode\" AS \"langcode\", MAX(base_table.vid) AS \"vid\"\nFROM\n{node_field_revision} \"base_table\"\nWHERE \"base_table\".\"revision_translation_affected\" = :db_condition_placeholder_10\nGROUP BY \"base_table\".\"nid\", \"base_table\".\"langcode\") \"node_field_revision2\" ON node_field_revision.nid = node_field_revision2.nid AND (node_field_revision2.vid = node_field_revision.vid AND node_field_revision2.langcode = node_field_revision.langcode)\nLEFT JOIN {content_moderation_state_field_revision} \"content_moderation_state\" ON node_field_revision.vid = content_moderation_state.content_entity_revision_id AND (content_moderation_state.content_entity_type_id = :views_join_condition_3 AND content_moderation_state.content_entity_id = node_field_revision.nid AND content_moderation_state.langcode = node_field_revision.langcode)\nINNER JOIN {node} \"node\" ON node_field_revision.nid = node.nid\nWHERE (\"node_field_revision\".\"revision_translation_affected\" = :db_condition_placeholder_6) AND ((\"node\".\"type\" IN (:db_condition_placeholder_7)) AND ((\"content_moderation_state\".\"workflow\" = :db_condition_placeholder_8) AND (\"content_moderation_state\".\"moderation_state\" <> :db_condition_placeholder_9)))\nORDER BY \"node_field_data_node_field_revision\".\"type\" ASC\nLIMIT 50 OFFSET 0",
+        "args": {
+            ":db_condition_placeholder_6": "1",
+            ":db_condition_placeholder_7": "article",
+            ":db_condition_placeholder_8": "editorial",
+            ":db_condition_placeholder_9": "published",
+            ":db_condition_placeholder_10": "1",
+            ":views_join_condition_3": "node"
+        },
+        "count_sql": "SELECT \"node_field_revision\".\"vid\" AS \"vid\", \"node_field_data_node_field_revision\".\"nid\" AS \"node_field_data_node_field_revision_nid\", \"users_field_data_node_field_revision\".\"uid\" AS \"users_field_data_node_field_revision_uid\"\nFROM\n{node_field_revision} \"node_field_revision\"\nLEFT JOIN {node_field_data} \"node_field_data_node_field_revision\" ON node_field_revision.nid = node_field_data_node_field_revision.nid AND node_field_data_node_field_revision.langcode = node_field_revision.langcode\nLEFT JOIN {users_field_data} \"users_field_data_node_field_revision\" ON node_field_revision.uid = users_field_data_node_field_revision.uid\nINNER JOIN (SELECT \"base_table\".\"nid\" AS \"nid\", \"base_table\".\"langcode\" AS \"langcode\", MAX(base_table.vid) AS \"vid\"\nFROM\n{node_field_revision} \"base_table\"\nWHERE \"base_table\".\"revision_translation_affected\" = :db_condition_placeholder_10\nGROUP BY \"base_table\".\"nid\", \"base_table\".\"langcode\") \"node_field_revision2\" ON node_field_revision.nid = node_field_revision2.nid AND (node_field_revision2.vid = node_field_revision.vid AND node_field_revision2.langcode = node_field_revision.langcode)\nLEFT JOIN {content_moderation_state_field_revision} \"content_moderation_state\" ON node_field_revision.vid = content_moderation_state.content_entity_revision_id AND (content_moderation_state.content_entity_type_id = :views_join_condition_3 AND content_moderation_state.content_entity_id = node_field_revision.nid AND content_moderation_state.langcode = node_field_revision.langcode)\nINNER JOIN {node} \"node\" ON node_field_revision.nid = node.nid\nWHERE (\"node_field_revision\".\"revision_translation_affected\" = :db_condition_placeholder_6) AND ((\"node\".\"type\" IN (:db_condition_placeholder_7)) AND ((\"content_moderation_state\".\"workflow\" = :db_condition_placeholder_8) AND (\"content_moderation_state\".\"moderation_state\" <> :db_condition_placeholder_9)))\nORDER BY \"node_field_data_node_field_revision\".\"type\" ASC",
+        "count_args": {
+            ":db_condition_placeholder_6": "1",
+            ":db_condition_placeholder_7": "article",
+            ":db_condition_placeholder_8": "editorial",
+            ":db_condition_placeholder_9": "published",
+            ":db_condition_placeholder_10": "1",
+            ":views_join_condition_3": "node"
+        },
+        "view_args": [],
+        "abort": false,
+        "fail": false,
+        "row_ids": [
+            2,
+            13,
+            4,
+            14,
+            6,
+            9
+        ],
+        "raw_rows": [
+            {
+                "index": 0,
+                "vid": "2",
+                "node_field_data_node_field_revision_nid": "2",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 1,
+                "vid": "13",
+                "node_field_data_node_field_revision_nid": "3",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 2,
+                "vid": "4",
+                "node_field_data_node_field_revision_nid": "4",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 3,
+                "vid": "14",
+                "node_field_data_node_field_revision_nid": "5",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 4,
+                "vid": "6",
+                "node_field_data_node_field_revision_nid": "6",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 5,
+                "vid": "9",
+                "node_field_data_node_field_revision_nid": "9",
+                "users_field_data_node_field_revision_uid": "1"
+            }
+        ],
+        "total_rows": "6",
+        "current_page": 0,
+        "exposed_input": {
+            "order": "type",
+            "sort": "asc"
+        },
+        "pager_build": {
+            "#theme": [
+                "pager__moderated_content__moderated_content",
+                "pager__moderated_content",
+                "pager__moderated_content__page",
+                "pager__page",
+                "pager__moderated_content",
+                "pager"
+            ],
+            "#tags": {
+                "0": "« First",
+                "1": "‹ Previous",
+                "3": "Next ›",
+                "4": "Last »"
+            },
+            "#element": 0,
+            "#pagination_heading_level": "h4",
+            "#parameters": [],
+            "#quantity": 9,
+            "#route_name": "<none>"
+        },
+        "pager_html": ""
+    },
+    {
+        "name": "moderated-all-order-changed",
+        "view": "moderated_content",
+        "display": "moderated_content",
+        "uid": 1,
+        "query": {
+            "moderation_state": "All",
+            "order": "changed",
+            "sort": "asc"
+        },
+        "items_per_page": null,
+        "sql": "SELECT \"node_field_revision\".\"vid\" AS \"vid\", \"node_field_data_node_field_revision\".\"nid\" AS \"node_field_data_node_field_revision_nid\", \"users_field_data_node_field_revision\".\"uid\" AS \"users_field_data_node_field_revision_uid\"\nFROM\n{node_field_revision} \"node_field_revision\"\nLEFT JOIN {node_field_data} \"node_field_data_node_field_revision\" ON node_field_revision.nid = node_field_data_node_field_revision.nid AND node_field_data_node_field_revision.langcode = node_field_revision.langcode\nLEFT JOIN {users_field_data} \"users_field_data_node_field_revision\" ON node_field_revision.uid = users_field_data_node_field_revision.uid\nINNER JOIN (SELECT \"base_table\".\"nid\" AS \"nid\", \"base_table\".\"langcode\" AS \"langcode\", MAX(base_table.vid) AS \"vid\"\nFROM\n{node_field_revision} \"base_table\"\nWHERE \"base_table\".\"revision_translation_affected\" = :db_condition_placeholder_10\nGROUP BY \"base_table\".\"nid\", \"base_table\".\"langcode\") \"node_field_revision2\" ON node_field_revision.nid = node_field_revision2.nid AND (node_field_revision2.vid = node_field_revision.vid AND node_field_revision2.langcode = node_field_revision.langcode)\nLEFT JOIN {content_moderation_state_field_revision} \"content_moderation_state\" ON node_field_revision.vid = content_moderation_state.content_entity_revision_id AND (content_moderation_state.content_entity_type_id = :views_join_condition_3 AND content_moderation_state.content_entity_id = node_field_revision.nid AND content_moderation_state.langcode = node_field_revision.langcode)\nINNER JOIN {node} \"node\" ON node_field_revision.nid = node.nid\nWHERE (\"node_field_revision\".\"revision_translation_affected\" = :db_condition_placeholder_6) AND ((\"node\".\"type\" IN (:db_condition_placeholder_7)) AND ((\"content_moderation_state\".\"workflow\" = :db_condition_placeholder_8) AND (\"content_moderation_state\".\"moderation_state\" <> :db_condition_placeholder_9)))\nORDER BY \"node_field_revision\".\"changed\" ASC\nLIMIT 50 OFFSET 0",
+        "args": {
+            ":db_condition_placeholder_6": "1",
+            ":db_condition_placeholder_7": "article",
+            ":db_condition_placeholder_8": "editorial",
+            ":db_condition_placeholder_9": "published",
+            ":db_condition_placeholder_10": "1",
+            ":views_join_condition_3": "node"
+        },
+        "count_sql": "SELECT \"node_field_revision\".\"vid\" AS \"vid\", \"node_field_data_node_field_revision\".\"nid\" AS \"node_field_data_node_field_revision_nid\", \"users_field_data_node_field_revision\".\"uid\" AS \"users_field_data_node_field_revision_uid\"\nFROM\n{node_field_revision} \"node_field_revision\"\nLEFT JOIN {node_field_data} \"node_field_data_node_field_revision\" ON node_field_revision.nid = node_field_data_node_field_revision.nid AND node_field_data_node_field_revision.langcode = node_field_revision.langcode\nLEFT JOIN {users_field_data} \"users_field_data_node_field_revision\" ON node_field_revision.uid = users_field_data_node_field_revision.uid\nINNER JOIN (SELECT \"base_table\".\"nid\" AS \"nid\", \"base_table\".\"langcode\" AS \"langcode\", MAX(base_table.vid) AS \"vid\"\nFROM\n{node_field_revision} \"base_table\"\nWHERE \"base_table\".\"revision_translation_affected\" = :db_condition_placeholder_10\nGROUP BY \"base_table\".\"nid\", \"base_table\".\"langcode\") \"node_field_revision2\" ON node_field_revision.nid = node_field_revision2.nid AND (node_field_revision2.vid = node_field_revision.vid AND node_field_revision2.langcode = node_field_revision.langcode)\nLEFT JOIN {content_moderation_state_field_revision} \"content_moderation_state\" ON node_field_revision.vid = content_moderation_state.content_entity_revision_id AND (content_moderation_state.content_entity_type_id = :views_join_condition_3 AND content_moderation_state.content_entity_id = node_field_revision.nid AND content_moderation_state.langcode = node_field_revision.langcode)\nINNER JOIN {node} \"node\" ON node_field_revision.nid = node.nid\nWHERE (\"node_field_revision\".\"revision_translation_affected\" = :db_condition_placeholder_6) AND ((\"node\".\"type\" IN (:db_condition_placeholder_7)) AND ((\"content_moderation_state\".\"workflow\" = :db_condition_placeholder_8) AND (\"content_moderation_state\".\"moderation_state\" <> :db_condition_placeholder_9)))\nORDER BY \"node_field_revision\".\"changed\" ASC",
+        "count_args": {
+            ":db_condition_placeholder_6": "1",
+            ":db_condition_placeholder_7": "article",
+            ":db_condition_placeholder_8": "editorial",
+            ":db_condition_placeholder_9": "published",
+            ":db_condition_placeholder_10": "1",
+            ":views_join_condition_3": "node"
+        },
+        "view_args": [],
+        "abort": false,
+        "fail": false,
+        "row_ids": [
+            2,
+            4,
+            6,
+            9,
+            13,
+            14
+        ],
+        "raw_rows": [
+            {
+                "index": 0,
+                "vid": "2",
+                "node_field_data_node_field_revision_nid": "2",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 1,
+                "vid": "4",
+                "node_field_data_node_field_revision_nid": "4",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 2,
+                "vid": "6",
+                "node_field_data_node_field_revision_nid": "6",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 3,
+                "vid": "9",
+                "node_field_data_node_field_revision_nid": "9",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 4,
+                "vid": "13",
+                "node_field_data_node_field_revision_nid": "3",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 5,
+                "vid": "14",
+                "node_field_data_node_field_revision_nid": "5",
+                "users_field_data_node_field_revision_uid": "1"
+            }
+        ],
+        "total_rows": "6",
+        "current_page": 0,
+        "exposed_input": {
+            "moderation_state": "All",
+            "order": "changed",
+            "sort": "asc"
+        },
+        "pager_build": {
+            "#theme": [
+                "pager__moderated_content__moderated_content",
+                "pager__moderated_content",
+                "pager__moderated_content__page",
+                "pager__page",
+                "pager__moderated_content",
+                "pager"
+            ],
+            "#tags": {
+                "0": "« First",
+                "1": "‹ Previous",
+                "3": "Next ›",
+                "4": "Last »"
+            },
+            "#element": 0,
+            "#pagination_heading_level": "h4",
+            "#parameters": [],
+            "#quantity": 9,
+            "#route_name": "<none>"
+        },
+        "pager_html": ""
+    },
+    {
+        "name": "moderated-page-1",
+        "view": "moderated_content",
+        "display": "moderated_content",
+        "uid": 1,
+        "query": {
+            "page": "1"
+        },
+        "items_per_page": null,
+        "sql": "SELECT \"node_field_revision\".\"vid\" AS \"vid\", \"node_field_data_node_field_revision\".\"nid\" AS \"node_field_data_node_field_revision_nid\", \"users_field_data_node_field_revision\".\"uid\" AS \"users_field_data_node_field_revision_uid\"\nFROM\n{node_field_revision} \"node_field_revision\"\nLEFT JOIN {node_field_data} \"node_field_data_node_field_revision\" ON node_field_revision.nid = node_field_data_node_field_revision.nid AND node_field_data_node_field_revision.langcode = node_field_revision.langcode\nLEFT JOIN {users_field_data} \"users_field_data_node_field_revision\" ON node_field_revision.uid = users_field_data_node_field_revision.uid\nINNER JOIN (SELECT \"base_table\".\"nid\" AS \"nid\", \"base_table\".\"langcode\" AS \"langcode\", MAX(base_table.vid) AS \"vid\"\nFROM\n{node_field_revision} \"base_table\"\nWHERE \"base_table\".\"revision_translation_affected\" = :db_condition_placeholder_10\nGROUP BY \"base_table\".\"nid\", \"base_table\".\"langcode\") \"node_field_revision2\" ON node_field_revision.nid = node_field_revision2.nid AND (node_field_revision2.vid = node_field_revision.vid AND node_field_revision2.langcode = node_field_revision.langcode)\nLEFT JOIN {content_moderation_state_field_revision} \"content_moderation_state\" ON node_field_revision.vid = content_moderation_state.content_entity_revision_id AND (content_moderation_state.content_entity_type_id = :views_join_condition_3 AND content_moderation_state.content_entity_id = node_field_revision.nid AND content_moderation_state.langcode = node_field_revision.langcode)\nINNER JOIN {node} \"node\" ON node_field_revision.nid = node.nid\nWHERE (\"node_field_revision\".\"revision_translation_affected\" = :db_condition_placeholder_6) AND ((\"node\".\"type\" IN (:db_condition_placeholder_7)) AND ((\"content_moderation_state\".\"workflow\" = :db_condition_placeholder_8) AND (\"content_moderation_state\".\"moderation_state\" <> :db_condition_placeholder_9)))\nORDER BY \"node_field_revision\".\"changed\" DESC\nLIMIT 50 OFFSET 50",
+        "args": {
+            ":db_condition_placeholder_6": "1",
+            ":db_condition_placeholder_7": "article",
+            ":db_condition_placeholder_8": "editorial",
+            ":db_condition_placeholder_9": "published",
+            ":db_condition_placeholder_10": "1",
+            ":views_join_condition_3": "node"
+        },
+        "count_sql": "SELECT \"node_field_revision\".\"vid\" AS \"vid\", \"node_field_data_node_field_revision\".\"nid\" AS \"node_field_data_node_field_revision_nid\", \"users_field_data_node_field_revision\".\"uid\" AS \"users_field_data_node_field_revision_uid\"\nFROM\n{node_field_revision} \"node_field_revision\"\nLEFT JOIN {node_field_data} \"node_field_data_node_field_revision\" ON node_field_revision.nid = node_field_data_node_field_revision.nid AND node_field_data_node_field_revision.langcode = node_field_revision.langcode\nLEFT JOIN {users_field_data} \"users_field_data_node_field_revision\" ON node_field_revision.uid = users_field_data_node_field_revision.uid\nINNER JOIN (SELECT \"base_table\".\"nid\" AS \"nid\", \"base_table\".\"langcode\" AS \"langcode\", MAX(base_table.vid) AS \"vid\"\nFROM\n{node_field_revision} \"base_table\"\nWHERE \"base_table\".\"revision_translation_affected\" = :db_condition_placeholder_10\nGROUP BY \"base_table\".\"nid\", \"base_table\".\"langcode\") \"node_field_revision2\" ON node_field_revision.nid = node_field_revision2.nid AND (node_field_revision2.vid = node_field_revision.vid AND node_field_revision2.langcode = node_field_revision.langcode)\nLEFT JOIN {content_moderation_state_field_revision} \"content_moderation_state\" ON node_field_revision.vid = content_moderation_state.content_entity_revision_id AND (content_moderation_state.content_entity_type_id = :views_join_condition_3 AND content_moderation_state.content_entity_id = node_field_revision.nid AND content_moderation_state.langcode = node_field_revision.langcode)\nINNER JOIN {node} \"node\" ON node_field_revision.nid = node.nid\nWHERE (\"node_field_revision\".\"revision_translation_affected\" = :db_condition_placeholder_6) AND ((\"node\".\"type\" IN (:db_condition_placeholder_7)) AND ((\"content_moderation_state\".\"workflow\" = :db_condition_placeholder_8) AND (\"content_moderation_state\".\"moderation_state\" <> :db_condition_placeholder_9)))\nORDER BY \"node_field_revision\".\"changed\" DESC",
+        "count_args": {
+            ":db_condition_placeholder_6": "1",
+            ":db_condition_placeholder_7": "article",
+            ":db_condition_placeholder_8": "editorial",
+            ":db_condition_placeholder_9": "published",
+            ":db_condition_placeholder_10": "1",
+            ":views_join_condition_3": "node"
+        },
+        "view_args": [],
+        "abort": false,
+        "fail": false,
+        "row_ids": [],
+        "raw_rows": [],
+        "total_rows": "6",
+        "current_page": 0,
+        "exposed_input": {},
+        "pager_build": {
+            "#theme": [
+                "pager__moderated_content__moderated_content",
+                "pager__moderated_content",
+                "pager__moderated_content__page",
+                "pager__page",
+                "pager__moderated_content",
+                "pager"
+            ],
+            "#tags": {
+                "0": "« First",
+                "1": "‹ Previous",
+                "3": "Next ›",
+                "4": "Last »"
+            },
+            "#element": 0,
+            "#pagination_heading_level": "h4",
+            "#parameters": [],
+            "#quantity": 9,
+            "#route_name": "<none>"
+        },
+        "pager_html": ""
+    },
+    {
+        "name": "moderated-ipp2-page1",
+        "view": "moderated_content",
+        "display": "moderated_content",
+        "uid": 1,
+        "query": {
+            "page": "1"
+        },
+        "items_per_page": 2,
+        "sql": "SELECT \"node_field_revision\".\"vid\" AS \"vid\", \"node_field_data_node_field_revision\".\"nid\" AS \"node_field_data_node_field_revision_nid\", \"users_field_data_node_field_revision\".\"uid\" AS \"users_field_data_node_field_revision_uid\"\nFROM\n{node_field_revision} \"node_field_revision\"\nLEFT JOIN {node_field_data} \"node_field_data_node_field_revision\" ON node_field_revision.nid = node_field_data_node_field_revision.nid AND node_field_data_node_field_revision.langcode = node_field_revision.langcode\nLEFT JOIN {users_field_data} \"users_field_data_node_field_revision\" ON node_field_revision.uid = users_field_data_node_field_revision.uid\nINNER JOIN (SELECT \"base_table\".\"nid\" AS \"nid\", \"base_table\".\"langcode\" AS \"langcode\", MAX(base_table.vid) AS \"vid\"\nFROM\n{node_field_revision} \"base_table\"\nWHERE \"base_table\".\"revision_translation_affected\" = :db_condition_placeholder_10\nGROUP BY \"base_table\".\"nid\", \"base_table\".\"langcode\") \"node_field_revision2\" ON node_field_revision.nid = node_field_revision2.nid AND (node_field_revision2.vid = node_field_revision.vid AND node_field_revision2.langcode = node_field_revision.langcode)\nLEFT JOIN {content_moderation_state_field_revision} \"content_moderation_state\" ON node_field_revision.vid = content_moderation_state.content_entity_revision_id AND (content_moderation_state.content_entity_type_id = :views_join_condition_3 AND content_moderation_state.content_entity_id = node_field_revision.nid AND content_moderation_state.langcode = node_field_revision.langcode)\nINNER JOIN {node} \"node\" ON node_field_revision.nid = node.nid\nWHERE (\"node_field_revision\".\"revision_translation_affected\" = :db_condition_placeholder_6) AND ((\"node\".\"type\" IN (:db_condition_placeholder_7)) AND ((\"content_moderation_state\".\"workflow\" = :db_condition_placeholder_8) AND (\"content_moderation_state\".\"moderation_state\" <> :db_condition_placeholder_9)))\nORDER BY \"node_field_revision\".\"changed\" DESC\nLIMIT 2 OFFSET 2",
+        "args": {
+            ":db_condition_placeholder_6": "1",
+            ":db_condition_placeholder_7": "article",
+            ":db_condition_placeholder_8": "editorial",
+            ":db_condition_placeholder_9": "published",
+            ":db_condition_placeholder_10": "1",
+            ":views_join_condition_3": "node"
+        },
+        "count_sql": "SELECT \"node_field_revision\".\"vid\" AS \"vid\", \"node_field_data_node_field_revision\".\"nid\" AS \"node_field_data_node_field_revision_nid\", \"users_field_data_node_field_revision\".\"uid\" AS \"users_field_data_node_field_revision_uid\"\nFROM\n{node_field_revision} \"node_field_revision\"\nLEFT JOIN {node_field_data} \"node_field_data_node_field_revision\" ON node_field_revision.nid = node_field_data_node_field_revision.nid AND node_field_data_node_field_revision.langcode = node_field_revision.langcode\nLEFT JOIN {users_field_data} \"users_field_data_node_field_revision\" ON node_field_revision.uid = users_field_data_node_field_revision.uid\nINNER JOIN (SELECT \"base_table\".\"nid\" AS \"nid\", \"base_table\".\"langcode\" AS \"langcode\", MAX(base_table.vid) AS \"vid\"\nFROM\n{node_field_revision} \"base_table\"\nWHERE \"base_table\".\"revision_translation_affected\" = :db_condition_placeholder_10\nGROUP BY \"base_table\".\"nid\", \"base_table\".\"langcode\") \"node_field_revision2\" ON node_field_revision.nid = node_field_revision2.nid AND (node_field_revision2.vid = node_field_revision.vid AND node_field_revision2.langcode = node_field_revision.langcode)\nLEFT JOIN {content_moderation_state_field_revision} \"content_moderation_state\" ON node_field_revision.vid = content_moderation_state.content_entity_revision_id AND (content_moderation_state.content_entity_type_id = :views_join_condition_3 AND content_moderation_state.content_entity_id = node_field_revision.nid AND content_moderation_state.langcode = node_field_revision.langcode)\nINNER JOIN {node} \"node\" ON node_field_revision.nid = node.nid\nWHERE (\"node_field_revision\".\"revision_translation_affected\" = :db_condition_placeholder_6) AND ((\"node\".\"type\" IN (:db_condition_placeholder_7)) AND ((\"content_moderation_state\".\"workflow\" = :db_condition_placeholder_8) AND (\"content_moderation_state\".\"moderation_state\" <> :db_condition_placeholder_9)))\nORDER BY \"node_field_revision\".\"changed\" DESC",
+        "count_args": {
+            ":db_condition_placeholder_6": "1",
+            ":db_condition_placeholder_7": "article",
+            ":db_condition_placeholder_8": "editorial",
+            ":db_condition_placeholder_9": "published",
+            ":db_condition_placeholder_10": "1",
+            ":views_join_condition_3": "node"
+        },
+        "view_args": [],
+        "abort": false,
+        "fail": false,
+        "row_ids": [
+            9,
+            6
+        ],
+        "raw_rows": [
+            {
+                "index": 0,
+                "vid": "9",
+                "node_field_data_node_field_revision_nid": "9",
+                "users_field_data_node_field_revision_uid": "1"
+            },
+            {
+                "index": 1,
+                "vid": "6",
+                "node_field_data_node_field_revision_nid": "6",
+                "users_field_data_node_field_revision_uid": "1"
+            }
+        ],
+        "total_rows": "6",
+        "current_page": 1,
+        "exposed_input": {},
+        "pager_build": {
+            "#theme": [
+                "pager__moderated_content__moderated_content",
+                "pager__moderated_content",
+                "pager__moderated_content__page",
+                "pager__page",
+                "pager__moderated_content",
+                "pager"
+            ],
+            "#tags": {
+                "0": "« First",
+                "1": "‹ Previous",
+                "3": "Next ›",
+                "4": "Last »"
+            },
+            "#element": 0,
+            "#pagination_heading_level": "h4",
+            "#parameters": [],
+            "#quantity": 9,
+            "#route_name": "<none>"
+        },
+        "pager_html": "  <nav class=\"pager\" role=\"navigation\" aria-labelledby=\"pagination-heading\">\n    <h4 id=\"pagination-heading\" class=\"visually-hidden\">Pagination</h4>\n    <ul class=\"pager__items js-pager__items\">\n                    <li class=\"pager__item pager__item--action pager__item--first\">\n          <a href=\"?page=0\" title=\"Go to first page\" class=\"pager__link pager__link--action-link\">\n            <span class=\"visually-hidden\">First page</span>\n            <span class=\"pager__item-title pager__item-title--backwards\" aria-hidden=\"true\">\n               First\n            </span>\n          </a>\n        </li>\n      \n                    <li class=\"pager__item pager__item--action pager__item--previous\">\n          <a href=\"?page=0\" title=\"Go to previous page\" rel=\"prev\" class=\"pager__link pager__link--action-link\">\n            <span class=\"visually-hidden\">Previous page</span>\n            <span class=\"pager__item-title pager__item-title--backwards\" aria-hidden=\"true\">\n               Previous\n            </span>\n          </a>\n        </li>\n      \n            \n                    <li class=\"pager__item pager__item--number\">\n                                          <a href=\"?page=0\" title=\"Go to page 1\" class=\"pager__link\">\n            <span class=\"visually-hidden\">\n              Page\n            </span>\n            1\n          </a>\n        </li>\n              <li class=\"pager__item pager__item--active pager__item--number\">\n                                          <a href=\"?page=1\" title=\"Current page\" aria-current=\"page\" class=\"pager__link  is-active\">\n            <span class=\"visually-hidden\">\n              Page\n            </span>\n            2\n          </a>\n        </li>\n              <li class=\"pager__item pager__item--number\">\n                                          <a href=\"?page=2\" title=\"Go to page 3\" class=\"pager__link\">\n            <span class=\"visually-hidden\">\n              Page\n            </span>\n            3\n          </a>\n        </li>\n      \n            \n                    <li class=\"pager__item pager__item--action pager__item--next\">\n          <a href=\"?page=2\" title=\"Go to next page\" rel=\"next\" class=\"pager__link pager__link--action-link\">\n            <span class=\"visually-hidden\">Next page</span>\n            <span class=\"pager__item-title pager__item-title--forward\" aria-hidden=\"true\">\n              Next \n            </span>\n          </a>\n        </li>\n      \n                    <li class=\"pager__item pager__item--action pager__item--last\">\n          <a href=\"?page=2\" title=\"Go to last page\" class=\"pager__link pager__link--action-link\">\n            <span class=\"visually-hidden\">Last page</span>\n            <span class=\"pager__item-title pager__item-title--forward\" aria-hidden=\"true\">\n              Last \n            </span>\n          </a>\n        </li>\n          </ul>\n  </nav>\n"
+    },
+    {
+        "name": "comments-recent",
+        "view": "comments_recent",
+        "display": "block_1",
+        "uid": 0,
+        "query": {},
+        "items_per_page": null,
+        "sql": "SELECT \"comment_field_data\".\"created\" AS \"comment_field_data_created\", \"comment_field_data\".\"cid\" AS \"comment_field_data_cid\", \"comment_field_data\".\"cid\" AS \"cid\", \"node_field_data_comment_field_data\".\"nid\" AS \"node_field_data_comment_field_data_nid\"\nFROM\n{comment_field_data} \"comment_field_data\"\nINNER JOIN {node_field_data} \"node_field_data_comment_field_data\" ON comment_field_data.entity_id = node_field_data_comment_field_data.nid AND comment_field_data.entity_type = :views_join_condition_0\nWHERE (\"comment_field_data\".\"status\" = :db_condition_placeholder_1) AND (\"node_field_data_comment_field_data\".\"status\" = :db_condition_placeholder_2)\nORDER BY \"comment_field_data_created\" DESC, \"comment_field_data_cid\" DESC\nLIMIT 10 OFFSET 0",
+        "args": {
+            ":db_condition_placeholder_1": 1,
+            ":db_condition_placeholder_2": 1,
+            ":views_join_condition_0": "node"
+        },
+        "count_sql": "SELECT \"comment_field_data\".\"created\" AS \"comment_field_data_created\", \"comment_field_data\".\"cid\" AS \"comment_field_data_cid\", \"comment_field_data\".\"cid\" AS \"cid\", \"node_field_data_comment_field_data\".\"nid\" AS \"node_field_data_comment_field_data_nid\"\nFROM\n{comment_field_data} \"comment_field_data\"\nINNER JOIN {node_field_data} \"node_field_data_comment_field_data\" ON comment_field_data.entity_id = node_field_data_comment_field_data.nid AND comment_field_data.entity_type = :views_join_condition_0\nWHERE (\"comment_field_data\".\"status\" = :db_condition_placeholder_1) AND (\"node_field_data_comment_field_data\".\"status\" = :db_condition_placeholder_2)\nORDER BY \"comment_field_data_created\" DESC, \"comment_field_data_cid\" DESC",
+        "count_args": {
+            ":db_condition_placeholder_1": 1,
+            ":db_condition_placeholder_2": 1,
+            ":views_join_condition_0": "node"
+        },
+        "view_args": [],
+        "abort": false,
+        "fail": false,
+        "row_ids": [
+            12,
+            11,
+            10,
+            9,
+            8,
+            7,
+            6,
+            3,
+            2,
+            1
+        ],
+        "raw_rows": [
+            {
+                "index": 0,
+                "comment_field_data_created": "1796170000",
+                "comment_field_data_cid": "12",
+                "cid": "12",
+                "node_field_data_comment_field_data_nid": "12"
+            },
+            {
+                "index": 1,
+                "comment_field_data_created": "1796169000",
+                "comment_field_data_cid": "11",
+                "cid": "11",
+                "node_field_data_comment_field_data_nid": "11"
+            },
+            {
+                "index": 2,
+                "comment_field_data_created": "1796168000",
+                "comment_field_data_cid": "10",
+                "cid": "10",
+                "node_field_data_comment_field_data_nid": "10"
+            },
+            {
+                "index": 3,
+                "comment_field_data_created": "1796167000",
+                "comment_field_data_cid": "9",
+                "cid": "9",
+                "node_field_data_comment_field_data_nid": "8"
+            },
+            {
+                "index": 4,
+                "comment_field_data_created": "1796167000",
+                "comment_field_data_cid": "8",
+                "cid": "8",
+                "node_field_data_comment_field_data_nid": "8"
+            },
+            {
+                "index": 5,
+                "comment_field_data_created": "1796166000",
+                "comment_field_data_cid": "7",
+                "cid": "7",
+                "node_field_data_comment_field_data_nid": "7"
+            },
+            {
+                "index": 6,
+                "comment_field_data_created": "1796165000",
+                "comment_field_data_cid": "6",
+                "cid": "6",
+                "node_field_data_comment_field_data_nid": "5"
+            },
+            {
+                "index": 7,
+                "comment_field_data_created": "1796162000",
+                "comment_field_data_cid": "3",
+                "cid": "3",
+                "node_field_data_comment_field_data_nid": "3"
+            },
+            {
+                "index": 8,
+                "comment_field_data_created": "1796161000",
+                "comment_field_data_cid": "2",
+                "cid": "2",
+                "node_field_data_comment_field_data_nid": "1"
+            },
+            {
+                "index": 9,
+                "comment_field_data_created": "1796160000",
+                "comment_field_data_cid": "1",
+                "cid": "1",
+                "node_field_data_comment_field_data_nid": "1"
+            }
+        ],
+        "total_rows": 10,
+        "current_page": null,
+        "exposed_input": {},
+        "pager_build": null,
+        "pager_html": null
+    },
+    {
+        "name": "comments-recent-admin",
+        "view": "comments_recent",
+        "display": "block_1",
+        "uid": 1,
+        "query": {},
+        "items_per_page": null,
+        "sql": "SELECT \"comment_field_data\".\"created\" AS \"comment_field_data_created\", \"comment_field_data\".\"cid\" AS \"comment_field_data_cid\", \"comment_field_data\".\"cid\" AS \"cid\", \"node_field_data_comment_field_data\".\"nid\" AS \"node_field_data_comment_field_data_nid\"\nFROM\n{comment_field_data} \"comment_field_data\"\nINNER JOIN {node_field_data} \"node_field_data_comment_field_data\" ON comment_field_data.entity_id = node_field_data_comment_field_data.nid AND comment_field_data.entity_type = :views_join_condition_0\nWHERE (\"comment_field_data\".\"status\" = :db_condition_placeholder_1) AND (\"node_field_data_comment_field_data\".\"status\" = :db_condition_placeholder_2)\nORDER BY \"comment_field_data_created\" DESC, \"comment_field_data_cid\" DESC\nLIMIT 10 OFFSET 0",
+        "args": {
+            ":db_condition_placeholder_1": 1,
+            ":db_condition_placeholder_2": 1,
+            ":views_join_condition_0": "node"
+        },
+        "count_sql": "SELECT \"comment_field_data\".\"created\" AS \"comment_field_data_created\", \"comment_field_data\".\"cid\" AS \"comment_field_data_cid\", \"comment_field_data\".\"cid\" AS \"cid\", \"node_field_data_comment_field_data\".\"nid\" AS \"node_field_data_comment_field_data_nid\"\nFROM\n{comment_field_data} \"comment_field_data\"\nINNER JOIN {node_field_data} \"node_field_data_comment_field_data\" ON comment_field_data.entity_id = node_field_data_comment_field_data.nid AND comment_field_data.entity_type = :views_join_condition_0\nWHERE (\"comment_field_data\".\"status\" = :db_condition_placeholder_1) AND (\"node_field_data_comment_field_data\".\"status\" = :db_condition_placeholder_2)\nORDER BY \"comment_field_data_created\" DESC, \"comment_field_data_cid\" DESC",
+        "count_args": {
+            ":db_condition_placeholder_1": 1,
+            ":db_condition_placeholder_2": 1,
+            ":views_join_condition_0": "node"
+        },
+        "view_args": [],
+        "abort": false,
+        "fail": false,
+        "row_ids": [
+            12,
+            11,
+            10,
+            9,
+            8,
+            7,
+            6,
+            3,
+            2,
+            1
+        ],
+        "raw_rows": [
+            {
+                "index": 0,
+                "comment_field_data_created": "1796170000",
+                "comment_field_data_cid": "12",
+                "cid": "12",
+                "node_field_data_comment_field_data_nid": "12"
+            },
+            {
+                "index": 1,
+                "comment_field_data_created": "1796169000",
+                "comment_field_data_cid": "11",
+                "cid": "11",
+                "node_field_data_comment_field_data_nid": "11"
+            },
+            {
+                "index": 2,
+                "comment_field_data_created": "1796168000",
+                "comment_field_data_cid": "10",
+                "cid": "10",
+                "node_field_data_comment_field_data_nid": "10"
+            },
+            {
+                "index": 3,
+                "comment_field_data_created": "1796167000",
+                "comment_field_data_cid": "9",
+                "cid": "9",
+                "node_field_data_comment_field_data_nid": "8"
+            },
+            {
+                "index": 4,
+                "comment_field_data_created": "1796167000",
+                "comment_field_data_cid": "8",
+                "cid": "8",
+                "node_field_data_comment_field_data_nid": "8"
+            },
+            {
+                "index": 5,
+                "comment_field_data_created": "1796166000",
+                "comment_field_data_cid": "7",
+                "cid": "7",
+                "node_field_data_comment_field_data_nid": "7"
+            },
+            {
+                "index": 6,
+                "comment_field_data_created": "1796165000",
+                "comment_field_data_cid": "6",
+                "cid": "6",
+                "node_field_data_comment_field_data_nid": "5"
+            },
+            {
+                "index": 7,
+                "comment_field_data_created": "1796162000",
+                "comment_field_data_cid": "3",
+                "cid": "3",
+                "node_field_data_comment_field_data_nid": "3"
+            },
+            {
+                "index": 8,
+                "comment_field_data_created": "1796161000",
+                "comment_field_data_cid": "2",
+                "cid": "2",
+                "node_field_data_comment_field_data_nid": "1"
+            },
+            {
+                "index": 9,
+                "comment_field_data_created": "1796160000",
+                "comment_field_data_cid": "1",
+                "cid": "1",
+                "node_field_data_comment_field_data_nid": "1"
+            }
+        ],
+        "total_rows": 10,
+        "current_page": null,
+        "exposed_input": {},
+        "pager_build": null,
+        "pager_html": null
+    }
+]

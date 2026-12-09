@@ -1,0 +1,12 @@
+# Configuration translation, admin full pages: the
+# translation overviews of the simple config mappers (German has a
+# `language.de` override of system.site, Polish none), the edit form
+# (German) and the add forms (Polish, German).
+name: config-translation-admin
+user: admin
+requests:
+  - GET /admin/config/system/site-information/translate
+  - GET /admin/config/system/site-information/translate/de/edit
+  - GET /admin/config/system/site-information/translate/pl/add
+  - GET /admin/config/people/accounts/translate
+  - GET /admin/config/development/maintenance/translate/de/add

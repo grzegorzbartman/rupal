@@ -1,0 +1,21 @@
+_meta:
+  version: '1.0'
+  entity_type: 'file'
+  uuid: '9f0c49d5-6ea6-58ce-b84b-72239a8ba8dc'
+  default_langcode: 'en'
+default:
+  filename:
+    -
+      value: 'garden-salad.jpg'
+  uri:
+    -
+      value: 'public://demo/garden-salad.jpg'
+  status:
+    -
+      value: true
+  filemime:
+    -
+      value: 'image/jpeg'
+  filesize:
+    -
+      value: 45596

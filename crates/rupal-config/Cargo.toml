@@ -1,0 +1,80 @@
+[package]
+name = "rupal-config"
+description = "Rupal config system: storage (database, files), import and export (Drupal\\Core\\Config)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[features]
+# The legacy Drupal-theme path: `FileExists` checks of Drupal paths below a Drupal docroot.
+drupal-themes = []
+
+[dependencies]
+rupal-extension = { path = "../rupal-extension" }
+fancy-regex = "0.14"
+flate2 = "1"
+indexmap = "2"
+inventory = "0.3"
+regex = "1"
+rupal-component = { workspace = true }
+rupal-cache = { path = "../rupal-cache" }
+rupal-database = { path = "../rupal-database" }
+rupal-hook = { path = "../rupal-hook" }
+rupal-php-compat = { path = "../rupal-php-compat" }
+# Rupal's own themes (validation: `ExtensionAvailable` and block regions).
+rupal-template = { path = "../rupal-template" }
+rupal-yaml = { path = "../rupal-yaml" }
+tar = { version = "0.4", default-features = false }
+thiserror = { workspace = true }
+# The per-request config memo (`ConfigMemo`, a task-local scope).
+tokio = { version = "1", features = ["rt"] }
+
+[dev-dependencies]
+rupal-test-support = { path = "../rupal-test-support" }
+# The crates that declare config schema and default config (tests/linked); a dev-dependency cycle is allowed.
+rupal-module-announcements-feed = { path = "../../modules/announcements_feed" }
+rupal-module-automated-cron = { path = "../../modules/automated_cron" }
+rupal-module-block = { path = "../../modules/block" }
+rupal-module-block-content = { path = "../../modules/block_content" }
+rupal-module-ckeditor5 = { path = "../../modules/ckeditor5" }
+rupal-module-comment = { path = "../../modules/comment" }
+rupal-module-content-moderation = { path = "../../modules/content_moderation" }
+rupal-module-content-translation = { path = "../../modules/content_translation" }
+rupal-module-contextual = { path = "../../modules/contextual" }
+rupal-module-dblog = { path = "../../modules/dblog" }
+rupal-module-editor = { path = "../../modules/editor" }
+rupal-module-field-ui = { path = "../../modules/field_ui" }
+rupal-module-file = { path = "../../modules/file" }
+rupal-module-filter = { path = "../../modules/filter" }
+rupal-module-image = { path = "../../modules/image" }
+rupal-module-jsonapi = { path = "../../modules/jsonapi" }
+rupal-module-language = { path = "../../modules/language" }
+rupal-module-layout-builder = { path = "../../modules/layout_builder" }
+rupal-module-link = { path = "../../modules/link" }
+rupal-module-locale = { path = "../../modules/locale" }
+rupal-module-media = { path = "../../modules/media" }
+rupal-module-media-library = { path = "../../modules/media_library" }
+rupal-module-menu-ui = { path = "../../modules/menu_ui" }
+rupal-module-navigation = { path = "../../modules/navigation" }
+rupal-module-node = { path = "../../modules/node" }
+rupal-module-responsive-image = { path = "../../modules/responsive_image" }
+rupal-module-rest = { path = "../../modules/rest" }
+rupal-module-standard = { path = "../../modules/standard" }
+rupal-module-demo-umami = { path = "../../modules/demo_umami" }
+rupal-module-system = { path = "../../modules/system" }
+rupal-module-taxonomy = { path = "../../modules/taxonomy" }
+rupal-module-update = { path = "../../modules/update" }
+rupal-module-user = { path = "../../modules/user" }
+rupal-module-views = { path = "../../modules/views" }
+rupal-module-workflows = { path = "../../modules/workflows" }
+rupal-module-workspaces = { path = "../../modules/workspaces" }
+base64 = "0.22"
+serde_json = { workspace = true, features = ["preserve_order"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
+tempfile = "3"

@@ -1,0 +1,38 @@
+[package]
+name = "rupal-module-taxonomy"
+description = "Rupal port of the Drupal core module `taxonomy`: the vocabulary list (`VocabularyListBuilder`), the term overview form (`OverviewTerms`, drag weights and parents), the term forms (`TermForm`, `TermDeleteForm`) and the vocabulary forms (`VocabularyForm`, `VocabularyDeleteForm`, `VocabularyResetForm`), with `TermStorage::loadTree()`."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+# Rupal's library map: the names of the attached core libraries.
+rupal-template = { path = "../../crates/rupal-template" }
+rupal-update = { path = "../../crates/rupal-update" }
+async-trait = "0.1"
+inventory = "0.3"
+rupal-component.workspace = true
+rupal-config = { path = "../../crates/rupal-config" }
+rupal-database = { path = "../../crates/rupal-database" }
+rupal-entity = { path = "../../crates/rupal-entity" }
+rupal-field = { path = "../../crates/rupal-field" }
+rupal-entity-form = { path = "../../crates/rupal-entity-form" }
+rupal-form = { path = "../../crates/rupal-form" }
+rupal-hook = { path = "../../crates/rupal-hook" }
+rupal-logger = { path = "../../crates/rupal-logger" }
+rupal-page = { path = "../../crates/rupal-page" }
+rupal-php-compat = { path = "../../crates/rupal-php-compat" }
+rupal-plugin = { path = "../../crates/rupal-plugin" }
+rupal-render = { path = "../../crates/rupal-render" }
+rupal-routing = { path = "../../crates/rupal-routing" }
+rupal-theme = { path = "../../crates/rupal-theme" }
+rupal-typed-data = { path = "../../crates/rupal-typed-data" }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }

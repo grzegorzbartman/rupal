@@ -1,0 +1,10 @@
+{#- The welcome page of `standard` (`/admin/welcome`): first steps on a new site. -#}
+<section{{ attributes.addClass('r-welcome') }}>
+  <p class="r-welcome__lead">{{ 'Your site is ready. These are good first steps.'|t }}</p>
+  <ul class="r-welcome__steps">
+    <li><a href="{{ path('node.add', {'node_type': 'article'}) }}">{{ 'Add an article'|t }}</a>: {{ 'the first post of the front page.'|t }}</li>
+    <li><a href="{{ path('system.site_information_settings') }}">{{ 'Site information'|t }}</a>: {{ 'name, slogan, email address and front page.'|t }}</li>
+    <li><a href="{{ path('entity.node_type.collection') }}">{{ 'Content types'|t }}</a>: {{ 'fields, forms and displays.'|t }}</li>
+    <li><a href="{{ path('entity.user.collection') }}">{{ 'People'|t }}</a>: {{ 'accounts and roles.'|t }}</li>
+  </ul>
+</section>

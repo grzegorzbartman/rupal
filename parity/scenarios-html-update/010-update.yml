@@ -1,0 +1,16 @@
+# The update module pages (docs/guides/modules/update.md)
+# on the scratch site of parity/journeys/cron/scratch.sh, with
+# `update.settings:fetch.url` pointing at the fixture server of
+# parity/journeys/cron/fixture_server.py (`current` or `security`). Full page,
+# logged in as admin (scripts/parity-html-admin.sh with
+# SCENARIOS=parity/scenarios-html-update and the scratch variables). Each view
+# of the report fetches the release history again on both sites (the info
+# files are newer than the parity clock's `last_fetch`).
+name: update
+user: admin
+requests:
+  - GET /admin/reports/updates
+  - GET /admin/reports/updates/settings
+  - GET /admin/help/update
+  - GET /admin/modules
+  - GET /admin/config

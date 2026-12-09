@@ -1,0 +1,16 @@
+name: 'Bad provider'
+type: "Two
+  lines"
+install:
+  - node
+config:
+  strict:
+    - node.settings
+    - 'notaname'
+  actions:
+    nonexistent_module.settings:
+      simpleConfigUpdate:
+        a: b
+    node.settings:
+      simpleConfigUpdate:
+        use_admin_theme: true

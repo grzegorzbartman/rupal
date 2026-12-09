@@ -1,0 +1,35 @@
+{#- language_content_settings_table: the bundles of one entity type on the
+    content language settings page (ContentLanguageSettingsForm). `rows`
+    (the preprocess of the language module): `kind` bundle (the bundle's
+    language settings), field (a field's "Translatable" checkbox) or column
+    (an element of a field with column groups); `translatable` is the
+    checkbox (or "N/A"), labelled by the name cell. The `translatable`
+    column is shown when content_translation added its checkboxes. -#}
+<div class="r-table-wrapper">
+<table class="r-table r-content-language">
+  <thead>
+    <tr>
+      {% if translatable %}<th scope="col" class="r-content-language__translatable">{{ 'Translatable'|t }}</th>{% endif %}
+      <th scope="col">{{ bundle_label }}</th>
+      <th scope="col">{{ 'Configuration'|t }}</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for row in rows %}
+      <tr class="r-content-language__{{ row.kind }}">
+        {% if translatable %}<td class="r-content-language__translatable">{{ row.translatable }}</td>{% endif %}
+        {% if row.kind == 'bundle' %}
+          <td class="r-content-language__bundle">{% if translatable and row.has_checkbox %}<label for="{{ row.label_for }}">{{ row.bundle }}</label>{% else %}{{ row.bundle }}{% endif %}</td>
+          <td class="r-content-language__settings">{{ row.settings }}</td>
+        {% elif row.kind == 'field' %}
+          <td class="r-content-language__field"><label for="{{ row.label_for }}"><span class="r-visually-hidden">{{ row.bundle }} </span>{{ row.field }}</label></td>
+          <td></td>
+        {% else %}
+          <td class="r-content-language__column"><label for="{{ row.label_for }}"><span class="r-visually-hidden">{{ row.bundle }} {{ row.field }} </span>{{ row.column }}</label></td>
+          <td></td>
+        {% endif %}
+      </tr>
+    {% endfor %}
+  </tbody>
+</table>
+</div>

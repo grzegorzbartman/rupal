@@ -1,0 +1,108 @@
+[
+    {
+        "format": "!base_url|!timestamp|!type|!ip|!request_uri|!referer|!uid|!link|!message",
+        "level": 3,
+        "message": "Login attempt failed for %user from @ip: <b>bold</b> & :url",
+        "context": {
+            "%user": "admin<x>",
+            "@ip": "10.0.0.1",
+            ":url": "http://a.b/?x=1&y=2",
+            "timestamp": 1700000000,
+            "channel": "user",
+            "ip": "10.0.0.1",
+            "request_uri": "http://example.com/user/login?a=1",
+            "referer": "http://example.com/",
+            "uid": 0,
+            "link": "<a href=\"/node/1\">View</a>"
+        },
+        "out": [
+            [
+                3,
+                "http://example.com/sub|1700000000|user|10.0.0.1|http://example.com/user/login?a=1|http://example.com/|0|View|Login attempt failed for admin from 10.0.0.1: bold & http://a.b/?x=1&y=2"
+            ]
+        ]
+    },
+    {
+        "format": "!severity !type !message",
+        "level": 7,
+        "message": "Plain {name} and !bang",
+        "context": {
+            "name": "x",
+            "timestamp": 1,
+            "channel": "php",
+            "ip": "",
+            "request_uri": "",
+            "referer": "",
+            "uid": 5,
+            "link": ""
+        },
+        "out": [
+            [
+                7,
+                "7 php Plain x and !bang"
+            ]
+        ]
+    },
+    {
+        "format": "[!type] !message !link",
+        "level": 4,
+        "message": "No placeholders here",
+        "context": {
+            "timestamp": 2,
+            "channel": "content",
+            "ip": "::1",
+            "request_uri": "/x",
+            "referer": "",
+            "uid": 1,
+            "link": "<a href=\"/node/2/edit\">Edit</a> <em>x</em>"
+        },
+        "out": [
+            [
+                4,
+                "[content] No placeholders here Edit x"
+            ]
+        ]
+    },
+    {
+        "format": "!message",
+        "level": 6,
+        "message": "<p>Multi<br>line</p>\nsecond @a",
+        "context": {
+            "@a": "<i>&amp;</i>",
+            "timestamp": 3,
+            "channel": "x",
+            "ip": "",
+            "request_uri": "",
+            "referer": "",
+            "uid": 0,
+            "link": ""
+        },
+        "out": [
+            [
+                6,
+                "Multiline\nsecond &amp;"
+            ]
+        ]
+    },
+    {
+        "format": "!uid!uid !base_url",
+        "level": 0,
+        "message": "%a",
+        "context": {
+            "%a": "ok",
+            "timestamp": 4,
+            "channel": "y",
+            "ip": "",
+            "request_uri": "",
+            "referer": "",
+            "uid": 12,
+            "link": ""
+        },
+        "out": [
+            [
+                0,
+                "1212 http://example.com/sub"
+            ]
+        ]
+    }
+]

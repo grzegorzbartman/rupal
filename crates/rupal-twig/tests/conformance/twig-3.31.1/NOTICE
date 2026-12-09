@@ -1,0 +1,6 @@
+The files in Fixtures/**/*.test are the integration test fixtures (tests/Fixtures)
+of Twig 3.31.1 (https://github.com/twigphp/Twig), Copyright (c) 2009-present by
+the Twig Team, licensed under the BSD-3-Clause license (see LICENSE in this folder).
+They are copied unchanged. The *.test.json files next to them are not part of Twig:
+they are the evaluated --DATA--/--CONFIG--/--CONDITION-- sections, made by
+../generate.sh (Rupal).

@@ -1,0 +1,60 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "string_empty": "",
+                "string_zero": "0",
+                "value_null": null,
+                "value_false": false,
+                "value_int_zero": 0,
+                "array_empty": [],
+                "array_not_empty": [
+                    1,
+                    2
+                ],
+                "magically_callable": {
+                    "__php_object": "Twig\\Tests\\MagicCallStub"
+                },
+                "countable_empty": {
+                    "__php_object": "Twig\\Tests\\CountableStub"
+                },
+                "countable_not_empty": {
+                    "__php_object": "Twig\\Tests\\CountableStub"
+                },
+                "tostring_empty": {
+                    "__php_object": "Twig\\Tests\\ToStringStub"
+                },
+                "tostring_not_empty": {
+                    "__php_object": "Twig\\Tests\\ToStringStub"
+                },
+                "markup_empty": {
+                    "__markup": ""
+                },
+                "markup_not_empty": {
+                    "__markup": "test"
+                },
+                "iterator": [
+                    "bar",
+                    "foo"
+                ],
+                "empty_iterator": [],
+                "callback_iterator": {
+                    "__php_object": "CallbackFilterIterator"
+                },
+                "empty_callback_iterator": {
+                    "__php_object": "CallbackFilterIterator"
+                }
+            },
+            "config": {},
+            "objects": [
+                "Twig\\Tests\\MagicCallStub",
+                "Twig\\Tests\\CountableStub",
+                "Twig\\Tests\\ToStringStub",
+                "ArrayIterator (as array)",
+                "CallbackFilterIterator"
+            ],
+            "skip": "php-object: Twig\\Tests\\MagicCallStub"
+        }
+    ]
+}

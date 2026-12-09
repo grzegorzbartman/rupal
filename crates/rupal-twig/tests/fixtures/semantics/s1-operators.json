@@ -1,0 +1,8 @@
+{
+ "source": "s1-operators.html.twig",
+ "vars": {
+  "zero": 0, "nothing": null, "flag": true, "empty_str": "", "zero_str": "0", "num": 2,
+  "letters": ["a", "b", "c"], "null_val": null, "list": ["l1", "l2", "l3"], "empty_list": [],
+  "map": {"a": "A", "b": "B"}, "html": "<i>x</i>", "nested": {"inner": {"deep": "D"}}
+ }
+}

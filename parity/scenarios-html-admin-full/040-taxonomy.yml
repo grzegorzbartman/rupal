@@ -1,0 +1,15 @@
+# Full-page parity of the taxonomy admin pages (modules/taxonomy) on
+# the reference site (vocabulary `tags`, terms 1..3). Run with
+# scripts/parity-html-admin.sh (moved from scenarios-html-admin-taxonomy).
+name: taxonomy-admin
+user: admin
+requests:
+  - GET /admin/structure/taxonomy
+  - GET /admin/structure/taxonomy/manage/tags/overview
+  - GET /admin/structure/taxonomy/add
+  - GET /admin/structure/taxonomy/manage/tags
+  - GET /admin/structure/taxonomy/manage/tags/delete
+  - GET /admin/structure/taxonomy/manage/tags/reset
+  - GET /admin/structure/taxonomy/manage/tags/add
+  - GET /taxonomy/term/1/edit
+  - GET /taxonomy/term/1/delete

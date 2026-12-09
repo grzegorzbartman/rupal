@@ -1,0 +1,13 @@
+{#- Status report (system.status): the counters, the general information
+    cards and the grouped requirements. -#}
+<div class="r-status">
+  {%- if counters is not empty %}
+  <div class="r-status-counters r-status-counters--{{ counters|length }}">
+    {%- for counter in counters|values %}
+    <div class="r-status-counters__item">{{ counter }}</div>
+    {%- endfor %}
+  </div>
+  {%- endif %}
+  {{ general_info }}
+  {{ requirements }}
+</div>

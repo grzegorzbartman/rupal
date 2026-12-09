@@ -1,0 +1,12 @@
+ [error]  'field_storage_config' entity with ID 'node.field_rmt_note' already exists. (/var/www/html/web/core/lib/Drupal/Core/Entity/EntityStorageBase.php:626) 
+ [error]  'field_storage_config' entity with ID 'node.field_rmt_count' already exists. (/var/www/html/web/core/lib/Drupal/Core/Entity/EntityStorageBase.php:626) 
+ 2/2 [▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓] 100%
+ [notice] Processed 2 items (0 created, 0 updated, 2 failed, 0 ignored) in 0 seconds (4171/min) - done with 'rmt_field_storages'
+
+In MigrateImportCommand.php line 170:
+                                           
+  rmt_field_storages migration: 2 failed.  
+                                           
+
+[31mFailed to run drush --uri=http://mig-php migrate:import rmt_field_storages,rmt_field_instances --update: exit status 1[0m
+(exit 1)

@@ -1,0 +1,24 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "date1": {
+                    "__php_object": "DateTimeImmutable"
+                },
+                "date2": {
+                    "__php_object": "DateTimeImmutable"
+                },
+                "timezone1": {
+                    "__php_object": "DateTimeZone"
+                }
+            },
+            "config": {},
+            "objects": [
+                "DateTimeImmutable",
+                "DateTimeZone"
+            ],
+            "skip": "php-object: DateTimeImmutable"
+        }
+    ]
+}

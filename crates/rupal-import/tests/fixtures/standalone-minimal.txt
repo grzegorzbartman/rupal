@@ -1,0 +1,16 @@
+# Imported minimal site (import_setup_minimal.php) on Rupal's themes:
+# <anon|admin> <path> <expected status> [axe]
+anon /                        200 axe
+anon /node/1                  200 axe
+anon /node/2                  403
+anon /user/login              200 axe
+anon /user/password           200
+anon /no-such-page            404
+admin /admin                  200 axe
+admin /admin/structure        200
+admin /admin/structure/block  200
+admin /admin/structure/types  200
+admin /admin/config           200
+admin /node/1/edit            200 axe
+admin /user/1                 200
+editor /user/2/edit           200

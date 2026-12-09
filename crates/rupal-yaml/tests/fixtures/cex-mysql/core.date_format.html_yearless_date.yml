@@ -1,0 +1,10 @@
+uuid: 5ccef4f4-fb57-4420-a1f6-bd780f86ca38
+langcode: en
+status: true
+dependencies: {}
+_core:
+  default_config_hash: 5VpawMrKPEPCkoO4YpPa0TDFO2dgiIHfTziJtwlmUxc
+id: html_yearless_date
+label: 'HTML Yearless date'
+locked: true
+pattern: m-d

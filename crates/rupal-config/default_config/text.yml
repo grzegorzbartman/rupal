@@ -1,0 +1,6 @@
+# Default config of `text` (Rupal): `install` is
+# installed with the extension, `optional` when its dependencies are met.
+# Config names and keys are Drupal's.
+install:
+  text.settings:
+    default_summary_length: 600

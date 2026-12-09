@@ -1,0 +1,269 @@
+{
+ "config": {
+  "field.field.node.rmt_event.field_rmt_note": null,
+  "field.field.node.rmt_recipe.field_rmt_count": null,
+  "field.field.node.rmt_recipe.field_rmt_note": null,
+  "field.storage.node.field_rmt_count": null,
+  "field.storage.node.field_rmt_note": null,
+  "node.type.rmt_event": null,
+  "node.type.rmt_recipe": null
+ },
+ "key_value": {
+  "config.entity.key_store.field_config": {
+   "uuid:<uuid>": {
+    "<several>": [
+     "<deleted>",
+     "<deleted>",
+     "<deleted>"
+    ]
+   }
+  },
+  "config.entity.key_store.field_storage_config": {
+   "uuid:<uuid>": {
+    "<several>": [
+     "<deleted>",
+     "<deleted>"
+    ]
+   }
+  },
+  "config.entity.key_store.node_type": {
+   "uuid:<uuid>": {
+    "<several>": [
+     "<deleted>",
+     "<deleted>"
+    ]
+   }
+  },
+  "entity.definitions.bundle_field_map": {
+   "node": {
+    "body": {
+     "bundles": {
+      "article": "article",
+      "page": "page"
+     },
+     "type": "text_long"
+    },
+    "field_attachment": {
+     "bundles": {
+      "article": "article"
+     },
+     "type": "file"
+    },
+    "field_tags": {
+     "bundles": {
+      "article": "article"
+     },
+     "type": "entity_reference"
+    }
+   }
+  },
+  "entity.definitions.installed": {
+   "node.field_storage_definitions": {
+    "body": {
+     "__class": "Drupal\\field\\Entity\\FieldStorageConfig"
+    },
+    "changed": {
+     "__class": "Drupal\\Core\\Field\\BaseFieldDefinition"
+    },
+    "created": {
+     "__class": "Drupal\\Core\\Field\\BaseFieldDefinition"
+    },
+    "default_langcode": {
+     "__class": "Drupal\\Core\\Field\\BaseFieldDefinition"
+    },
+    "field_attachment": {
+     "__class": "Drupal\\field\\Entity\\FieldStorageConfig"
+    },
+    "field_tags": {
+     "__class": "Drupal\\field\\Entity\\FieldStorageConfig"
+    },
+    "langcode": {
+     "__class": "Drupal\\Core\\Field\\BaseFieldDefinition"
+    },
+    "nid": {
+     "__class": "Drupal\\Core\\Field\\BaseFieldDefinition"
+    },
+    "promote": {
+     "__class": "Drupal\\Core\\Field\\BaseFieldDefinition"
+    },
+    "revision_default": {
+     "__class": "Drupal\\Core\\Field\\BaseFieldDefinition"
+    },
+    "revision_log": {
+     "__class": "Drupal\\Core\\Field\\BaseFieldDefinition"
+    },
+    "revision_timestamp": {
+     "__class": "Drupal\\Core\\Field\\BaseFieldDefinition"
+    },
+    "revision_translation_affected": {
+     "__class": "Drupal\\Core\\Field\\BaseFieldDefinition"
+    },
+    "revision_uid": {
+     "__class": "Drupal\\Core\\Field\\BaseFieldDefinition"
+    },
+    "status": {
+     "__class": "Drupal\\Core\\Field\\BaseFieldDefinition"
+    },
+    "sticky": {
+     "__class": "Drupal\\Core\\Field\\BaseFieldDefinition"
+    },
+    "title": {
+     "__class": "Drupal\\Core\\Field\\BaseFieldDefinition"
+    },
+    "type": {
+     "__class": "Drupal\\Core\\Field\\BaseFieldDefinition"
+    },
+    "uid": {
+     "__class": "Drupal\\Core\\Field\\BaseFieldDefinition"
+    },
+    "uuid": {
+     "__class": "Drupal\\Core\\Field\\BaseFieldDefinition"
+    },
+    "vid": {
+     "__class": "Drupal\\Core\\Field\\BaseFieldDefinition"
+    }
+   }
+  },
+  "entity.storage_schema.sql": {
+   "node.field_schema_data.field_rmt_count": "<deleted>",
+   "node.field_schema_data.field_rmt_note": "<deleted>"
+  },
+  "migrate_last_imported": {
+   "rmt_field_instances": "<deleted>",
+   "rmt_field_storages": "<deleted>",
+   "rmt_node_types": "<deleted>"
+  }
+ },
+ "rows": {
+  "migrate_map_rmt_field_instances": {
+   "added": [],
+   "removed": [
+    {
+     "destid1": "node",
+     "destid2": "rmt_event",
+     "destid3": "field_rmt_note",
+     "hash": "",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "5510688bb072e16cd4f642c43b35624cede98765212b96abe861c9a56daf6957",
+     "source_row_status": 0,
+     "sourceid1": "rmt_event",
+     "sourceid2": "field_rmt_note"
+    },
+    {
+     "destid1": "node",
+     "destid2": "rmt_recipe",
+     "destid3": "field_rmt_count",
+     "hash": "",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "07e74e422b67f6e62e702906fbb67031ffe38fd422902d10ebbc486c630ffa30",
+     "source_row_status": 0,
+     "sourceid1": "rmt_recipe",
+     "sourceid2": "field_rmt_count"
+    },
+    {
+     "destid1": "node",
+     "destid2": "rmt_recipe",
+     "destid3": "field_rmt_note",
+     "hash": "",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "001ee22bb906ae316cc2d4aafad04ebc40291da3eb895c885a50e11dd6083035",
+     "source_row_status": 0,
+     "sourceid1": "rmt_recipe",
+     "sourceid2": "field_rmt_note"
+    },
+    {
+     "destid1": null,
+     "destid2": null,
+     "destid3": null,
+     "hash": "",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "80ed520558a87bf586e8842d12e2b605894d0dc6058d18d2922dbc194589699c",
+     "source_row_status": 3,
+     "sourceid1": "rmt_event",
+     "sourceid2": "field_rmt_missing"
+    }
+   ]
+  },
+  "migrate_map_rmt_field_storages": {
+   "added": [],
+   "removed": [
+    {
+     "destid1": "node",
+     "destid2": "field_rmt_count",
+     "hash": "",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "4efe453c45ea1508788ff1d60db5d1e1b0a2e03b0845d2a4c09c83f11de6214c",
+     "source_row_status": 0,
+     "sourceid1": "field_rmt_count"
+    },
+    {
+     "destid1": "node",
+     "destid2": "field_rmt_note",
+     "hash": "",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "e6d6698a197436390e0e930c477d40e02d5333fcc1577bbc44b412e957a9454f",
+     "source_row_status": 0,
+     "sourceid1": "field_rmt_note"
+    }
+   ]
+  },
+  "migrate_map_rmt_node_types": {
+   "added": [],
+   "removed": [
+    {
+     "destid1": "rmt_event",
+     "hash": "",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "dd3ae03ece0f3994c9777e98808d7cdece32ceff7e7b473600deeabfdf4e79a3",
+     "source_row_status": 0,
+     "sourceid1": "rmt_event"
+    },
+    {
+     "destid1": "rmt_recipe",
+     "hash": "",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "1137017f690b1f4cd1663047525cea2bf4ce3e2097d591c42126a81ce3d7d7a8",
+     "source_row_status": 0,
+     "sourceid1": "rmt_recipe"
+    }
+   ]
+  },
+  "migrate_message_rmt_field_instances": {
+   "added": [],
+   "removed": [
+    {
+     "level": 1,
+     "message": "Attempted to create, modify or delete an instance of field with name field_rmt_missing on entity type node when the field storage does not exist.",
+     "msgid": 1,
+     "source_ids_hash": "80ed520558a87bf586e8842d12e2b605894d0dc6058d18d2922dbc194589699c"
+    }
+   ]
+  }
+ },
+ "tables": {
+  "node__field_rmt_count": {
+   "after": null,
+   "before": "CREATE TABLE `node__field_rmt_count` (\n  `bundle` varchar(128) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL DEFAULT '' COMMENT 'The field instance bundle to which this row belongs, used when deleting a field instance',\n  `deleted` tinyint NOT NULL DEFAULT '0' COMMENT 'A boolean indicating whether this data item has been deleted',\n  `entity_id` int unsigned NOT NULL COMMENT 'The entity id this data is attached to',\n  `revision_id` int unsigned NOT NULL COMMENT 'The entity revision id this data is attached to',\n  `langcode` varchar(32) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL DEFAULT '' COMMENT 'The language code for this data item.',\n  `delta` int unsigned NOT NULL COMMENT 'The sequence number for this data item, used for multi-value fields',\n  `field_rmt_count_value` int unsigned NOT NULL,\n  PRIMARY KEY (`entity_id`,`deleted`,`delta`,`langcode`),\n  KEY `bundle` (`bundle`),\n  KEY `revision_id` (`revision_id`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Data storage for node field field_rmt_count.'"
+  },
+  "node__field_rmt_note": {
+   "after": null,
+   "before": "CREATE TABLE `node__field_rmt_note` (\n  `bundle` varchar(128) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL DEFAULT '' COMMENT 'The field instance bundle to which this row belongs, used when deleting a field instance',\n  `deleted` tinyint NOT NULL DEFAULT '0' COMMENT 'A boolean indicating whether this data item has been deleted',\n  `entity_id` int unsigned NOT NULL COMMENT 'The entity id this data is attached to',\n  `revision_id` int unsigned NOT NULL COMMENT 'The entity revision id this data is attached to',\n  `langcode` varchar(32) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL DEFAULT '' COMMENT 'The language code for this data item.',\n  `delta` int unsigned NOT NULL COMMENT 'The sequence number for this data item, used for multi-value fields',\n  `field_rmt_note_value` varchar(128) NOT NULL,\n  PRIMARY KEY (`entity_id`,`deleted`,`delta`,`langcode`),\n  KEY `bundle` (`bundle`),\n  KEY `revision_id` (`revision_id`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Data storage for node field field_rmt_note.'"
+  },
+  "node_revision__field_rmt_count": {
+   "after": null,
+   "before": "CREATE TABLE `node_revision__field_rmt_count` (\n  `bundle` varchar(128) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL DEFAULT '' COMMENT 'The field instance bundle to which this row belongs, used when deleting a field instance',\n  `deleted` tinyint NOT NULL DEFAULT '0' COMMENT 'A boolean indicating whether this data item has been deleted',\n  `entity_id` int unsigned NOT NULL COMMENT 'The entity id this data is attached to',\n  `revision_id` int unsigned NOT NULL COMMENT 'The entity revision id this data is attached to',\n  `langcode` varchar(32) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL DEFAULT '' COMMENT 'The language code for this data item.',\n  `delta` int unsigned NOT NULL COMMENT 'The sequence number for this data item, used for multi-value fields',\n  `field_rmt_count_value` int unsigned NOT NULL,\n  PRIMARY KEY (`entity_id`,`revision_id`,`deleted`,`delta`,`langcode`),\n  KEY `bundle` (`bundle`),\n  KEY `revision_id` (`revision_id`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Revision archive storage for node field field_rmt_count.'"
+  },
+  "node_revision__field_rmt_note": {
+   "after": null,
+   "before": "CREATE TABLE `node_revision__field_rmt_note` (\n  `bundle` varchar(128) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL DEFAULT '' COMMENT 'The field instance bundle to which this row belongs, used when deleting a field instance',\n  `deleted` tinyint NOT NULL DEFAULT '0' COMMENT 'A boolean indicating whether this data item has been deleted',\n  `entity_id` int unsigned NOT NULL COMMENT 'The entity id this data is attached to',\n  `revision_id` int unsigned NOT NULL COMMENT 'The entity revision id this data is attached to',\n  `langcode` varchar(32) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL DEFAULT '' COMMENT 'The language code for this data item.',\n  `delta` int unsigned NOT NULL COMMENT 'The sequence number for this data item, used for multi-value fields',\n  `field_rmt_note_value` varchar(128) NOT NULL,\n  PRIMARY KEY (`entity_id`,`revision_id`,`deleted`,`delta`,`langcode`),\n  KEY `bundle` (`bundle`),\n  KEY `revision_id` (`revision_id`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Revision archive storage for node field field_rmt_note.'"
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{#- Rupal Demo: a node. Every listing view mode (teaser, card, card_common,
+    card_common_alt, rss) is a card: picture, kind, title, summary. The full
+    view of a page (and of any bundle without its own template) is a reading
+    column. -#}
+{% set classes = [
+  'd-node',
+  'd-node--' ~ node.bundle|clean_class,
+  'd-node--' ~ view_mode|clean_class,
+  'd-node--unpublished' if not node.isPublished(),
+] %}
+{% if view_mode != 'full' and view_mode != 'default' %}
+  {% set picture = content.field_media_image|render %}
+  <article{{ attributes.addClass(classes, 'd-card') }}>
+    {% if picture|trim %}<div class="d-card__media">{{ picture }}</div>{% endif %}
+    <div class="d-card__body">
+      <p class="d-card__kind">{{ node.bundle == 'recipe' and 'Recipe'|t or node.bundle == 'article' and 'Article'|t or 'Page'|t }}</p>
+      {{ title_prefix }}
+      <h2{{ title_attributes.addClass('d-card__title') }}><a href="{{ url }}" rel="bookmark" class="d-card__link">{{ label }}</a></h2>
+      {{ title_suffix }}
+      {% if not node.isPublished() %}<p class="r-badge r-badge--warning">{{ 'Unpublished'|t }}</p>{% endif %}
+      <div{{ content_attributes.addClass('d-card__content') }}>{{ content|without('field_media_image', 'field_tags', 'links', 'langcode', 'content_moderation_control') }}</div>
+    </div>
+  </article>
+{% else %}
+  <article{{ attributes.addClass(classes, 'd-read') }}>
+    {{ title_prefix }}
+    {% if label and not page %}<h2{{ title_attributes.addClass('d-read__title') }}><a href="{{ url }}" rel="bookmark">{{ label }}</a></h2>{% endif %}
+    {{ title_suffix }}
+    {% if not node.isPublished() %}<p class="r-badge r-badge--warning">{{ 'Unpublished'|t }}</p>{% endif %}
+    {{ content.content_moderation_control }}
+    {% if display_submitted %}<p class="d-byline">{{ 'By @name'|t({'@name': author_name}) }} · {{ date }}</p>{% endif %}
+    {% set picture = content.field_media_image|render %}
+    {% if picture|trim %}<figure class="d-read__media">{{ picture }}</figure>{% endif %}
+    <div{{ content_attributes.addClass('d-read__content', 'd-prose') }}>
+      {{ content|without('field_media_image', 'field_tags', 'links', 'langcode', 'content_moderation_control') }}
+    </div>
+    {% set tags = content.field_tags|render %}
+    {% if tags|trim %}<div class="d-tags">{{ tags }}</div>{% endif %}
+    {{ content.links }}
+  </article>
+{% endif %}

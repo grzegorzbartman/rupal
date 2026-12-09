@@ -1,0 +1,15 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "stdClass": {}
+            },
+            "config": {},
+            "objects": [
+                "stdClass"
+            ],
+            "skip": null
+        }
+    ]
+}

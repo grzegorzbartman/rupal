@@ -1,0 +1,35 @@
+{
+ "source": "core/modules/system/templates/select.html.twig",
+ "vars": {
+  "attributes": {
+   "__attribute": {
+    "id": "edit-color",
+    "name": "color"
+   }
+  },
+  "options": [
+   {
+    "type": "option",
+    "value": "r",
+    "label": "Red",
+    "selected": false
+   },
+   {
+    "type": "optgroup",
+    "label": "More & <colors>",
+    "options": [
+     {
+      "value": "g",
+      "label": "Green",
+      "selected": true
+     },
+     {
+      "value": "b\"",
+      "label": "Blue",
+      "selected": false
+     }
+    ]
+   }
+  ]
+ }
+}

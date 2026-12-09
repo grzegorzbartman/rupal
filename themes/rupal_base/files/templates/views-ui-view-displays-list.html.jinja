@@ -1,0 +1,6 @@
+{# views_ui_view_displays_list: the displays of a view in the views list (display, path). #}
+<ul class="r-views-displays">
+  {% for display in displays|values %}
+    <li>{{ display.display }}{% if display.path %} <span class="r-views-displays__path">({{ display.path }})</span>{% endif %}</li>
+  {% endfor %}
+</ul>

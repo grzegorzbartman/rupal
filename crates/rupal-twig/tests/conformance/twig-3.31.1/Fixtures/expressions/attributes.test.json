@@ -1,0 +1,21 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "date": {
+                    "__php_object": "DateTimeImmutable"
+                },
+                "property": {
+                    "foo": "bar"
+                }
+            },
+            "config": {},
+            "objects": [
+                "DateTimeImmutable",
+                "stdClass"
+            ],
+            "skip": "php-object: DateTimeImmutable"
+        }
+    ]
+}

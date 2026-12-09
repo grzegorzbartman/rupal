@@ -1,0 +1,1486 @@
+{
+ "_token": {
+  "missing": {
+   "headers": {
+    "cache-control": "must-revalidate, no-cache, private",
+    "content-language": "en",
+    "content-type": "text/html; charset=utf-8",
+    "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+    "server": "nginx",
+    "transfer-encoding": "chunked",
+    "vary": "Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-drupal-cache": "MISS",
+    "x-drupal-dynamic-cache": "UNCACHEABLE (poor cacheability)",
+    "x-frame-options": "SAMEORIGIN",
+    "x-generator": "Drupal 12 (https://www.drupal.org)"
+   },
+   "status": 404
+  },
+  "wrong": {
+   "headers": {
+    "cache-control": "must-revalidate, no-cache, private",
+    "content-language": "en",
+    "content-type": "text/html; charset=utf-8",
+    "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+    "server": "nginx",
+    "transfer-encoding": "chunked",
+    "vary": "Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-drupal-cache": "MISS",
+    "x-drupal-dynamic-cache": "HIT",
+    "x-frame-options": "SAMEORIGIN",
+    "x-generator": "Drupal 12 (https://www.drupal.org)"
+   },
+   "status": 404
+  }
+ },
+ "large": {
+  "img-alpha.png": {
+   "derivative": "large/img-alpha.png.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "7158",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/large/public/img-src/img-alpha.png.avif?itok=C--9QWWt",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "7158",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-banner.webp": {
+   "derivative": "large/img-banner.webp.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "2001",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/large/public/img-src/img-banner.webp.avif?itok=LQJYggk6",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "2001",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-druplicon.png": {
+   "derivative": "large/img-druplicon.png.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "1967",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/large/public/img-src/img-druplicon.png.avif?itok=gWhL0SR1",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "1967",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-example.jpeg": {
+   "derivative": "large/img-example.jpeg.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "1925",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/large/public/img-src/img-example.jpeg.avif?itok=kd_FrYvt",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "1925",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-gray.png": {
+   "derivative": "large/img-gray.png.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "873",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/large/public/img-src/img-gray.png.avif?itok=L2BiJs37",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "873",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-image1.png": {
+   "derivative": "large/img-image1.png.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "5740",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/large/public/img-src/img-image1.png.avif?itok=j9AX2M9I",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "5740",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-palette.gif": {
+   "derivative": "large/img-palette.gif.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "2459",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/large/public/img-src/img-palette.gif.avif?itok=Ypd5Dc7v",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "2459",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-photo.jpg": {
+   "derivative": "large/img-photo.jpg.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "2874",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/large/public/img-src/img-photo.jpg.avif?itok=UC3ijpmJ",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "2874",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-portrait.jpg": {
+   "derivative": "large/img-portrait.jpg.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "2917",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/large/public/img-src/img-portrait.jpg.avif?itok=5-3sfyoC",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "2917",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-sample.png": {
+   "derivative": "large/img-sample.png.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "9776",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/large/public/img-src/img-sample.png.avif?itok=WMwWt_rL",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "9776",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-small.png": {
+   "derivative": "large/img-small.png.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "812",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/large/public/img-src/img-small.png.avif?itok=IyxpF_2D",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "812",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-wide.png": {
+   "derivative": "large/img-wide.png.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "1665",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/large/public/img-src/img-wide.png.avif?itok=RL0RQp0O",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "1665",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  }
+ },
+ "medium": {
+  "img-alpha.png": {
+   "derivative": "medium/img-alpha.png.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "3681",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/medium/public/img-src/img-alpha.png.avif?itok=gCWuODlN",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "3681",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-banner.webp": {
+   "derivative": "medium/img-banner.webp.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "1299",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/medium/public/img-src/img-banner.webp.avif?itok=U4A8PSkE",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "1299",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-druplicon.png": {
+   "derivative": "medium/img-druplicon.png.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "1967",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/medium/public/img-src/img-druplicon.png.avif?itok=JPFlsO64",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "1967",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-example.jpeg": {
+   "derivative": "medium/img-example.jpeg.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "1925",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/medium/public/img-src/img-example.jpeg.avif?itok=v9Bnyrp6",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "1925",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-gray.png": {
+   "derivative": "medium/img-gray.png.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "873",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/medium/public/img-src/img-gray.png.avif?itok=3rWdXHKf",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "873",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-image1.png": {
+   "derivative": "medium/img-image1.png.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "3075",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/medium/public/img-src/img-image1.png.avif?itok=3lxMDtIi",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "3075",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-palette.gif": {
+   "derivative": "medium/img-palette.gif.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "2028",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/medium/public/img-src/img-palette.gif.avif?itok=Ab0Ktde1",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "2028",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-photo.jpg": {
+   "derivative": "medium/img-photo.jpg.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "1636",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/medium/public/img-src/img-photo.jpg.avif?itok=CyBQuVho",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "1636",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-portrait.jpg": {
+   "derivative": "medium/img-portrait.jpg.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "1621",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/medium/public/img-src/img-portrait.jpg.avif?itok=jzqQbTDP",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "1621",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-sample.png": {
+   "derivative": "medium/img-sample.png.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "4037",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/medium/public/img-src/img-sample.png.avif?itok=Xi3RlJMB",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "4037",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-small.png": {
+   "derivative": "medium/img-small.png.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "812",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/medium/public/img-src/img-small.png.avif?itok=pP4HpzHD",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "812",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-wide.png": {
+   "derivative": "medium/img-wide.png.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "985",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/medium/public/img-src/img-wide.png.avif?itok=0Gw4DfLr",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "985",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  }
+ },
+ "thumbnail": {
+  "img-alpha.png": {
+   "derivative": "thumbnail/img-alpha.png.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "2013",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/thumbnail/public/img-src/img-alpha.png.avif?itok=IMKkYLIz",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "2013",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-banner.webp": {
+   "derivative": "thumbnail/img-banner.webp.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "794",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/thumbnail/public/img-src/img-banner.webp.avif?itok=gSThG2l6",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "794",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-druplicon.png": {
+   "derivative": "thumbnail/img-druplicon.png.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "1967",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/thumbnail/public/img-src/img-druplicon.png.avif?itok=lKGPa0rX",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "1967",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-example.jpeg": {
+   "derivative": "thumbnail/img-example.jpeg.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "992",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/thumbnail/public/img-src/img-example.jpeg.avif?itok=OyTXBl6s",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "992",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-gray.png": {
+   "derivative": "thumbnail/img-gray.png.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "781",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/thumbnail/public/img-src/img-gray.png.avif?itok=leOZfiFx",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "781",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-image1.png": {
+   "derivative": "thumbnail/img-image1.png.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "1237",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/thumbnail/public/img-src/img-image1.png.avif?itok=NDNhfUNn",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "1237",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-palette.gif": {
+   "derivative": "thumbnail/img-palette.gif.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "1075",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/thumbnail/public/img-src/img-palette.gif.avif?itok=HCygxMkH",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "1075",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-photo.jpg": {
+   "derivative": "thumbnail/img-photo.jpg.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "966",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/thumbnail/public/img-src/img-photo.jpg.avif?itok=m4yZfB5W",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "966",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-portrait.jpg": {
+   "derivative": "thumbnail/img-portrait.jpg.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "968",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/thumbnail/public/img-src/img-portrait.jpg.avif?itok=Kelib4wU",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "968",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-sample.png": {
+   "derivative": "thumbnail/img-sample.png.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "1505",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/thumbnail/public/img-src/img-sample.png.avif?itok=EXEj_G43",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "1505",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-small.png": {
+   "derivative": "thumbnail/img-small.png.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "812",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/thumbnail/public/img-src/img-small.png.avif?itok=ymXHeoq8",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "812",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-wide.png": {
+   "derivative": "thumbnail/img-wide.png.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "595",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/thumbnail/public/img-src/img-wide.png.avif?itok=J5ERfSZO",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "595",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  }
+ },
+ "wide": {
+  "img-alpha.png": {
+   "derivative": "wide/img-alpha.png.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "8024",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/wide/public/img-src/img-alpha.png.avif?itok=LbeOhhFE",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "8024",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-banner.webp": {
+   "derivative": "wide/img-banner.webp.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "4957",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/wide/public/img-src/img-banner.webp.avif?itok=NkJO8Euj",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "4957",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-druplicon.png": {
+   "derivative": "wide/img-druplicon.png.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "1967",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/wide/public/img-src/img-druplicon.png.avif?itok=LmanR3OK",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "1967",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-example.jpeg": {
+   "derivative": "wide/img-example.jpeg.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "1925",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/wide/public/img-src/img-example.jpeg.avif?itok=qKwUXGu3",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "1925",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-gray.png": {
+   "derivative": "wide/img-gray.png.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "873",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/wide/public/img-src/img-gray.png.avif?itok=S1DfBRR0",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "873",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-image1.png": {
+   "derivative": "wide/img-image1.png.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "5740",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/wide/public/img-src/img-image1.png.avif?itok=Icqs5lSK",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "5740",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-palette.gif": {
+   "derivative": "wide/img-palette.gif.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "2459",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/wide/public/img-src/img-palette.gif.avif?itok=GYRxxnyV",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "2459",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-photo.jpg": {
+   "derivative": "wide/img-photo.jpg.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "6461",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/wide/public/img-src/img-photo.jpg.avif?itok=5xUwbelC",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "6461",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-portrait.jpg": {
+   "derivative": "wide/img-portrait.jpg.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "5474",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/wide/public/img-src/img-portrait.jpg.avif?itok=xEwQIcSU",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "5474",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-sample.png": {
+   "derivative": "wide/img-sample.png.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "19007",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/wide/public/img-src/img-sample.png.avif?itok=Xq8xVszS",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "19007",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-small.png": {
+   "derivative": "wide/img-small.png.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "812",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/wide/public/img-src/img-small.png.avif?itok=eOq53QAO",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "812",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  },
+  "img-wide.png": {
+   "derivative": "wide/img-wide.png.avif",
+   "first": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "public",
+     "content-language": "en",
+     "content-length": "3611",
+     "content-type": "image/avif",
+     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+     "server": "nginx",
+     "x-content-type-options": "nosniff",
+     "x-drupal-cache": "UNCACHEABLE (no cacheability)",
+     "x-drupal-dynamic-cache": "UNCACHEABLE (no cacheability)",
+     "x-frame-options": "SAMEORIGIN",
+     "x-generator": "Drupal 12 (https://www.drupal.org)"
+    },
+    "status": 200
+   },
+   "path": "/sites/default/files/styles/wide/public/img-src/img-wide.png.avif?itok=fLRZYr_B",
+   "second": {
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "3611",
+     "content-type": "image/avif",
+     "server": "nginx"
+    },
+    "status": 200
+   }
+  }
+ }
+}

@@ -1,0 +1,10 @@
+# Full HTML parity of the pages that Rupal renders (docs/guides/page.md).
+# Run with scripts/parity-html.sh (CSS/JS aggregation on: the tags and the
+# aggregate bodies are compared byte for byte).
+name: error-pages
+user: anonymous
+requests:
+  - GET /does-not-exist
+  - GET /admin
+  - GET /node/999999
+  - GET /admin/config

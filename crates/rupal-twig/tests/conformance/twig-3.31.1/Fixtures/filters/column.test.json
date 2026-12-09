@@ -1,0 +1,34 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "array": [
+                    {
+                        "bar": "foo",
+                        "foo": "bar"
+                    },
+                    {
+                        "foo": "foo",
+                        "bar": "bar"
+                    }
+                ],
+                "traversable": [
+                    {
+                        "bar": "foo",
+                        "foo": "bar"
+                    },
+                    {
+                        "foo": "foo",
+                        "bar": "bar"
+                    }
+                ]
+            },
+            "config": {},
+            "objects": [
+                "ArrayIterator (as array)"
+            ],
+            "skip": null
+        }
+    ]
+}

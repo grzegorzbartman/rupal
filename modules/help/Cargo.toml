@@ -1,0 +1,38 @@
+[package]
+name = "rupal-module-help"
+description = "Rupal port of the Drupal core module `help`: the help block (`hook_help()` as the typed hook `rupal_page::help::Help`), the help index /admin/help (help topics and module overviews), the module help pages /admin/help/{name} and Rupal's own help topics /admin/help/topic/{id}."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[features]
+# The legacy Drupal-theme path.
+drupal-themes = ["rupal-page/drupal-themes"]
+
+[dependencies]
+rupal-extension = { path = "../../crates/rupal-extension" }
+rupal-form = { path = "../../crates/rupal-form" }
+rupal-update = { path = "../../crates/rupal-update" }
+inventory = "0.3"
+rupal-component.workspace = true
+rupal-hook ={ path = "../../crates/rupal-hook" }
+rupal-kernel = { path = "../../crates/rupal-kernel" }
+rupal-menu = { path = "../../crates/rupal-menu" }
+rupal-page = { path = "../../crates/rupal-page" }
+rupal-php-compat = { path = "../../crates/rupal-php-compat" }
+rupal-plugin = { path = "../../crates/rupal-plugin" }
+rupal-render = { path = "../../crates/rupal-render" }
+rupal-routing = { path = "../../crates/rupal-routing" }
+rupal-string-translation = { path = "../../crates/rupal-string-translation" }
+rupal-template = { path = "../../crates/rupal-template" }
+rupal-theme = { path = "../../crates/rupal-theme" }
+rupal-yaml = { path = "../../crates/rupal-yaml" }
+
+[dev-dependencies]
+rupal-test-support = { path = "../../crates/rupal-test-support" }

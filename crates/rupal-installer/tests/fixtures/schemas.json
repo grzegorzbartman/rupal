@@ -1,0 +1,1268 @@
+{
+    "hook_schema": {
+        "node": {
+            "node_access": {
+                "description": "Identifies which realm/grant pairs a user must possess in order to view, update, or delete specific nodes.",
+                "fields": {
+                    "nid": {
+                        "description": "The {node}.nid this record affects.",
+                        "type": "int",
+                        "unsigned": true,
+                        "not null": true,
+                        "default": 0
+                    },
+                    "langcode": {
+                        "description": "The {language}.langcode of this node.",
+                        "type": "varchar_ascii",
+                        "length": 12,
+                        "not null": true,
+                        "default": ""
+                    },
+                    "fallback": {
+                        "description": "Boolean indicating whether this record should be used as a fallback if a language condition is not provided.",
+                        "type": "int",
+                        "unsigned": true,
+                        "not null": true,
+                        "default": 1,
+                        "size": "tiny"
+                    },
+                    "gid": {
+                        "description": "The grant ID a user must possess in the specified realm to gain this row's privileges on the node.",
+                        "type": "int",
+                        "unsigned": true,
+                        "not null": true,
+                        "default": 0
+                    },
+                    "realm": {
+                        "description": "The realm in which the user must possess the grant ID. Modules can define one or more realms by implementing hook_node_grants().",
+                        "type": "varchar_ascii",
+                        "length": 255,
+                        "not null": true,
+                        "default": ""
+                    },
+                    "grant_view": {
+                        "description": "Boolean indicating whether a user with the realm/grant pair can view this node.",
+                        "type": "int",
+                        "unsigned": true,
+                        "not null": true,
+                        "default": 0,
+                        "size": "tiny"
+                    },
+                    "grant_update": {
+                        "description": "Boolean indicating whether a user with the realm/grant pair can edit this node.",
+                        "type": "int",
+                        "unsigned": true,
+                        "not null": true,
+                        "default": 0,
+                        "size": "tiny"
+                    },
+                    "grant_delete": {
+                        "description": "Boolean indicating whether a user with the realm/grant pair can delete this node.",
+                        "type": "int",
+                        "unsigned": true,
+                        "not null": true,
+                        "default": 0,
+                        "size": "tiny"
+                    }
+                },
+                "primary key": [
+                    "nid",
+                    "gid",
+                    "realm",
+                    "langcode"
+                ],
+                "foreign keys": {
+                    "affected_node": {
+                        "table": "node",
+                        "columns": {
+                            "nid": "nid"
+                        }
+                    }
+                }
+            }
+        },
+        "user": {
+            "users_data": {
+                "description": "Stores module data as key/value pairs per user.",
+                "fields": {
+                    "uid": {
+                        "description": "The {users}.uid this record affects.",
+                        "type": "int",
+                        "unsigned": true,
+                        "not null": true,
+                        "default": 0
+                    },
+                    "module": {
+                        "description": "The name of the module declaring the variable.",
+                        "type": "varchar_ascii",
+                        "length": 50,
+                        "not null": true,
+                        "default": ""
+                    },
+                    "name": {
+                        "description": "The identifier of the data.",
+                        "type": "varchar_ascii",
+                        "length": 128,
+                        "not null": true,
+                        "default": ""
+                    },
+                    "value": {
+                        "description": "The value.",
+                        "type": "blob",
+                        "not null": false,
+                        "size": "big"
+                    },
+                    "serialized": {
+                        "description": "Whether value is serialized.",
+                        "type": "int",
+                        "size": "tiny",
+                        "unsigned": true,
+                        "default": 0
+                    }
+                },
+                "primary key": [
+                    "uid",
+                    "module",
+                    "name"
+                ],
+                "indexes": {
+                    "module": [
+                        "module"
+                    ],
+                    "name": [
+                        "name"
+                    ]
+                },
+                "foreign keys": {
+                    "data_user": {
+                        "table": "users",
+                        "columns": {
+                            "uid": "uid"
+                        }
+                    }
+                }
+            }
+        },
+        "dblog": {
+            "watchdog": {
+                "description": "Table that contains logs of all system events.",
+                "fields": {
+                    "wid": {
+                        "type": "serial",
+                        "not null": true,
+                        "size": "big",
+                        "description": "Primary Key: Unique watchdog event ID."
+                    },
+                    "uid": {
+                        "type": "int",
+                        "unsigned": true,
+                        "not null": true,
+                        "default": 0,
+                        "description": "The {users}.uid of the user who triggered the event."
+                    },
+                    "type": {
+                        "type": "varchar_ascii",
+                        "length": 64,
+                        "not null": true,
+                        "default": "",
+                        "description": "Type of log message, for example \"user\" or \"page not found.\""
+                    },
+                    "message": {
+                        "type": "text",
+                        "not null": true,
+                        "size": "big",
+                        "description": "Text of log message to be passed into the t() function."
+                    },
+                    "variables": {
+                        "type": "blob",
+                        "not null": true,
+                        "size": "big",
+                        "description": "Serialized array of variables that match the message string and that is passed into the t() function."
+                    },
+                    "severity": {
+                        "type": "int",
+                        "unsigned": true,
+                        "not null": true,
+                        "default": 0,
+                        "size": "tiny",
+                        "description": "The severity level of the event; ranges from 0 (Emergency) to 7 (Debug)"
+                    },
+                    "link": {
+                        "type": "text",
+                        "not null": false,
+                        "description": "Link to view the result of the event."
+                    },
+                    "location": {
+                        "type": "text",
+                        "not null": true,
+                        "description": "URL of the origin of the event."
+                    },
+                    "referer": {
+                        "type": "text",
+                        "not null": false,
+                        "description": "URL of referring page."
+                    },
+                    "hostname": {
+                        "type": "varchar_ascii",
+                        "length": 128,
+                        "not null": true,
+                        "default": "",
+                        "description": "Hostname of the user who triggered the event."
+                    },
+                    "timestamp": {
+                        "type": "int",
+                        "not null": true,
+                        "default": 0,
+                        "description": "Unix timestamp of when event occurred.",
+                        "size": "big"
+                    }
+                },
+                "primary key": [
+                    "wid"
+                ],
+                "indexes": {
+                    "type": [
+                        "type"
+                    ],
+                    "uid": [
+                        "uid"
+                    ],
+                    "severity": [
+                        "severity"
+                    ]
+                }
+            }
+        }
+    },
+    "runtime": {
+        "menu_tree": {
+            "description": "Contains the menu tree hierarchy.",
+            "fields": {
+                "menu_name": {
+                    "description": "The menu name. All links with the same menu name (such as 'tools') are part of the same menu.",
+                    "type": "varchar_ascii",
+                    "length": 32,
+                    "not null": true,
+                    "default": ""
+                },
+                "mlid": {
+                    "description": "The menu link ID (mlid) is the integer primary key.",
+                    "type": "serial",
+                    "unsigned": true,
+                    "not null": true
+                },
+                "id": {
+                    "description": "Unique machine name: the plugin ID.",
+                    "type": "varchar_ascii",
+                    "length": 255,
+                    "not null": true
+                },
+                "parent": {
+                    "description": "The plugin ID for the parent of this link.",
+                    "type": "varchar_ascii",
+                    "length": 255,
+                    "not null": true,
+                    "default": ""
+                },
+                "route_name": {
+                    "description": "The machine name of a defined Symfony Route this menu link represents.",
+                    "type": "varchar_ascii",
+                    "length": 255
+                },
+                "route_param_key": {
+                    "description": "An encoded string of route parameters for loading by route.",
+                    "type": "varchar",
+                    "length": 2048
+                },
+                "route_parameters": {
+                    "description": "Serialized array of route parameters of this menu link.",
+                    "type": "blob",
+                    "size": "big",
+                    "not null": false,
+                    "serialize": true
+                },
+                "url": {
+                    "description": "The external path this link points to (when not using a route).",
+                    "type": "varchar",
+                    "length": 2048,
+                    "not null": true,
+                    "default": ""
+                },
+                "title": {
+                    "description": "The serialized title for the link. May be a TranslatableMarkup.",
+                    "type": "blob",
+                    "size": "big",
+                    "not null": false,
+                    "serialize": true
+                },
+                "description": {
+                    "description": "The serialized description of this link - used for admin pages and title attribute. May be a TranslatableMarkup.",
+                    "type": "blob",
+                    "size": "big",
+                    "not null": false,
+                    "serialize": true
+                },
+                "class": {
+                    "description": "The class for this link plugin.",
+                    "type": "text",
+                    "not null": false
+                },
+                "options": {
+                    "description": "A serialized array of URL options, such as a query string or HTML attributes.",
+                    "type": "blob",
+                    "size": "big",
+                    "not null": false,
+                    "serialize": true
+                },
+                "provider": {
+                    "description": "The name of the module that generated this link.",
+                    "type": "varchar_ascii",
+                    "length": 50,
+                    "not null": true,
+                    "default": "system"
+                },
+                "enabled": {
+                    "description": "A flag for whether the link should be rendered in menus. (0 = a disabled menu link that may be shown on admin screens, 1 = a normal, visible link)",
+                    "type": "int",
+                    "not null": true,
+                    "default": 1,
+                    "size": "small"
+                },
+                "discovered": {
+                    "description": "A flag for whether the link was discovered, so can be purged on rebuild",
+                    "type": "int",
+                    "not null": true,
+                    "default": 0,
+                    "size": "small"
+                },
+                "expanded": {
+                    "description": "Flag for whether this link should be rendered as expanded in menus - expanded links always have their child links displayed, instead of only when the link is in the active trail (1 = expanded, 0 = not expanded)",
+                    "type": "int",
+                    "not null": true,
+                    "default": 0,
+                    "size": "small"
+                },
+                "weight": {
+                    "description": "Link weight among links in the same menu at the same depth.",
+                    "type": "int",
+                    "not null": true,
+                    "default": 0
+                },
+                "metadata": {
+                    "description": "A serialized array of data that may be used by the plugin instance.",
+                    "type": "blob",
+                    "size": "big",
+                    "not null": false,
+                    "serialize": true
+                },
+                "has_children": {
+                    "description": "Flag indicating whether any enabled links have this link as a parent (1 = enabled children exist, 0 = no enabled children).",
+                    "type": "int",
+                    "not null": true,
+                    "default": 0,
+                    "size": "small"
+                },
+                "depth": {
+                    "description": "The depth relative to the top level. A link with empty parent will have depth == 1.",
+                    "type": "int",
+                    "not null": true,
+                    "default": 0,
+                    "size": "small"
+                },
+                "p1": {
+                    "description": "The first mlid in the materialized path. If N = depth, then pN must equal the mlid. If depth > 1 then p(N-1) must equal the parent link mlid. All pX where X > depth must equal zero. The columns p1 .. p9 are also called the parents.",
+                    "type": "int",
+                    "unsigned": true,
+                    "not null": true,
+                    "default": 0
+                },
+                "p2": {
+                    "description": "The second mlid in the materialized path. See p1.",
+                    "type": "int",
+                    "unsigned": true,
+                    "not null": true,
+                    "default": 0
+                },
+                "p3": {
+                    "description": "The third mlid in the materialized path. See p1.",
+                    "type": "int",
+                    "unsigned": true,
+                    "not null": true,
+                    "default": 0
+                },
+                "p4": {
+                    "description": "The fourth mlid in the materialized path. See p1.",
+                    "type": "int",
+                    "unsigned": true,
+                    "not null": true,
+                    "default": 0
+                },
+                "p5": {
+                    "description": "The fifth mlid in the materialized path. See p1.",
+                    "type": "int",
+                    "unsigned": true,
+                    "not null": true,
+                    "default": 0
+                },
+                "p6": {
+                    "description": "The sixth mlid in the materialized path. See p1.",
+                    "type": "int",
+                    "unsigned": true,
+                    "not null": true,
+                    "default": 0
+                },
+                "p7": {
+                    "description": "The seventh mlid in the materialized path. See p1.",
+                    "type": "int",
+                    "unsigned": true,
+                    "not null": true,
+                    "default": 0
+                },
+                "p8": {
+                    "description": "The eighth mlid in the materialized path. See p1.",
+                    "type": "int",
+                    "unsigned": true,
+                    "not null": true,
+                    "default": 0
+                },
+                "p9": {
+                    "description": "The ninth mlid in the materialized path. See p1.",
+                    "type": "int",
+                    "unsigned": true,
+                    "not null": true,
+                    "default": 0
+                },
+                "form_class": {
+                    "description": "meh",
+                    "type": "varchar",
+                    "length": 255
+                }
+            },
+            "indexes": {
+                "menu_parents": [
+                    "menu_name",
+                    "p1",
+                    "p2",
+                    "p3",
+                    "p4",
+                    "p5",
+                    "p6",
+                    "p7",
+                    "p8",
+                    "p9"
+                ],
+                "menu_parent_expand_child": [
+                    "menu_name",
+                    "expanded",
+                    "has_children",
+                    [
+                        "parent",
+                        16
+                    ]
+                ],
+                "route_values": [
+                    [
+                        "route_name",
+                        32
+                    ],
+                    [
+                        "route_param_key",
+                        16
+                    ]
+                ]
+            },
+            "primary key": [
+                "mlid"
+            ],
+            "unique keys": {
+                "id": [
+                    "id"
+                ]
+            }
+        },
+        "router": {
+            "description": "Maps paths to various callbacks (access, page and title)",
+            "fields": {
+                "name": {
+                    "description": "Primary Key: Machine name of this route",
+                    "type": "varchar_ascii",
+                    "length": 255,
+                    "not null": true,
+                    "default": ""
+                },
+                "path": {
+                    "description": "The path for this URI",
+                    "type": "varchar",
+                    "length": 255,
+                    "not null": true,
+                    "default": ""
+                },
+                "pattern_outline": {
+                    "description": "The pattern",
+                    "type": "varchar",
+                    "length": 255,
+                    "not null": true,
+                    "default": ""
+                },
+                "fit": {
+                    "description": "A numeric representation of how specific the path is.",
+                    "type": "int",
+                    "not null": true,
+                    "default": 0
+                },
+                "route": {
+                    "description": "A serialized Route object",
+                    "type": "blob",
+                    "size": "big"
+                },
+                "number_parts": {
+                    "description": "Number of parts in this router path.",
+                    "type": "int",
+                    "not null": true,
+                    "default": 0,
+                    "size": "small"
+                },
+                "alias": {
+                    "description": "The alias of the route, if applicable.",
+                    "type": "varchar_ascii",
+                    "length": 255
+                }
+            },
+            "indexes": {
+                "pattern_outline_parts": [
+                    "pattern_outline",
+                    "number_parts"
+                ],
+                "alias": [
+                    "alias"
+                ]
+            },
+            "primary key": [
+                "name"
+            ]
+        }
+    },
+    "entity": {
+        "node": {
+            "node": {
+                "description": "The base table for node entities.",
+                "primary key": [
+                    "nid"
+                ],
+                "indexes": {
+                    "node_field__type__target_id": [
+                        "type"
+                    ]
+                },
+                "foreign keys": {
+                    "node__revision": {
+                        "table": "node_revision",
+                        "columns": {
+                            "vid": "vid"
+                        }
+                    }
+                },
+                "unique keys": {
+                    "node__vid": [
+                        "vid"
+                    ],
+                    "node_field__uuid__value": [
+                        "uuid"
+                    ]
+                },
+                "fields": {
+                    "nid": {
+                        "type": "serial",
+                        "unsigned": true,
+                        "size": "normal",
+                        "not null": true
+                    },
+                    "vid": {
+                        "type": "int",
+                        "unsigned": true,
+                        "size": "normal",
+                        "not null": false
+                    },
+                    "type": {
+                        "description": "The ID of the target entity.",
+                        "type": "varchar_ascii",
+                        "length": 32,
+                        "not null": true
+                    },
+                    "uuid": {
+                        "type": "varchar_ascii",
+                        "length": 128,
+                        "binary": false,
+                        "not null": true
+                    },
+                    "langcode": {
+                        "type": "varchar_ascii",
+                        "length": 12,
+                        "not null": true
+                    }
+                }
+            },
+            "node_revision": {
+                "description": "The revision table for node entities.",
+                "primary key": [
+                    "vid"
+                ],
+                "indexes": {
+                    "node__nid": [
+                        "nid"
+                    ],
+                    "node_field__langcode": [
+                        "langcode"
+                    ],
+                    "node_field__revision_uid__target_id": [
+                        "revision_uid"
+                    ]
+                },
+                "foreign keys": {
+                    "node__revisioned": {
+                        "table": "node",
+                        "columns": {
+                            "nid": "nid"
+                        }
+                    },
+                    "node_field__revision_uid": {
+                        "table": "users",
+                        "columns": {
+                            "revision_uid": "uid"
+                        }
+                    }
+                },
+                "fields": {
+                    "nid": {
+                        "type": "int",
+                        "unsigned": true,
+                        "size": "normal",
+                        "not null": true
+                    },
+                    "vid": {
+                        "type": "serial",
+                        "unsigned": true,
+                        "size": "normal",
+                        "not null": true
+                    },
+                    "langcode": {
+                        "type": "varchar_ascii",
+                        "length": 12,
+                        "not null": true
+                    },
+                    "revision_uid": {
+                        "description": "The ID of the target entity.",
+                        "type": "int",
+                        "unsigned": true,
+                        "not null": false
+                    },
+                    "revision_timestamp": {
+                        "type": "int",
+                        "not null": false
+                    },
+                    "revision_log": {
+                        "type": "text",
+                        "size": "big",
+                        "not null": false
+                    },
+                    "revision_default": {
+                        "type": "int",
+                        "size": "tiny",
+                        "not null": false
+                    }
+                },
+                "unique keys": []
+            },
+            "node_field_data": {
+                "description": "The data table for node entities.",
+                "primary key": [
+                    "nid",
+                    "langcode"
+                ],
+                "indexes": {
+                    "node__id__default_langcode__langcode": [
+                        "nid",
+                        "default_langcode",
+                        "langcode"
+                    ],
+                    "node__vid": [
+                        "vid"
+                    ],
+                    "node_field__type__target_id": [
+                        "type"
+                    ],
+                    "node_field__uid__target_id": [
+                        "uid"
+                    ],
+                    "node_field__created": [
+                        "created"
+                    ],
+                    "node_field__changed": [
+                        "changed"
+                    ],
+                    "node__status_type": [
+                        "status",
+                        "type",
+                        "nid"
+                    ],
+                    "node__frontpage": [
+                        "promote",
+                        "status",
+                        "sticky",
+                        "created"
+                    ],
+                    "node__title_type": [
+                        "title",
+                        [
+                            "type",
+                            4
+                        ]
+                    ]
+                },
+                "foreign keys": {
+                    "node": {
+                        "table": "node",
+                        "columns": {
+                            "nid": "nid"
+                        }
+                    }
+                },
+                "fields": {
+                    "nid": {
+                        "type": "int",
+                        "unsigned": true,
+                        "size": "normal",
+                        "not null": true
+                    },
+                    "vid": {
+                        "type": "int",
+                        "unsigned": true,
+                        "size": "normal",
+                        "not null": true
+                    },
+                    "type": {
+                        "description": "The ID of the target entity.",
+                        "type": "varchar_ascii",
+                        "length": 32,
+                        "not null": true
+                    },
+                    "langcode": {
+                        "type": "varchar_ascii",
+                        "length": 12,
+                        "not null": true
+                    },
+                    "status": {
+                        "type": "int",
+                        "size": "tiny",
+                        "not null": true
+                    },
+                    "uid": {
+                        "description": "The ID of the target entity.",
+                        "type": "int",
+                        "unsigned": true,
+                        "not null": true
+                    },
+                    "title": {
+                        "type": "varchar",
+                        "length": 255,
+                        "binary": false,
+                        "not null": true
+                    },
+                    "created": {
+                        "type": "int",
+                        "not null": true
+                    },
+                    "changed": {
+                        "type": "int",
+                        "not null": true
+                    },
+                    "promote": {
+                        "type": "int",
+                        "size": "tiny",
+                        "not null": true
+                    },
+                    "sticky": {
+                        "type": "int",
+                        "size": "tiny",
+                        "not null": true
+                    },
+                    "default_langcode": {
+                        "type": "int",
+                        "size": "tiny",
+                        "not null": true
+                    },
+                    "revision_translation_affected": {
+                        "type": "int",
+                        "size": "tiny",
+                        "not null": false
+                    }
+                },
+                "unique keys": []
+            },
+            "node_field_revision": {
+                "description": "The revision data table for node entities.",
+                "primary key": [
+                    "vid",
+                    "langcode"
+                ],
+                "indexes": {
+                    "node__id__default_langcode__langcode": [
+                        "nid",
+                        "default_langcode",
+                        "langcode"
+                    ],
+                    "node_field__uid__target_id": [
+                        "uid"
+                    ]
+                },
+                "foreign keys": {
+                    "node": {
+                        "table": "node",
+                        "columns": {
+                            "nid": "nid"
+                        }
+                    },
+                    "node__revision": {
+                        "table": "node_revision",
+                        "columns": {
+                            "vid": "vid"
+                        }
+                    }
+                },
+                "fields": {
+                    "nid": {
+                        "type": "int",
+                        "unsigned": true,
+                        "size": "normal",
+                        "not null": true
+                    },
+                    "vid": {
+                        "type": "int",
+                        "unsigned": true,
+                        "size": "normal",
+                        "not null": true
+                    },
+                    "langcode": {
+                        "type": "varchar_ascii",
+                        "length": 12,
+                        "not null": true
+                    },
+                    "status": {
+                        "type": "int",
+                        "size": "tiny",
+                        "not null": true
+                    },
+                    "uid": {
+                        "description": "The ID of the target entity.",
+                        "type": "int",
+                        "unsigned": true,
+                        "not null": true
+                    },
+                    "title": {
+                        "type": "varchar",
+                        "length": 255,
+                        "binary": false,
+                        "not null": false
+                    },
+                    "created": {
+                        "type": "int",
+                        "not null": false
+                    },
+                    "changed": {
+                        "type": "int",
+                        "not null": false
+                    },
+                    "promote": {
+                        "type": "int",
+                        "size": "tiny",
+                        "not null": false
+                    },
+                    "sticky": {
+                        "type": "int",
+                        "size": "tiny",
+                        "not null": false
+                    },
+                    "default_langcode": {
+                        "type": "int",
+                        "size": "tiny",
+                        "not null": true
+                    },
+                    "revision_translation_affected": {
+                        "type": "int",
+                        "size": "tiny",
+                        "not null": false
+                    }
+                },
+                "unique keys": []
+            }
+        },
+        "user": {
+            "users": {
+                "description": "The base table for user entities.",
+                "primary key": [
+                    "uid"
+                ],
+                "indexes": [],
+                "foreign keys": [],
+                "fields": {
+                    "uid": {
+                        "type": "serial",
+                        "unsigned": true,
+                        "size": "normal",
+                        "not null": true
+                    },
+                    "uuid": {
+                        "type": "varchar_ascii",
+                        "length": 128,
+                        "binary": false,
+                        "not null": true
+                    },
+                    "langcode": {
+                        "type": "varchar_ascii",
+                        "length": 12,
+                        "not null": true
+                    }
+                },
+                "unique keys": {
+                    "user_field__uuid__value": [
+                        "uuid"
+                    ]
+                }
+            },
+            "users_field_data": {
+                "description": "The data table for user entities.",
+                "primary key": [
+                    "uid",
+                    "langcode"
+                ],
+                "indexes": {
+                    "user__id__default_langcode__langcode": [
+                        "uid",
+                        "default_langcode",
+                        "langcode"
+                    ],
+                    "user_field__mail": [
+                        "mail"
+                    ],
+                    "user_field__created": [
+                        "created"
+                    ],
+                    "user_field__access": [
+                        "access"
+                    ]
+                },
+                "foreign keys": {
+                    "user": {
+                        "table": "users",
+                        "columns": {
+                            "uid": "uid"
+                        }
+                    }
+                },
+                "fields": {
+                    "uid": {
+                        "type": "int",
+                        "unsigned": true,
+                        "size": "normal",
+                        "not null": true
+                    },
+                    "langcode": {
+                        "type": "varchar_ascii",
+                        "length": 12,
+                        "not null": true
+                    },
+                    "preferred_langcode": {
+                        "type": "varchar_ascii",
+                        "length": 12,
+                        "not null": false
+                    },
+                    "preferred_admin_langcode": {
+                        "type": "varchar_ascii",
+                        "length": 12,
+                        "not null": false
+                    },
+                    "name": {
+                        "type": "varchar",
+                        "length": 60,
+                        "binary": false,
+                        "not null": true
+                    },
+                    "pass": {
+                        "type": "varchar",
+                        "length": 255,
+                        "binary": false,
+                        "not null": false
+                    },
+                    "mail": {
+                        "type": "varchar",
+                        "length": 254,
+                        "not null": false
+                    },
+                    "timezone": {
+                        "type": "varchar",
+                        "length": 32,
+                        "binary": false,
+                        "not null": false
+                    },
+                    "status": {
+                        "type": "int",
+                        "size": "tiny",
+                        "not null": false
+                    },
+                    "created": {
+                        "type": "int",
+                        "not null": true
+                    },
+                    "changed": {
+                        "type": "int",
+                        "not null": false
+                    },
+                    "access": {
+                        "type": "int",
+                        "not null": true
+                    },
+                    "login": {
+                        "type": "int",
+                        "not null": false
+                    },
+                    "init": {
+                        "type": "varchar",
+                        "length": 254,
+                        "not null": false
+                    },
+                    "default_langcode": {
+                        "type": "int",
+                        "size": "tiny",
+                        "not null": true
+                    }
+                },
+                "unique keys": {
+                    "user__name": [
+                        "name",
+                        "langcode"
+                    ]
+                }
+            },
+            "user__roles": {
+                "description": "Data storage for user field roles.",
+                "fields": {
+                    "bundle": {
+                        "type": "varchar_ascii",
+                        "length": 128,
+                        "not null": true,
+                        "default": "",
+                        "description": "The field instance bundle to which this row belongs, used when deleting a field instance"
+                    },
+                    "deleted": {
+                        "type": "int",
+                        "size": "tiny",
+                        "not null": true,
+                        "default": 0,
+                        "description": "A boolean indicating whether this data item has been deleted"
+                    },
+                    "entity_id": {
+                        "type": "int",
+                        "unsigned": true,
+                        "not null": true,
+                        "description": "The entity id this data is attached to"
+                    },
+                    "revision_id": {
+                        "type": "int",
+                        "unsigned": true,
+                        "not null": true,
+                        "description": "The entity revision id this data is attached to, which for an unversioned entity type is the same as the entity id"
+                    },
+                    "langcode": {
+                        "type": "varchar_ascii",
+                        "length": 32,
+                        "not null": true,
+                        "default": "",
+                        "description": "The language code for this data item."
+                    },
+                    "delta": {
+                        "type": "int",
+                        "unsigned": true,
+                        "not null": true,
+                        "description": "The sequence number for this data item, used for multi-value fields"
+                    },
+                    "roles_target_id": {
+                        "description": "The ID of the target entity.",
+                        "type": "varchar_ascii",
+                        "length": 255,
+                        "not null": true
+                    }
+                },
+                "primary key": [
+                    "entity_id",
+                    "deleted",
+                    "delta",
+                    "langcode"
+                ],
+                "indexes": {
+                    "bundle": [
+                        "bundle"
+                    ],
+                    "revision_id": [
+                        "revision_id"
+                    ],
+                    "roles_target_id": [
+                        "roles_target_id"
+                    ]
+                }
+            }
+        },
+        "path_alias": {
+            "path_alias": {
+                "description": "The base table for path_alias entities.",
+                "primary key": [
+                    "id"
+                ],
+                "indexes": {
+                    "path_alias__alias_langcode_id_status": [
+                        "alias",
+                        "langcode",
+                        "id",
+                        "status"
+                    ],
+                    "path_alias__path_langcode_id_status": [
+                        "path",
+                        "langcode",
+                        "id",
+                        "status"
+                    ]
+                },
+                "foreign keys": {
+                    "path_alias__revision": {
+                        "table": "path_alias_revision",
+                        "columns": {
+                            "revision_id": "revision_id"
+                        }
+                    }
+                },
+                "unique keys": {
+                    "path_alias__revision_id": [
+                        "revision_id"
+                    ],
+                    "path_alias_field__uuid__value": [
+                        "uuid"
+                    ]
+                },
+                "fields": {
+                    "id": {
+                        "type": "serial",
+                        "unsigned": true,
+                        "size": "normal",
+                        "not null": true
+                    },
+                    "revision_id": {
+                        "type": "int",
+                        "unsigned": true,
+                        "size": "normal",
+                        "not null": false
+                    },
+                    "uuid": {
+                        "type": "varchar_ascii",
+                        "length": 128,
+                        "binary": false,
+                        "not null": true
+                    },
+                    "langcode": {
+                        "type": "varchar_ascii",
+                        "length": 12,
+                        "not null": true
+                    },
+                    "path": {
+                        "type": "varchar",
+                        "length": 255,
+                        "binary": false,
+                        "not null": false
+                    },
+                    "alias": {
+                        "type": "varchar",
+                        "length": 255,
+                        "binary": false,
+                        "not null": false
+                    },
+                    "status": {
+                        "type": "int",
+                        "size": "tiny",
+                        "not null": true
+                    }
+                }
+            },
+            "path_alias_revision": {
+                "description": "The revision table for path_alias entities.",
+                "primary key": [
+                    "revision_id"
+                ],
+                "indexes": {
+                    "path_alias__id": [
+                        "id"
+                    ],
+                    "path_alias_revision__alias_langcode_id_status": [
+                        "alias",
+                        "langcode",
+                        "id",
+                        "status"
+                    ],
+                    "path_alias_revision__path_langcode_id_status": [
+                        "path",
+                        "langcode",
+                        "id",
+                        "status"
+                    ]
+                },
+                "foreign keys": {
+                    "path_alias__revisioned": {
+                        "table": "path_alias",
+                        "columns": {
+                            "id": "id"
+                        }
+                    }
+                },
+                "fields": {
+                    "id": {
+                        "type": "int",
+                        "unsigned": true,
+                        "size": "normal",
+                        "not null": true
+                    },
+                    "revision_id": {
+                        "type": "serial",
+                        "unsigned": true,
+                        "size": "normal",
+                        "not null": true
+                    },
+                    "langcode": {
+                        "type": "varchar_ascii",
+                        "length": 12,
+                        "not null": true
+                    },
+                    "path": {
+                        "type": "varchar",
+                        "length": 255,
+                        "binary": false,
+                        "not null": false
+                    },
+                    "alias": {
+                        "type": "varchar",
+                        "length": 255,
+                        "binary": false,
+                        "not null": false
+                    },
+                    "status": {
+                        "type": "int",
+                        "size": "tiny",
+                        "not null": true
+                    },
+                    "revision_default": {
+                        "type": "int",
+                        "size": "tiny",
+                        "not null": false
+                    }
+                },
+                "unique keys": []
+            }
+        }
+    }
+}

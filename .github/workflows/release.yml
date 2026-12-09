@@ -1,0 +1,268 @@
+# Release (docs/guides/release.md).
+#
+# Runs on a pushed tag v<version> (made by a person after scripts/release.sh) or by hand for an
+# existing tag. It builds the Linux release binaries (x86_64 and aarch64, glibc 2.35 baseline),
+# the container image (OCI archive, both architectures), SHA256SUMS and the Rupal release feed
+# entry, and creates a DRAFT GitHub release. It never bundles or downloads Drupal core. It publishes nothing: a person publishes the draft,
+# and the image is pushed to a registry only when the repository variable RUPAL_PUBLISH_IMAGE is
+# "true" (set it only, the license).
+#
+# Disk: the build jobs compile one binary in the `dist` profile (no debug
+# info, no tests: the tag's commit ran the CI workflow); the image job compiles nothing.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "An existing tag v<version>"
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ inputs.tag || github.ref_name }}
+  cancel-in-progress: false
+
+env:
+  CARGO_TERM_COLOR: always
+  CARGO_INCREMENTAL: "0"
+  TAG: ${{ inputs.tag || github.ref_name }}
+  RUST_TOOLCHAIN: "1.97.0"
+
+jobs:
+  verify:
+    runs-on: ubuntu-22.04
+    outputs:
+      version: ${{ steps.v.outputs.version }}
+      drupal_core: ${{ steps.v.outputs.drupal_core }}
+      date: ${{ steps.v.outputs.date }}
+      prerelease: ${{ steps.v.outputs.prerelease }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.TAG }}
+      - id: v
+        run: |
+          set -euo pipefail
+          version="${TAG#v}"
+          re='^(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)(-(alpha|beta|rc)[1-9][0-9]*)?$'
+          [[ "$TAG" == v* && "$version" =~ $re ]] || { echo "::error::$TAG is not v<release version>"; exit 1; }
+          # The first `version = ` and `drupal-core = ` lines of their sections (no tomllib on 22.04).
+          ws=$(awk '/^\[workspace.package\]/{s=1;next} /^\[/{s=0} s && /^version = /{gsub(/"/,"",$3); print $3; exit}' Cargo.toml)
+          core=$(awk '/^\[workspace.metadata.rupal\]/{s=1;next} /^\[/{s=0} s && /^drupal-core = /{gsub(/"/,"",$3); print $3; exit}' Cargo.toml)
+          [ "$ws" = "$version" ] || { echo "::error::Cargo.toml has version $ws, the tag says $version"; exit 1; }
+          [ -n "$core" ] || { echo "::error::no workspace.metadata.rupal.drupal-core"; exit 1; }
+          grep -q "^## \[$version\] - " CHANGELOG.md || { echo "::error::CHANGELOG.md has no section [$version]"; exit 1; }
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          echo "drupal_core=$core" >> "$GITHUB_OUTPUT"
+          echo "date=$(git log -1 --format=%ct)" >> "$GITHUB_OUTPUT"
+          case "$version" in *-*) echo "prerelease=true" ;; *) echo "prerelease=false" ;; esac >> "$GITHUB_OUTPUT"
+
+  build:
+    needs: verify
+    runs-on: ubuntu-22.04
+    timeout-minutes: 150
+    strategy:
+      fail-fast: true
+      matrix:
+        include:
+          - target: x86_64-unknown-linux-gnu
+            arch: amd64
+          # Cross-compiled on x86_64: the same glibc 2.35 baseline, no arm runner needed.
+          - target: aarch64-unknown-linux-gnu
+            arch: arm64
+    env:
+      VERSION: ${{ needs.verify.outputs.version }}
+      CARGO_TARGET_AARCH64_UNKNOWN_LINUX_GNU_LINKER: aarch64-linux-gnu-gcc
+      CC_aarch64_unknown_linux_gnu: aarch64-linux-gnu-gcc
+      CXX_aarch64_unknown_linux_gnu: aarch64-linux-gnu-g++
+      AR_aarch64_unknown_linux_gnu: aarch64-linux-gnu-ar
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.TAG }}
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: ${{ env.RUST_TOOLCHAIN }}
+          targets: ${{ matrix.target }}
+      - if: matrix.arch == 'arm64'
+        run: sudo apt-get update -q && sudo apt-get install -y -q gcc-aarch64-linux-gnu g++-aarch64-linux-gnu qemu-user
+      - run: cargo build --locked --profile dist --target ${{ matrix.target }} -p rupal-cli --bin rupal
+      - name: Smoke test and glibc baseline
+        run: |
+          set -euo pipefail
+          bin=target/${{ matrix.target }}/dist/rupal
+          objdump=objdump
+          if [ "${{ matrix.arch }}" = arm64 ]; then
+            run=(qemu-aarch64 -L /usr/aarch64-linux-gnu "$bin"); objdump=aarch64-linux-gnu-objdump
+          else
+            run=("$bin")
+          fi
+          got=$("${run[@]}" --version)
+          want="rupal $VERSION (Drupal core ${{ needs.verify.outputs.drupal_core }})"
+          [ "$got" = "$want" ] || { echo "::error::--version printed '$got', expected '$want'"; exit 1; }
+          echo "$got"
+          # The newest glibc symbol version the binary needs (baseline: 2.35).
+          newest=$("$objdump" -T "$bin" | grep -o 'GLIBC_[0-9.]*' | sort -uV | tail -1)
+          echo "needs $newest"
+          [ "$(printf '%s\n' "$newest" GLIBC_2.35 | sort -V | tail -1)" = GLIBC_2.35 ] \
+            || { echo "::error::the binary needs $newest, newer than the 2.35 baseline"; exit 1; }
+      - name: Package
+        run: |
+          set -euo pipefail
+          scripts/release-package.sh target/${{ matrix.target }}/dist/rupal "$VERSION" \
+            ${{ matrix.target }} out ${{ needs.verify.outputs.date }}
+          mkdir -p out/image/linux-${{ matrix.arch }}
+          cp target/${{ matrix.target }}/dist/rupal out/image/linux-${{ matrix.arch }}/rupal
+      # The feed tool runs in the release job (x86_64 runner).
+      - if: matrix.arch == 'amd64'
+        run: |
+          cargo build --locked --profile dist -p rupal-module-update --example release_feed
+          mkdir -p tool && cp target/dist/examples/release_feed tool/
+      - if: matrix.arch == 'amd64'
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-feed-tool
+          path: tool/release_feed
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bin-${{ matrix.arch }}
+          path: out/
+          retention-days: 7
+      - if: failure()
+        run: df -h / && du -sh target 2>/dev/null || true
+
+  image:
+    needs: [verify, build]
+    runs-on: ubuntu-22.04
+    timeout-minutes: 60
+    permissions:
+      contents: read
+      packages: write
+    env:
+      VERSION: ${{ needs.verify.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.TAG }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: bin-*
+          path: out
+          merge-multiple: true
+      # Artifacts do not keep the file mode.
+      - run: chmod 0755 out/image/linux-*/rupal && ls -l out/image/*
+      - uses: docker/setup-buildx-action@v3
+      - name: Image for both architectures (OCI archive)
+        run: |
+          set -euo pipefail
+          docker buildx build -f docker/Dockerfile \
+            --platform linux/amd64,linux/arm64 \
+            --build-arg BIN_STAGE=bin-prebuilt \
+            --build-context dist=out/image \
+            --label "org.opencontainers.image.version=$VERSION" \
+            --label "org.opencontainers.image.revision=$GITHUB_SHA" \
+            --output "type=oci,dest=rupal-image-$VERSION.oci.tar" .
+          gzip -n -9 "rupal-image-$VERSION.oci.tar"
+      - name: Smoke test of the amd64 image
+        run: |
+          set -euo pipefail
+          docker buildx build -f docker/Dockerfile --platform linux/amd64 \
+            --build-arg BIN_STAGE=bin-prebuilt \
+            --build-context dist=out/image \
+            --load -t "rupal:$VERSION" .
+          # --version, non-root, no Drupal files in the image, then minimal and standard installed
+          # into SQLite and served without any Drupal file: login, admin pages, an article
+          # saved through /node/add/article and viewed, /core/misc/drupal.js 404.
+          scripts/release-image-smoke.sh "rupal:$VERSION" \
+            "rupal $VERSION (Drupal core ${{ needs.verify.outputs.drupal_core }})"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: image
+          path: rupal-image-${{ env.VERSION }}.oci.tar.gz
+          retention-days: 7
+      # Off (license) is accepted: set the repository variable RUPAL_PUBLISH_IMAGE=true.
+      - if: vars.RUPAL_PUBLISH_IMAGE == 'true'
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ github.token }}
+      - if: vars.RUPAL_PUBLISH_IMAGE == 'true'
+        run: |
+          set -euo pipefail
+          image="ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/rupal:$VERSION"
+          docker buildx build -f docker/Dockerfile \
+            --platform linux/amd64,linux/arm64 \
+            --build-arg BIN_STAGE=bin-prebuilt \
+            --build-context dist=out/image \
+            --label "org.opencontainers.image.version=$VERSION" \
+            --label "org.opencontainers.image.revision=$GITHUB_SHA" \
+            --push -t "$image" .
+
+  release:
+    needs: [verify, build, image]
+    runs-on: ubuntu-22.04
+    permissions:
+      contents: write
+    env:
+      VERSION: ${{ needs.verify.outputs.version }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.TAG }}
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+      - name: Checksums and the release feed entry
+        run: |
+          set -euo pipefail
+          mkdir -p assets
+          cp artifacts/bin-*/rupal-*.tar.gz artifacts/image/*.oci.tar.gz assets/
+          (cd assets && sha256sum -- * > SHA256SUMS && sha256sum -c --quiet SHA256SUMS)
+          chmod 0755 artifacts/release-feed-tool/release_feed
+          repo="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY"
+          files=()
+          for t in x86_64-unknown-linux-gnu aarch64-unknown-linux-gnu; do
+            f="rupal-$VERSION-$t.tar.gz"
+            files+=(--file "$repo/releases/download/$TAG/$f=assets/$f")
+          done
+          artifacts/release-feed-tool/release_feed entry \
+            --version "$VERSION" --date "${{ needs.verify.outputs.date }}" \
+            --release-link "$repo/releases/tag/$TAG" --link "$repo" \
+            "${files[@]}" --out-dir assets
+          cat assets/SHA256SUMS
+      - name: Release notes
+        run: |
+          set -euo pipefail
+          awk -v v="$VERSION" '
+            $0 ~ "^## \\[" v "\\] - " {s=1; next}
+            s && /^## \[/ {exit}
+            s {print}' CHANGELOG.md > notes.md
+          {
+            echo
+            echo "Drupal core: ${{ needs.verify.outputs.drupal_core }}. Binaries: Linux x86_64 and aarch64 (glibc 2.35 or newer)."
+            echo "Container image: \`rupal-image-$VERSION.oci.tar.gz\` (OCI archive, linux/amd64 and linux/arm64)."
+            echo
+            echo "SHA-256:"
+            echo '```'
+            cat assets/SHA256SUMS
+            echo '```'
+            if [ ! -f LICENSE ]; then
+              echo
+              echo "**Draft only: decision (license) is open. Do not publish this release.**"
+            fi
+          } >> notes.md
+      - name: Draft release
+        run: |
+          set -euo pipefail
+          pre=()
+          [ "${{ needs.verify.outputs.prerelease }}" = true ] && pre=(--prerelease)
+          gh release create "$TAG" --draft --verify-tag "${pre[@]}" \
+            --title "Rupal $VERSION" --notes-file notes.md assets/*

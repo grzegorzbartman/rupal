@@ -1,0 +1,44 @@
+[
+    {
+        "level": "1",
+        "source_ids": "a1",
+        "destination_ids": "1",
+        "message": "'promote' value is '0'"
+    },
+    {
+        "level": "1",
+        "source_ids": "a2",
+        "destination_ids": "2",
+        "message": "'promote' value is '0'"
+    },
+    {
+        "level": "4",
+        "source_ids": "a3",
+        "destination_ids": "",
+        "message": "rmt_articles:title: Article without a title."
+    },
+    {
+        "level": "4",
+        "source_ids": "a4",
+        "destination_ids": "",
+        "message": "rmt_articles:status: No static mapping found for ''archived'' and no default value provided for destination 'status'."
+    },
+    {
+        "level": "1",
+        "source_ids": "a5",
+        "destination_ids": "",
+        "message": "'promote' value is '0'"
+    },
+    {
+        "level": "1",
+        "source_ids": "a5",
+        "destination_ids": "",
+        "message": "rmt_articles:sticky:extract: Array index missing, extraction failed for '[\n  'other' => 1,\n]'. Consider adding a `default` key to the configuration."
+    },
+    {
+        "level": "1",
+        "source_ids": "a6",
+        "destination_ids": "3",
+        "message": "'promote' value is '0'"
+    }
+]

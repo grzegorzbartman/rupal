@@ -1,0 +1,11 @@
+{% set wrapper = attributes.addClass('r-form-item', 'r-form-item--' ~ type|clean_class, 'r-form-item--' ~ name|clean_class, 'r-form-item--disabled' if disabled, 'r-form-item--error' if errors) %}
+<div{{ wrapper }}>
+  {% if label_display in ['before', 'invisible'] %}{{ label }}{% endif %}
+  {% if prefix %}<span class="r-field-prefix">{{ prefix }}</span>{% endif %}
+  {% if description_display == 'before' and description.content %}<div{{ description.attributes.addClass('r-description') }}>{{ description.content }}</div>{% endif %}
+  {{ children }}
+  {% if suffix %}<span class="r-field-suffix">{{ suffix }}</span>{% endif %}
+  {% if label_display == 'after' %}{{ label }}{% endif %}
+  {% if errors %}<div class="r-form-item__error" role="alert">{{ errors }}</div>{% endif %}
+  {% if description_display in ['after', 'invisible'] and description.content %}<div{{ description.attributes.addClass('r-description', 'r-visually-hidden' if description_display == 'invisible') }}>{{ description.content }}</div>{% endif %}
+</div>

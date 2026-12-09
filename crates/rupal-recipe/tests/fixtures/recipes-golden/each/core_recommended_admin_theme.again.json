@@ -1,0 +1,83 @@
+{
+ "config_added": {},
+ "config_changed": {},
+ "config_removed": [],
+ "content_rows": {},
+ "key_value": {
+  "state": {
+   "config.checkpoints": {
+    "#0": {
+     "__class": "Drupal\\Core\\Config\\Checkpoint\\Checkpoint",
+     "id": "#0",
+     "label": "Backup before the 'Admin theme' recipe.",
+     "parent": null,
+     "timestamp": "<time>"
+    },
+    "#1": {
+     "__class": "Drupal\\Core\\Config\\Checkpoint\\Checkpoint",
+     "id": "#1",
+     "label": "Backup before the 'Admin theme' recipe.",
+     "parent": "#0",
+     "timestamp": "<time>"
+    }
+   }
+  }
+ },
+ "menu_tree_added": [],
+ "menu_tree_removed": [],
+ "menu_tree_rows": {},
+ "runtime_counts": {
+  "cache_bootstrap": [
+   4,
+   5
+  ],
+  "cache_config": [
+   23,
+   23
+  ],
+  "cache_container": [
+   1,
+   1
+  ],
+  "cache_default": [
+   3,
+   3
+  ],
+  "cache_discovery": [
+   10,
+   10
+  ],
+  "cache_file_parsing": [
+   2,
+   2
+  ],
+  "cache_menu": [
+   0,
+   0
+  ],
+  "cachetags": [
+   17,
+   17
+  ],
+  "menu_tree": [
+   41,
+   41
+  ],
+  "router": [
+   176,
+   176
+  ],
+  "semaphore": [
+   0,
+   0
+  ],
+  "watchdog": [
+   16,
+   16
+  ]
+ },
+ "runtime_key_value": {},
+ "tables_added": {},
+ "tables_changed": {},
+ "tables_removed": []
+}

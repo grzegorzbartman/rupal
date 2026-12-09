@@ -1,0 +1,318 @@
+{
+ "drupal": "12.0.0-rc1",
+ "modules": [
+  "announcements_feed",
+  "automated_cron",
+  "big_pipe",
+  "block",
+  "block_content",
+  "breakpoint",
+  "ckeditor5",
+  "config",
+  "contextual",
+  "datetime",
+  "dblog",
+  "dynamic_page_cache",
+  "editor",
+  "field",
+  "field_ui",
+  "file",
+  "filter",
+  "help",
+  "image",
+  "layout_builder",
+  "layout_discovery",
+  "link",
+  "menu_link_content",
+  "menu_ui",
+  "mysql",
+  "navigation",
+  "node",
+  "options",
+  "page_cache",
+  "path",
+  "path_alias",
+  "standard",
+  "system",
+  "taxonomy",
+  "text",
+  "update",
+  "user",
+  "views",
+  "views_ui",
+  "workspaces",
+  "workspaces_ui"
+ ],
+ "routes": [
+  {
+   "name": "entity.workspace.add_form",
+   "path": "/admin/config/workflow/workspaces/add",
+   "host": "",
+   "schemes": [],
+   "methods": [
+    "GET",
+    "POST"
+   ],
+   "condition": "",
+   "defaults": {
+    "_entity_form": "workspace.add",
+    "entity_type_id": "workspace",
+    "_title_callback": "Drupal\\Core\\Entity\\Controller\\EntityController::addTitle"
+   },
+   "requirements": {
+    "_entity_create_access": "workspace"
+   },
+   "options": {
+    "compiler_class": "Drupal\\Core\\Routing\\RouteCompiler",
+    "_admin_route": true,
+    "_access_checks": [
+     "access_check.entity_create"
+    ],
+    "utf8": true
+   },
+   "compiled": {
+    "fit": 31,
+    "pattern_outline": "/admin/config/workflow/workspaces/add",
+    "num_parts": 5,
+    "regex": "{^/admin/config/workflow/workspaces/add$}sDu",
+    "path_variables": [],
+    "variables": []
+   }
+  },
+  {
+   "name": "entity.workspace.canonical",
+   "path": "/admin/config/workflow/workspaces/manage/{workspace}",
+   "host": "",
+   "schemes": [],
+   "methods": [
+    "GET",
+    "POST"
+   ],
+   "condition": "",
+   "defaults": {
+    "_entity_view": "workspace.full",
+    "_title_callback": "\\Drupal\\Core\\Entity\\Controller\\EntityController::title"
+   },
+   "requirements": {
+    "_entity_access": "workspace.view"
+   },
+   "options": {
+    "compiler_class": "Drupal\\Core\\Routing\\RouteCompiler",
+    "parameters": {
+     "workspace": {
+      "type": "entity:workspace",
+      "converter": "paramconverter.entity"
+     }
+    },
+    "_admin_route": true,
+    "_access_checks": [
+     "access_check.entity"
+    ],
+    "utf8": true
+   },
+   "compiled": {
+    "fit": 62,
+    "pattern_outline": "/admin/config/workflow/workspaces/manage/%",
+    "num_parts": 6,
+    "regex": "{^/admin/config/workflow/workspaces/manage/(?P<workspace>[^/]++)$}sDu",
+    "path_variables": [
+     "workspace"
+    ],
+    "variables": [
+     "workspace"
+    ]
+   }
+  },
+  {
+   "name": "entity.workspace.delete_form",
+   "path": "/admin/config/workflow/workspaces/manage/{workspace}/delete",
+   "host": "",
+   "schemes": [],
+   "methods": [
+    "GET",
+    "POST"
+   ],
+   "condition": "",
+   "defaults": {
+    "_entity_form": "workspace.delete",
+    "_title_callback": "\\Drupal\\Core\\Entity\\Controller\\EntityController::deleteTitle"
+   },
+   "requirements": {
+    "_entity_access": "workspace.delete"
+   },
+   "options": {
+    "compiler_class": "Drupal\\Core\\Routing\\RouteCompiler",
+    "parameters": {
+     "workspace": {
+      "type": "entity:workspace",
+      "converter": "paramconverter.entity"
+     }
+    },
+    "_admin_route": true,
+    "_access_checks": [
+     "access_check.entity"
+    ],
+    "utf8": true
+   },
+   "compiled": {
+    "fit": 125,
+    "pattern_outline": "/admin/config/workflow/workspaces/manage/%/delete",
+    "num_parts": 7,
+    "regex": "{^/admin/config/workflow/workspaces/manage/(?P<workspace>[^/]++)/delete$}sDu",
+    "path_variables": [
+     "workspace"
+    ],
+    "variables": [
+     "workspace"
+    ]
+   }
+  },
+  {
+   "name": "entity.workspace.edit_form",
+   "path": "/admin/config/workflow/workspaces/manage/{workspace}/edit",
+   "host": "",
+   "schemes": [],
+   "methods": [
+    "GET",
+    "POST"
+   ],
+   "condition": "",
+   "defaults": {
+    "_entity_form": "workspace.edit",
+    "_title_callback": "\\Drupal\\Core\\Entity\\Controller\\EntityController::editTitle"
+   },
+   "requirements": {
+    "_entity_access": "workspace.update"
+   },
+   "options": {
+    "compiler_class": "Drupal\\Core\\Routing\\RouteCompiler",
+    "parameters": {
+     "workspace": {
+      "type": "entity:workspace",
+      "converter": "paramconverter.entity"
+     }
+    },
+    "_admin_route": true,
+    "_access_checks": [
+     "access_check.entity"
+    ],
+    "utf8": true
+   },
+   "compiled": {
+    "fit": 125,
+    "pattern_outline": "/admin/config/workflow/workspaces/manage/%/edit",
+    "num_parts": 7,
+    "regex": "{^/admin/config/workflow/workspaces/manage/(?P<workspace>[^/]++)/edit$}sDu",
+    "path_variables": [
+     "workspace"
+    ],
+    "variables": [
+     "workspace"
+    ]
+   }
+  },
+  {
+   "name": "entity.entity_form_display.workspace.default",
+   "path": "/admin/config/workflow/workspaces/form-display",
+   "host": "",
+   "schemes": [],
+   "methods": [],
+   "condition": "",
+   "defaults": {
+    "_entity_form": "entity_form_display.edit",
+    "_title": "Manage form display",
+    "form_mode_name": "default",
+    "entity_type_id": "workspace",
+    "bundle": "workspace"
+   },
+   "requirements": {
+    "_field_ui_form_mode_access": "administer workspace form display"
+   },
+   "options": {
+    "compiler_class": "Drupal\\Core\\Routing\\RouteCompiler",
+    "utf8": true,
+    "_field_ui": true,
+    "_admin_route": true,
+    "_access_checks": [
+     "access_check.field_ui.form_mode"
+    ]
+   },
+   "compiled": {
+    "fit": 31,
+    "pattern_outline": "/admin/config/workflow/workspaces/form-display",
+    "num_parts": 5,
+    "regex": "{^/admin/config/workflow/workspaces/form\\-display$}sDu",
+    "path_variables": [],
+    "variables": []
+   }
+  },
+  {
+   "name": "entity.entity_view_display_overview.workspace",
+   "path": "/admin/config/workflow/workspaces/display",
+   "host": "",
+   "schemes": [],
+   "methods": [],
+   "condition": "",
+   "defaults": {
+    "_controller": "\\Drupal\\field_ui\\Controller\\EntityViewDisplayOverviewController::overview",
+    "_title": "Manage display",
+    "entity_type_id": "workspace",
+    "bundle": "workspace"
+   },
+   "requirements": {
+    "_field_ui_view_mode_access": "administer workspace display"
+   },
+   "options": {
+    "compiler_class": "Drupal\\Core\\Routing\\RouteCompiler",
+    "utf8": true,
+    "_field_ui": true,
+    "_admin_route": true,
+    "_access_checks": [
+     "access_check.field_ui.view_mode"
+    ]
+   },
+   "compiled": {
+    "fit": 31,
+    "pattern_outline": "/admin/config/workflow/workspaces/display",
+    "num_parts": 5,
+    "regex": "{^/admin/config/workflow/workspaces/display$}sDu",
+    "path_variables": [],
+    "variables": []
+   }
+  },
+  {
+   "name": "entity.workspace.field_ui_fields",
+   "path": "/admin/config/workflow/workspaces/fields",
+   "host": "",
+   "schemes": [],
+   "methods": [],
+   "condition": "",
+   "defaults": {
+    "_controller": "\\Drupal\\field_ui\\Controller\\FieldConfigListController::listing",
+    "_title": "Manage fields",
+    "entity_type_id": "workspace",
+    "bundle": "workspace"
+   },
+   "requirements": {
+    "_permission": "administer workspace fields"
+   },
+   "options": {
+    "compiler_class": "Drupal\\Core\\Routing\\RouteCompiler",
+    "utf8": true,
+    "_field_ui": true,
+    "_admin_route": true,
+    "_access_checks": [
+     "access_check.permission"
+    ]
+   },
+   "compiled": {
+    "fit": 31,
+    "pattern_outline": "/admin/config/workflow/workspaces/fields",
+    "num_parts": 5,
+    "regex": "{^/admin/config/workflow/workspaces/fields$}sDu",
+    "path_variables": [],
+    "variables": []
+   }
+  }
+ ]
+}

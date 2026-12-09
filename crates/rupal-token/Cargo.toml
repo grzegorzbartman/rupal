@@ -1,0 +1,28 @@
+[package]
+name = "rupal-token"
+description = "Rupal Token service (Drupal\\Core\\Utility\\Token): scan, replace, replacePlain, hook_tokens/hook_token_info as typed hooks, bubbled cacheability, the date formatter the core tokens use."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+jiff = { version = "1.1", default-features = false, features = ["std", "tz-fat", "tzdb-bundle-always", "perf-inline"] }
+rupal-cache = { path = "../rupal-cache" }
+rupal-component.workspace = true
+rupal-hook = { path = "../rupal-hook" }
+rupal-php-compat = { path = "../rupal-php-compat" }
+rupal-string-translation = { path = "../rupal-string-translation" }
+rupal-routing = { path = "../rupal-routing" }
+thiserror.workspace = true
+
+[dev-dependencies]
+rupal-module-node = { path = "../../modules/node" }
+rupal-module-system = { path = "../../modules/system" }
+rupal-module-user = { path = "../../modules/user" }
+serde_json = { workspace = true, features = ["preserve_order"] }

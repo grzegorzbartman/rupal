@@ -1,0 +1,159 @@
+{
+ "comment": "Load/save parity (Phase 3 exit criterion): for each core content entity type, load the PHP-created entity of content.php by UUID (content_moderation_state: the UUID of its moderated node; saved through it like ContentModerationState::save()) and save it unchanged, then with one change. load_save.php runs it with PHP, tests/live_load_save.rs with Rust.",
+ "ops": [
+  {
+   "entity_type": "node",
+   "uuid": "00000000-0000-4000-8000-000000000003",
+   "time": 1796300000,
+   "values": {}
+  },
+  {
+   "entity_type": "node",
+   "uuid": "00000000-0000-4000-8000-000000000003",
+   "time": 1796300100,
+   "values": {
+    "title": "LS article 2"
+   }
+  },
+  {
+   "entity_type": "user",
+   "uuid": "00000000-0000-4000-8000-000000000002",
+   "time": 1796300200,
+   "values": {}
+  },
+  {
+   "entity_type": "user",
+   "uuid": "00000000-0000-4000-8000-000000000002",
+   "time": 1796300300,
+   "values": {
+    "name": "ls-user-2"
+   }
+  },
+  {
+   "entity_type": "taxonomy_term",
+   "uuid": "00000000-0000-4000-8000-000000000001",
+   "time": 1796300400,
+   "values": {}
+  },
+  {
+   "entity_type": "taxonomy_term",
+   "uuid": "00000000-0000-4000-8000-000000000001",
+   "time": 1796300500,
+   "values": {
+    "name": "LS term 2"
+   }
+  },
+  {
+   "entity_type": "comment",
+   "uuid": "00000000-0000-4000-8000-000000000005",
+   "time": 1796300600,
+   "values": {}
+  },
+  {
+   "entity_type": "comment",
+   "uuid": "00000000-0000-4000-8000-000000000005",
+   "time": 1796300700,
+   "values": {
+    "subject": "LS comment 2"
+   }
+  },
+  {
+   "entity_type": "file",
+   "uuid": "00000000-0000-4000-8000-000000000006",
+   "time": 1796300800,
+   "values": {}
+  },
+  {
+   "entity_type": "file",
+   "uuid": "00000000-0000-4000-8000-000000000006",
+   "time": 1796300900,
+   "values": {
+    "filename": "ls-doc-2.txt"
+   }
+  },
+  {
+   "entity_type": "media",
+   "uuid": "00000000-0000-4000-8000-000000000007",
+   "time": 1796301000,
+   "values": {}
+  },
+  {
+   "entity_type": "media",
+   "uuid": "00000000-0000-4000-8000-000000000007",
+   "time": 1796301100,
+   "values": {
+    "name": "LS media 2"
+   }
+  },
+  {
+   "entity_type": "block_content",
+   "uuid": "00000000-0000-4000-8000-000000000008",
+   "time": 1796301200,
+   "values": {}
+  },
+  {
+   "entity_type": "block_content",
+   "uuid": "00000000-0000-4000-8000-000000000008",
+   "time": 1796301300,
+   "values": {
+    "info": "LS block 2"
+   }
+  },
+  {
+   "entity_type": "menu_link_content",
+   "uuid": "00000000-0000-4000-8000-000000000009",
+   "time": 1796301400,
+   "values": {}
+  },
+  {
+   "entity_type": "menu_link_content",
+   "uuid": "00000000-0000-4000-8000-000000000009",
+   "time": 1796301500,
+   "values": {
+    "title": "LS link 2"
+   }
+  },
+  {
+   "entity_type": "path_alias",
+   "uuid": "00000000-0000-4000-8000-000000000010",
+   "time": 1796301600,
+   "values": {}
+  },
+  {
+   "entity_type": "path_alias",
+   "uuid": "00000000-0000-4000-8000-000000000010",
+   "time": 1796301700,
+   "values": {
+    "alias": "/ls-article-2"
+   }
+  },
+  {
+   "entity_type": "content_moderation_state",
+   "uuid": "00000000-0000-4000-8000-000000000004",
+   "time": 1796301800,
+   "values": {}
+  },
+  {
+   "entity_type": "content_moderation_state",
+   "uuid": "00000000-0000-4000-8000-000000000004",
+   "time": 1796301900,
+   "values": {
+    "moderation_state": "published"
+   }
+  },
+  {
+   "entity_type": "workspace",
+   "uuid": "00000000-0000-4000-8000-000000000011",
+   "time": 1796302000,
+   "values": {}
+  },
+  {
+   "entity_type": "workspace",
+   "uuid": "00000000-0000-4000-8000-000000000011",
+   "time": 1796302100,
+   "values": {
+    "label": "LS Stage 2"
+   }
+  }
+ ]
+}

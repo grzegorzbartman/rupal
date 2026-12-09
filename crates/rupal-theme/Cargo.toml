@@ -1,0 +1,57 @@
+[package]
+name = "rupal-theme"
+description = "Rupal theme system: theme registry, template discovery, suggestions, preprocess, theme negotiation, and the ThemeManager of rupal-render on rupal-twig."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[features]
+# The legacy Drupal-theme path: Twig files, SDC templates and
+# icon files of a Drupal root.
+drupal-themes = ["rupal-twig/drupal-themes", "rupal-extension/drupal-themes"]
+
+[dependencies]
+rupal-extension = { path = "../rupal-extension" }
+async-trait = "0.1"
+inventory = "0.3"
+rupal-component.workspace = true
+rupal-php-compat = { path = "../rupal-php-compat" }
+rupal-render = { path = "../rupal-render" }
+# The request's task-local values on template threads (`thread_scope`).
+rupal-kernel = { path = "../rupal-kernel" }
+rupal-routing = { path = "../rupal-routing" }
+rupal-twig = { path = "../rupal-twig" }
+# Rupal's own Jinja2 templates of Rupal themes.
+rupal-template = { path = "../rupal-template" }
+rupal-string-translation = { path = "../rupal-string-translation" }
+# PHP `strip_tags()` (`LinkGenerator::generate()` on a title attribute).
+rupal-token = { path = "../rupal-token" }
+# `*.component.yml` and `*.icons.yml`.
+rupal-yaml = { path = "../rupal-yaml" }
+indexmap = "2"
+serde_json = { workspace = true, features = ["preserve_order"] }
+thiserror.workspace = true
+# Channels between template threads and the async renderer, the thread limit
+# semaphore, and the task-local template thread of a render (`rt`).
+tokio = { version = "1", features = ["rt", "sync"] }
+
+[dev-dependencies]
+rupal-test-support = { path = "../rupal-test-support" }
+# The registry golden builds from the hook_theme() registrations of the module
+# crates (a dev-dependency cycle: only integration tests link them).
+rupal-module-block = { path = "../../modules/block" }
+rupal-module-filter = { path = "../../modules/filter" }
+rupal-module-image = { path = "../../modules/image" }
+rupal-module-layout-discovery = { path = "../../modules/layout_discovery" }
+rupal-module-link = { path = "../../modules/link" }
+rupal-module-node = { path = "../../modules/node" }
+rupal-module-system = { path = "../../modules/system" }
+rupal-module-user = { path = "../../modules/user" }
+rupal-cache = { path = "../rupal-cache", default-features = false }
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "time"] }

@@ -1,0 +1,20 @@
+[package]
+name = "rupal-template"
+description = "Rupal's own templates and themes: plain Jinja2 templates on MiniJinja, theme definitions, template lookup with overrides, theme assets."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+rupal-php-compat = { path = "../rupal-php-compat" }
+# The built-in themes (data crates: templates, CSS, JS, regions, blocks).
+rupal-theme-rupal-base = { path = "../../themes/rupal_base" }
+rupal-theme-rupal-admin = { path = "../../themes/rupal_admin" }
+rupal-theme-rupal-front = { path = "../../themes/rupal_front" }
+rupal-theme-rupal-demo = { path = "../../themes/rupal_demo" }

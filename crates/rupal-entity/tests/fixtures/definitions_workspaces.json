@@ -1,0 +1,1302 @@
+{
+ "entity_types": [
+  {
+   "id": "workspace",
+   "provider": "workspaces",
+   "label": "Workspace",
+   "entity_keys": {
+    "id": "id",
+    "revision": "revision_id",
+    "uuid": "uuid",
+    "label": "label",
+    "uid": "uid",
+    "owner": "uid",
+    "bundle": "",
+    "langcode": "",
+    "default_langcode": "default_langcode",
+    "revision_translation_affected": "revision_translation_affected"
+   },
+   "revision_metadata_keys": {
+    "revision_default": "revision_default"
+   },
+   "base_table": "workspace",
+   "data_table": "workspace_field_data",
+   "revision_table": "workspace_revision",
+   "revision_data_table": "workspace_field_revision",
+   "translatable": false,
+   "revisionable": true,
+   "bundle_entity_type": null,
+   "admin_permission": "administer workspaces",
+   "constraints": {
+    "EntityChanged": null,
+    "EntityUntranslatableFields": null
+   },
+   "base_fields": [
+    {
+     "name": "id",
+     "type": "string",
+     "label": "Workspace ID",
+     "description": "The workspace ID.",
+     "provider": "workspaces",
+     "cardinality": 1,
+     "required": true,
+     "translatable": false,
+     "revisionable": false,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "max_length": 128,
+      "is_ascii": false,
+      "case_sensitive": false
+     },
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": {
+      "UniqueField": null,
+      "DeletedWorkspace": null,
+      "NotNull": []
+     },
+     "item_constraints": {
+      "ComplexData": {
+       "properties": {
+        "value": {
+         "Regex": {
+          "pattern": "/^[a-z0-9_]+$/"
+         }
+        }
+       }
+      }
+     },
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "string",
+       "label": "Text value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": {
+        "case_sensitive": false
+       }
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "varchar",
+       "length": 128,
+       "binary": false
+      }
+     }
+    },
+    {
+     "name": "uuid",
+     "type": "uuid",
+     "label": "UUID",
+     "description": null,
+     "provider": "workspaces",
+     "cardinality": 1,
+     "required": false,
+     "translatable": false,
+     "revisionable": false,
+     "read_only": true,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "max_length": 128,
+      "is_ascii": true,
+      "case_sensitive": false
+     },
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": {
+      "ComplexData": {
+       "properties": {
+        "value": {
+         "Uuid": []
+        }
+       }
+      }
+     },
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "string",
+       "label": "Text value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": {
+        "case_sensitive": false
+       }
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "varchar_ascii",
+       "length": 128,
+       "binary": false
+      }
+     }
+    },
+    {
+     "name": "revision_id",
+     "type": "integer",
+     "label": "Revision ID",
+     "description": null,
+     "provider": "workspaces",
+     "cardinality": 1,
+     "required": false,
+     "translatable": false,
+     "revisionable": false,
+     "read_only": true,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "unsigned": true,
+      "size": "normal",
+      "min": "",
+      "max": "",
+      "prefix": "",
+      "suffix": ""
+     },
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": [],
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "integer",
+       "label": "Integer value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "int",
+       "unsigned": true,
+       "size": "normal"
+      }
+     }
+    },
+    {
+     "name": "uid",
+     "type": "entity_reference",
+     "label": "Owner",
+     "description": "The workspace owner.",
+     "provider": "workspaces",
+     "cardinality": 1,
+     "required": false,
+     "translatable": false,
+     "revisionable": false,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "target_type": "user",
+      "handler": "default",
+      "handler_settings": []
+     },
+     "default_value": [],
+     "default_value_callback": "Drupal\\workspaces\\Entity\\Workspace::getDefaultEntityOwner",
+     "constraints": [],
+     "item_constraints": {
+      "EntityReferenceSupportedNewEntities": [],
+      "AllowedValues": []
+     },
+     "main_property": "target_id",
+     "properties": [
+      {
+       "name": "target_id",
+       "type": "integer",
+       "label": "User ID",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": {
+        "unsigned": true
+       }
+      },
+      {
+       "name": "entity",
+       "type": "entity_reference",
+       "label": "User",
+       "required": false,
+       "computed": true,
+       "read_only": false,
+       "internal": true,
+       "constraints": {
+        "EntityType": {
+         "type": "user"
+        }
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "target_id": {
+       "description": "The ID of the target entity.",
+       "type": "int",
+       "unsigned": true
+      }
+     }
+    },
+    {
+     "name": "label",
+     "type": "string",
+     "label": "Workspace name",
+     "description": "The workspace name.",
+     "provider": "workspaces",
+     "cardinality": 1,
+     "required": true,
+     "translatable": false,
+     "revisionable": true,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "max_length": 128,
+      "is_ascii": false,
+      "case_sensitive": false
+     },
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": {
+      "NotNull": []
+     },
+     "item_constraints": [],
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "string",
+       "label": "Text value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": {
+        "case_sensitive": false
+       }
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "varchar",
+       "length": 128,
+       "binary": false
+      }
+     }
+    },
+    {
+     "name": "parent",
+     "type": "entity_reference",
+     "label": "Parent",
+     "description": "The parent workspace.",
+     "provider": "workspaces",
+     "cardinality": 1,
+     "required": false,
+     "translatable": false,
+     "revisionable": false,
+     "read_only": true,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "target_type": "workspace",
+      "handler": "default",
+      "handler_settings": []
+     },
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": {
+      "EntityReferenceSupportedNewEntities": [],
+      "AllowedValues": []
+     },
+     "main_property": "target_id",
+     "properties": [
+      {
+       "name": "target_id",
+       "type": "string",
+       "label": "Workspace ID",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": []
+       },
+       "settings": []
+      },
+      {
+       "name": "entity",
+       "type": "entity_reference",
+       "label": "Workspace",
+       "required": false,
+       "computed": true,
+       "read_only": false,
+       "internal": true,
+       "constraints": {
+        "EntityType": {
+         "type": "workspace"
+        }
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "target_id": {
+       "description": "The ID of the target entity.",
+       "type": "varchar_ascii",
+       "length": 255
+      }
+     }
+    },
+    {
+     "name": "provider",
+     "type": "string",
+     "label": "Provider",
+     "description": "The workspace provider.",
+     "provider": "workspaces",
+     "cardinality": 1,
+     "required": true,
+     "translatable": false,
+     "revisionable": false,
+     "read_only": true,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "max_length": 128,
+      "is_ascii": false,
+      "case_sensitive": false
+     },
+     "default_value": [
+      {
+       "value": "default"
+      }
+     ],
+     "default_value_callback": null,
+     "constraints": {
+      "NotNull": []
+     },
+     "item_constraints": [],
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "string",
+       "label": "Text value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": {
+        "case_sensitive": false
+       }
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "varchar",
+       "length": 128,
+       "binary": false
+      }
+     }
+    },
+    {
+     "name": "changed",
+     "type": "changed",
+     "label": "Changed",
+     "description": "The time that the workspace was last edited.",
+     "provider": "workspaces",
+     "cardinality": 1,
+     "required": false,
+     "translatable": false,
+     "revisionable": true,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": [],
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": {
+      "ComplexData": {
+       "properties": {
+        "value": {
+         "Range": {
+          "min": "-2147483648",
+          "max": "2147483648"
+         }
+        }
+       }
+      }
+     },
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "timestamp",
+       "label": "Timestamp value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "int"
+      }
+     }
+    },
+    {
+     "name": "created",
+     "type": "created",
+     "label": "Created",
+     "description": "The time that the workspace was created.",
+     "provider": "workspaces",
+     "cardinality": 1,
+     "required": false,
+     "translatable": false,
+     "revisionable": false,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": [],
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": {
+      "ComplexData": {
+       "properties": {
+        "value": {
+         "Range": {
+          "min": "-2147483648",
+          "max": "2147483648"
+         }
+        }
+       }
+      }
+     },
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "timestamp",
+       "label": "Timestamp value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "int"
+      }
+     }
+    },
+    {
+     "name": "revision_default",
+     "type": "boolean",
+     "label": "Default revision",
+     "description": "A flag indicating whether this was a default revision when it was saved.",
+     "provider": "workspaces",
+     "cardinality": 1,
+     "required": false,
+     "translatable": false,
+     "revisionable": true,
+     "read_only": false,
+     "computed": false,
+     "has_custom_storage": false,
+     "settings": {
+      "on_label": "On",
+      "off_label": "Off"
+     },
+     "default_value": [],
+     "default_value_callback": null,
+     "constraints": [],
+     "item_constraints": {
+      "AllowedValues": []
+     },
+     "main_property": "value",
+     "properties": [
+      {
+       "name": "value",
+       "type": "boolean",
+       "label": "Boolean value",
+       "required": true,
+       "computed": false,
+       "read_only": false,
+       "internal": false,
+       "constraints": {
+        "PrimitiveType": [],
+        "NotNull": []
+       },
+       "settings": []
+      }
+     ],
+     "columns": {
+      "value": {
+       "type": "int",
+       "size": "tiny"
+      }
+     }
+    }
+   ],
+   "configurable_fields": [],
+   "tables": [
+    {
+     "name": "workspace",
+     "columns": [
+      "id",
+      "revision_id",
+      "uuid",
+      "uid",
+      "label",
+      "parent",
+      "provider",
+      "changed",
+      "created"
+     ],
+     "fields": {
+      "id": {
+       "value": "id"
+      },
+      "revision_id": {
+       "value": "revision_id"
+      },
+      "uuid": {
+       "value": "uuid"
+      },
+      "uid": {
+       "target_id": "uid"
+      },
+      "label": {
+       "value": "label"
+      },
+      "parent": {
+       "target_id": "parent"
+      },
+      "provider": {
+       "value": "provider"
+      },
+      "changed": {
+       "value": "changed"
+      },
+      "created": {
+       "value": "created"
+      }
+     },
+     "extra_columns": []
+    },
+    {
+     "name": "workspace_revision",
+     "columns": [
+      "id",
+      "revision_id",
+      "label",
+      "changed",
+      "revision_default"
+     ],
+     "fields": {
+      "id": {
+       "value": "id"
+      },
+      "revision_id": {
+       "value": "revision_id"
+      },
+      "label": {
+       "value": "label"
+      },
+      "changed": {
+       "value": "changed"
+      },
+      "revision_default": {
+       "value": "revision_default"
+      }
+     },
+     "extra_columns": []
+    }
+   ]
+  }
+ ],
+ "field_types": {
+  "boolean": {
+   "storage_settings": [],
+   "field_settings": {
+    "on_label": "On",
+    "off_label": "Off"
+   },
+   "list_class": "\\Drupal\\Core\\Field\\FieldItemList",
+   "provider": "core"
+  },
+  "changed": {
+   "storage_settings": [],
+   "field_settings": [],
+   "list_class": "Drupal\\Core\\Field\\ChangedFieldItemList",
+   "provider": "core"
+  },
+  "created": {
+   "storage_settings": [],
+   "field_settings": [],
+   "list_class": "\\Drupal\\Core\\Field\\FieldItemList",
+   "provider": "core"
+  },
+  "entity_reference": {
+   "storage_settings": {
+    "target_type": "node"
+   },
+   "field_settings": {
+    "handler": "default",
+    "handler_settings": []
+   },
+   "list_class": "Drupal\\Core\\Field\\EntityReferenceFieldItemList",
+   "provider": "core"
+  },
+  "integer": {
+   "storage_settings": {
+    "unsigned": false,
+    "size": "normal"
+   },
+   "field_settings": {
+    "min": "",
+    "max": "",
+    "prefix": "",
+    "suffix": ""
+   },
+   "list_class": "\\Drupal\\Core\\Field\\FieldItemList",
+   "provider": "core"
+  },
+  "string": {
+   "storage_settings": {
+    "max_length": 255,
+    "is_ascii": false,
+    "case_sensitive": false
+   },
+   "field_settings": [],
+   "list_class": "\\Drupal\\Core\\Field\\FieldItemList",
+   "provider": "core"
+  },
+  "uuid": {
+   "storage_settings": {
+    "max_length": 128,
+    "is_ascii": true,
+    "case_sensitive": false
+   },
+   "field_settings": [],
+   "list_class": "\\Drupal\\Core\\Field\\FieldItemList",
+   "provider": "core"
+  }
+ },
+ "workspace_field": {
+  "block_content": {
+   "field": {
+    "name": "workspace",
+    "type": "entity_reference",
+    "label": "Workspace",
+    "description": "Indicates the workspace that this revision belongs to.",
+    "provider": "workspaces",
+    "cardinality": 1,
+    "required": false,
+    "translatable": false,
+    "revisionable": true,
+    "read_only": false,
+    "computed": false,
+    "has_custom_storage": false,
+    "settings": {
+     "target_type": "workspace",
+     "handler": "default",
+     "handler_settings": []
+    },
+    "default_value": [],
+    "default_value_callback": null,
+    "constraints": [],
+    "item_constraints": {
+     "EntityReferenceSupportedNewEntities": [],
+     "AllowedValues": []
+    },
+    "main_property": "target_id",
+    "properties": [
+     {
+      "name": "target_id",
+      "type": "string",
+      "label": "Workspace ID",
+      "required": true,
+      "computed": false,
+      "read_only": false,
+      "internal": false,
+      "constraints": {
+       "PrimitiveType": []
+      },
+      "settings": []
+     },
+     {
+      "name": "entity",
+      "type": "entity_reference",
+      "label": "Workspace",
+      "required": false,
+      "computed": true,
+      "read_only": false,
+      "internal": true,
+      "constraints": {
+       "EntityType": {
+        "type": "workspace"
+       }
+      },
+      "settings": []
+     }
+    ],
+    "columns": {
+     "target_id": {
+      "description": "The ID of the target entity.",
+      "type": "varchar_ascii",
+      "length": 255
+     }
+    }
+   },
+   "revision_metadata_keys": {
+    "revision_user": "revision_user",
+    "revision_created": "revision_created",
+    "revision_log_message": "revision_log",
+    "revision_default": "revision_default",
+    "workspace": "workspace"
+   },
+   "revision_table": {
+    "name": "block_content_revision",
+    "columns": [
+     "id",
+     "revision_id",
+     "langcode",
+     "revision_user",
+     "revision_created",
+     "revision_log",
+     "revision_default",
+     "workspace"
+    ],
+    "fields": {
+     "id": {
+      "value": "id"
+     },
+     "revision_id": {
+      "value": "revision_id"
+     },
+     "langcode": {
+      "value": "langcode"
+     },
+     "revision_user": {
+      "target_id": "revision_user"
+     },
+     "revision_created": {
+      "value": "revision_created"
+     },
+     "revision_log": {
+      "value": "revision_log"
+     },
+     "revision_default": {
+      "value": "revision_default"
+     },
+     "workspace": {
+      "target_id": "workspace"
+     }
+    },
+    "extra_columns": []
+   }
+  },
+  "menu_link_content": {
+   "field": {
+    "name": "workspace",
+    "type": "entity_reference",
+    "label": "Workspace",
+    "description": "Indicates the workspace that this revision belongs to.",
+    "provider": "workspaces",
+    "cardinality": 1,
+    "required": false,
+    "translatable": false,
+    "revisionable": true,
+    "read_only": false,
+    "computed": false,
+    "has_custom_storage": false,
+    "settings": {
+     "target_type": "workspace",
+     "handler": "default",
+     "handler_settings": []
+    },
+    "default_value": [],
+    "default_value_callback": null,
+    "constraints": [],
+    "item_constraints": {
+     "EntityReferenceSupportedNewEntities": [],
+     "AllowedValues": []
+    },
+    "main_property": "target_id",
+    "properties": [
+     {
+      "name": "target_id",
+      "type": "string",
+      "label": "Workspace ID",
+      "required": true,
+      "computed": false,
+      "read_only": false,
+      "internal": false,
+      "constraints": {
+       "PrimitiveType": []
+      },
+      "settings": []
+     },
+     {
+      "name": "entity",
+      "type": "entity_reference",
+      "label": "Workspace",
+      "required": false,
+      "computed": true,
+      "read_only": false,
+      "internal": true,
+      "constraints": {
+       "EntityType": {
+        "type": "workspace"
+       }
+      },
+      "settings": []
+     }
+    ],
+    "columns": {
+     "target_id": {
+      "description": "The ID of the target entity.",
+      "type": "varchar_ascii",
+      "length": 255
+     }
+    }
+   },
+   "revision_metadata_keys": {
+    "revision_user": "revision_user",
+    "revision_created": "revision_created",
+    "revision_log_message": "revision_log_message",
+    "revision_default": "revision_default",
+    "workspace": "workspace"
+   },
+   "revision_table": {
+    "name": "menu_link_content_revision",
+    "columns": [
+     "id",
+     "revision_id",
+     "langcode",
+     "revision_user",
+     "revision_created",
+     "revision_log_message",
+     "revision_default",
+     "workspace"
+    ],
+    "fields": {
+     "id": {
+      "value": "id"
+     },
+     "revision_id": {
+      "value": "revision_id"
+     },
+     "langcode": {
+      "value": "langcode"
+     },
+     "revision_user": {
+      "target_id": "revision_user"
+     },
+     "revision_created": {
+      "value": "revision_created"
+     },
+     "revision_log_message": {
+      "value": "revision_log_message"
+     },
+     "revision_default": {
+      "value": "revision_default"
+     },
+     "workspace": {
+      "target_id": "workspace"
+     }
+    },
+    "extra_columns": []
+   }
+  },
+  "node": {
+   "field": {
+    "name": "workspace",
+    "type": "entity_reference",
+    "label": "Workspace",
+    "description": "Indicates the workspace that this revision belongs to.",
+    "provider": "workspaces",
+    "cardinality": 1,
+    "required": false,
+    "translatable": false,
+    "revisionable": true,
+    "read_only": false,
+    "computed": false,
+    "has_custom_storage": false,
+    "settings": {
+     "target_type": "workspace",
+     "handler": "default",
+     "handler_settings": []
+    },
+    "default_value": [],
+    "default_value_callback": null,
+    "constraints": [],
+    "item_constraints": {
+     "EntityReferenceSupportedNewEntities": [],
+     "AllowedValues": []
+    },
+    "main_property": "target_id",
+    "properties": [
+     {
+      "name": "target_id",
+      "type": "string",
+      "label": "Workspace ID",
+      "required": true,
+      "computed": false,
+      "read_only": false,
+      "internal": false,
+      "constraints": {
+       "PrimitiveType": []
+      },
+      "settings": []
+     },
+     {
+      "name": "entity",
+      "type": "entity_reference",
+      "label": "Workspace",
+      "required": false,
+      "computed": true,
+      "read_only": false,
+      "internal": true,
+      "constraints": {
+       "EntityType": {
+        "type": "workspace"
+       }
+      },
+      "settings": []
+     }
+    ],
+    "columns": {
+     "target_id": {
+      "description": "The ID of the target entity.",
+      "type": "varchar_ascii",
+      "length": 255
+     }
+    }
+   },
+   "revision_metadata_keys": {
+    "revision_user": "revision_uid",
+    "revision_created": "revision_timestamp",
+    "revision_log_message": "revision_log",
+    "revision_default": "revision_default",
+    "workspace": "workspace"
+   },
+   "revision_table": {
+    "name": "node_revision",
+    "columns": [
+     "nid",
+     "vid",
+     "langcode",
+     "revision_uid",
+     "revision_timestamp",
+     "revision_log",
+     "revision_default",
+     "workspace"
+    ],
+    "fields": {
+     "nid": {
+      "value": "nid"
+     },
+     "vid": {
+      "value": "vid"
+     },
+     "langcode": {
+      "value": "langcode"
+     },
+     "revision_uid": {
+      "target_id": "revision_uid"
+     },
+     "revision_timestamp": {
+      "value": "revision_timestamp"
+     },
+     "revision_log": {
+      "value": "revision_log"
+     },
+     "revision_default": {
+      "value": "revision_default"
+     },
+     "workspace": {
+      "target_id": "workspace"
+     }
+    },
+    "extra_columns": []
+   }
+  },
+  "path_alias": {
+   "field": {
+    "name": "workspace",
+    "type": "entity_reference",
+    "label": "Workspace",
+    "description": "Indicates the workspace that this revision belongs to.",
+    "provider": "workspaces",
+    "cardinality": 1,
+    "required": false,
+    "translatable": false,
+    "revisionable": true,
+    "read_only": false,
+    "computed": false,
+    "has_custom_storage": false,
+    "settings": {
+     "target_type": "workspace",
+     "handler": "default",
+     "handler_settings": []
+    },
+    "default_value": [],
+    "default_value_callback": null,
+    "constraints": [],
+    "item_constraints": {
+     "EntityReferenceSupportedNewEntities": [],
+     "AllowedValues": []
+    },
+    "main_property": "target_id",
+    "properties": [
+     {
+      "name": "target_id",
+      "type": "string",
+      "label": "Workspace ID",
+      "required": true,
+      "computed": false,
+      "read_only": false,
+      "internal": false,
+      "constraints": {
+       "PrimitiveType": []
+      },
+      "settings": []
+     },
+     {
+      "name": "entity",
+      "type": "entity_reference",
+      "label": "Workspace",
+      "required": false,
+      "computed": true,
+      "read_only": false,
+      "internal": true,
+      "constraints": {
+       "EntityType": {
+        "type": "workspace"
+       }
+      },
+      "settings": []
+     }
+    ],
+    "columns": {
+     "target_id": {
+      "description": "The ID of the target entity.",
+      "type": "varchar_ascii",
+      "length": 255
+     }
+    }
+   },
+   "revision_metadata_keys": {
+    "revision_default": "revision_default",
+    "workspace": "workspace"
+   },
+   "revision_table": {
+    "name": "path_alias_revision",
+    "columns": [
+     "id",
+     "revision_id",
+     "langcode",
+     "path",
+     "alias",
+     "status",
+     "revision_default",
+     "workspace"
+    ],
+    "fields": {
+     "id": {
+      "value": "id"
+     },
+     "revision_id": {
+      "value": "revision_id"
+     },
+     "langcode": {
+      "value": "langcode"
+     },
+     "path": {
+      "value": "path"
+     },
+     "alias": {
+      "value": "alias"
+     },
+     "status": {
+      "value": "status"
+     },
+     "revision_default": {
+      "value": "revision_default"
+     },
+     "workspace": {
+      "target_id": "workspace"
+     }
+    },
+    "extra_columns": []
+   }
+  },
+  "taxonomy_term": {
+   "field": {
+    "name": "workspace",
+    "type": "entity_reference",
+    "label": "Workspace",
+    "description": "Indicates the workspace that this revision belongs to.",
+    "provider": "workspaces",
+    "cardinality": 1,
+    "required": false,
+    "translatable": false,
+    "revisionable": true,
+    "read_only": false,
+    "computed": false,
+    "has_custom_storage": false,
+    "settings": {
+     "target_type": "workspace",
+     "handler": "default",
+     "handler_settings": []
+    },
+    "default_value": [],
+    "default_value_callback": null,
+    "constraints": [],
+    "item_constraints": {
+     "EntityReferenceSupportedNewEntities": [],
+     "AllowedValues": []
+    },
+    "main_property": "target_id",
+    "properties": [
+     {
+      "name": "target_id",
+      "type": "string",
+      "label": "Workspace ID",
+      "required": true,
+      "computed": false,
+      "read_only": false,
+      "internal": false,
+      "constraints": {
+       "PrimitiveType": []
+      },
+      "settings": []
+     },
+     {
+      "name": "entity",
+      "type": "entity_reference",
+      "label": "Workspace",
+      "required": false,
+      "computed": true,
+      "read_only": false,
+      "internal": true,
+      "constraints": {
+       "EntityType": {
+        "type": "workspace"
+       }
+      },
+      "settings": []
+     }
+    ],
+    "columns": {
+     "target_id": {
+      "description": "The ID of the target entity.",
+      "type": "varchar_ascii",
+      "length": 255
+     }
+    }
+   },
+   "revision_metadata_keys": {
+    "revision_user": "revision_user",
+    "revision_created": "revision_created",
+    "revision_log_message": "revision_log_message",
+    "revision_default": "revision_default",
+    "workspace": "workspace"
+   },
+   "revision_table": {
+    "name": "taxonomy_term_revision",
+    "columns": [
+     "tid",
+     "revision_id",
+     "langcode",
+     "revision_user",
+     "revision_created",
+     "revision_log_message",
+     "revision_default",
+     "workspace"
+    ],
+    "fields": {
+     "tid": {
+      "value": "tid"
+     },
+     "revision_id": {
+      "value": "revision_id"
+     },
+     "langcode": {
+      "value": "langcode"
+     },
+     "revision_user": {
+      "target_id": "revision_user"
+     },
+     "revision_created": {
+      "value": "revision_created"
+     },
+     "revision_log_message": {
+      "value": "revision_log_message"
+     },
+     "revision_default": {
+      "value": "revision_default"
+     },
+     "workspace": {
+      "target_id": "workspace"
+     }
+    },
+    "extra_columns": []
+   }
+  }
+ }
+}

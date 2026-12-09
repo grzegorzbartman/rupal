@@ -1,0 +1,11 @@
+# The default views of core that the earlier scenarios of this folder
+# proved on other sites (docs/guides/modules/views.md Part 9), on the same
+# scratch site: `block_content` page_1, `comment` page_published and
+# page_unapproved (the comments of comments.php). See 010-files.yml for the
+# command.
+name: views-default-admin-lists
+user: admin
+requests:
+  - GET /admin/content/block
+  - GET /admin/content/comment
+  - GET /admin/content/comment/approval

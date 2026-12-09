@@ -1,0 +1,125 @@
+_meta:
+  version: '1.0'
+  entity_type: 'node'
+  uuid: 'e3e134c2-7cec-5e31-a487-a8bfb27f2a40'
+  bundle: 'recipe'
+  default_langcode: 'en'
+  depends:
+    361890f5-1620-5b4f-bce8-dec6e8647537: 'media'
+    cf24fa10-d0f9-5803-b1d8-d0a5e4034a44: 'taxonomy_term'
+    cee903d5-ff0b-5bde-99a2-0d4042d7a522: 'taxonomy_term'
+    c7d7a402-b4bf-55d1-9489-c699afa9d74e: 'taxonomy_term'
+default:
+  title:
+    -
+      value: 'Dark chocolate oat cookies'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  created:
+    -
+      value: 1793952000
+  changed:
+    -
+      value: 1793952000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  moderation_state:
+    -
+      value: 'published'
+  path:
+    -
+      alias: '/recipes/dark-chocolate-oat-cookies'
+      langcode: 'en'
+  field_summary:
+    -
+      value: '<p>Chewy in the middle, crisp at the edges, with chunks of dark chocolate in every bite.</p>'
+      format: 'basic_html'
+  field_ingredients:
+    -
+      value: '125 g soft butter'
+    -
+      value: '150 g brown sugar'
+    -
+      value: '1 egg'
+    -
+      value: '150 g flour'
+    -
+      value: '100 g rolled oats'
+    -
+      value: '1/2 tsp baking soda'
+    -
+      value: '120 g dark chocolate, chopped'
+    -
+      value: 'A pinch of salt'
+  field_recipe_instruction:
+    -
+      value: '<ol><li>Heat the oven to 180 °C and line two trays with baking paper.</li><li>Beat the butter and sugar until fluffy, then beat in the egg.</li><li>Mix in the flour, oats, baking soda and salt, then the chocolate.</li><li>Roll walnut-sized balls and space them well apart on the trays.</li><li>Bake for 10 to 12 minutes and let them cool on the tray.</li></ol>'
+      format: 'basic_html'
+  field_media_image:
+    -
+      entity: '361890f5-1620-5b4f-bce8-dec6e8647537'
+  field_recipe_category:
+    -
+      entity: 'cf24fa10-d0f9-5803-b1d8-d0a5e4034a44'
+  field_tags:
+    -
+      entity: 'cee903d5-ff0b-5bde-99a2-0d4042d7a522'
+    -
+      entity: 'c7d7a402-b4bf-55d1-9489-c699afa9d74e'
+  field_difficulty:
+    -
+      value: 'medium'
+  field_preparation_time:
+    -
+      value: 15
+  field_cooking_time:
+    -
+      value: 12
+  field_number_of_servings:
+    -
+      value: 16
+translations:
+  es:
+    title:
+      -
+        value: 'Galletas de avena y chocolate negro'
+    moderation_state:
+      -
+        value: 'published'
+    path:
+      -
+        alias: '/recetas/galletas-de-avena-y-chocolate'
+        langcode: 'es'
+    field_summary:
+      -
+        value: '<p>Tiernas por dentro, crujientes por fuera y con trozos de chocolate negro en cada bocado.</p>'
+        format: 'basic_html'
+    field_ingredients:
+      -
+        value: '125 g de mantequilla blanda'
+      -
+        value: '150 g de azúcar moreno'
+      -
+        value: '1 huevo'
+      -
+        value: '150 g de harina'
+      -
+        value: '100 g de copos de avena'
+      -
+        value: '1/2 cucharadita de bicarbonato'
+      -
+        value: '120 g de chocolate negro picado'
+      -
+        value: 'Una pizca de sal'
+    field_recipe_instruction:
+      -
+        value: '<ol><li>Calienta el horno a 180 °C y cubre dos bandejas con papel de horno.</li><li>Bate la mantequilla con el azúcar hasta que esté esponjosa y añade el huevo.</li><li>Mezcla la harina, la avena, el bicarbonato y la sal, y después el chocolate.</li><li>Forma bolas del tamaño de una nuez y sepáralas bien en las bandejas.</li><li>Hornea de 10 a 12 minutos y deja que se enfríen en la bandeja.</li></ol>'
+        format: 'basic_html'

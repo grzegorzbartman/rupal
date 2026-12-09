@@ -1,0 +1,21 @@
+_meta:
+  version: '1.0'
+  entity_type: 'file'
+  uuid: '2abcd4eb-69f2-5813-9ec8-0ce863015341'
+  default_langcode: 'en'
+default:
+  filename:
+    -
+      value: 'home-bread.jpg'
+  uri:
+    -
+      value: 'public://demo/home-bread.jpg'
+  status:
+    -
+      value: true
+  filemime:
+    -
+      value: 'image/jpeg'
+  filesize:
+    -
+      value: 33912

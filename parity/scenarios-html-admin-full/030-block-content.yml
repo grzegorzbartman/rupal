@@ -1,0 +1,11 @@
+# block_content pages: full HTML and cache
+# headers, logged in as admin. The reference site has the `basic` block type
+# and no content block (the list is the empty `block_content` view).
+# `/block/add` redirects to `/block/add/basic` (one block type).
+name: block-content
+user: admin
+requests:
+  - GET /admin/structure/block-content
+  - GET /admin/content/block
+  - GET /block/add/basic
+  - GET /block/add/basic?theme=default_admin&region=content

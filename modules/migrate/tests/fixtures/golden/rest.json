@@ -1,0 +1,452 @@
+{
+ "config": {
+  "system.site": "a:10:{s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"8Dt5RwcCjBWPI26uQwNdylRsMslnf_lXx8DlHKso6BQ\";}s:8:\"langcode\";s:2:\"en\";s:4:\"uuid\";s:36:\"<uuid>\";s:4:\"name\";s:5:\"Rupal\";s:4:\"mail\";s:16:\"site@example.com\";s:6:\"slogan\";s:15:\"Migrated slogan\";s:4:\"page\";a:3:{i:403;s:0:\"\";i:404;s:5:\"/node\";s:5:\"front\";s:14:\"/admin/welcome\";}s:17:\"weight_select_max\";i:100;s:16:\"default_langcode\";s:2:\"en\";s:17:\"mail_notification\";N;}"
+ },
+ "key_value": {
+  "migrate:high_water": {
+   "rmt_sql_pages": "1700000300"
+  },
+  "migrate_last_imported": {
+   "rmt_site": "<time>",
+   "rmt_sql_pages": "<time>",
+   "rmt_sql_tracked": "<time>"
+  },
+  "migrate_status": {
+   "rmt_site": 0,
+   "rmt_sql_pages": 0,
+   "rmt_sql_tracked": 0
+  }
+ },
+ "rows": {
+  "migrate_map_rmt_site": {
+   "added": [
+    {
+     "destid1": "system.site",
+     "hash": "",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "7ad742edb7e866caa78ced1e4455d2e9cbd8adb2074e7c323d21b4e67732e755",
+     "source_row_status": 0,
+     "sourceid1": 1
+    }
+   ],
+   "removed": []
+  },
+  "migrate_map_rmt_sql_pages": {
+   "added": [
+    {
+     "destid1": 4,
+     "hash": "",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "7ad742edb7e866caa78ced1e4455d2e9cbd8adb2074e7c323d21b4e67732e755",
+     "source_row_status": 0,
+     "sourceid1": 1
+    },
+    {
+     "destid1": 5,
+     "hash": "",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "2d3ec2b0c547e819346e6ae03f881fd9f5c978ff3cbe29dfb807d40735e53703",
+     "source_row_status": 0,
+     "sourceid1": 2
+    },
+    {
+     "destid1": 6,
+     "hash": "",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "12a042f72cad9a2a8c7715df0c7695d762975f0687d87f5d480725dae1432a6f",
+     "source_row_status": 0,
+     "sourceid1": 3
+    }
+   ],
+   "removed": []
+  },
+  "migrate_map_rmt_sql_tracked": {
+   "added": [
+    {
+     "destid1": 7,
+     "hash": "c0fb2ba23d939d7b27e23bb7c5366f8bb973475eab588ff8150bdf7ed7f0aebc",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "a49314150d4e4ecf744ef984324881fa713f4df38b647d154a8cd0c634fa395e",
+     "source_row_status": 0,
+     "sourceid1": 5
+    },
+    {
+     "destid1": 8,
+     "hash": "c7625b3f839302783cb59064d816b434683bae42b57d4ad29fd84d0f031cbcfa",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "142bd7db1e4a89e5a74446c678b112a2e09650365b201ff206869c52eef80d90",
+     "source_row_status": 0,
+     "sourceid1": 6
+    }
+   ],
+   "removed": []
+  },
+  "node": {
+   "added": [
+    {
+     "langcode": "en",
+     "nid": 4,
+     "type": "page",
+     "uuid": "<uuid>",
+     "vid": 4
+    },
+    {
+     "langcode": "en",
+     "nid": 5,
+     "type": "page",
+     "uuid": "<uuid>",
+     "vid": 5
+    },
+    {
+     "langcode": "en",
+     "nid": 6,
+     "type": "page",
+     "uuid": "<uuid>",
+     "vid": 6
+    },
+    {
+     "langcode": "en",
+     "nid": 7,
+     "type": "page",
+     "uuid": "<uuid>",
+     "vid": 7
+    },
+    {
+     "langcode": "en",
+     "nid": 8,
+     "type": "page",
+     "uuid": "<uuid>",
+     "vid": 8
+    }
+   ],
+   "removed": []
+  },
+  "node__body": {
+   "added": [
+    {
+     "body_format": "plain_text",
+     "body_value": "Body one",
+     "bundle": "page",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 4,
+     "langcode": "en",
+     "revision_id": 4
+    },
+    {
+     "body_format": "plain_text",
+     "body_value": "Body two",
+     "bundle": "page",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 5,
+     "langcode": "en",
+     "revision_id": 5
+    },
+    {
+     "body_format": null,
+     "body_value": "T1",
+     "bundle": "page",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 7,
+     "langcode": "en",
+     "revision_id": 7
+    },
+    {
+     "body_format": null,
+     "body_value": "T2",
+     "bundle": "page",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 8,
+     "langcode": "en",
+     "revision_id": 8
+    }
+   ],
+   "removed": []
+  },
+  "node_field_data": {
+   "added": [
+    {
+     "changed": 1700000100,
+     "created": 1767225600,
+     "default_langcode": 1,
+     "langcode": "en",
+     "nid": 4,
+     "promote": 0,
+     "revision_translation_affected": 1,
+     "status": 1,
+     "sticky": 1,
+     "title": "Hello",
+     "type": "page",
+     "uid": 0,
+     "vid": 4
+    },
+    {
+     "changed": 1700000200,
+     "created": 1767225600,
+     "default_langcode": 1,
+     "langcode": "en",
+     "nid": 5,
+     "promote": 0,
+     "revision_translation_affected": 1,
+     "status": 1,
+     "sticky": 0,
+     "title": "Second page",
+     "type": "page",
+     "uid": 0,
+     "vid": 5
+    },
+    {
+     "changed": 1700000300,
+     "created": 1767225600,
+     "default_langcode": 1,
+     "langcode": "en",
+     "nid": 6,
+     "promote": 0,
+     "revision_translation_affected": 1,
+     "status": 1,
+     "sticky": 0,
+     "title": "Third page",
+     "type": "page",
+     "uid": 0,
+     "vid": 6
+    },
+    {
+     "changed": 1767225600,
+     "created": 1767225600,
+     "default_langcode": 1,
+     "langcode": "en",
+     "nid": 7,
+     "promote": 0,
+     "revision_translation_affected": 1,
+     "status": 1,
+     "sticky": 0,
+     "title": "Tracked one",
+     "type": "page",
+     "uid": 0,
+     "vid": 7
+    },
+    {
+     "changed": 1767225600,
+     "created": 1767225600,
+     "default_langcode": 1,
+     "langcode": "en",
+     "nid": 8,
+     "promote": 0,
+     "revision_translation_affected": 1,
+     "status": 1,
+     "sticky": 0,
+     "title": "Tracked two",
+     "type": "page",
+     "uid": 0,
+     "vid": 8
+    }
+   ],
+   "removed": []
+  },
+  "node_field_revision": {
+   "added": [
+    {
+     "changed": 1700000100,
+     "created": 1767225600,
+     "default_langcode": 1,
+     "langcode": "en",
+     "nid": 4,
+     "promote": 0,
+     "revision_translation_affected": 1,
+     "status": 1,
+     "sticky": 1,
+     "title": "Hello",
+     "uid": 0,
+     "vid": 4
+    },
+    {
+     "changed": 1700000200,
+     "created": 1767225600,
+     "default_langcode": 1,
+     "langcode": "en",
+     "nid": 5,
+     "promote": 0,
+     "revision_translation_affected": 1,
+     "status": 1,
+     "sticky": 0,
+     "title": "Second page",
+     "uid": 0,
+     "vid": 5
+    },
+    {
+     "changed": 1700000300,
+     "created": 1767225600,
+     "default_langcode": 1,
+     "langcode": "en",
+     "nid": 6,
+     "promote": 0,
+     "revision_translation_affected": 1,
+     "status": 1,
+     "sticky": 0,
+     "title": "Third page",
+     "uid": 0,
+     "vid": 6
+    },
+    {
+     "changed": 1767225600,
+     "created": 1767225600,
+     "default_langcode": 1,
+     "langcode": "en",
+     "nid": 7,
+     "promote": 0,
+     "revision_translation_affected": 1,
+     "status": 1,
+     "sticky": 0,
+     "title": "Tracked one",
+     "uid": 0,
+     "vid": 7
+    },
+    {
+     "changed": 1767225600,
+     "created": 1767225600,
+     "default_langcode": 1,
+     "langcode": "en",
+     "nid": 8,
+     "promote": 0,
+     "revision_translation_affected": 1,
+     "status": 1,
+     "sticky": 0,
+     "title": "Tracked two",
+     "uid": 0,
+     "vid": 8
+    }
+   ],
+   "removed": []
+  },
+  "node_revision": {
+   "added": [
+    {
+     "langcode": "en",
+     "nid": 4,
+     "revision_default": 1,
+     "revision_log": null,
+     "revision_timestamp": 1767225600,
+     "revision_uid": 0,
+     "vid": 4
+    },
+    {
+     "langcode": "en",
+     "nid": 5,
+     "revision_default": 1,
+     "revision_log": null,
+     "revision_timestamp": 1767225600,
+     "revision_uid": 0,
+     "vid": 5
+    },
+    {
+     "langcode": "en",
+     "nid": 6,
+     "revision_default": 1,
+     "revision_log": null,
+     "revision_timestamp": 1767225600,
+     "revision_uid": 0,
+     "vid": 6
+    },
+    {
+     "langcode": "en",
+     "nid": 7,
+     "revision_default": 1,
+     "revision_log": null,
+     "revision_timestamp": 1767225600,
+     "revision_uid": 0,
+     "vid": 7
+    },
+    {
+     "langcode": "en",
+     "nid": 8,
+     "revision_default": 1,
+     "revision_log": null,
+     "revision_timestamp": 1767225600,
+     "revision_uid": 0,
+     "vid": 8
+    }
+   ],
+   "removed": []
+  },
+  "node_revision__body": {
+   "added": [
+    {
+     "body_format": "plain_text",
+     "body_value": "Body one",
+     "bundle": "page",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 4,
+     "langcode": "en",
+     "revision_id": 4
+    },
+    {
+     "body_format": "plain_text",
+     "body_value": "Body two",
+     "bundle": "page",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 5,
+     "langcode": "en",
+     "revision_id": 5
+    },
+    {
+     "body_format": null,
+     "body_value": "T1",
+     "bundle": "page",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 7,
+     "langcode": "en",
+     "revision_id": 7
+    },
+    {
+     "body_format": null,
+     "body_value": "T2",
+     "bundle": "page",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 8,
+     "langcode": "en",
+     "revision_id": 8
+    }
+   ],
+   "removed": []
+  }
+ },
+ "tables": {
+  "migrate_map_rmt_site": {
+   "after": "CREATE TABLE `migrate_map_rmt_site` (\n  `source_ids_hash` varchar(64) NOT NULL COMMENT 'Hash of source ids. Used as primary key',\n  `sourceid1` int NOT NULL,\n  `destid1` varchar(255) DEFAULT NULL,\n  `source_row_status` tinyint unsigned NOT NULL DEFAULT '0' COMMENT 'Indicates current status of the source row',\n  `rollback_action` tinyint unsigned NOT NULL DEFAULT '0' COMMENT 'Flag indicating what to do for this item on rollback',\n  `last_imported` bigint unsigned NOT NULL DEFAULT '0' COMMENT 'UNIX timestamp of the last time this row was imported',\n  `hash` varchar(64) DEFAULT NULL COMMENT 'Hash of source row data, for detecting changes',\n  PRIMARY KEY (`source_ids_hash`),\n  KEY `source` (`sourceid1`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Mappings from source identifier value(s) to destination…'",
+   "before": null
+  },
+  "migrate_map_rmt_sql_pages": {
+   "after": "CREATE TABLE `migrate_map_rmt_sql_pages` (\n  `source_ids_hash` varchar(64) NOT NULL COMMENT 'Hash of source ids. Used as primary key',\n  `sourceid1` int NOT NULL,\n  `destid1` int unsigned DEFAULT NULL,\n  `source_row_status` tinyint unsigned NOT NULL DEFAULT '0' COMMENT 'Indicates current status of the source row',\n  `rollback_action` tinyint unsigned NOT NULL DEFAULT '0' COMMENT 'Flag indicating what to do for this item on rollback',\n  `last_imported` bigint unsigned NOT NULL DEFAULT '0' COMMENT 'UNIX timestamp of the last time this row was imported',\n  `hash` varchar(64) DEFAULT NULL COMMENT 'Hash of source row data, for detecting changes',\n  PRIMARY KEY (`source_ids_hash`),\n  KEY `source` (`sourceid1`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Mappings from source identifier value(s) to destination…'",
+   "before": null
+  },
+  "migrate_map_rmt_sql_tracked": {
+   "after": "CREATE TABLE `migrate_map_rmt_sql_tracked` (\n  `source_ids_hash` varchar(64) NOT NULL COMMENT 'Hash of source ids. Used as primary key',\n  `sourceid1` int NOT NULL,\n  `destid1` int unsigned DEFAULT NULL,\n  `source_row_status` tinyint unsigned NOT NULL DEFAULT '0' COMMENT 'Indicates current status of the source row',\n  `rollback_action` tinyint unsigned NOT NULL DEFAULT '0' COMMENT 'Flag indicating what to do for this item on rollback',\n  `last_imported` bigint unsigned NOT NULL DEFAULT '0' COMMENT 'UNIX timestamp of the last time this row was imported',\n  `hash` varchar(64) DEFAULT NULL COMMENT 'Hash of source row data, for detecting changes',\n  PRIMARY KEY (`source_ids_hash`),\n  KEY `source` (`sourceid1`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Mappings from source identifier value(s) to destination…'",
+   "before": null
+  },
+  "migrate_message_rmt_site": {
+   "after": "CREATE TABLE `migrate_message_rmt_site` (\n  `msgid` int unsigned NOT NULL AUTO_INCREMENT,\n  `source_ids_hash` varchar(64) NOT NULL COMMENT 'Hash of source ids. Used as primary key',\n  `level` int unsigned NOT NULL DEFAULT '1',\n  `message` mediumtext NOT NULL,\n  PRIMARY KEY (`msgid`),\n  KEY `source_ids_hash` (`source_ids_hash`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Messages generated during a migration process'",
+   "before": null
+  },
+  "migrate_message_rmt_sql_pages": {
+   "after": "CREATE TABLE `migrate_message_rmt_sql_pages` (\n  `msgid` int unsigned NOT NULL AUTO_INCREMENT,\n  `source_ids_hash` varchar(64) NOT NULL COMMENT 'Hash of source ids. Used as primary key',\n  `level` int unsigned NOT NULL DEFAULT '1',\n  `message` mediumtext NOT NULL,\n  PRIMARY KEY (`msgid`),\n  KEY `source_ids_hash` (`source_ids_hash`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Messages generated during a migration process'",
+   "before": null
+  },
+  "migrate_message_rmt_sql_tracked": {
+   "after": "CREATE TABLE `migrate_message_rmt_sql_tracked` (\n  `msgid` int unsigned NOT NULL AUTO_INCREMENT,\n  `source_ids_hash` varchar(64) NOT NULL COMMENT 'Hash of source ids. Used as primary key',\n  `level` int unsigned NOT NULL DEFAULT '1',\n  `message` mediumtext NOT NULL,\n  PRIMARY KEY (`msgid`),\n  KEY `source_ids_hash` (`source_ids_hash`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Messages generated during a migration process'",
+   "before": null
+  }
+ }
+}

@@ -1,0 +1,16 @@
+# Anonymous pages of the imported demo_umami scratch site (import_sites.sh
+# parity umami <this dir> <port>).
+name: imp-umami
+user: anonymous
+requests:
+  - GET /
+  - GET /en/recipes
+  - GET /en/recipes/deep-mediterranean-quiche
+  - GET /en/recipes/vegan-chocolate-and-nut-brownies
+  - GET /en/articles/give-it-a-go-and-grow-your-own-herbs
+  - GET /user/login
+  - GET /en/user/login
+  - GET /es
+  - GET /node/1
+# A Spanish alias (language prefix + the alias of the `es` row).
+  - GET /es/recipes/pastel-victoria

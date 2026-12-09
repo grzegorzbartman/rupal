@@ -1,0 +1,20 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "vars1": {
+                    "foo1": "bar"
+                },
+                "vars2": {
+                    "foo2": "bar"
+                }
+            },
+            "config": {},
+            "objects": [
+                "ArrayObject (as array)"
+            ],
+            "skip": null
+        }
+    ]
+}

@@ -1,0 +1,11 @@
+# The `taxonomy_term` feed as admin: the second request
+# is a dynamic page cache HIT on both sides (the `CacheableResponse` of
+# Feed::buildResponse() is stored like a page). The term of
+# parity/default-views/comments.php. See 010-files.yml for the command.
+# The term page itself as admin is not here: the navigation top bar's
+# breadcrumb of a term page ("Back to site" to the term, "View Tags") is
+# not ported (outside views); 051-term.yml has it anonymous.
+name: views-default-term-feed
+user: admin
+requests:
+  - GET /taxonomy/term/1/feed

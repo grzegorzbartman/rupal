@@ -1,0 +1,24 @@
+# The simple settings forms on ConfigFormBase. Full page, logged in as admin
+# (scripts/parity-html-admin.sh). The logging page
+# (/admin/config/development/logging) is only in
+# parity/scenarios-html-config-forms (scratch site): the shared site's
+# settings.ddev.php overrides system.logging:error_level behind a
+# conditional `require` that Rupal's settings.php reader does not run, so
+# PHP shows "These values are overridden." and Rupal does not.
+name: config-forms
+user: admin
+requests:
+  - GET /admin/config/services/linkset
+  - GET /admin/config/development/maintenance
+  - GET /admin/config/system/cron
+  - GET /admin/config/media/image-toolkit
+  - GET /admin/config/media/file-system
+  # Standard coverage part 2.
+  - GET /admin/config/system/site-information
+  - GET /admin/config/regional/settings
+  - GET /admin/config/development/settings
+  - GET /admin/config/people/accounts
+  - GET /admin/people/role-settings
+  - GET /admin/structure/views/settings
+  - GET /admin/structure/views/settings/advanced
+  - GET /admin/config/user-interface/navigation/settings

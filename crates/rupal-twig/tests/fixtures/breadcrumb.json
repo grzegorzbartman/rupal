@@ -1,0 +1,18 @@
+{
+ "source": "core/modules/system/templates/breadcrumb.html.twig",
+ "vars": {
+  "breadcrumb": [
+   {
+    "text": "Home",
+    "url": "/"
+   },
+   {
+    "text": "Blog & news",
+    "url": "/blog?x=1&y=2"
+   },
+   {
+    "text": "Post"
+   }
+  ]
+ }
+}

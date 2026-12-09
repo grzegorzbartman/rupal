@@ -1,0 +1,15 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "leading": "leading space",
+                "trailing": "trailing space",
+                "both": "both"
+            },
+            "config": {},
+            "objects": [],
+            "skip": null
+        }
+    ]
+}

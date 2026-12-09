@@ -1,0 +1,10 @@
+# The `watchdog` view (dblog, page) with the fixture rows of
+# parity/dblog/fixture-rows.sql (`paired`: captured at once on both sides; scripts/parity-html-admin.sh writes the rows into the
+# scratch database and deletes them at the end). See 010-files.yml.
+name: views-default-watchdog
+user: admin
+paired: true
+requests:
+  - GET /admin/reports/dblog?type[]=rupal_parity_fixture
+  - GET /admin/reports/dblog?type[]=rupal_parity_fixture&order=name&sort=asc
+  - GET /admin/reports/dblog?type[]=rupal_parity_fixture&type[]=page+not+found&severity[]=3&severity[]=4

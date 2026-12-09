@@ -1,0 +1,18 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "date1": "2010-10-04 13:45",
+                "date2": {
+                    "__php_object": "DateTime"
+                }
+            },
+            "config": {},
+            "objects": [
+                "DateTime"
+            ],
+            "skip": "php-object: DateTime"
+        }
+    ]
+}

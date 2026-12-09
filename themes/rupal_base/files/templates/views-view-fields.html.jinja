@@ -1,0 +1,9 @@
+{#- The fields of one row of a view (`fields` row): each field in a
+    wrapper named after its ID (`r-view__field--<id>`), with its label. -#}
+{% for key, field in fields|items %}
+  {{ field.separator }}
+  <div class="r-view__field r-view__field--{{ key|clean_class }}">
+  {% if field.label %}<span class="r-view__label">{{ field.label }}{{ field.label_suffix }}</span>{% endif %}
+  {{ field.content }}
+  </div>
+{% endfor %}

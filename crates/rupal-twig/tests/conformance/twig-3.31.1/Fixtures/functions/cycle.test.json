@@ -1,0 +1,27 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "array1": [
+                    "odd",
+                    "even"
+                ],
+                "array2": [
+                    "apple",
+                    "orange",
+                    "citrus"
+                ],
+                "array3": [
+                    1,
+                    2,
+                    false,
+                    null
+                ]
+            },
+            "config": {},
+            "objects": [],
+            "skip": null
+        }
+    ]
+}

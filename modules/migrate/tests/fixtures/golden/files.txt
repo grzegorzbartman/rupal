@@ -1,0 +1,4 @@
+== alpha.txt
+Alpha file contents.
+== beta.txt
+Beta file: the second fixture.

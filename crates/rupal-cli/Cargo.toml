@@ -1,0 +1,131 @@
+[package]
+name = "rupal-cli"
+description = "The `rupal` command line tool (Drush-like tasks)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[[bin]]
+name = "rupal"
+path = "src/main.rs"
+
+[features]
+# The legacy Drupal-theme path: sites on Drupal themes (Twig templates,
+# libraries, CSS/JS and every file of a Drupal docroot), for parity work against PHP Drupal. Off by
+# default: the `rupal` binary and the release (`dist`) build read no Drupal file. Build it with
+# `cargo build -p rupal-cli --features drupal-themes`; `scripts/check.sh` tests both builds.
+drupal-themes = [
+    "rupal-config/drupal-themes",
+    "rupal-extension/drupal-themes",
+    "rupal-http/drupal-themes",
+    "rupal-import/drupal-themes",
+    "rupal-theme/drupal-themes",
+    "rupal-module-ckeditor5/drupal-themes",
+    "rupal-module-field-ui/drupal-themes",
+    "rupal-module-file/drupal-themes",
+    "rupal-module-help/drupal-themes",
+    "rupal-module-navigation/drupal-themes",
+    "rupal-module-system/drupal-themes",
+    "rupal-module-update/drupal-themes",
+]
+
+[dependencies]
+rupal-extension = { path = "../rupal-extension" }
+anyhow = "1"
+clap = { version = "4", features = ["derive", "env"] }
+rupal-config = { path = "../rupal-config" }
+rupal-database = { path = "../rupal-database" }
+rupal-kernel = { path = "../rupal-kernel" }
+# Module crates linked into the binary. Add each ported module here.
+rupal-cron = { path = "../rupal-cron" }
+rupal-module-big-pipe = { path = "../../modules/big_pipe" }
+rupal-module-announcements-feed = { path = "../../modules/announcements_feed" }
+rupal-module-automated-cron = { path = "../../modules/automated_cron" }
+rupal-module-contextual = { path = "../../modules/contextual" }
+rupal-module-navigation = { path = "../../modules/navigation" }
+rupal-module-block = { path = "../../modules/block" }
+rupal-module-block-content = { path = "../../modules/block_content" }
+rupal-module-comment = { path = "../../modules/comment" }
+rupal-module-config-translation = { path = "../../modules/config_translation" }
+rupal-module-content-translation = { path = "../../modules/content_translation" }
+rupal-module-dblog = { path = "../../modules/dblog" }
+rupal-module-field-ui = { path = "../../modules/field_ui" }
+rupal-module-link = { path = "../../modules/link" }
+rupal-module-menu-link-content = { path = "../../modules/menu_link_content" }
+rupal-module-menu-ui = { path = "../../modules/menu_ui" }
+rupal-module-migrate = { path = "../../modules/migrate" }
+rupal-module-views-ui = { path = "../../modules/views_ui" }
+rupal-module-ckeditor5 = { path = "../../modules/ckeditor5" }
+rupal-module-editor = { path = "../../modules/editor" }
+rupal-module-filter = { path = "../../modules/filter" }
+rupal-module-help = { path = "../../modules/help" }
+rupal-string-translation = { path = "../rupal-string-translation" }
+rupal-module-media = { path = "../../modules/media" }
+rupal-module-content-moderation = { path = "../../modules/content_moderation" }
+rupal-module-workflows = { path = "../../modules/workflows" }
+rupal-module-workspaces = { path = "../../modules/workspaces" }
+rupal-module-workspaces-ui = { path = "../../modules/workspaces_ui" }
+rupal-module-media-library = { path = "../../modules/media_library" }
+rupal-module-responsive-image = { path = "../../modules/responsive_image" }
+rupal-module-file = { path = "../../modules/file" }
+rupal-module-image = { path = "../../modules/image" }
+rupal-module-inline-form-errors = { path = "../../modules/inline_form_errors" }
+rupal-module-basic-auth = { path = "../../modules/basic_auth" }
+rupal-module-jsonapi = { path = "../../modules/jsonapi" }
+rupal-module-rest = { path = "../../modules/rest" }
+rupal-module-language = { path = "../../modules/language" }
+rupal-module-locale = { path = "../../modules/locale" }
+rupal-module-layout-builder = { path = "../../modules/layout_builder" }
+rupal-module-layout-discovery = { path = "../../modules/layout_discovery" }
+rupal-module-serialization = { path = "../../modules/serialization" }
+rupal-module-node = { path = "../../modules/node" }
+rupal-module-rupal-migrate-test = { path = "../../modules/rupal_migrate_test" }
+rupal-module-rupal-parity = { path = "../../modules/rupal_parity" }
+rupal-module-standard = { path = "../../modules/standard" }
+rupal-module-demo-umami = { path = "../../modules/demo_umami" }
+rupal-module-syslog = { path = "../../modules/syslog" }
+rupal-module-system = { path = "../../modules/system" }
+rupal-module-taxonomy = { path = "../../modules/taxonomy" }
+rupal-module-update = { path = "../../modules/update" }
+rupal-module-user = { path = "../../modules/user" }
+rupal-module-views = { path = "../../modules/views" }
+rupal-http = { path = "../rupal-http" }
+rupal-import = { path = "../rupal-import" }
+# `core:route` (src/route.rs).
+rupal-routing = { path = "../rupal-routing" }
+rupal-installer = { path = "../rupal-installer" }
+rupal-recipe = { path = "../rupal-recipe" }
+rupal-update = { path = "../rupal-update" }
+rupal-component.workspace = true
+rupal-php-compat = { path = "../rupal-php-compat" }
+rupal-theme = { path = "../rupal-theme" }
+# `theme:enable` of Rupal themes.
+rupal-template = { path = "../rupal-template" }
+serde_json = { workspace = true }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net"] }
+
+[dev-dependencies]
+rupal-test-support = { path = "../rupal-test-support" }
+# Entities for the revision and cancel tests (tests/revisions_cancel.rs).
+rupal-entity = { path = "../rupal-entity" }
+# The collected mails and passwords of the registration test (tests/user_register.rs).
+rupal-cache = { path = "../rupal-cache", features = ["database"] }
+rupal-keyvalue = { path = "../rupal-keyvalue" }
+rupal-mail = { path = "../rupal-mail" }
+rupal-password = { path = "../rupal-password" }
+axum = "0.8"
+regex = "1"
+# `HelpEnv` of the help golden test (tests/help_texts_golden.rs).
+rupal-page = { path = "../rupal-page" }
+# The bulk form keys of the comment admin view (tests/comment_preview_bulk.rs).
+base64 = "0.22"
+rupal-yaml = { path = "../rupal-yaml" }
+# The node reference field of tests/image_forms.rs.
+rupal-field = { path = "../rupal-field" }
+tower ={ version = "0.5", features = ["util"] }

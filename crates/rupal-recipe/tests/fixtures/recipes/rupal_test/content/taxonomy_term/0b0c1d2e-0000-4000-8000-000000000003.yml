@@ -1,0 +1,29 @@
+_meta:
+  version: '1.0'
+  entity_type: taxonomy_term
+  uuid: 0b0c1d2e-0000-4000-8000-000000000003
+  bundle: tags
+  default_langcode: en
+  depends:
+    0b0c1d2e-0000-4000-8000-000000000002: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  name:
+    -
+      value: 'Child term'
+  description:
+    -
+      value: '<p>A child.</p>'
+      format: plain_text
+  weight:
+    -
+      value: 2
+  parent:
+    -
+      entity: 0b0c1d2e-0000-4000-8000-000000000002
+  path:
+    -
+      alias: null
+      langcode: en

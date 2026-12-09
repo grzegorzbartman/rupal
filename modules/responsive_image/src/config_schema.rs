@@ -1,0 +1,68 @@
+//! Config schema of `responsive_image` as Rust declarations.
+//!
+//! One `config_schema!` for each schema file. The resolved definitions are
+//! checked against PHP's in `crates/rupal-config/tests/schema_parity.rs`.
+
+rupal_config::config_schema! {
+    provider: "responsive_image",
+    kind: Module,
+    file: "responsive_image.schema",
+    types: {
+        "responsive_image.styles.*": {
+            type: "config_entity",
+            label: "Responsive image style",
+            mapping: {
+                id: { type: "machine_name", label: "Machine-readable name" },
+                label: { type: "required_label", label: "Label" },
+                image_style_mappings: {
+                    type: "sequence",
+                    label: "Image style mappings",
+                    sequence: {
+                        type: "mapping",
+                        label: "Image style mapping",
+                        mapping: {
+                            image_mapping_type: {
+                                type: "string",
+                                label: "Responsive image mapping type",
+                            },
+                            image_mapping: {
+                                type: "responsive_image.image_mapping_type.[%parent.image_mapping_type]",
+                            },
+                            breakpoint_id: { type: "string", label: "Breakpoint ID" },
+                            multiplier: { type: "string", label: "Multiplier" },
+                        },
+                    },
+                },
+                breakpoint_group: { type: "string", label: "Breakpoint group" },
+                fallback_image_style: { type: "string", label: "Fallback image style" },
+            },
+        },
+        "responsive_image.image_mapping_type.image_style": { type: "string", label: "Image style" },
+        "responsive_image.image_mapping_type.sizes": {
+            type: "mapping",
+            mapping: {
+                sizes: { type: "string", label: "Sizes attribute" },
+                sizes_image_styles: {
+                    type: "sequence",
+                    label: "Image styles to be used when using the 'sizes' attribute",
+                    sequence: { type: "string", label: "Image style" },
+                },
+            },
+        },
+        "field.formatter.settings.responsive_image": {
+            type: "mapping",
+            label: "Responsive image list format settings",
+            mapping: {
+                responsive_image_style: { type: "string", label: "Responsive image style" },
+                image_link: { type: "string", label: "Link image to" },
+                image_loading: {
+                    type: "mapping",
+                    label: "Image loading settings",
+                    mapping: {
+                        attribute: { type: "string", label: "Loading attribute" },
+                    },
+                },
+            },
+        },
+    },
+}

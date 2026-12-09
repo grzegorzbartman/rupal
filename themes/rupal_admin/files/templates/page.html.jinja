@@ -1,0 +1,27 @@
+{#- Rupal Admin: the administration layout.
+
+    The Navigation sidebar (navigation-sidebar.html.jinja of rupal_base):
+    the region `sidebar` (the content and administration menus) and the
+    region `sidebar_footer` (the account menu). Then the top bar (breadcrumb,
+    header region, primary actions), title, tabs, messages, help and content
+    (css/content.css). -#}
+<div class="r-admin r-sidebar-frame">
+  {%- with sidebar_menus = page.sidebar, sidebar_footer = page.sidebar_footer %}{% include "navigation-sidebar.html.jinja" %}{% endwith %}
+  <div class="r-admin__page r-sidebar-page">
+    {#- The top bar: the breadcrumb ("Back to site" and the trail), the
+        header region without the site name (the sidebar's logo links home)
+        and the primary actions (the local actions block of content_above). -#}
+    {%- set actions = page.content_above.rupal_admin_local_actions -%}
+    <header class="r-admin__header" role="banner">
+      {{ page.breadcrumb }}
+      {{ page.header|without('rupal_admin_branding') }}
+      {% if actions %}<div class="r-admin__topbar-actions">{{ actions }}</div>{% endif %}
+    </header>
+    <main id="main-content" class="r-admin__main" tabindex="-1">
+      <div class="r-admin__heading">{{ page.content_above|without('rupal_admin_local_actions') if actions else page.content_above }}</div>
+      {{ page.highlighted }}
+      {{ page.help }}
+      <div class="r-admin__content">{{ page.content }}</div>
+    </main>
+  </div>
+</div>

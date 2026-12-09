@@ -1,0 +1,64 @@
+_meta:
+  version: '1.0'
+  entity_type: 'node'
+  uuid: 'bdbc451f-2bc3-5ea9-9d31-434e74b5e11f'
+  bundle: 'article'
+  default_langcode: 'en'
+  depends:
+    7e1c2a9f-0f83-5fe9-97da-954e18a75411: 'media'
+    e7895602-8b55-5faf-86eb-d6128fca41ae: 'taxonomy_term'
+default:
+  title:
+    -
+      value: 'Cooking with the seasons: autumn'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  created:
+    -
+      value: 1794470400
+  changed:
+    -
+      value: 1794470400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  moderation_state:
+    -
+      value: 'published'
+  path:
+    -
+      alias: '/articles/cooking-with-autumn'
+      langcode: 'en'
+  field_body:
+    -
+      value: '<p>Autumn markets are full of squash, apples, mushrooms and the last tomatoes. Cooking with what is in season tastes better and usually costs less.</p><p>Roast squash and root vegetables together on one tray, make a big pot of soup for the week and bake the apples that are a little past their best.</p><p>This month''s recipes follow the season: a roasted squash soup, a mushroom risotto and an apple crumble for Sunday.</p>'
+      format: 'basic_html'
+  field_media_image:
+    -
+      entity: '7e1c2a9f-0f83-5fe9-97da-954e18a75411'
+  field_tags:
+    -
+      entity: 'e7895602-8b55-5faf-86eb-d6128fca41ae'
+translations:
+  es:
+    title:
+      -
+        value: 'Cocinar con las estaciones: el otoño'
+    moderation_state:
+      -
+        value: 'published'
+    path:
+      -
+        alias: '/articulos/cocinar-en-otono'
+        langcode: 'es'
+    field_body:
+      -
+        value: '<p>Los mercados de otoño están llenos de calabazas, manzanas, setas y los últimos tomates. Cocinar con lo que es de temporada sabe mejor y suele costar menos.</p><p>Asa calabaza y raíces juntas en una bandeja, prepara una olla grande de sopa para la semana y hornea las manzanas que ya no están perfectas.</p><p>Las recetas de este mes siguen la estación: una sopa de calabaza asada, un risotto de setas y un crumble de manzana para el domingo.</p>'
+        format: 'basic_html'

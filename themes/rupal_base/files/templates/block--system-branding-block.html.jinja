@@ -1,0 +1,5 @@
+<div{{ attributes.addClass('r-branding') }}>
+  {% if site_logo %}<a href="{{ path('<front>') }}" rel="home" class="r-branding__logo"><img src="{{ site_logo }}" alt="{{ t('Home') }}" height="40"></a>{% endif %}
+  {% if site_name %}<a href="{{ path('<front>') }}" rel="home" class="r-branding__name">{{ site_name }}</a>{% endif %}
+  {% if site_slogan %}<span class="r-branding__slogan">{{ site_slogan }}</span>{% endif %}
+</div>

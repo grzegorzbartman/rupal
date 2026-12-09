@@ -1,0 +1,13 @@
+# The `comments_recent` block (`html_list` style, placed
+# in the `content` region of default_admin by parity/default-views/
+# comments.php, on article pages, anonymous and admin. See 010-files.yml
+# for the command. `/node` comes first: on a cold render cache PHP's user
+# login block takes the IDs `edit-name`, `edit-actions`, `edit-submit` and
+# the comment form gets `--2`; from the render cache it takes none (the
+# warm page, which Rupal prints).
+name: views-default-comments-recent
+user: anonymous
+requests:
+  - GET /node
+  - GET /node/1
+  - GET /node/12

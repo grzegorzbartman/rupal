@@ -1,0 +1,29 @@
+{#
+  views_ui_views_listing_table: the enabled or disabled views of
+  /admin/structure/views. `headers` (data, attributes), `rows` (data with
+  view_name, machine_name, description, displays, operations; attributes).
+#}
+<div class="r-table-wrapper">
+<table{{ attributes.addClass('r-table', 'r-views-listing') }}>
+  <thead>
+    <tr>
+      {% for key, header in headers|items %}
+        <th{{ header.attributes }} scope="col">{{ header.data }}</th>
+      {% endfor %}
+    </tr>
+  </thead>
+  <tbody>
+    {% for key, row in rows|items %}
+      <tr{{ row.attributes }} data-r-filter-row>
+        <td class="views-ui-view-name"><span class="r-views-listing__name table-filter-text-source">{{ row.data.view_name.data }}</span></td>
+        <td class="views-ui-view-machine-name"><span class="table-filter-text-source">{{ row.data.machine_name.data }}</span></td>
+        <td class="views-ui-view-description"><span class="table-filter-text-source">{{ row.data.description.data }}</span></td>
+        <td class="views-ui-view-displays"><span class="table-filter-text-source">{{ row.data.displays.data }}</span></td>
+        <td class="views-ui-view-operations">{{ row.data.operations.data }}</td>
+      </tr>
+    {% else %}
+      <tr class="r-table__empty"><td colspan="{{ headers|length }}">{{ ('There are no disabled views.' if attributes.hasClass('disabled') else 'There are no enabled views.')|t }}</td></tr>
+    {% endfor %}
+  </tbody>
+</table>
+</div>

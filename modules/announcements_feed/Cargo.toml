@@ -1,0 +1,36 @@
+[package]
+name = "rupal-module-announcements-feed"
+description = "Rupal port of the Drupal core module `announcements_feed`: the announcements page /admin/announcements_feed, the `announce_block` block, the feed fetcher (`AnnounceFetcher`, Composer version constraints), `hook_cron()`, `hook_help()` and the post update."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+futures = "0.3"
+inventory = "0.3"
+reqwest = "0.13"
+rupal-component.workspace = true
+rupal-config = { path = "../../crates/rupal-config" }
+rupal-database = { path = "../../crates/rupal-database" }
+rupal-hook = { path = "../../crates/rupal-hook" }
+rupal-http-client = { path = "../../crates/rupal-http-client" }
+rupal-kernel = { path = "../../crates/rupal-kernel" }
+rupal-keyvalue = { path = "../../crates/rupal-keyvalue" }
+rupal-logger = { path = "../../crates/rupal-logger" }
+rupal-page = { path = "../../crates/rupal-page" }
+rupal-php-compat = { path = "../../crates/rupal-php-compat" }
+rupal-plugin = { path = "../../crates/rupal-plugin" }
+rupal-render = { path = "../../crates/rupal-render" }
+rupal-token = { path = "../../crates/rupal-token" }
+rupal-update = { path = "../../crates/rupal-update" }
+serde_json.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "net", "io-util"] }

@@ -1,0 +1,8 @@
+{#- Rupal Demo: a term (category or tag) above its listing: the description,
+    when there is one. -#}
+<div{{ attributes.addClass('d-term', 'd-term--' ~ term.bundle|clean_class) }}>
+  {{ title_prefix }}
+  {% if name and not page %}<h2><a href="{{ url }}">{{ name }}</a></h2>{% endif %}
+  {{ title_suffix }}
+  {% if content|render|trim %}<div class="d-term__content d-prose">{{ content }}</div>{% endif %}
+</div>

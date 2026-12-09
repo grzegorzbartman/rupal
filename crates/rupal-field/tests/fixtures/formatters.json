@@ -1,0 +1,752 @@
+{
+    "cases": [
+        {
+            "formatter": "string",
+            "field_type": "string",
+            "storage_settings": [],
+            "field_settings": [],
+            "settings": [],
+            "merged_settings": {
+                "link_to_entity": false,
+                "link_rel": "canonical"
+            },
+            "values": [
+                {
+                    "value": "Hello <b>world</b> & co"
+                }
+            ],
+            "summary": [],
+            "elements": [
+                {
+                    "#type": "inline_template",
+                    "#template": "{{ value|nl2br }}",
+                    "#context": {
+                        "value": "Hello <b>world</b> & co"
+                    }
+                }
+            ]
+        },
+        {
+            "formatter": "string",
+            "field_type": "string",
+            "storage_settings": [],
+            "field_settings": [],
+            "settings": {
+                "link_to_entity": true
+            },
+            "merged_settings": {
+                "link_to_entity": true,
+                "link_rel": "canonical"
+            },
+            "values": [
+                {
+                    "value": "x"
+                }
+            ],
+            "summary": [
+                "Link to view the content item"
+            ],
+            "elements": [
+                {
+                    "#type": "inline_template",
+                    "#template": "{{ value|nl2br }}",
+                    "#context": {
+                        "value": "x"
+                    }
+                }
+            ]
+        },
+        {
+            "formatter": "basic_string",
+            "field_type": "string_long",
+            "storage_settings": [],
+            "field_settings": [],
+            "settings": [],
+            "merged_settings": [],
+            "values": [
+                {
+                    "value": "Line 1\nLine <i>2</i>"
+                }
+            ],
+            "summary": [],
+            "elements": [
+                {
+                    "#type": "inline_template",
+                    "#template": "{{ value|nl2br }}",
+                    "#context": {
+                        "value": "Line 1\nLine <i>2</i>"
+                    }
+                }
+            ]
+        },
+        {
+            "formatter": "number_integer",
+            "field_type": "integer",
+            "storage_settings": [],
+            "field_settings": [],
+            "settings": [],
+            "merged_settings": {
+                "thousand_separator": "",
+                "prefix_suffix": true
+            },
+            "values": [
+                {
+                    "value": 1234567
+                },
+                {
+                    "value": -5
+                },
+                {
+                    "value": 0
+                }
+            ],
+            "summary": [
+                "1234",
+                "Display with prefix and suffix."
+            ],
+            "elements": [
+                {
+                    "#markup": "1234567"
+                },
+                {
+                    "#markup": "-5"
+                },
+                {
+                    "#markup": "0"
+                }
+            ]
+        },
+        {
+            "formatter": "number_integer",
+            "field_type": "integer",
+            "storage_settings": [],
+            "field_settings": {
+                "prefix": "$",
+                "suffix": " item| items"
+            },
+            "settings": {
+                "thousand_separator": ","
+            },
+            "merged_settings": {
+                "thousand_separator": ",",
+                "prefix_suffix": true
+            },
+            "values": [
+                {
+                    "value": 1
+                },
+                {
+                    "value": 1234
+                }
+            ],
+            "summary": [
+                "1,234",
+                "Display with prefix and suffix."
+            ],
+            "elements": [
+                {
+                    "#markup": "$1 item"
+                },
+                {
+                    "#markup": "$1,234 items"
+                }
+            ]
+        },
+        {
+            "formatter": "number_integer",
+            "field_type": "integer",
+            "storage_settings": [],
+            "field_settings": {
+                "prefix": "<b>a</b>"
+            },
+            "settings": {
+                "prefix_suffix": false,
+                "thousand_separator": " "
+            },
+            "merged_settings": {
+                "prefix_suffix": false,
+                "thousand_separator": " "
+            },
+            "values": [
+                {
+                    "value": 98765
+                }
+            ],
+            "summary": [
+                "1 234"
+            ],
+            "elements": [
+                {
+                    "#markup": "98 765"
+                }
+            ]
+        },
+        {
+            "formatter": "number_decimal",
+            "field_type": "decimal",
+            "storage_settings": [],
+            "field_settings": [],
+            "settings": [],
+            "merged_settings": {
+                "thousand_separator": "",
+                "decimal_separator": ".",
+                "scale": 2,
+                "prefix_suffix": true
+            },
+            "values": [
+                {
+                    "value": "1234.5"
+                }
+            ],
+            "summary": [
+                "1234.12",
+                "Display with prefix and suffix."
+            ],
+            "elements": [
+                {
+                    "#markup": "1234.50"
+                }
+            ]
+        },
+        {
+            "formatter": "number_decimal",
+            "field_type": "decimal",
+            "storage_settings": [],
+            "field_settings": {
+                "suffix": " kg"
+            },
+            "settings": {
+                "thousand_separator": ".",
+                "decimal_separator": ",",
+                "scale": 3
+            },
+            "merged_settings": {
+                "thousand_separator": ".",
+                "decimal_separator": ",",
+                "scale": 3,
+                "prefix_suffix": true
+            },
+            "values": [
+                {
+                    "value": "1234567.891"
+                }
+            ],
+            "summary": [
+                "1.234,123",
+                "Display with prefix and suffix."
+            ],
+            "elements": [
+                {
+                    "#markup": "1.234.567,891 kg"
+                }
+            ]
+        },
+        {
+            "formatter": "number_decimal",
+            "field_type": "float",
+            "storage_settings": [],
+            "field_settings": [],
+            "settings": {
+                "scale": 0
+            },
+            "merged_settings": {
+                "scale": 0,
+                "thousand_separator": "",
+                "decimal_separator": ".",
+                "prefix_suffix": true
+            },
+            "values": [
+                {
+                    "value": 2.5
+                },
+                {
+                    "value": -0.4
+                }
+            ],
+            "summary": [
+                "1234",
+                "Display with prefix and suffix."
+            ],
+            "elements": [
+                {
+                    "#markup": "3"
+                },
+                {
+                    "#markup": "0"
+                }
+            ]
+        },
+        {
+            "formatter": "number_unformatted",
+            "field_type": "integer",
+            "storage_settings": [],
+            "field_settings": [],
+            "settings": [],
+            "merged_settings": [],
+            "values": [
+                {
+                    "value": 1234
+                }
+            ],
+            "summary": [],
+            "elements": [
+                {
+                    "#markup": 1234
+                }
+            ]
+        },
+        {
+            "formatter": "boolean",
+            "field_type": "boolean",
+            "storage_settings": [],
+            "field_settings": [],
+            "settings": [],
+            "merged_settings": {
+                "format": "default",
+                "format_custom_false": "",
+                "format_custom_true": ""
+            },
+            "values": [
+                {
+                    "value": 1
+                },
+                {
+                    "value": 0
+                }
+            ],
+            "summary": [
+                "Display: On / Off"
+            ],
+            "elements": [
+                {
+                    "#markup": "On"
+                },
+                {
+                    "#markup": "Off"
+                }
+            ]
+        },
+        {
+            "formatter": "boolean",
+            "field_type": "boolean",
+            "storage_settings": [],
+            "field_settings": {
+                "on_label": "Yes!",
+                "off_label": "Nope"
+            },
+            "settings": {
+                "format": "default"
+            },
+            "merged_settings": {
+                "format": "default",
+                "format_custom_false": "",
+                "format_custom_true": ""
+            },
+            "values": [
+                {
+                    "value": 1
+                },
+                {
+                    "value": 0
+                }
+            ],
+            "summary": [
+                "Display: Yes! / Nope"
+            ],
+            "elements": [
+                {
+                    "#markup": "Yes!"
+                },
+                {
+                    "#markup": "Nope"
+                }
+            ]
+        },
+        {
+            "formatter": "boolean",
+            "field_type": "boolean",
+            "storage_settings": [],
+            "field_settings": [],
+            "settings": {
+                "format": "yes-no"
+            },
+            "merged_settings": {
+                "format": "yes-no",
+                "format_custom_false": "",
+                "format_custom_true": ""
+            },
+            "values": [
+                {
+                    "value": 1
+                }
+            ],
+            "summary": [
+                "Display: Yes / No"
+            ],
+            "elements": [
+                {
+                    "#markup": "Yes"
+                }
+            ]
+        },
+        {
+            "formatter": "boolean",
+            "field_type": "boolean",
+            "storage_settings": [],
+            "field_settings": [],
+            "settings": {
+                "format": "unicode-yes-no"
+            },
+            "merged_settings": {
+                "format": "unicode-yes-no",
+                "format_custom_false": "",
+                "format_custom_true": ""
+            },
+            "values": [
+                {
+                    "value": 0
+                }
+            ],
+            "summary": [
+                "Display: ✔ / ✖"
+            ],
+            "elements": [
+                {
+                    "#markup": "✖"
+                }
+            ]
+        },
+        {
+            "formatter": "boolean",
+            "field_type": "boolean",
+            "storage_settings": [],
+            "field_settings": [],
+            "settings": {
+                "format": "custom",
+                "format_custom_true": "Y",
+                "format_custom_false": "N"
+            },
+            "merged_settings": {
+                "format": "custom",
+                "format_custom_true": "Y",
+                "format_custom_false": "N"
+            },
+            "values": [
+                {
+                    "value": 1
+                },
+                {
+                    "value": 0
+                }
+            ],
+            "summary": [
+                "Custom text: Y / N"
+            ],
+            "elements": [
+                {
+                    "#markup": "Y"
+                },
+                {
+                    "#markup": "N"
+                }
+            ]
+        },
+        {
+            "formatter": "email_mailto",
+            "field_type": "email",
+            "storage_settings": [],
+            "field_settings": [],
+            "settings": [],
+            "merged_settings": [],
+            "values": [
+                {
+                    "value": "someone@example.com"
+                }
+            ],
+            "summary": [],
+            "elements": [
+                {
+                    "#type": "link",
+                    "#title": "someone@example.com",
+                    "#url": {
+                        "__url": "mailto:someone@example.com",
+                        "options": {
+                            "external": true
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "formatter": "uri_link",
+            "field_type": "uri",
+            "storage_settings": [],
+            "field_settings": [],
+            "settings": [],
+            "merged_settings": [],
+            "values": [
+                {
+                    "value": "https://example.com/a?b=c"
+                }
+            ],
+            "summary": [],
+            "elements": [
+                {
+                    "#type": "link",
+                    "#url": {
+                        "__url": "https://example.com/a?b=c",
+                        "options": {
+                            "external": true
+                        }
+                    },
+                    "#title": "https://example.com/a?b=c"
+                }
+            ]
+        },
+        {
+            "formatter": "list_default",
+            "field_type": "list_string",
+            "storage_settings": {
+                "allowed_values": {
+                    "a": "Apple <b>bold</b>",
+                    "b": "Banana"
+                }
+            },
+            "field_settings": [],
+            "settings": [],
+            "merged_settings": [],
+            "values": [
+                {
+                    "value": "a"
+                },
+                {
+                    "value": "z"
+                }
+            ],
+            "summary": [],
+            "exception": "InvalidArgumentException: Field field_rupal_17 is unknown."
+        },
+        {
+            "formatter": "list_key",
+            "field_type": "list_string",
+            "storage_settings": {
+                "allowed_values": {
+                    "a": "Apple"
+                }
+            },
+            "field_settings": [],
+            "settings": [],
+            "merged_settings": [],
+            "values": [
+                {
+                    "value": "a"
+                }
+            ],
+            "summary": [],
+            "elements": [
+                {
+                    "#markup": "a",
+                    "#allowed_tags": [
+                        "a",
+                        "b",
+                        "big",
+                        "code",
+                        "del",
+                        "em",
+                        "i",
+                        "ins",
+                        "pre",
+                        "q",
+                        "small",
+                        "span",
+                        "strong",
+                        "sub",
+                        "sup",
+                        "tt",
+                        "ol",
+                        "ul",
+                        "li",
+                        "p",
+                        "br",
+                        "img"
+                    ]
+                }
+            ]
+        },
+        {
+            "formatter": "list_default",
+            "field_type": "list_integer",
+            "storage_settings": {
+                "allowed_values": {
+                    "1": "One",
+                    "2": "Two"
+                }
+            },
+            "field_settings": [],
+            "settings": [],
+            "merged_settings": [],
+            "values": [
+                {
+                    "value": 2
+                }
+            ],
+            "summary": [],
+            "exception": "InvalidArgumentException: Field field_rupal_19 is unknown."
+        },
+        {
+            "formatter": "text_default",
+            "field_type": "text_long",
+            "storage_settings": [],
+            "field_settings": [],
+            "settings": [],
+            "merged_settings": [],
+            "values": [
+                {
+                    "value": "<p>Hi</p>",
+                    "format": "basic_html"
+                },
+                {
+                    "value": "x",
+                    "format": null
+                }
+            ],
+            "summary": [],
+            "elements": [
+                {
+                    "#type": "processed_text",
+                    "#text": "<p>Hi</p>",
+                    "#format": "basic_html",
+                    "#langcode": "und"
+                },
+                {
+                    "#type": "processed_text",
+                    "#text": "x",
+                    "#format": null,
+                    "#langcode": "und"
+                }
+            ]
+        },
+        {
+            "formatter": "entity_reference_entity_id",
+            "field_type": "entity_reference",
+            "storage_settings": {
+                "target_type": "user"
+            },
+            "field_settings": [],
+            "settings": [],
+            "merged_settings": [],
+            "values": [
+                {
+                    "target_id": 1
+                }
+            ],
+            "summary": [],
+            "elements": [
+                {
+                    "#plain_text": "1",
+                    "#cache": {
+                        "tags": [
+                            "user:1"
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "formatter": "entity_reference_label",
+            "field_type": "entity_reference",
+            "storage_settings": {
+                "target_type": "user"
+            },
+            "field_settings": [],
+            "settings": {
+                "link": false
+            },
+            "merged_settings": {
+                "link": false
+            },
+            "values": [
+                {
+                    "target_id": 1
+                }
+            ],
+            "summary": [
+                "No link"
+            ],
+            "elements": [
+                {
+                    "#entity": {
+                        "__class": "Drupal\\user\\Entity\\User"
+                    },
+                    "#plain_text": "admin",
+                    "#cache": {
+                        "contexts": [],
+                        "tags": [
+                            "user:1"
+                        ],
+                        "max-age": -1
+                    }
+                }
+            ]
+        },
+        {
+            "formatter": "entity_reference_label",
+            "field_type": "entity_reference",
+            "storage_settings": {
+                "target_type": "user"
+            },
+            "field_settings": [],
+            "settings": [],
+            "merged_settings": {
+                "link": true
+            },
+            "values": [
+                {
+                    "target_id": 1
+                }
+            ],
+            "summary": [
+                "Link to the referenced entity"
+            ],
+            "elements": [
+                {
+                    "#entity": {
+                        "__class": "Drupal\\user\\Entity\\User"
+                    },
+                    "#type": "link",
+                    "#title": "admin",
+                    "#url": {
+                        "__url": "route:entity.user.canonical;user=1",
+                        "options": {
+                            "entity_type": "user",
+                            "entity": {
+                                "__class": "Drupal\\user\\Entity\\User"
+                            },
+                            "language": {
+                                "__class": "Drupal\\Core\\Language\\Language"
+                            }
+                        }
+                    },
+                    "#options": {
+                        "entity_type": "user",
+                        "entity": {
+                            "__class": "Drupal\\user\\Entity\\User"
+                        },
+                        "language": {
+                            "__class": "Drupal\\Core\\Language\\Language"
+                        }
+                    },
+                    "#cache": {
+                        "contexts": [
+                            "user.permissions"
+                        ],
+                        "tags": [
+                            "user:1"
+                        ],
+                        "max-age": -1
+                    }
+                }
+            ]
+        }
+    ]
+}

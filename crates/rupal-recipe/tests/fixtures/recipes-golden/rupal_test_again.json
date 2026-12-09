@@ -1,0 +1,119 @@
+{
+ "config_added": {},
+ "config_changed": {},
+ "config_removed": [],
+ "content_rows": {},
+ "key_value": {
+  "state": {
+   "config.checkpoints": {
+    "#0": {
+     "__class": "Drupal\\Core\\Config\\Checkpoint\\Checkpoint",
+     "id": "#0",
+     "label": "Backup before the 'Restricted HTML' recipe.",
+     "parent": null,
+     "timestamp": "<time>"
+    },
+    "#1": {
+     "__class": "Drupal\\Core\\Config\\Checkpoint\\Checkpoint",
+     "id": "#1",
+     "label": "Backup before the 'Basic HTML editor' recipe.",
+     "parent": "#0",
+     "timestamp": "<time>"
+    },
+    "#2": {
+     "__class": "Drupal\\Core\\Config\\Checkpoint\\Checkpoint",
+     "id": "#2",
+     "label": "Backup before the 'Full HTML editor' recipe.",
+     "parent": "#1",
+     "timestamp": "<time>"
+    },
+    "#3": {
+     "__class": "Drupal\\Core\\Config\\Checkpoint\\Checkpoint",
+     "id": "#3",
+     "label": "Backup before the 'Administrator role' recipe.",
+     "parent": "#2",
+     "timestamp": "<time>"
+    },
+    "#4": {
+     "__class": "Drupal\\Core\\Config\\Checkpoint\\Checkpoint",
+     "id": "#4",
+     "label": "Backup before the 'Rupal test' recipe.",
+     "parent": "#3",
+     "timestamp": "<time>"
+    },
+    "#5": {
+     "__class": "Drupal\\Core\\Config\\Checkpoint\\Checkpoint",
+     "id": "#5",
+     "label": "Backup before the 'Rupal test' recipe.",
+     "parent": "#4",
+     "timestamp": "<time>"
+    }
+   }
+  }
+ },
+ "menu_tree_added": [],
+ "menu_tree_removed": [],
+ "menu_tree_rows": {},
+ "runtime_counts": {
+  "cache_bootstrap": [
+   6,
+   7
+  ],
+  "cache_config": [
+   49,
+   49
+  ],
+  "cache_container": [
+   1,
+   1
+  ],
+  "cache_default": [
+   4,
+   5
+  ],
+  "cache_discovery": [
+   69,
+   69
+  ],
+  "cache_entity": [
+   4,
+   6
+  ],
+  "cache_file_parsing": [
+   3,
+   3
+  ],
+  "cache_menu": [
+   0,
+   0
+  ],
+  "cache_routes": [
+   2,
+   2
+  ],
+  "cachetags": [
+   46,
+   46
+  ],
+  "menu_tree": [
+   44,
+   44
+  ],
+  "router": [
+   216,
+   216
+  ],
+  "semaphore": [
+   0,
+   0
+  ],
+  "watchdog": [
+   24,
+   24
+  ]
+ },
+ "runtime_key_value": {},
+ "tables_added": {},
+ "tables_changed": {},
+ "tables_removed": []
+}

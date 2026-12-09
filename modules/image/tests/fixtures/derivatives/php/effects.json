@@ -1,0 +1,106 @@
+{
+    "crop": {
+        "img-photo.jpg": "img-photo.jpg",
+        "img-alpha.png": "img-alpha.png",
+        "img-palette.gif": "img-palette.gif",
+        "img-banner.webp": "img-banner.webp",
+        "img-gray.png": "img-gray.png",
+        "img-druplicon.png": "img-druplicon.png"
+    },
+    "crop_rb": {
+        "img-photo.jpg": "img-photo.jpg",
+        "img-alpha.png": "img-alpha.png",
+        "img-palette.gif": "img-palette.gif",
+        "img-banner.webp": "img-banner.webp",
+        "img-gray.png": "img-gray.png",
+        "img-druplicon.png": "img-druplicon.png"
+    },
+    "resize": {
+        "img-photo.jpg": "img-photo.jpg",
+        "img-alpha.png": "img-alpha.png",
+        "img-palette.gif": "img-palette.gif",
+        "img-banner.webp": "img-banner.webp",
+        "img-gray.png": "img-gray.png",
+        "img-druplicon.png": "img-druplicon.png"
+    },
+    "scale_and_crop": {
+        "img-photo.jpg": "img-photo.jpg",
+        "img-alpha.png": "img-alpha.png",
+        "img-palette.gif": "img-palette.gif",
+        "img-banner.webp": "img-banner.webp",
+        "img-gray.png": "img-gray.png",
+        "img-druplicon.png": "img-druplicon.png"
+    },
+    "scale_and_crop_lt": {
+        "img-photo.jpg": "img-photo.jpg",
+        "img-alpha.png": "img-alpha.png",
+        "img-palette.gif": "img-palette.gif",
+        "img-banner.webp": "img-banner.webp",
+        "img-gray.png": "img-gray.png",
+        "img-druplicon.png": "img-druplicon.png"
+    },
+    "scale_upscale": {
+        "img-photo.jpg": "img-photo.jpg",
+        "img-alpha.png": "img-alpha.png",
+        "img-palette.gif": "img-palette.gif",
+        "img-banner.webp": "img-banner.webp",
+        "img-gray.png": "img-gray.png",
+        "img-druplicon.png": "img-druplicon.png"
+    },
+    "desaturate": {
+        "img-photo.jpg": "img-photo.jpg",
+        "img-alpha.png": "img-alpha.png",
+        "img-palette.gif": "img-palette.gif",
+        "img-banner.webp": "img-banner.webp",
+        "img-gray.png": "img-gray.png",
+        "img-druplicon.png": "img-druplicon.png"
+    },
+    "rotate90": {
+        "img-photo.jpg": "img-photo.jpg",
+        "img-alpha.png": "img-alpha.png",
+        "img-palette.gif": "img-palette.gif",
+        "img-banner.webp": "img-banner.webp",
+        "img-gray.png": "img-gray.png",
+        "img-druplicon.png": "img-druplicon.png"
+    },
+    "convert_png": {
+        "img-photo.jpg": "img-photo.jpg.png",
+        "img-alpha.png": "img-alpha.png",
+        "img-palette.gif": "img-palette.gif.png",
+        "img-banner.webp": "img-banner.webp.png",
+        "img-gray.png": "img-gray.png",
+        "img-druplicon.png": "img-druplicon.png"
+    },
+    "convert_jpg": {
+        "img-photo.jpg": "img-photo.jpg",
+        "img-alpha.png": "img-alpha.png.jpg",
+        "img-palette.gif": "img-palette.gif.jpg",
+        "img-banner.webp": "img-banner.webp.jpg",
+        "img-gray.png": "img-gray.png.jpg",
+        "img-druplicon.png": "img-druplicon.png.jpg"
+    },
+    "convert_webp": {
+        "img-photo.jpg": "img-photo.jpg.webp",
+        "img-alpha.png": "img-alpha.png.webp",
+        "img-palette.gif": "img-palette.gif.webp",
+        "img-banner.webp": "img-banner.webp",
+        "img-gray.png": "img-gray.png.webp",
+        "img-druplicon.png": "img-druplicon.png.webp"
+    },
+    "convert_gif": {
+        "img-photo.jpg": "img-photo.jpg.gif",
+        "img-alpha.png": "img-alpha.png.gif",
+        "img-palette.gif": "img-palette.gif",
+        "img-banner.webp": "img-banner.webp.gif",
+        "img-gray.png": "img-gray.png.gif",
+        "img-druplicon.png": "img-druplicon.png.gif"
+    },
+    "convert_avif": {
+        "img-photo.jpg": "img-photo.jpg.avif",
+        "img-alpha.png": "img-alpha.png.avif",
+        "img-palette.gif": "img-palette.gif.avif",
+        "img-banner.webp": "img-banner.webp.avif",
+        "img-gray.png": "img-gray.png.avif",
+        "img-druplicon.png": "img-druplicon.png.avif"
+    }
+}

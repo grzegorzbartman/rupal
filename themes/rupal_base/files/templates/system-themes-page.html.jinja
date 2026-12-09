@@ -1,0 +1,31 @@
+{#- Appearance: the installed and uninstalled theme groups (Drupal's
+    variables after preprocessSystemThemesPage: theme_groups as a list of
+    state, title, themes). Each theme is a card with a drawn preview (Rupal
+    themes ship no screenshot file), its notes, description and operations. -#}
+<div{{ attributes.addClass('r-themes') }}>
+  {% for group in theme_groups %}
+    <section class="r-themes__group r-themes__group--{{ group.state }}">
+      <h2 class="r-themes__group-title">{{ group.title }}</h2>
+      <div class="r-themes__list">
+        {% for theme in group.themes %}
+          <article class="r-theme-card{{ ' r-theme-card--default' if theme.is_default }}{{ ' r-theme-card--admin' if theme.is_admin }}" aria-label="{{ theme.label }}">
+            <div class="r-theme-card__preview r-theme-card__preview--{{ theme.name|clean_class }}" aria-hidden="true">
+              <span class="r-theme-card__preview-bar"></span>
+              <span class="r-theme-card__preview-side"></span>
+              <span class="r-theme-card__preview-body"></span>
+            </div>
+            <div class="r-theme-card__info">
+              <h3 class="r-theme-card__title">
+                {{ theme.label }}
+                {% for note in theme.notes %}<span class="r-marker r-marker--on">{{ note }}</span>{% endfor %}
+              </h3>
+              {% if theme.description %}<p class="r-theme-card__description">{{ theme.description }}</p>{% endif %}
+              {% if theme.incompatible %}<p class="r-theme-card__incompatible">{{ theme.incompatible }}</p>{% endif %}
+              {{ theme.operations }}
+            </div>
+          </article>
+        {% endfor %}
+      </div>
+    </section>
+  {% endfor %}
+</div>

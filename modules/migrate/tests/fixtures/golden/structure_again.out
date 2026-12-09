@@ -1,0 +1,20 @@
+ 1/2 [▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░░░░░░░]  50%
+ 2/2 [▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓] 100%
+ [notice] Processed 2 items (2 created, 0 updated, 0 failed, 0 ignored) in 0.1 seconds (924.4/min) - done with 'rmt_node_types'
+ 1/2 [▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░░░░░░░]  50%
+ 2/2 [▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓] 100%
+ [notice] Processed 2 items (2 created, 0 updated, 0 failed, 0 ignored) in 0.1 seconds (1648.4/min) - done with 'rmt_field_storages'
+ 1/4 [▓▓▓▓▓▓▓░░░░░░░░░░░░░░░░░░░░░]  25%
+ 2/4 [▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░░░░░░░]  50%
+ 3/4 [▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░]  75% [error]  Attempted to create, modify or delete an instance of field with name field_rmt_missing on entity type node when the field storage does not exist. (/var/www/html/web/core/modules/field/src/Entity/FieldConfig.php:320) 
+
+ 4/4 [▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓] 100% [notice] Processed 4 items (3 created, 0 updated, 1 failed, 0 ignored) in 0.1 seconds (2423.5/min) - done with 'rmt_field_instances'
+
+
+In MigrateImportCommand.php line 170:
+                                            
+  rmt_field_instances migration: 1 failed.  
+                                            
+
+[31mFailed to run drush --uri=http://mig-php migrate:import --tag=rmt_structure: exit status 1[0m
+(exit 1)

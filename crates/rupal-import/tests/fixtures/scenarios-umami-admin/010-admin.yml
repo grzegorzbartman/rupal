@@ -1,0 +1,17 @@
+# Logged-in admin pages of the imported demo_umami scratch site
+# (import_sites.sh parity umami <this dir> <port>). umami moderates articles, recipes and basic pages with
+# `editorial`; its admin routes render in `default_admin` (the admin theme),
+# its other pages in `umami`.
+name: imp-umami-admin
+user: admin
+requests:
+  - GET /node/1
+  - GET /en/recipes/deep-mediterranean-quiche
+  - GET /node/1/edit
+  - GET /admin/config/workflow/workflows
+  - GET /admin/config/workflow/workflows/manage/editorial
+  - GET /admin/structure
+  - GET /admin/config
+  - GET /admin/content
+  - GET /admin/people
+  - GET /admin/structure/types

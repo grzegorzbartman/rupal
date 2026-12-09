@@ -1,0 +1,82 @@
+{
+ "config_added": {
+  "syslog.settings": "a:4:{s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"vdXLRPZRg35PBykBRRXr6RTql5EJR_fUi2kxyZ8c5m0\";}s:8:\"identity\";s:6:\"drupal\";s:8:\"facility\";i:128;s:6:\"format\";s:72:\"!base_url|!timestamp|!type|!ip|!request_uri|!referer|!uid|!link|!message\";}"
+ },
+ "config_changed": {
+  "core.extension": "a:4:{s:5:\"_core\";a:1:{s:19:\"default_config_hash\";s:43:\"4GIX5Esnc_umpXUBj4IIocRX7Mt5fPhm4AgXfE3E56E\";}s:6:\"module\";a:40:{s:18:\"announcements_feed\";i:0;s:14:\"automated_cron\";i:0;s:8:\"big_pipe\";i:0;s:5:\"block\";i:0;s:13:\"block_content\";i:0;s:10:\"breakpoint\";i:0;s:9:\"ckeditor5\";i:0;s:6:\"config\";i:0;s:10:\"contextual\";i:0;s:8:\"datetime\";i:0;s:5:\"dblog\";i:0;s:18:\"dynamic_page_cache\";i:0;s:6:\"editor\";i:0;s:5:\"field\";i:0;s:8:\"field_ui\";i:0;s:4:\"file\";i:0;s:6:\"filter\";i:0;s:4:\"help\";i:0;s:5:\"image\";i:0;s:14:\"layout_builder\";i:0;s:16:\"layout_discovery\";i:0;s:4:\"link\";i:0;s:17:\"menu_link_content\";i:0;s:7:\"menu_ui\";i:0;s:5:\"mysql\";i:0;s:10:\"navigation\";i:0;s:4:\"node\";i:0;s:7:\"options\";i:0;s:10:\"page_cache\";i:0;s:4:\"path\";i:0;s:10:\"path_alias\";i:0;s:6:\"syslog\";i:0;s:6:\"system\";i:0;s:8:\"taxonomy\";i:0;s:4:\"text\";i:0;s:6:\"update\";i:0;s:4:\"user\";i:0;s:8:\"views_ui\";i:0;s:5:\"views\";i:10;s:8:\"standard\";i:1000;}s:5:\"theme\";a:1:{s:13:\"default_admin\";i:0;}s:7:\"profile\";s:8:\"standard\";}"
+ },
+ "config_removed": [],
+ "key_value": {
+  "system.schema": {
+   "syslog": 8400
+  }
+ },
+ "menu_tree_added": [],
+ "menu_tree_removed": [],
+ "menu_tree_rows": {},
+ "runtime_counts": {
+  "cache_bootstrap": [
+   null,
+   5
+  ],
+  "cache_config": [
+   null,
+   121
+  ],
+  "cache_container": [
+   null,
+   1
+  ],
+  "cache_default": [
+   null,
+   2
+  ],
+  "cache_discovery": [
+   null,
+   51
+  ],
+  "cache_file_parsing": [
+   null,
+   2
+  ],
+  "cache_menu": [
+   null,
+   0
+  ],
+  "cache_routes": [
+   null,
+   7
+  ],
+  "cachetags": [
+   null,
+   18
+  ],
+  "menu_tree": [
+   66,
+   66
+  ],
+  "router": [
+   404,
+   404
+  ],
+  "semaphore": [
+   null,
+   0
+  ],
+  "watchdog": [
+   40,
+   41
+  ]
+ },
+ "runtime_key_value": {
+  "hook_data": [
+   "hook_list"
+  ],
+  "state": [
+   "twig_extension_hash_prefix"
+  ]
+ },
+ "tables_added": {},
+ "tables_changed": {},
+ "tables_removed": []
+}

@@ -1,0 +1,34 @@
+_meta:
+  version: '1.0'
+  entity_type: 'media'
+  uuid: '7e1c2a9f-0f83-5fe9-97da-954e18a75411'
+  bundle: 'image'
+  default_langcode: 'en'
+  depends:
+    a154f834-d144-5307-80d9-72f7e5ccbf9a: 'file'
+default:
+  name:
+    -
+      value: 'Pumpkins and red and yellow leaves on a wooden table'
+  status:
+    -
+      value: true
+  field_media_image:
+    -
+      entity: 'a154f834-d144-5307-80d9-72f7e5ccbf9a'
+      alt: 'Pumpkins and red and yellow leaves on a wooden table'
+      title: ''
+      width: 1200
+      height: 800
+translations:
+  es:
+    name:
+      -
+        value: 'Calabazas y hojas rojas y amarillas sobre una mesa de madera'
+    field_media_image:
+      -
+        entity: 'a154f834-d144-5307-80d9-72f7e5ccbf9a'
+        alt: 'Calabazas y hojas rojas y amarillas sobre una mesa de madera'
+        title: ''
+        width: 1200
+        height: 800

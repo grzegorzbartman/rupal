@@ -1,0 +1,19 @@
+{#- The `grid` views style: `items` are the rows of a
+    horizontal grid (each with its cells in `content`) or the columns of a
+    vertical one (each with its cells top to bottom). The cell and row
+    attributes carry the custom classes and, with `automatic_width`, the
+    width of a column. -#}
+{% if title %}<h3>{{ title }}</h3>{% endif %}
+{% if horizontal %}
+<div class="r-grid-table r-grid-table--horizontal">
+{% for key, row in items|items %}<div{{ row.attributes.addClass('r-grid-table__row') }}>
+{% for ckey, column in row.content|items %}<div{{ column.attributes.addClass('r-grid-table__cell') }}>{{ column.content }}</div>
+{% endfor %}</div>
+{% endfor %}</div>
+{% else %}
+<div class="r-grid-table r-grid-table--vertical">
+{% for key, column in items|items %}<div{{ column.attributes.addClass('r-grid-table__column') }}>
+{% for rkey, row in column.content|items %}<div{{ row.attributes.addClass('r-grid-table__cell') }}>{{ row.content }}</div>
+{% endfor %}</div>
+{% endfor %}</div>
+{% endif %}

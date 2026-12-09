@@ -1,0 +1,65 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "bar": "bar",
+                "foo": {
+                    "bar": "bar"
+                },
+                "array_access": {
+                    "a": "b"
+                },
+                "object_storage": {
+                    "__php_object": "SplObjectStorage"
+                },
+                "object": {},
+                "indices_1": {
+                    "1": "first",
+                    "0": "second"
+                },
+                "indices_2": {
+                    "1": "first",
+                    "foo": "second",
+                    "2": "third"
+                }
+            },
+            "config": {},
+            "objects": [
+                "ArrayObject (as array)",
+                "SplObjectStorage",
+                "stdClass"
+            ],
+            "skip": "php-object: SplObjectStorage"
+        },
+        {
+            "data": {
+                "bar": "bar",
+                "foo": {
+                    "bar": "bar"
+                },
+                "array_access": {
+                    "a": "b"
+                },
+                "object": {},
+                "indices_1": {
+                    "1": "first",
+                    "0": "second"
+                },
+                "indices_2": {
+                    "1": "first",
+                    "foo": "second",
+                    "2": "third"
+                }
+            },
+            "config": {
+                "strict_variables": false
+            },
+            "objects": [
+                "ArrayObject (as array)",
+                "stdClass"
+            ],
+            "skip": null
+        }
+    ]
+}

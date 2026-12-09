@@ -1,0 +1,8 @@
+<div class="r-admin-page">
+  {{ system_compact_link }}
+  <div class="r-admin-page__columns">
+    {% for position, container in containers|items %}
+      <div class="r-admin-page__column">{% for key, block in container.blocks|items %}{{ block }}{% endfor %}</div>
+    {% endfor %}
+  </div>
+</div>

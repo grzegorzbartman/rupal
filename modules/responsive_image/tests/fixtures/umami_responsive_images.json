@@ -1,0 +1,893 @@
+{
+ "source": "drush php:script on an installed demo_umami site (Drupal 12.0.0-rc1, theme umami): renderInIsolation() of #type responsive_image; itok masked, public path sites/default/files",
+ "config": {
+  "image.style.large_21_9": {
+   "uuid": "33b1797c-0ad0-4fb6-8e93-0f933925fe5e",
+   "langcode": "en",
+   "status": true,
+   "dependencies": [],
+   "_core": {
+    "default_config_hash": "JdxTVaeYrWM97VPFX89qTG28V0Et3nPEYfMJpI1AUgA"
+   },
+   "name": "large_21_9",
+   "label": "Large 21:9 (1440x620)",
+   "effects": {
+    "90b69780-6eb1-4cc8-a500-88235ad52f5c": {
+     "uuid": "90b69780-6eb1-4cc8-a500-88235ad52f5c",
+     "id": "image_scale_and_crop",
+     "weight": 1,
+     "data": {
+      "width": 1440,
+      "height": 620,
+      "anchor": "center-center"
+     }
+    },
+    "622f10ec-5f36-427e-a54a-4c0b8a45d6ab": {
+     "uuid": "622f10ec-5f36-427e-a54a-4c0b8a45d6ab",
+     "id": "image_convert_avif",
+     "weight": 2,
+     "data": {
+      "extension": "webp"
+     }
+    }
+   }
+  },
+  "image.style.large_21_9_2x": {
+   "uuid": "62e9411c-c669-45cd-bd7d-bdcf9c6cb1d6",
+   "langcode": "en",
+   "status": true,
+   "dependencies": [],
+   "_core": {
+    "default_config_hash": "A-ml7MV-oYCWiHHIk1Pf6TwQI7Q9FGL7iHMibAmmEQI"
+   },
+   "name": "large_21_9_2x",
+   "label": "Large 21:9 2x (2880x1240)",
+   "effects": {
+    "6b96b7e5-aabd-406e-86ec-2c2e2c18bd82": {
+     "uuid": "6b96b7e5-aabd-406e-86ec-2c2e2c18bd82",
+     "id": "image_scale_and_crop",
+     "weight": 1,
+     "data": {
+      "width": 2880,
+      "height": 1240,
+      "anchor": "center-center"
+     }
+    },
+    "20ec38fa-1f1c-422d-9fed-48ed96e3eb50": {
+     "uuid": "20ec38fa-1f1c-422d-9fed-48ed96e3eb50",
+     "id": "image_convert_avif",
+     "weight": 2,
+     "data": {
+      "extension": "webp"
+     }
+    }
+   }
+  },
+  "image.style.large_3_2_2x": {
+   "uuid": "d7da4744-cdfa-4f9e-8549-747520807897",
+   "langcode": "en",
+   "status": true,
+   "dependencies": [],
+   "_core": {
+    "default_config_hash": "vvZlqVL2TGlP-gTPfw4PinccuUiRcMACB_LKF1HQi0I"
+   },
+   "name": "large_3_2_2x",
+   "label": "Large 3:2 2x (1536x1024)",
+   "effects": {
+    "f0d332fd-0884-4f29-9f3c-befd244a63b4": {
+     "uuid": "f0d332fd-0884-4f29-9f3c-befd244a63b4",
+     "id": "image_scale_and_crop",
+     "weight": 1,
+     "data": {
+      "width": 1536,
+      "height": 1024,
+      "anchor": "center-center"
+     }
+    },
+    "3363b685-9a5f-4bd8-9246-1ad117054988": {
+     "uuid": "3363b685-9a5f-4bd8-9246-1ad117054988",
+     "id": "image_convert_avif",
+     "weight": 2,
+     "data": {
+      "extension": "webp"
+     }
+    }
+   }
+  },
+  "image.style.large_3_2_768x512": {
+   "uuid": "71d3f202-d0d4-4149-953a-0764d569e71d",
+   "langcode": "en",
+   "status": true,
+   "dependencies": [],
+   "_core": {
+    "default_config_hash": "tWFjh2I2A6eZZeMPDld_BtOPULKhxPe3hd84NffBluU"
+   },
+   "name": "large_3_2_768x512",
+   "label": "Large 3:2 (768x512)",
+   "effects": {
+    "36c9f14a-8f5e-4794-92ea-bffab074f52e": {
+     "uuid": "36c9f14a-8f5e-4794-92ea-bffab074f52e",
+     "id": "image_scale_and_crop",
+     "weight": 1,
+     "data": {
+      "width": 768,
+      "height": 512,
+      "anchor": "center-center"
+     }
+    },
+    "11b52bd1-8d1a-4e61-9578-3a3a290760a2": {
+     "uuid": "11b52bd1-8d1a-4e61-9578-3a3a290760a2",
+     "id": "image_convert_avif",
+     "weight": 2,
+     "data": {
+      "extension": "webp"
+     }
+    }
+   }
+  },
+  "image.style.max_1300x1300": {
+   "uuid": "a8746bb2-1d41-401a-927b-cb1d37d7629d",
+   "langcode": "en",
+   "status": true,
+   "dependencies": {
+    "enforced": {
+     "module": [
+      "responsive_image"
+     ]
+    }
+   },
+   "_core": {
+    "default_config_hash": "FXe2116jZDQQQW5ibBV0nUWdeLWG2vrOvUw56sFdN44"
+   },
+   "name": "max_1300x1300",
+   "label": "Max 1300x1300",
+   "effects": {
+    "04caae9a-fa3e-4ea6-ae09-9c26aec7d308": {
+     "uuid": "04caae9a-fa3e-4ea6-ae09-9c26aec7d308",
+     "id": "image_scale",
+     "weight": 1,
+     "data": {
+      "width": 1300,
+      "height": 1300,
+      "upscale": false
+     }
+    },
+    "45c1e8e2-700e-4300-b0b8-c219e91d256b": {
+     "uuid": "45c1e8e2-700e-4300-b0b8-c219e91d256b",
+     "id": "image_convert_avif",
+     "weight": 2,
+     "data": {
+      "extension": "webp"
+     }
+    }
+   }
+  },
+  "image.style.max_2600x2600": {
+   "uuid": "f9dd210d-4e9f-4041-88a4-bc858486c17a",
+   "langcode": "en",
+   "status": true,
+   "dependencies": {
+    "enforced": {
+     "module": [
+      "responsive_image"
+     ]
+    }
+   },
+   "_core": {
+    "default_config_hash": "iMgFj3-tz-B_pfOShLGIy-u2w8Hxr-wo-Oh6KdIKEL0"
+   },
+   "name": "max_2600x2600",
+   "label": "Max 2600x2600",
+   "effects": {
+    "9b311dd1-0351-45a1-9500-cd069e4670cb": {
+     "uuid": "9b311dd1-0351-45a1-9500-cd069e4670cb",
+     "id": "image_scale",
+     "weight": 3,
+     "data": {
+      "width": 2600,
+      "height": 2600,
+      "upscale": false
+     }
+    },
+    "ecb160c9-df96-4b0b-9ef8-8ac74dd319f8": {
+     "uuid": "ecb160c9-df96-4b0b-9ef8-8ac74dd319f8",
+     "id": "image_convert_avif",
+     "weight": 2,
+     "data": {
+      "extension": "webp"
+     }
+    }
+   }
+  },
+  "image.style.max_325x325": {
+   "uuid": "17c2d01a-fd9f-48ea-8a9d-7a49e95988b2",
+   "langcode": "en",
+   "status": true,
+   "dependencies": {
+    "enforced": {
+     "module": [
+      "responsive_image"
+     ]
+    }
+   },
+   "_core": {
+    "default_config_hash": "sr5AnsAWEh77Ujl-zdWqFUTW0SOeiEvVxUQUUMwVf3Y"
+   },
+   "name": "max_325x325",
+   "label": "Max 325x325",
+   "effects": {
+    "cb842cc8-682f-42a6-bd05-5a1ac726f0d8": {
+     "uuid": "cb842cc8-682f-42a6-bd05-5a1ac726f0d8",
+     "id": "image_scale",
+     "weight": 1,
+     "data": {
+      "width": 325,
+      "height": 325,
+      "upscale": false
+     }
+    },
+    "317b3f98-979a-4ee6-adec-fd24c7c7332c": {
+     "uuid": "317b3f98-979a-4ee6-adec-fd24c7c7332c",
+     "id": "image_convert_avif",
+     "weight": 2,
+     "data": {
+      "extension": "webp"
+     }
+    }
+   }
+  },
+  "image.style.max_650x650": {
+   "uuid": "782b86ac-ded6-43aa-9743-f3266bde82b0",
+   "langcode": "en",
+   "status": true,
+   "dependencies": {
+    "enforced": {
+     "module": [
+      "responsive_image"
+     ]
+    }
+   },
+   "_core": {
+    "default_config_hash": "ph9beVj6WWG9Mqp6ydebFHo95g0NwuDjspP8liKgpnE"
+   },
+   "name": "max_650x650",
+   "label": "Max 650x650",
+   "effects": {
+    "949c201a-77f5-48f6-ba00-be91eb1aad47": {
+     "uuid": "949c201a-77f5-48f6-ba00-be91eb1aad47",
+     "id": "image_scale",
+     "weight": 1,
+     "data": {
+      "width": 650,
+      "height": 650,
+      "upscale": false
+     }
+    },
+    "a4968ae1-83ac-420c-8e81-c571209daa44": {
+     "uuid": "a4968ae1-83ac-420c-8e81-c571209daa44",
+     "id": "image_convert_avif",
+     "weight": 2,
+     "data": {
+      "extension": "webp"
+     }
+    }
+   }
+  },
+  "image.style.medium_21_9": {
+   "uuid": "c61b35a6-287b-4a94-a2af-f4c20f96c1e0",
+   "langcode": "en",
+   "status": true,
+   "dependencies": [],
+   "_core": {
+    "default_config_hash": "7jG58GwI_e0slrHl9YvZvH7va1bDt6tcEKpRgkSL1N0"
+   },
+   "name": "medium_21_9",
+   "label": "Medium 21:9 (1024x440)",
+   "effects": {
+    "52985ed4-81d6-4ecf-90c1-4e8c651f76ba": {
+     "uuid": "52985ed4-81d6-4ecf-90c1-4e8c651f76ba",
+     "id": "image_scale_and_crop",
+     "weight": 1,
+     "data": {
+      "width": 1024,
+      "height": 440,
+      "anchor": "center-center"
+     }
+    },
+    "dd8d02b0-2ae5-4e0c-988f-730711911c49": {
+     "uuid": "dd8d02b0-2ae5-4e0c-988f-730711911c49",
+     "id": "image_convert_avif",
+     "weight": 2,
+     "data": {
+      "extension": "webp"
+     }
+    }
+   }
+  },
+  "image.style.medium_3_2_2x": {
+   "uuid": "3ddd68d3-244c-41aa-83c7-7532c0fce459",
+   "langcode": "en",
+   "status": true,
+   "dependencies": [],
+   "_core": {
+    "default_config_hash": "lifvcPxurjedstx5MZ_j-JVQhHq1gCEf1gxAYoI0iBY"
+   },
+   "name": "medium_3_2_2x",
+   "label": "Medium 3:2 2x (1200x800)",
+   "effects": {
+    "4d5a2dc6-8ec0-4a7e-95bb-dd19e8ed248a": {
+     "uuid": "4d5a2dc6-8ec0-4a7e-95bb-dd19e8ed248a",
+     "id": "image_scale_and_crop",
+     "weight": 1,
+     "data": {
+      "width": 1200,
+      "height": 800,
+      "anchor": "center-center"
+     }
+    },
+    "1d1dd894-df16-49b4-8433-0a41624ccde2": {
+     "uuid": "1d1dd894-df16-49b4-8433-0a41624ccde2",
+     "id": "image_convert_avif",
+     "weight": 2,
+     "data": {
+      "extension": "webp"
+     }
+    }
+   }
+  },
+  "image.style.medium_3_2_600x400": {
+   "uuid": "abd8e43a-e492-4c0a-bd4b-643808656dc9",
+   "langcode": "en",
+   "status": true,
+   "dependencies": [],
+   "_core": {
+    "default_config_hash": "sI-z1TAXWJMyEN96AG3mZ6VNuAz-egf3ubmJj-76QB0"
+   },
+   "name": "medium_3_2_600x400",
+   "label": "Medium 3:2 (600x400)",
+   "effects": {
+    "75efca62-f371-41b7-8c6e-5ce6103e0fe4": {
+     "uuid": "75efca62-f371-41b7-8c6e-5ce6103e0fe4",
+     "id": "image_scale_and_crop",
+     "weight": 1,
+     "data": {
+      "width": 600,
+      "height": 400,
+      "anchor": "center-center"
+     }
+    },
+    "cdd80cc9-5ecc-4040-9d83-a271c5142b7d": {
+     "uuid": "cdd80cc9-5ecc-4040-9d83-a271c5142b7d",
+     "id": "image_convert_avif",
+     "weight": 2,
+     "data": {
+      "extension": "webp"
+     }
+    }
+   }
+  },
+  "image.style.scale_crop_7_3_large": {
+   "uuid": "9d4a4e02-1bf9-4917-b830-d2eadd388da0",
+   "langcode": "en",
+   "status": true,
+   "dependencies": [],
+   "_core": {
+    "default_config_hash": "bHYs00a7K4We19cfTHqduNU-hw_Ieu5JmfUdRnKgDnE"
+   },
+   "name": "scale_crop_7_3_large",
+   "label": "Scale crop 7:3 large",
+   "effects": {
+    "6e4edf30-59c0-45d0-ba6d-63dac5128eef": {
+     "uuid": "6e4edf30-59c0-45d0-ba6d-63dac5128eef",
+     "id": "image_scale_and_crop",
+     "weight": 1,
+     "data": {
+      "width": 1440,
+      "height": 617,
+      "anchor": "center-center"
+     }
+    },
+    "7108ef83-c308-4a0f-b877-e85d4995243b": {
+     "uuid": "7108ef83-c308-4a0f-b877-e85d4995243b",
+     "id": "image_convert_avif",
+     "weight": 2,
+     "data": {
+      "extension": "webp"
+     }
+    }
+   }
+  },
+  "image.style.scale_crop_7_3_medium": {
+   "uuid": "85c3c6b7-5ab6-490d-bc72-182034516c38",
+   "langcode": "en",
+   "status": true,
+   "dependencies": [],
+   "_core": {
+    "default_config_hash": "veld5RzrP6snRGk8GHNMdu5_aaBctIhXVW6Q28x2MJQ"
+   },
+   "name": "scale_crop_7_3_medium",
+   "label": "Scale crop 7:3 medium",
+   "effects": {
+    "34ef7c6a-06e4-4d71-bdaa-718ccd6056cc": {
+     "uuid": "34ef7c6a-06e4-4d71-bdaa-718ccd6056cc",
+     "id": "image_scale_and_crop",
+     "weight": 1,
+     "data": {
+      "width": 1200,
+      "height": 514,
+      "anchor": "center-center"
+     }
+    },
+    "d83dd527-8378-4a47-9b0c-8c7a753cc89a": {
+     "uuid": "d83dd527-8378-4a47-9b0c-8c7a753cc89a",
+     "id": "image_convert_avif",
+     "weight": 2,
+     "data": {
+      "extension": "webp"
+     }
+    }
+   }
+  },
+  "image.style.scale_crop_7_3_tiny": {
+   "uuid": "0c1e35ab-3bc7-4e63-9622-053719df9a85",
+   "langcode": "en",
+   "status": true,
+   "dependencies": [],
+   "_core": {
+    "default_config_hash": "U9IWpxD_1Yx5kQhBUr94bx4o8cwX2CzA84YT8Ik2PZ8"
+   },
+   "name": "scale_crop_7_3_tiny",
+   "label": "Scale crop 7:3 tiny",
+   "effects": {
+    "8af5175d-65fe-4ca8-9582-d3719de80854": {
+     "uuid": "8af5175d-65fe-4ca8-9582-d3719de80854",
+     "id": "image_scale_and_crop",
+     "weight": 1,
+     "data": {
+      "width": 500,
+      "height": 214,
+      "anchor": "center-center"
+     }
+    },
+    "18643b2d-f1ee-4dd6-ad72-84b67023d3cf": {
+     "uuid": "18643b2d-f1ee-4dd6-ad72-84b67023d3cf",
+     "id": "image_convert_avif",
+     "weight": 2,
+     "data": {
+      "extension": "webp"
+     }
+    }
+   }
+  },
+  "image.style.scale_crop_7_3_wide": {
+   "uuid": "078a6846-dc91-47b6-a9b9-b526655328ba",
+   "langcode": "en",
+   "status": true,
+   "dependencies": [],
+   "_core": {
+    "default_config_hash": "bn8JX8iRw6w2fViSSWzGmjNU6-HRvY_iGfePOim9kX4"
+   },
+   "name": "scale_crop_7_3_wide",
+   "label": "Scale crop 7:3 wide",
+   "effects": {
+    "4f1587ba-8629-4007-9521-90cae1c041cf": {
+     "uuid": "4f1587ba-8629-4007-9521-90cae1c041cf",
+     "id": "image_scale_and_crop",
+     "weight": 1,
+     "data": {
+      "width": 3000,
+      "height": 1285,
+      "anchor": "center-center"
+     }
+    },
+    "d88116a5-6a1a-40ba-8a47-c635b2536de9": {
+     "uuid": "d88116a5-6a1a-40ba-8a47-c635b2536de9",
+     "id": "image_convert_avif",
+     "weight": 2,
+     "data": {
+      "extension": "webp"
+     }
+    }
+   }
+  },
+  "image.style.small_21_9": {
+   "uuid": "41e5fb12-e421-4fb3-bb8e-26e15872c672",
+   "langcode": "en",
+   "status": true,
+   "dependencies": [],
+   "_core": {
+    "default_config_hash": "QhmorLgbb-5DcDRGsZADVHOFJqNDdh28qNo4RzG6emc"
+   },
+   "name": "small_21_9",
+   "label": "Small 21:9 (768x330)",
+   "effects": {
+    "06eaf095-124b-435d-af50-442044e91e7d": {
+     "uuid": "06eaf095-124b-435d-af50-442044e91e7d",
+     "id": "image_scale_and_crop",
+     "weight": 1,
+     "data": {
+      "width": 768,
+      "height": 330,
+      "anchor": "center-center"
+     }
+    },
+    "f4f34147-c147-4e51-a7e2-5334f5ddb6f7": {
+     "uuid": "f4f34147-c147-4e51-a7e2-5334f5ddb6f7",
+     "id": "image_convert_avif",
+     "weight": 2,
+     "data": {
+      "extension": "webp"
+     }
+    }
+   }
+  },
+  "image.style.square_large": {
+   "uuid": "24d591df-effe-4080-87a9-ef6ff51cb486",
+   "langcode": "en",
+   "status": true,
+   "dependencies": [],
+   "_core": {
+    "default_config_hash": "evHcVdAxcqUvU5FyFtu1XwTlUhuE70A_gS2GKHWzGgk"
+   },
+   "name": "square_large",
+   "label": "Square Large",
+   "effects": {
+    "c7627da6-934e-47e2-a795-f10a424bda34": {
+     "uuid": "c7627da6-934e-47e2-a795-f10a424bda34",
+     "id": "image_scale_and_crop",
+     "weight": 1,
+     "data": {
+      "width": 900,
+      "height": 900,
+      "anchor": "center-center"
+     }
+    },
+    "54c8c29a-0a39-4ff0-b61b-8e85cc9367a4": {
+     "uuid": "54c8c29a-0a39-4ff0-b61b-8e85cc9367a4",
+     "id": "image_convert_avif",
+     "weight": 2,
+     "data": {
+      "extension": "webp"
+     }
+    }
+   }
+  },
+  "image.style.square_medium": {
+   "uuid": "b2483078-f561-495c-b8cb-77e3c2e4c823",
+   "langcode": "en",
+   "status": true,
+   "dependencies": [],
+   "_core": {
+    "default_config_hash": "V7RUkogF1xICzoXBcn4oMdRufPFlPNev0u6zdI0qid4"
+   },
+   "name": "square_medium",
+   "label": "Square Medium",
+   "effects": {
+    "c42becc5-dd14-4384-81e1-8a667c60a705": {
+     "uuid": "c42becc5-dd14-4384-81e1-8a667c60a705",
+     "id": "image_scale_and_crop",
+     "weight": 1,
+     "data": {
+      "width": 600,
+      "height": 600,
+      "anchor": "center-center"
+     }
+    },
+    "b39ee1dd-ee27-4219-ba5d-e49d973f6b0f": {
+     "uuid": "b39ee1dd-ee27-4219-ba5d-e49d973f6b0f",
+     "id": "image_convert_avif",
+     "weight": 2,
+     "data": {
+      "extension": "webp"
+     }
+    }
+   }
+  },
+  "image.style.square_small": {
+   "uuid": "239717ed-8e07-4b8c-bd95-67209c48e1fd",
+   "langcode": "en",
+   "status": true,
+   "dependencies": [],
+   "_core": {
+    "default_config_hash": "3cmeciVlCdgtYeOnIRpHJM1bPUOCYDqJCsWsW_om6uY"
+   },
+   "name": "square_small",
+   "label": "Square Small",
+   "effects": {
+    "6c19e3f2-f291-4824-bc17-e485a979502c": {
+     "uuid": "6c19e3f2-f291-4824-bc17-e485a979502c",
+     "id": "image_scale_and_crop",
+     "weight": 1,
+     "data": {
+      "width": 300,
+      "height": 300,
+      "anchor": "center-center"
+     }
+    },
+    "dc9608c0-7510-4fbf-9474-028565687572": {
+     "uuid": "dc9608c0-7510-4fbf-9474-028565687572",
+     "id": "image_convert_avif",
+     "weight": 2,
+     "data": {
+      "extension": "webp"
+     }
+    }
+   }
+  },
+  "responsive_image.styles.3_2_image": {
+   "uuid": "66bc01b8-1fff-4e8e-8ed0-a145c9487d53",
+   "langcode": "en",
+   "status": true,
+   "dependencies": {
+    "config": [
+     "image.style.large_3_2_2x",
+     "image.style.large_3_2_768x512",
+     "image.style.medium_3_2_2x",
+     "image.style.medium_3_2_600x400"
+    ]
+   },
+   "_core": {
+    "default_config_hash": "mtmXtN8C-WzPGe-FLVGv1SrYZn1g5va-X8LeQt3iGoE"
+   },
+   "id": "3_2_image",
+   "label": "3:2 Image",
+   "image_style_mappings": [
+    {
+     "image_mapping_type": "sizes",
+     "image_mapping": {
+      "sizes": "100vw",
+      "sizes_image_styles": [
+       "large_3_2_2x",
+       "large_3_2_768x512",
+       "medium_3_2_2x",
+       "medium_3_2_600x400"
+      ]
+     },
+     "breakpoint_id": "responsive_image.viewport_sizing",
+     "multiplier": "1x"
+    }
+   ],
+   "breakpoint_group": "responsive_image",
+   "fallback_image_style": "large_3_2_768x512"
+  },
+  "responsive_image.styles.hero": {
+   "uuid": "69202520-f7f4-4a20-985e-b858116d5c94",
+   "langcode": "en",
+   "status": true,
+   "dependencies": {
+    "config": [
+     "image.style.scale_crop_7_3_large",
+     "image.style.scale_crop_7_3_medium",
+     "image.style.scale_crop_7_3_tiny",
+     "image.style.scale_crop_7_3_wide"
+    ],
+    "theme": [
+     "umami"
+    ]
+   },
+   "_core": {
+    "default_config_hash": "GyyMTiEuO41ukIYJXGN4KEyrdyutaN9cqL4ME53hhak"
+   },
+   "id": "hero",
+   "label": "Hero",
+   "image_style_mappings": [
+    {
+     "image_mapping_type": "image_style",
+     "image_mapping": "scale_crop_7_3_wide",
+     "breakpoint_id": "umami.hero_wide",
+     "multiplier": "1x"
+    },
+    {
+     "image_mapping_type": "image_style",
+     "image_mapping": "scale_crop_7_3_large",
+     "breakpoint_id": "umami.hero_large",
+     "multiplier": "1x"
+    },
+    {
+     "image_mapping_type": "image_style",
+     "image_mapping": "scale_crop_7_3_medium",
+     "breakpoint_id": "umami.hero_medium",
+     "multiplier": "1x"
+    },
+    {
+     "image_mapping_type": "image_style",
+     "image_mapping": "scale_crop_7_3_tiny",
+     "breakpoint_id": "umami.hero_tiny",
+     "multiplier": "1x"
+    }
+   ],
+   "breakpoint_group": "umami",
+   "fallback_image_style": "scale_crop_7_3_medium"
+  },
+  "responsive_image.styles.hero_or_banner": {
+   "uuid": "af6d4912-160e-45d7-950e-066a8f5ea463",
+   "langcode": "en",
+   "status": true,
+   "dependencies": {
+    "config": [
+     "image.style.large_21_9",
+     "image.style.large_21_9_2x",
+     "image.style.medium_21_9",
+     "image.style.small_21_9"
+    ]
+   },
+   "_core": {
+    "default_config_hash": "mjgHAlU_xm1LlIinGCrEAoKVLC3WuFhgSxeE2kE8634"
+   },
+   "id": "hero_or_banner",
+   "label": "Hero or Banner",
+   "image_style_mappings": [
+    {
+     "image_mapping_type": "sizes",
+     "image_mapping": {
+      "sizes": "100vw",
+      "sizes_image_styles": [
+       "large_21_9",
+       "large_21_9_2x",
+       "medium_21_9",
+       "small_21_9"
+      ]
+     },
+     "breakpoint_id": "responsive_image.viewport_sizing",
+     "multiplier": "1x"
+    }
+   ],
+   "breakpoint_group": "responsive_image",
+   "fallback_image_style": "small_21_9"
+  },
+  "responsive_image.styles.narrow": {
+   "uuid": "e1e852ce-d934-41b3-a780-12a80721f741",
+   "langcode": "en",
+   "status": true,
+   "dependencies": {
+    "config": [
+     "image.style.max_1300x1300",
+     "image.style.max_325x325",
+     "image.style.max_650x650"
+    ]
+   },
+   "_core": {
+    "default_config_hash": "1fz2MyYtYoMZflU_DJxt75jmZUBaeYNSPnkP8KQM9Tw"
+   },
+   "id": "narrow",
+   "label": "Narrow",
+   "image_style_mappings": [
+    {
+     "image_mapping_type": "sizes",
+     "image_mapping": {
+      "sizes": "(min-width: 1290px) 325px, (min-width: 851px) 25vw, (min-width: 560px) 50vw, 100vw",
+      "sizes_image_styles": [
+       "max_1300x1300",
+       "max_650x650",
+       "max_325x325"
+      ]
+     },
+     "breakpoint_id": "responsive_image.viewport_sizing",
+     "multiplier": "1x"
+    }
+   ],
+   "breakpoint_group": "responsive_image",
+   "fallback_image_style": "max_325x325"
+  },
+  "responsive_image.styles.square": {
+   "uuid": "8fb26a36-8fd4-4442-a162-1142bdf630b1",
+   "langcode": "en",
+   "status": true,
+   "dependencies": {
+    "config": [
+     "image.style.square_large",
+     "image.style.square_medium",
+     "image.style.square_small"
+    ]
+   },
+   "_core": {
+    "default_config_hash": "GpF5bxrG-809dulakRzRzswnfW135gT5VYvGHrySCsQ"
+   },
+   "id": "square",
+   "label": "Square",
+   "image_style_mappings": [
+    {
+     "image_mapping_type": "sizes",
+     "image_mapping": {
+      "sizes": "100vw",
+      "sizes_image_styles": [
+       "square_large",
+       "square_medium",
+       "square_small"
+      ]
+     },
+     "breakpoint_id": "responsive_image.viewport_sizing",
+     "multiplier": "1x"
+    }
+   ],
+   "breakpoint_group": "responsive_image",
+   "fallback_image_style": "square_medium"
+  },
+  "responsive_image.styles.wide": {
+   "uuid": "04cc4032-4aac-44b6-81b2-639e06c45fe1",
+   "langcode": "en",
+   "status": true,
+   "dependencies": {
+    "config": [
+     "image.style.max_1300x1300",
+     "image.style.max_2600x2600",
+     "image.style.max_325x325",
+     "image.style.max_650x650"
+    ]
+   },
+   "_core": {
+    "default_config_hash": "Unkmln__qi9qOxcbi45MSohgU9fqi18TmoteHuiN9Ws"
+   },
+   "id": "wide",
+   "label": "Wide",
+   "image_style_mappings": [
+    {
+     "image_mapping_type": "sizes",
+     "image_mapping": {
+      "sizes": "(min-width: 1290px) 1290px, 100vw",
+      "sizes_image_styles": [
+       "max_2600x2600",
+       "max_1300x1300",
+       "max_650x650",
+       "max_325x325"
+      ]
+     },
+     "breakpoint_id": "responsive_image.viewport_sizing",
+     "multiplier": "1x"
+    }
+   ],
+   "breakpoint_group": "responsive_image",
+   "fallback_image_style": "max_325x325"
+  }
+ },
+ "cases": [
+  {
+   "style": "3_2_image",
+   "width": 768,
+   "height": 511,
+   "html": "  <img loading=\"lazy\" srcset=\"/sites/default/files/styles/medium_3_2_600x400/public/mediterranean-quiche-umami.jpg.avif?itok=X 600w, /sites/default/files/styles/large_3_2_768x512/public/mediterranean-quiche-umami.jpg.avif?itok=X 768w, /sites/default/files/styles/medium_3_2_2x/public/mediterranean-quiche-umami.jpg.avif?itok=X 1200w, /sites/default/files/styles/large_3_2_2x/public/mediterranean-quiche-umami.jpg.avif?itok=X 1536w\" sizes=\"100vw\" width=\"768\" height=\"512\" src=\"/sites/default/files/styles/large_3_2_768x512/public/mediterranean-quiche-umami.jpg.avif?itok=X\" alt=\"A quiche\" />\n\n"
+  },
+  {
+   "style": "3_2_image",
+   "width": 2000,
+   "height": 1000,
+   "html": "  <img loading=\"lazy\" srcset=\"/sites/default/files/styles/medium_3_2_600x400/public/mediterranean-quiche-umami.jpg.avif?itok=X 600w, /sites/default/files/styles/large_3_2_768x512/public/mediterranean-quiche-umami.jpg.avif?itok=X 768w, /sites/default/files/styles/medium_3_2_2x/public/mediterranean-quiche-umami.jpg.avif?itok=X 1200w, /sites/default/files/styles/large_3_2_2x/public/mediterranean-quiche-umami.jpg.avif?itok=X 1536w\" sizes=\"100vw\" width=\"768\" height=\"512\" src=\"/sites/default/files/styles/large_3_2_768x512/public/mediterranean-quiche-umami.jpg.avif?itok=X\" alt=\"A quiche\" />\n\n"
+  },
+  {
+   "style": "hero",
+   "width": 768,
+   "height": 511,
+   "html": "  <picture>\n                  <source srcset=\"/sites/default/files/styles/scale_crop_7_3_wide/public/mediterranean-quiche-umami.jpg.avif?itok=X 1x\" media=\"all and (min-width: 1400px)\" type=\"image/avif\" width=\"3000\" height=\"1285\"/>\n              <source srcset=\"/sites/default/files/styles/scale_crop_7_3_large/public/mediterranean-quiche-umami.jpg.avif?itok=X 1x\" media=\"all and (min-width: 800px) and (max-width: 1400px)\" type=\"image/avif\" width=\"1440\" height=\"617\"/>\n              <source srcset=\"/sites/default/files/styles/scale_crop_7_3_medium/public/mediterranean-quiche-umami.jpg.avif?itok=X 1x\" media=\"all and (min-width: 500px) and (max-width: 800px)\" type=\"image/avif\" width=\"1200\" height=\"514\"/>\n              <source srcset=\"/sites/default/files/styles/scale_crop_7_3_tiny/public/mediterranean-quiche-umami.jpg.avif?itok=X 1x\" media=\"all\" type=\"image/avif\" width=\"500\" height=\"214\"/>\n                  <img loading=\"lazy\" width=\"1200\" height=\"514\" src=\"/sites/default/files/styles/scale_crop_7_3_medium/public/mediterranean-quiche-umami.jpg.avif?itok=X\" alt=\"A quiche\" />\n\n  </picture>\n"
+  },
+  {
+   "style": "hero",
+   "width": 2000,
+   "height": 1000,
+   "html": "  <picture>\n                  <source srcset=\"/sites/default/files/styles/scale_crop_7_3_wide/public/mediterranean-quiche-umami.jpg.avif?itok=X 1x\" media=\"all and (min-width: 1400px)\" type=\"image/avif\" width=\"3000\" height=\"1285\"/>\n              <source srcset=\"/sites/default/files/styles/scale_crop_7_3_large/public/mediterranean-quiche-umami.jpg.avif?itok=X 1x\" media=\"all and (min-width: 800px) and (max-width: 1400px)\" type=\"image/avif\" width=\"1440\" height=\"617\"/>\n              <source srcset=\"/sites/default/files/styles/scale_crop_7_3_medium/public/mediterranean-quiche-umami.jpg.avif?itok=X 1x\" media=\"all and (min-width: 500px) and (max-width: 800px)\" type=\"image/avif\" width=\"1200\" height=\"514\"/>\n              <source srcset=\"/sites/default/files/styles/scale_crop_7_3_tiny/public/mediterranean-quiche-umami.jpg.avif?itok=X 1x\" media=\"all\" type=\"image/avif\" width=\"500\" height=\"214\"/>\n                  <img loading=\"lazy\" width=\"1200\" height=\"514\" src=\"/sites/default/files/styles/scale_crop_7_3_medium/public/mediterranean-quiche-umami.jpg.avif?itok=X\" alt=\"A quiche\" />\n\n  </picture>\n"
+  },
+  {
+   "style": "square",
+   "width": 768,
+   "height": 511,
+   "html": "  <img loading=\"lazy\" srcset=\"/sites/default/files/styles/square_small/public/mediterranean-quiche-umami.jpg.avif?itok=X 300w, /sites/default/files/styles/square_medium/public/mediterranean-quiche-umami.jpg.avif?itok=X 600w, /sites/default/files/styles/square_large/public/mediterranean-quiche-umami.jpg.avif?itok=X 900w\" sizes=\"100vw\" width=\"600\" height=\"600\" src=\"/sites/default/files/styles/square_medium/public/mediterranean-quiche-umami.jpg.avif?itok=X\" alt=\"A quiche\" />\n\n"
+  },
+  {
+   "style": "square",
+   "width": 2000,
+   "height": 1000,
+   "html": "  <img loading=\"lazy\" srcset=\"/sites/default/files/styles/square_small/public/mediterranean-quiche-umami.jpg.avif?itok=X 300w, /sites/default/files/styles/square_medium/public/mediterranean-quiche-umami.jpg.avif?itok=X 600w, /sites/default/files/styles/square_large/public/mediterranean-quiche-umami.jpg.avif?itok=X 900w\" sizes=\"100vw\" width=\"600\" height=\"600\" src=\"/sites/default/files/styles/square_medium/public/mediterranean-quiche-umami.jpg.avif?itok=X\" alt=\"A quiche\" />\n\n"
+  },
+  {
+   "style": "hero_or_banner",
+   "width": 768,
+   "height": 511,
+   "html": "  <img loading=\"lazy\" srcset=\"/sites/default/files/styles/small_21_9/public/mediterranean-quiche-umami.jpg.avif?itok=X 768w, /sites/default/files/styles/medium_21_9/public/mediterranean-quiche-umami.jpg.avif?itok=X 1024w, /sites/default/files/styles/large_21_9/public/mediterranean-quiche-umami.jpg.avif?itok=X 1440w, /sites/default/files/styles/large_21_9_2x/public/mediterranean-quiche-umami.jpg.avif?itok=X 2880w\" sizes=\"100vw\" width=\"768\" height=\"330\" src=\"/sites/default/files/styles/small_21_9/public/mediterranean-quiche-umami.jpg.avif?itok=X\" alt=\"A quiche\" />\n\n"
+  },
+  {
+   "style": "hero_or_banner",
+   "width": 2000,
+   "height": 1000,
+   "html": "  <img loading=\"lazy\" srcset=\"/sites/default/files/styles/small_21_9/public/mediterranean-quiche-umami.jpg.avif?itok=X 768w, /sites/default/files/styles/medium_21_9/public/mediterranean-quiche-umami.jpg.avif?itok=X 1024w, /sites/default/files/styles/large_21_9/public/mediterranean-quiche-umami.jpg.avif?itok=X 1440w, /sites/default/files/styles/large_21_9_2x/public/mediterranean-quiche-umami.jpg.avif?itok=X 2880w\" sizes=\"100vw\" width=\"768\" height=\"330\" src=\"/sites/default/files/styles/small_21_9/public/mediterranean-quiche-umami.jpg.avif?itok=X\" alt=\"A quiche\" />\n\n"
+  }
+ ]
+}

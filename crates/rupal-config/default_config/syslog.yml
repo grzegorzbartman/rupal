@@ -1,0 +1,8 @@
+# Default config of `syslog` (Rupal): `install` is
+# installed with the extension, `optional` when its dependencies are met.
+# Config names and keys are Drupal's.
+install:
+  syslog.settings:
+    identity: drupal
+    facility: 8
+    format: '!base_url|!timestamp|!type|!ip|!request_uri|!referer|!uid|!link|!message'

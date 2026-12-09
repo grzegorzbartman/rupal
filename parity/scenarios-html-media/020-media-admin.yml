@@ -1,0 +1,20 @@
+# As 010-media-anonymous.yml, logged in as admin (contextual links of the
+# media items), plus the media pages of the admin UI.
+name: media-admin
+user: admin
+requests:
+  - GET /node/1
+  - GET /media/1/edit
+  - GET /admin/content/media
+  - GET /admin/content/media?status=2
+  - GET /admin/content/media?type=document&status=1
+  - GET /admin/content/media?name=pixel&type=All&status=All&order=name&sort=asc
+  - GET /media/add
+  - GET /media/add/image
+  - GET /media/add/document
+  - GET /media/3/edit
+  - GET /media/add/audio
+  - GET /media/add/video
+  - GET /media/add/remote_video
+  - GET /admin/structure/media
+  - GET /media/2/delete

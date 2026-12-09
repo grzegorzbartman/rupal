@@ -1,0 +1,9 @@
+<details{{ attributes.addClass('r-details') }}>
+  {% if title %}<summary{{ summary_attributes.addClass('r-details__summary', 'r-label--required' if required) }}>{{ title }}</summary>{% endif %}
+  <div class="r-details__content">
+    {% if errors %}<div class="r-form-item__error" role="alert">{{ errors }}</div>{% endif %}
+    {% if description %}<div class="r-description">{{ description }}</div>{% endif %}
+    {{ children }}
+    {{ value }}
+  </div>
+</details>

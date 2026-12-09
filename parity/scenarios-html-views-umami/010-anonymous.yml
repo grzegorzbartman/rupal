@@ -1,0 +1,26 @@
+# The demo_umami default views without a scenario
+# (Phase 6.4): `featured_articles` page_1, the `frontpage` feed, the
+# `taxonomy_term` page (tags and recipe categories), in English and
+# Spanish. The `frontpage` and `taxonomy_term` feeds are disabled in
+# demo_umami (`enabled: false`): `/rss.xml` and the term feed paths are a 404
+# on both sides (the 404 page's breadcrumb names the parent term in the
+# content language: `Sin alcohol` on `/es/...`).
+# Imported umami scratch site (`IMP_PREFIX=<name>
+# crates/rupal-import/tests/fixtures/import_sites.sh parity umami <this dir>
+# <port>`, docs/guides/modules/views.md Part 10).
+name: views-umami
+user: anonymous
+requests:
+  - GET /en/articles
+  - GET /es/articles
+  - GET /en/articles?page=1
+  - GET /rss.xml
+  - GET /es/rss.xml
+  - GET /en/tags/dessert
+  - GET /es/tags/postre
+  - GET /en/recipe-category/main-courses
+  - GET /es/recipe-category/platos-principales
+  - GET /en/taxonomy/term/1/feed
+  - GET /es/taxonomy/term/1/feed
+  - GET /taxonomy/term/1/feed
+  - GET /en/tags/alcohol-free/feed

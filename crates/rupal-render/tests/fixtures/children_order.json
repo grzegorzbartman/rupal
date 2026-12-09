@@ -1,0 +1,362 @@
+[
+    {
+        "weights": [
+            0,
+            0,
+            0
+        ],
+        "sort": true,
+        "children": [
+            "k0",
+            "k1",
+            "k2"
+        ],
+        "sorted": true
+    },
+    {
+        "weights": [
+            0,
+            0,
+            0
+        ],
+        "sort": false,
+        "children": [
+            "k0",
+            "k1",
+            "k2"
+        ],
+        "sorted": null
+    },
+    {
+        "weights": [
+            1,
+            -1,
+            0
+        ],
+        "sort": true,
+        "children": [
+            "k1",
+            "k2",
+            "k0"
+        ],
+        "sorted": true
+    },
+    {
+        "weights": [
+            1,
+            -1,
+            0
+        ],
+        "sort": false,
+        "children": [
+            "k0",
+            "k1",
+            "k2"
+        ],
+        "sorted": null
+    },
+    {
+        "weights": [
+            0.5,
+            0.25,
+            0.0005,
+            0.0001,
+            null
+        ],
+        "sort": true,
+        "children": [
+            "k2",
+            "k3",
+            "k4",
+            "k1",
+            "k0"
+        ],
+        "sorted": true
+    },
+    {
+        "weights": [
+            0.5,
+            0.25,
+            0.0005,
+            0.0001,
+            null
+        ],
+        "sort": false,
+        "children": [
+            "k0",
+            "k1",
+            "k2",
+            "k3",
+            "k4"
+        ],
+        "sorted": null
+    },
+    {
+        "weights": [
+            -0.0001,
+            null,
+            -0.001
+        ],
+        "sort": true,
+        "children": [
+            "k0",
+            "k2",
+            "k1"
+        ],
+        "sorted": true
+    },
+    {
+        "weights": [
+            -0.0001,
+            null,
+            -0.001
+        ],
+        "sort": false,
+        "children": [
+            "k0",
+            "k1",
+            "k2"
+        ],
+        "sorted": null
+    },
+    {
+        "weights": [
+            "10",
+            "9",
+            "-2.5"
+        ],
+        "sort": true,
+        "children": [
+            "k2",
+            "k1",
+            "k0"
+        ],
+        "sorted": true
+    },
+    {
+        "weights": [
+            "10",
+            "9",
+            "-2.5"
+        ],
+        "sort": false,
+        "children": [
+            "k0",
+            "k1",
+            "k2"
+        ],
+        "sorted": null
+    },
+    {
+        "weights": [
+            0.0004,
+            0.0001,
+            0.0009
+        ],
+        "sort": true,
+        "children": [
+            "k0",
+            "k1",
+            "k2"
+        ],
+        "sorted": true
+    },
+    {
+        "weights": [
+            0.0004,
+            0.0001,
+            0.0009
+        ],
+        "sort": false,
+        "children": [
+            "k0",
+            "k1",
+            "k2"
+        ],
+        "sorted": null
+    },
+    {
+        "weights": [
+            1.0005,
+            1.0001,
+            1
+        ],
+        "sort": true,
+        "children": [
+            "k0",
+            "k1",
+            "k2"
+        ],
+        "sorted": true
+    },
+    {
+        "weights": [
+            1.0005,
+            1.0001,
+            1
+        ],
+        "sort": false,
+        "children": [
+            "k0",
+            "k1",
+            "k2"
+        ],
+        "sorted": null
+    },
+    {
+        "weights": [
+            9223372036854775807,
+            -5,
+            0
+        ],
+        "sort": true,
+        "children": [
+            "k1",
+            "k2",
+            "k0"
+        ],
+        "sorted": true
+    },
+    {
+        "weights": [
+            9223372036854775807,
+            -5,
+            0
+        ],
+        "sort": false,
+        "children": [
+            "k0",
+            "k1",
+            "k2"
+        ],
+        "sorted": null
+    },
+    {
+        "weights": [
+            3,
+            3,
+            2,
+            2,
+            1,
+            1
+        ],
+        "sort": true,
+        "children": [
+            "k4",
+            "k5",
+            "k2",
+            "k3",
+            "k0",
+            "k1"
+        ],
+        "sorted": true
+    },
+    {
+        "weights": [
+            3,
+            3,
+            2,
+            2,
+            1,
+            1
+        ],
+        "sort": false,
+        "children": [
+            "k0",
+            "k1",
+            "k2",
+            "k3",
+            "k4",
+            "k5"
+        ],
+        "sorted": null
+    },
+    {
+        "weights": [
+            null,
+            null,
+            -1,
+            null
+        ],
+        "sort": true,
+        "children": [
+            "k2",
+            "k0",
+            "k1",
+            "k3"
+        ],
+        "sorted": true
+    },
+    {
+        "weights": [
+            null,
+            null,
+            -1,
+            null
+        ],
+        "sort": false,
+        "children": [
+            "k0",
+            "k1",
+            "k2",
+            "k3"
+        ],
+        "sorted": null
+    },
+    {
+        "weights": [
+            true,
+            false,
+            null
+        ],
+        "sort": true,
+        "children": [
+            "k1",
+            "k2",
+            "k0"
+        ],
+        "sorted": true
+    },
+    {
+        "weights": [
+            true,
+            false,
+            null
+        ],
+        "sort": false,
+        "children": [
+            "k0",
+            "k1",
+            "k2"
+        ],
+        "sorted": null
+    },
+    {
+        "weights": [
+            10000000000.0,
+            1.0e-10,
+            -10000000000.0
+        ],
+        "sort": true,
+        "children": [
+            "k2",
+            "k1",
+            "k0"
+        ],
+        "sorted": true
+    },
+    {
+        "weights": [
+            10000000000.0,
+            1.0e-10,
+            -10000000000.0
+        ],
+        "sort": false,
+        "children": [
+            "k0",
+            "k1",
+            "k2"
+        ],
+        "sorted": null
+    }
+]

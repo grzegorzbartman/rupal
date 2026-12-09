@@ -1,0 +1,616 @@
+[
+  {
+    "id": "01",
+    "name": "user-login",
+    "path": "/user/login",
+    "status": 200,
+    "notes": "Login form (front-end theme rupal_front).",
+    "axe": {
+      "violations": [],
+      "passes": 26
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "01-user-login",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "02",
+    "name": "not-found-404",
+    "path": "/this-page-does-not-exist",
+    "status": 404,
+    "notes": "404 page (system.404) in rupal_front.",
+    "axe": {
+      "violations": [],
+      "passes": 26
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "02-not-found-404",
+    "jsErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "03",
+    "name": "access-denied-403",
+    "path": "/admin",
+    "status": 403,
+    "notes": "403 page (system.403) for an anonymous visitor.",
+    "axe": {
+      "violations": [],
+      "passes": 26
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "03-access-denied-403",
+    "jsErrors": [
+      "Failed to load resource: the server responded with a status of 403 (Forbidden)"
+    ],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "04",
+    "name": "user-page-after-login",
+    "path": "/user/1",
+    "status": 200,
+    "notes": "The account page after logging in through the form.",
+    "axe": {
+      "violations": [],
+      "passes": 21
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "04-user-page-after-login",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "05",
+    "name": "admin",
+    "path": "/admin",
+    "status": 200,
+    "notes": "Administration index (system.admin) in rupal_admin.",
+    "axe": {
+      "violations": [],
+      "passes": 26
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "05-admin",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "06",
+    "name": "node-add-article",
+    "path": "/node/add/article",
+    "status": 200,
+    "notes": "Node form: title, body (Rupal's rich text editor), select, checkboxes, side settings.",
+    "axe": {
+      "violations": [],
+      "passes": 34
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "06-node-add-article",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "07",
+    "name": "node-saved",
+    "path": "/node/1",
+    "status": 200,
+    "notes": "The article after \"Save\": status message and the front-end node page in rupal_front.",
+    "axe": {
+      "violations": [],
+      "passes": 29
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "07-node-saved",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "08",
+    "name": "admin-content",
+    "path": "/admin/content",
+    "status": 200,
+    "notes": "Content view: exposed filters, bulk form, table with sortable headers, operations.",
+    "axe": {
+      "violations": [],
+      "passes": 30
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "08-admin-content",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "09",
+    "name": "admin-content-filtered",
+    "path": "/admin/content?title=Release&type=All&status=All",
+    "status": 200,
+    "notes": "Exposed filter \"Title contains Release\": 1 row(s).",
+    "axe": {
+      "violations": [],
+      "passes": 30
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "09-admin-content-filtered",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "10",
+    "name": "admin-people",
+    "path": "/admin/people",
+    "status": 200,
+    "notes": "People view (user_admin_people).",
+    "axe": {
+      "violations": [],
+      "passes": 30
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "10-admin-people",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "11",
+    "name": "site-information",
+    "path": "/admin/config/system/site-information",
+    "status": 200,
+    "notes": "Config form (ConfigFormBase) with details, text fields and the front page field.",
+    "axe": {
+      "violations": [],
+      "passes": 27
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "11-site-information",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "12",
+    "name": "site-information-saved",
+    "path": "/admin/config/system/site-information",
+    "status": 200,
+    "notes": "After \"Save configuration\": the status message.",
+    "axe": {
+      "violations": [],
+      "passes": 27
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "12-site-information-saved",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "13",
+    "name": "admin-structure",
+    "path": "/admin/structure",
+    "status": 200,
+    "notes": "An admin overview page (system.admin_structure): admin block content list.",
+    "axe": {
+      "violations": [],
+      "passes": 26
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "13-admin-structure",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "14",
+    "name": "admin-404",
+    "path": "/admin/does-not-exist",
+    "status": 404,
+    "notes": "404 inside the admin area (rupal_admin).",
+    "axe": {
+      "violations": [],
+      "passes": 21
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "14-admin-404",
+    "jsErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "15",
+    "name": "block-layout",
+    "path": "/admin/structure/block",
+    "status": 200,
+    "notes": "Block layout: tabledrag handles, region rows, \"Show row weights\" (weights hidden by JS, shown without JS).",
+    "axe": {
+      "violations": [],
+      "passes": 30
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "15-block-layout",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "16",
+    "name": "block-layout-dragged",
+    "path": "/admin/structure/block",
+    "status": 200,
+    "notes": "After Up keys on the drag handle of \"Powered by\": the row is in Sidebar, its region select says Sidebar, the unsaved-changes note shows.",
+    "axe": {
+      "violations": [],
+      "passes": 31
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "16-block-layout-dragged",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "17",
+    "name": "block-place-dialog",
+    "path": "/admin/structure/block",
+    "status": 200,
+    "notes": "\"Place block\": the block library opens in a modal <dialog> (no page load).",
+    "axe": {
+      "violations": [],
+      "passes": 22
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "17-block-place-dialog",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "18",
+    "name": "menu-edit",
+    "path": "/admin/structure/menu/manage/main",
+    "status": 200,
+    "notes": "Menu edit form: the link tree with drag handles.",
+    "axe": {
+      "violations": [],
+      "passes": 30
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "18-menu-edit",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "19",
+    "name": "menu-edit-saved",
+    "path": "/admin/structure/menu/manage/main",
+    "status": 200,
+    "notes": "After the Right key on \"Guides\" and Save: \"Guides\" is saved as a child of \"Docs\".",
+    "axe": {
+      "violations": [],
+      "passes": 30
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "19-menu-edit-saved",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "20",
+    "name": "taxonomy-overview",
+    "path": "/admin/structure/taxonomy/manage/tags/overview",
+    "status": 200,
+    "notes": "Taxonomy overview: terms with drag handles (parent, depth and weight fields hidden by JS).",
+    "axe": {
+      "violations": [],
+      "passes": 28
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "20-taxonomy-overview",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "21",
+    "name": "taxonomy-overview-saved",
+    "path": "/admin/structure/taxonomy/manage/tags/overview",
+    "status": 200,
+    "notes": "After the Right key on \"Performance\" and Save: the term is a child of \"Accessibility\".",
+    "axe": {
+      "violations": [],
+      "passes": 28
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "21-taxonomy-overview-saved",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "22",
+    "name": "node-add-widgets",
+    "path": "/node/add/article",
+    "status": 200,
+    "notes": "Node form in two columns (the settings in the side column) with an image field, unlimited tags (autocomplete) and notes.",
+    "axe": {
+      "violations": [],
+      "passes": 34
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "22-node-add-widgets",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "23",
+    "name": "node-add-widgets-used",
+    "path": "/node/add/article",
+    "status": 200,
+    "notes": "After \"Add another item\" (second note, first kept), the image upload (preview, file link, Remove button, alt text) and typing \"Ru\" in Tags (the suggestion list).",
+    "axe": {
+      "violations": [],
+      "passes": 39
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "23-node-add-widgets-used",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "24",
+    "name": "node-saved-widgets",
+    "path": "/node/3",
+    "status": 200,
+    "notes": "The saved article: image, both tags (one picked from the autocomplete, one typed as a bare label) and both notes (the second one added with \"Add another item\").",
+    "axe": {
+      "violations": [],
+      "passes": 30
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "24-node-saved-widgets",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "25",
+    "name": "field-ui-manage-fields",
+    "path": "/admin/structure/types/manage/article/fields",
+    "status": 200,
+    "notes": "Field UI: manage fields of the article type.",
+    "axe": {
+      "violations": [],
+      "passes": 26
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "25-field-ui-manage-fields",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "26",
+    "name": "field-ui-add-field",
+    "path": "/admin/structure/types/manage/article/fields/add-field",
+    "status": 200,
+    "notes": "Field UI: the field type choice (links that open a dialog; plain links without JS).",
+    "axe": {
+      "violations": [],
+      "passes": 24
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "26-field-ui-add-field",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "27",
+    "name": "field-ui-add-field-dialog",
+    "path": "/admin/structure/types/manage/article/fields/add-field",
+    "status": 200,
+    "notes": "The \"Add field: Plain text\" dialog: the machine name follows the label (\"Machine name: field_subtitle  Edit\").",
+    "axe": {
+      "violations": [],
+      "passes": 20
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "27-field-ui-add-field-dialog",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "28",
+    "name": "field-ui-field-settings",
+    "path": "/admin/structure/types/manage/article/add-field/node/field_subtitle",
+    "status": 200,
+    "notes": "Field settings: \"Unlimited\" hides the number of values (#states).",
+    "axe": {
+      "violations": [],
+      "passes": 29
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "28-field-ui-field-settings",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "29",
+    "name": "views-ui-edit",
+    "path": "/admin/structure/views/view/content",
+    "status": 200,
+    "notes": "Views UI edit page: display tab, buckets, settings links.",
+    "axe": {
+      "violations": [],
+      "passes": 29
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "29-views-ui-edit",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "30",
+    "name": "views-ui-add-fields-dialog",
+    "path": "/admin/structure/views/view/content",
+    "status": 200,
+    "notes": "The \"Add fields\" dialog: search \"ID\" filters the list; \"Content: ID\" checked.",
+    "axe": {
+      "violations": [],
+      "passes": 22
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "30-views-ui-add-fields-dialog",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "31",
+    "name": "views-ui-configure-field-dialog",
+    "path": "/admin/structure/views/view/content",
+    "status": 200,
+    "notes": "\"Add and configure fields\": the configure form replaces the dialog content.",
+    "axe": {
+      "violations": [],
+      "passes": 24
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "31-views-ui-configure-field-dialog",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "32",
+    "name": "views-ui-field-added",
+    "path": "/admin/structure/views/view/content",
+    "status": 200,
+    "notes": "After Apply: the dialog closes and the display tab shows \"Content: ID\" (replaced by htmx).",
+    "axe": {
+      "violations": [],
+      "passes": 30
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "32-views-ui-field-added",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "33",
+    "name": "node-type-add",
+    "path": "/admin/structure/types/add",
+    "status": 200,
+    "notes": "Content type form: machine name, vertical tabs.",
+    "axe": {
+      "violations": [],
+      "passes": 30
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "33-node-type-add",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "34",
+    "name": "node-type-add-filled",
+    "path": "/admin/structure/types/add",
+    "status": 200,
+    "notes": "Name \"Press release\": machine name press_release; the \"Display settings\" tab selected.",
+    "axe": {
+      "violations": [],
+      "passes": 31
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "34-node-type-add-filled",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "35",
+    "name": "user-edit",
+    "path": "/user/1/edit",
+    "status": 200,
+    "notes": "Account form: password confirm.",
+    "axe": {
+      "violations": [],
+      "passes": 31
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "35-user-edit",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "36",
+    "name": "user-edit-password",
+    "path": "/user/1/edit",
+    "status": 200,
+    "notes": "Typing a password: strength meter and hints, \"Passwords match: no\".",
+    "axe": {
+      "violations": [],
+      "passes": 32
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "36-user-edit-password",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "37",
+    "name": "status-report",
+    "path": "/admin/reports/status",
+    "status": 200,
+    "notes": "Status report (opened from /admin/reports): counters, general information cards (Rupal version, web server, last cron run with \"Run cron\", runtime, database), rows grouped by severity.",
+    "axe": {
+      "violations": [],
+      "passes": 25
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "37-status-report",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  },
+  {
+    "id": "38",
+    "name": "status-report-cron-ran",
+    "path": "/admin/reports/status",
+    "status": 200,
+    "notes": "\"Run cron\": back on the status report with \"Cron ran successfully.\" and a new \"Last run\".",
+    "axe": {
+      "violations": [],
+      "passes": 25
+    },
+    "missingTemplates": [],
+    "coreRequests": [],
+    "file": "38-status-report-cron-ran",
+    "jsErrors": [],
+    "leftPlaceholders": 0
+  }
+]

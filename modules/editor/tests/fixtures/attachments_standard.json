@@ -1,0 +1,599 @@
+{
+    "library": [
+        "ckeditor5\/internal.drupal.ckeditor5",
+        "ckeditor5\/internal.drupal.ckeditor5.emphasis",
+        "ckeditor5\/internal.drupal.ckeditor5.htmlEngine",
+        "ckeditor5\/internal.drupal.ckeditor5.image",
+        "ckeditor5\/internal.drupal.ckeditor5",
+        "ckeditor5\/internal.drupal.ckeditor5.codeBlock",
+        "ckeditor5\/internal.drupal.ckeditor5.emphasis",
+        "ckeditor5\/internal.drupal.ckeditor5.htmlEngine",
+        "ckeditor5\/internal.drupal.ckeditor5.image",
+        "ckeditor5\/internal.drupal.ckeditor5.table"
+    ],
+    "drupalSettings": {
+        "editor": {
+            "formats": {
+                "basic_html": {
+                    "format": "basic_html",
+                    "editor": "ckeditor5",
+                    "editorSettings": {
+                        "toolbar": {
+                            "items": [
+                                "bold",
+                                "italic",
+                                "|",
+                                "link",
+                                "|",
+                                "bulletedList",
+                                "numberedList",
+                                "|",
+                                "blockQuote",
+                                "drupalInsertImage",
+                                "|",
+                                "heading",
+                                "code",
+                                "|",
+                                "sourceEditing"
+                            ],
+                            "shouldNotGroupWhenFull": false
+                        },
+                        "plugins": [
+                            "autoformat.Autoformat",
+                            "blockQuote.BlockQuote",
+                            "basicStyles.Bold",
+                            "basicStyles.Code",
+                            "basicStyles.Italic",
+                            "drupalEmphasis.DrupalEmphasis",
+                            "drupalHtmlEngine.DrupalHtmlEngine",
+                            "essentials.Essentials",
+                            "htmlSupport.GeneralHtmlSupport",
+                            "htmlSupport.GeneralHtmlSupport",
+                            "heading.Heading",
+                            "htmlSupport.HtmlComment",
+                            "image.Image",
+                            "image.ImageToolbar",
+                            "drupalImage.DrupalImage",
+                            "drupalImage.DrupalInsertImage",
+                            "image.ImageStyle",
+                            "image.ImageCaption",
+                            "image.ImageResize",
+                            "image.ImageUpload",
+                            "drupalImage.DrupalImageUpload",
+                            "link.Link",
+                            "link.LinkImage",
+                            "list.List",
+                            "list.ListProperties",
+                            "paragraph.Paragraph",
+                            "pasteFromOffice.PasteFromOffice",
+                            "sourceEditing.SourceEditing",
+                            "htmlSupport.GeneralHtmlSupport"
+                        ],
+                        "config": {
+                            "htmlSupport": {
+                                "allow": [
+                                    {
+                                        "name": {
+                                            "regexp": {
+                                                "pattern": "\/^(a|blockquote|br|cite|code|dd|dl|dt|em|h2|h3|h4|h5|h6|img|li|ol|p|strong|ul)$\/"
+                                            }
+                                        },
+                                        "attributes": [
+                                            {
+                                                "key": "dir",
+                                                "value": {
+                                                    "regexp": {
+                                                        "pattern": "\/^(ltr|rtl)$\/"
+                                                    }
+                                                }
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": {
+                                            "regexp": {
+                                                "pattern": "\/^(a|blockquote|br|cite|code|dd|dl|dt|em|h2|h3|h4|h5|h6|img|li|ol|p|strong|ul)$\/"
+                                            }
+                                        },
+                                        "attributes": "lang"
+                                    },
+                                    {
+                                        "name": "a",
+                                        "attributes": [
+                                            {
+                                                "key": "hreflang",
+                                                "value": true
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "blockquote",
+                                        "attributes": [
+                                            {
+                                                "key": "cite",
+                                                "value": true
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "cite"
+                                    },
+                                    {
+                                        "name": "dd"
+                                    },
+                                    {
+                                        "name": "dl"
+                                    },
+                                    {
+                                        "name": "dt"
+                                    },
+                                    {
+                                        "name": "h2",
+                                        "attributes": [
+                                            {
+                                                "key": "id",
+                                                "value": true
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "h3",
+                                        "attributes": [
+                                            {
+                                                "key": "id",
+                                                "value": true
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "h4",
+                                        "attributes": [
+                                            {
+                                                "key": "id",
+                                                "value": true
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "h5",
+                                        "attributes": [
+                                            {
+                                                "key": "id",
+                                                "value": true
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "h6",
+                                        "attributes": [
+                                            {
+                                                "key": "id",
+                                                "value": true
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "allowEmpty": [
+                                    "a",
+                                    "blockquote",
+                                    "cite",
+                                    "dd",
+                                    "dl",
+                                    "dt",
+                                    "h2",
+                                    "h3",
+                                    "h4",
+                                    "h5",
+                                    "h6"
+                                ]
+                            },
+                            "heading": {
+                                "options": [
+                                    {
+                                        "model": "paragraph",
+                                        "title": "Paragraph",
+                                        "class": "ck-heading_paragraph"
+                                    },
+                                    {
+                                        "model": "heading2",
+                                        "view": "h2",
+                                        "title": "Heading 2",
+                                        "class": "ck-heading_heading2"
+                                    },
+                                    {
+                                        "model": "heading3",
+                                        "view": "h3",
+                                        "title": "Heading 3",
+                                        "class": "ck-heading_heading3"
+                                    },
+                                    {
+                                        "model": "heading4",
+                                        "view": "h4",
+                                        "title": "Heading 4",
+                                        "class": "ck-heading_heading4"
+                                    },
+                                    {
+                                        "model": "heading5",
+                                        "view": "h5",
+                                        "title": "Heading 5",
+                                        "class": "ck-heading_heading5"
+                                    },
+                                    {
+                                        "model": "heading6",
+                                        "view": "h6",
+                                        "title": "Heading 6",
+                                        "class": "ck-heading_heading6"
+                                    }
+                                ]
+                            },
+                            "image": {
+                                "toolbar": [
+                                    "drupalImageAlternativeText",
+                                    "|",
+                                    "imageStyle:block",
+                                    "imageStyle:alignLeft",
+                                    "imageStyle:alignCenter",
+                                    "imageStyle:alignRight",
+                                    "imageStyle:inline",
+                                    "|",
+                                    "toggleImageCaption",
+                                    "resizeImage",
+                                    "|",
+                                    "linkImage"
+                                ],
+                                "insert": {
+                                    "type": "auto",
+                                    "integrations": [
+                                        "upload"
+                                    ]
+                                },
+                                "styles": {
+                                    "options": [
+                                        "inline",
+                                        {
+                                            "name": "block",
+                                            "icon": "left",
+                                            "title": "Break text"
+                                        },
+                                        {
+                                            "name": "alignLeft",
+                                            "title": "Align left and wrap text"
+                                        },
+                                        {
+                                            "name": "alignCenter",
+                                            "title": "Align center and break text"
+                                        },
+                                        {
+                                            "name": "alignRight",
+                                            "title": "Align right and wrap text"
+                                        }
+                                    ]
+                                },
+                                "resizeUnit": "px",
+                                "resizeOptions": [
+                                    {
+                                        "name": "resizeImage:original",
+                                        "value": null
+                                    }
+                                ],
+                                "upload": {
+                                    "types": [
+                                        "jpeg",
+                                        "png",
+                                        "gif"
+                                    ]
+                                }
+                            },
+                            "drupalImageUpload": {
+                                "uploadUrl": "\/ckeditor5\/upload-image\/basic_html?token=[token]",
+                                "withCredentials": true,
+                                "headers": {
+                                    "Accept": "application\/json",
+                                    "0": "text\/javascript"
+                                }
+                            },
+                            "link": {
+                                "defaultProtocol": "https:\/\/"
+                            },
+                            "list": {
+                                "properties": {
+                                    "reversed": false,
+                                    "startIndex": true,
+                                    "styles": {
+                                        "useAttribute": true
+                                    }
+                                },
+                                "multiBlock": true
+                            },
+                            "licenseKey": "GPL"
+                        }
+                    },
+                    "editorSupportsContentFiltering": true,
+                    "isXssSafe": false
+                },
+                "full_html": {
+                    "format": "full_html",
+                    "editor": "ckeditor5",
+                    "editorSettings": {
+                        "toolbar": {
+                            "items": [
+                                "bold",
+                                "italic",
+                                "strikethrough",
+                                "superscript",
+                                "subscript",
+                                "removeFormat",
+                                "|",
+                                "link",
+                                "|",
+                                "bulletedList",
+                                "numberedList",
+                                "|",
+                                "blockQuote",
+                                "drupalInsertImage",
+                                "insertTable",
+                                "horizontalLine",
+                                "|",
+                                "heading",
+                                "codeBlock",
+                                "|",
+                                "sourceEditing"
+                            ],
+                            "shouldNotGroupWhenFull": false
+                        },
+                        "plugins": [
+                            "htmlSupport.GeneralHtmlSupport",
+                            "autoformat.Autoformat",
+                            "blockQuote.BlockQuote",
+                            "basicStyles.Bold",
+                            "codeBlock.CodeBlock",
+                            "htmlSupport.GeneralHtmlSupport",
+                            "basicStyles.Italic",
+                            "drupalEmphasis.DrupalEmphasis",
+                            "drupalHtmlEngine.DrupalHtmlEngine",
+                            "essentials.Essentials",
+                            "heading.Heading",
+                            "horizontalLine.HorizontalLine",
+                            "htmlSupport.HtmlComment",
+                            "image.Image",
+                            "image.ImageToolbar",
+                            "drupalImage.DrupalImage",
+                            "drupalImage.DrupalInsertImage",
+                            "image.ImageStyle",
+                            "image.ImageCaption",
+                            "image.ImageResize",
+                            "image.ImageUpload",
+                            "drupalImage.DrupalImageUpload",
+                            "link.Link",
+                            "link.LinkImage",
+                            "list.List",
+                            "list.ListProperties",
+                            "paragraph.Paragraph",
+                            "pasteFromOffice.PasteFromOffice",
+                            "removeFormat.RemoveFormat",
+                            "sourceEditing.SourceEditing",
+                            "htmlSupport.GeneralHtmlSupport",
+                            "basicStyles.Strikethrough",
+                            "basicStyles.Subscript",
+                            "basicStyles.Superscript",
+                            "table.Table",
+                            "table.TableToolbar",
+                            "table.TableCaption",
+                            "table.PlainTableOutput",
+                            "table.TableCellProperties",
+                            "table.TableProperties"
+                        ],
+                        "config": {
+                            "htmlSupport": {
+                                "allow": [
+                                    {
+                                        "name": {
+                                            "regexp": {
+                                                "pattern": "\/.*\/"
+                                            }
+                                        },
+                                        "attributes": true,
+                                        "classes": true,
+                                        "styles": true
+                                    }
+                                ],
+                                "allowEmpty": []
+                            },
+                            "codeBlock": {
+                                "languages": [
+                                    {
+                                        "label": "Plain text",
+                                        "language": "plaintext"
+                                    },
+                                    {
+                                        "label": "C",
+                                        "language": "c"
+                                    },
+                                    {
+                                        "label": "C#",
+                                        "language": "cs"
+                                    },
+                                    {
+                                        "label": "C++",
+                                        "language": "cpp"
+                                    },
+                                    {
+                                        "label": "CSS",
+                                        "language": "css"
+                                    },
+                                    {
+                                        "label": "Diff",
+                                        "language": "diff"
+                                    },
+                                    {
+                                        "label": "HTML",
+                                        "language": "html"
+                                    },
+                                    {
+                                        "label": "Java",
+                                        "language": "java"
+                                    },
+                                    {
+                                        "label": "JavaScript",
+                                        "language": "javascript"
+                                    },
+                                    {
+                                        "label": "PHP",
+                                        "language": "php"
+                                    },
+                                    {
+                                        "label": "Python",
+                                        "language": "python"
+                                    },
+                                    {
+                                        "label": "Ruby",
+                                        "language": "ruby"
+                                    },
+                                    {
+                                        "label": "TypeScript",
+                                        "language": "typescript"
+                                    },
+                                    {
+                                        "label": "XML",
+                                        "language": "xml"
+                                    }
+                                ]
+                            },
+                            "heading": {
+                                "options": [
+                                    {
+                                        "model": "paragraph",
+                                        "title": "Paragraph",
+                                        "class": "ck-heading_paragraph"
+                                    },
+                                    {
+                                        "model": "heading2",
+                                        "view": "h2",
+                                        "title": "Heading 2",
+                                        "class": "ck-heading_heading2"
+                                    },
+                                    {
+                                        "model": "heading3",
+                                        "view": "h3",
+                                        "title": "Heading 3",
+                                        "class": "ck-heading_heading3"
+                                    },
+                                    {
+                                        "model": "heading4",
+                                        "view": "h4",
+                                        "title": "Heading 4",
+                                        "class": "ck-heading_heading4"
+                                    },
+                                    {
+                                        "model": "heading5",
+                                        "view": "h5",
+                                        "title": "Heading 5",
+                                        "class": "ck-heading_heading5"
+                                    },
+                                    {
+                                        "model": "heading6",
+                                        "view": "h6",
+                                        "title": "Heading 6",
+                                        "class": "ck-heading_heading6"
+                                    }
+                                ]
+                            },
+                            "image": {
+                                "toolbar": [
+                                    "drupalImageAlternativeText",
+                                    "|",
+                                    "imageStyle:block",
+                                    "imageStyle:alignLeft",
+                                    "imageStyle:alignCenter",
+                                    "imageStyle:alignRight",
+                                    "imageStyle:inline",
+                                    "|",
+                                    "toggleImageCaption",
+                                    "resizeImage",
+                                    "|",
+                                    "linkImage"
+                                ],
+                                "insert": {
+                                    "type": "auto",
+                                    "integrations": [
+                                        "upload"
+                                    ]
+                                },
+                                "styles": {
+                                    "options": [
+                                        "inline",
+                                        {
+                                            "name": "block",
+                                            "icon": "left",
+                                            "title": "Break text"
+                                        },
+                                        {
+                                            "name": "alignLeft",
+                                            "title": "Align left and wrap text"
+                                        },
+                                        {
+                                            "name": "alignCenter",
+                                            "title": "Align center and break text"
+                                        },
+                                        {
+                                            "name": "alignRight",
+                                            "title": "Align right and wrap text"
+                                        }
+                                    ]
+                                },
+                                "resizeUnit": "px",
+                                "resizeOptions": [
+                                    {
+                                        "name": "resizeImage:original",
+                                        "value": null
+                                    }
+                                ],
+                                "upload": {
+                                    "types": [
+                                        "jpeg",
+                                        "png",
+                                        "gif"
+                                    ]
+                                }
+                            },
+                            "drupalImageUpload": {
+                                "uploadUrl": "\/ckeditor5\/upload-image\/full_html?token=[token]",
+                                "withCredentials": true,
+                                "headers": {
+                                    "Accept": "application\/json",
+                                    "0": "text\/javascript"
+                                }
+                            },
+                            "link": {
+                                "defaultProtocol": "https:\/\/"
+                            },
+                            "list": {
+                                "properties": {
+                                    "reversed": true,
+                                    "startIndex": true,
+                                    "styles": {
+                                        "useAttribute": true
+                                    }
+                                },
+                                "multiBlock": true
+                            },
+                            "table": {
+                                "contentToolbar": [
+                                    "tableColumn",
+                                    "tableRow",
+                                    "mergeTableCells",
+                                    "toggleTableCaption",
+                                    "tableCellProperties",
+                                    "tableProperties"
+                                ]
+                            },
+                            "licenseKey": "GPL"
+                        }
+                    },
+                    "editorSupportsContentFiltering": true,
+                    "isXssSafe": false
+                }
+            }
+        }
+    }
+}

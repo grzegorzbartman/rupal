@@ -1,0 +1,598 @@
+[
+    {
+        "yaml": "",
+        "ser": "N;"
+    },
+    {
+        "yaml": "\n",
+        "ser": "N;"
+    },
+    {
+        "yaml": "# only a comment",
+        "ser": "N;"
+    },
+    {
+        "yaml": "---\na: 1",
+        "ser": "a:1:{s:1:\"a\";i:1;}"
+    },
+    {
+        "yaml": "--- \na: 1\n...\n",
+        "ser": "a:1:{s:1:\"a\";i:1;}"
+    },
+    {
+        "yaml": "%YAML 1.2\n---\na: 1",
+        "ser": "a:1:{s:1:\"a\";i:1;}"
+    },
+    {
+        "yaml": "a: 1\n---\nb: 2",
+        "error": "Multiple documents are not supported at line 2 (near \"---\")."
+    },
+    {
+        "yaml": "﻿a: 1",
+        "ser": "a:1:{s:1:\"a\";i:1;}"
+    },
+    {
+        "yaml": "a: 1\r\nb: 2\r\n",
+        "ser": "a:2:{s:1:\"a\";i:1;s:1:\"b\";i:2;}"
+    },
+    {
+        "yaml": "a: 1\rb: 2",
+        "ser": "a:2:{s:1:\"a\";i:1;s:1:\"b\";i:2;}"
+    },
+    {
+        "yaml": "x",
+        "ser": "s:1:\"x\";"
+    },
+    {
+        "yaml": "1",
+        "ser": "i:1;"
+    },
+    {
+        "yaml": "1.5",
+        "ser": "d:1.5;"
+    },
+    {
+        "yaml": "true",
+        "ser": "b:1;"
+    },
+    {
+        "yaml": "null",
+        "ser": "N;"
+    },
+    {
+        "yaml": "~",
+        "ser": "N;"
+    },
+    {
+        "yaml": "\"q\"",
+        "ser": "s:1:\"q\";"
+    },
+    {
+        "yaml": "'q'",
+        "ser": "s:1:\"q\";"
+    },
+    {
+        "yaml": "[1, 2]",
+        "ser": "a:2:{i:0;i:1;i:1;i:2;}"
+    },
+    {
+        "yaml": "{a: 1}",
+        "ser": "a:1:{s:1:\"a\";i:1;}"
+    },
+    {
+        "yaml": "- a\n- b",
+        "ser": "a:2:{i:0;s:1:\"a\";i:1;s:1:\"b\";}"
+    },
+    {
+        "yaml": "-\n- b",
+        "ser": "a:2:{i:0;N;i:1;s:1:\"b\";}"
+    },
+    {
+        "yaml": "- \n- b",
+        "ser": "a:2:{i:0;N;i:1;s:1:\"b\";}"
+    },
+    {
+        "yaml": "a:\nb:",
+        "ser": "a:2:{s:1:\"a\";N;s:1:\"b\";N;}"
+    },
+    {
+        "yaml": "a: ~\nb: null\nc: Null\nd: NULL\ne: nULL",
+        "ser": "a:5:{s:1:\"a\";N;s:1:\"b\";N;s:1:\"c\";N;s:1:\"d\";N;s:1:\"e\";N;}"
+    },
+    {
+        "yaml": "a: yes\nb: no\nc: on\nd: off\ne: y\nf: n",
+        "ser": "a:6:{s:1:\"a\";s:3:\"yes\";s:1:\"b\";s:2:\"no\";s:1:\"c\";s:2:\"on\";s:1:\"d\";s:3:\"off\";s:1:\"e\";s:1:\"y\";s:1:\"f\";s:1:\"n\";}"
+    },
+    {
+        "yaml": "a: True\nb: FALSE\nc: tRUE",
+        "ser": "a:3:{s:1:\"a\";b:1;s:1:\"b\";b:0;s:1:\"c\";b:1;}"
+    },
+    {
+        "yaml": "a: 0x1F\nb: 0o17\nc: 017\nd: 0b11\ne: -0o17\nf: +0x10\ng: 0x_1F",
+        "ser": "a:7:{s:1:\"a\";i:31;s:1:\"b\";i:15;s:1:\"c\";s:3:\"017\";s:1:\"d\";s:4:\"0b11\";s:1:\"e\";i:-15;s:1:\"f\";s:5:\"+0x10\";s:1:\"g\";i:31;}"
+    },
+    {
+        "yaml": "a: 1_000\nb: 1_000.5\nc: +12\nd: -0\ne: 007\nf: 9223372036854775807\ng: 9223372036854775808\nh: -9223372036854775808",
+        "ser": "a:8:{s:1:\"a\";i:1000;s:1:\"b\";d:1000.5;s:1:\"c\";i:12;s:1:\"d\";s:2:\"-0\";s:1:\"e\";s:3:\"007\";s:1:\"f\";i:9223372036854775807;s:1:\"g\";s:19:\"9223372036854775808\";s:1:\"h\";i:-9223372036854775808;}"
+    },
+    {
+        "yaml": "a: 1e3\nb: 1E-3\nc: .5\nd: 5.\ne: -.5\nf: +.5\ng: 1.0e+3\nh: 6.02e23",
+        "ser": "a:8:{s:1:\"a\";d:1000;s:1:\"b\";d:0.001;s:1:\"c\";d:0.5;s:1:\"d\";d:5;s:1:\"e\";d:-0.5;s:1:\"f\";d:0.5;s:1:\"g\";d:1000;s:1:\"h\";d:6.02E+23;}"
+    },
+    {
+        "yaml": "a: .inf\nb: -.inf\nc: +.inf\nd: .Inf\ne: .INF\nf: .nan\ng: .NaN",
+        "ser": "a:7:{s:1:\"a\";d:INF;s:1:\"b\";d:-INF;s:1:\"c\";s:5:\"+.inf\";s:1:\"d\";d:INF;s:1:\"e\";d:INF;s:1:\"f\";d:NAN;s:1:\"g\";d:NAN;}"
+    },
+    {
+        "yaml": "a: 2026-01-01\nb: 2026-01-01 10:00:00\nc: 2026-01-01T10:00:00Z\nd: 2026-01-01T10:00:00.5+02:00\ne: 2026-02-30\nf: 1970-01-01",
+        "ser": "a:6:{s:1:\"a\";i:1767225600;s:1:\"b\";i:1767261600;s:1:\"c\";i:1767261600;s:1:\"d\";d:1767254400.5;s:1:\"e\";i:1772409600;s:1:\"f\";i:0;}"
+    },
+    {
+        "yaml": "1: a\n2: b",
+        "ser": "a:2:{i:1;s:1:\"a\";i:2;s:1:\"b\";}"
+    },
+    {
+        "yaml": "'1': a\n\"2\": b",
+        "ser": "a:2:{i:1;s:1:\"a\";i:2;s:1:\"b\";}"
+    },
+    {
+        "yaml": "01: a\n-1: b\n-0: c\n1.5: d\n1.0: e",
+        "error": "Numeric keys are not supported. Quote your evaluable mapping keys instead at line 4 (near \"1.5: d\")."
+    },
+    {
+        "yaml": "0x10: a",
+        "ser": "a:1:{i:16;s:1:\"a\";}"
+    },
+    {
+        "yaml": "a b: c\n'd e': f",
+        "ser": "a:2:{s:3:\"a b\";s:1:\"c\";s:3:\"d e\";s:1:\"f\";}"
+    },
+    {
+        "yaml": "a: b # comment\nc: 'd' # c\ne: \"f\"  # c\ng: h#i\nj: k #l",
+        "ser": "a:5:{s:1:\"a\";s:1:\"b\";s:1:\"c\";s:1:\"d\";s:1:\"e\";s:1:\"f\";s:1:\"g\";s:3:\"h#i\";s:1:\"j\";s:1:\"k\";}"
+    },
+    {
+        "yaml": "a: 'it''s'\nb: \"say \\\"hi\\\"\"\nc: \"tab\\there\"\nd: \"\\x41\\u00e9\\U0001F600\"\ne: \"\\N\\_\\L\\P\\0\\a\\e\"",
+        "ser": "a:5:{s:1:\"a\";s:4:\"it's\";s:1:\"b\";s:8:\"say \"hi\"\";s:1:\"c\";s:8:\"tab\there\";s:1:\"d\";s:7:\"Aé😀\";s:1:\"e\";s:13:\" \u2028\u2029\u0000\u0007\u001b\";}"
+    },
+    {
+        "yaml": "a: \"multi\n  line\n\n  text\"\nb: 'single\n  multi'",
+        "ser": "a:2:{s:1:\"a\";s:15:\"multi line\ntext\";s:1:\"b\";s:12:\"single multi\";}"
+    },
+    {
+        "yaml": "a: \"esc \\\n  continued\"",
+        "ser": "a:1:{s:1:\"a\";s:13:\"esc continued\";}"
+    },
+    {
+        "yaml": "a: |\n  line1\n  line2\nb: 1",
+        "ser": "a:2:{s:1:\"a\";s:12:\"line1\nline2\n\";s:1:\"b\";i:1;}"
+    },
+    {
+        "yaml": "a: |-\n  line1\n  line2\n",
+        "ser": "a:1:{s:1:\"a\";s:11:\"line1\nline2\";}"
+    },
+    {
+        "yaml": "a: |+\n  line1\n\n\nb: 1",
+        "ser": "a:2:{s:1:\"a\";s:8:\"line1\n\n\n\";s:1:\"b\";i:1;}"
+    },
+    {
+        "yaml": "a: |\n  line1\n\n\n",
+        "ser": "a:1:{s:1:\"a\";s:6:\"line1\n\";}"
+    },
+    {
+        "yaml": "a: |2\n    indented\n  normal\n",
+        "ser": "a:1:{s:1:\"a\";s:18:\"  indented\nnormal\n\";}"
+    },
+    {
+        "yaml": "a: |\n\n  after blank\n",
+        "ser": "a:1:{s:1:\"a\";s:13:\"\nafter blank\n\";}"
+    },
+    {
+        "yaml": "a: >\n  folded\n  text\n\n  para\n",
+        "ser": "a:1:{s:1:\"a\";s:17:\"folded text\npara\n\";}"
+    },
+    {
+        "yaml": "a: >-\n  f\n    more\n  back\n",
+        "ser": "a:1:{s:1:\"a\";s:13:\"f\n  more\nback\";}"
+    },
+    {
+        "yaml": "a: >+\n  keep\n\n",
+        "ser": "a:1:{s:1:\"a\";s:6:\"keep\n\n\";}"
+    },
+    {
+        "yaml": "a: |\n  # not a comment\n  x",
+        "ser": "a:1:{s:1:\"a\";s:17:\"# not a comment\nx\";}"
+    },
+    {
+        "yaml": "a: |\nb: 1",
+        "ser": "a:2:{s:1:\"a\";s:0:\"\";s:1:\"b\";i:1;}"
+    },
+    {
+        "yaml": "a: |\n",
+        "ser": "a:1:{s:1:\"a\";s:0:\"\";}"
+    },
+    {
+        "yaml": "a: | # comment\n  x\n",
+        "ser": "a:1:{s:1:\"a\";s:2:\"x\n\";}"
+    },
+    {
+        "yaml": "a:\n  - 1\n  - 2",
+        "ser": "a:1:{s:1:\"a\";a:2:{i:0;i:1;i:1;i:2;}}"
+    },
+    {
+        "yaml": "a:\n- 1\n- 2\nb: 3",
+        "ser": "a:2:{s:1:\"a\";a:2:{i:0;i:1;i:1;i:2;}s:1:\"b\";i:3;}"
+    },
+    {
+        "yaml": "- a: 1\n  b: 2\n- c: 3",
+        "ser": "a:2:{i:0;a:2:{s:1:\"a\";i:1;s:1:\"b\";i:2;}i:1;a:1:{s:1:\"c\";i:3;}}"
+    },
+    {
+        "yaml": "- - 1\n  - 2\n- - 3",
+        "ser": "a:2:{i:0;a:2:{i:0;i:1;i:1;i:2;}i:1;a:1:{i:0;i:3;}}"
+    },
+    {
+        "yaml": "-\n  a: 1\n-\n  - x",
+        "ser": "a:2:{i:0;a:1:{s:1:\"a\";i:1;}i:1;a:1:{i:0;s:1:\"x\";}}"
+    },
+    {
+        "yaml": "a:\n  b:\n    c: d\n  e: f\ng: h",
+        "ser": "a:2:{s:1:\"a\";a:2:{s:1:\"b\";a:1:{s:1:\"c\";s:1:\"d\";}s:1:\"e\";s:1:\"f\";}s:1:\"g\";s:1:\"h\";}"
+    },
+    {
+        "yaml": "a: [1, [2, 3], {b: c}]",
+        "ser": "a:1:{s:1:\"a\";a:3:{i:0;i:1;i:1;a:2:{i:0;i:2;i:1;i:3;}i:2;a:1:{s:1:\"b\";s:1:\"c\";}}}"
+    },
+    {
+        "yaml": "a: {b: [1, 2], c: {d: e}}",
+        "ser": "a:1:{s:1:\"a\";a:2:{s:1:\"b\";a:2:{i:0;i:1;i:1;i:2;}s:1:\"c\";a:1:{s:1:\"d\";s:1:\"e\";}}}"
+    },
+    {
+        "yaml": "a: [a: b, c]",
+        "ser": "a:1:{s:1:\"a\";a:2:{i:0;a:1:{s:1:\"a\";s:1:\"b\";}i:1;s:1:\"c\";}}"
+    },
+    {
+        "yaml": "a: [\n  1,\n  2\n]",
+        "ser": "a:1:{s:1:\"a\";a:2:{i:0;i:1;i:1;i:2;}}"
+    },
+    {
+        "yaml": "a: {\n  b: 1,\n  c: 2\n}",
+        "ser": "a:1:{s:1:\"a\";a:2:{s:1:\"b\";i:1;s:1:\"c\";i:2;}}"
+    },
+    {
+        "yaml": "a: []\nb: {}\nc: [ ]\nd: { }",
+        "ser": "a:4:{s:1:\"a\";a:0:{}s:1:\"b\";a:0:{}s:1:\"c\";a:0:{}s:1:\"d\";a:0:{}}"
+    },
+    {
+        "yaml": "a: [,]",
+        "ser": "a:1:{s:1:\"a\";a:1:{i:0;N;}}"
+    },
+    {
+        "yaml": "a: [1,,2]",
+        "ser": "a:1:{s:1:\"a\";a:3:{i:0;i:1;i:1;N;i:2;i:2;}}"
+    },
+    {
+        "yaml": "a: {b: , c: d}",
+        "ser": "a:1:{s:1:\"a\";a:2:{s:1:\"b\";N;s:1:\"c\";s:1:\"d\";}}"
+    },
+    {
+        "yaml": "a: {b, c}",
+        "error": "Malformed inline YAML string: \"{b, c}\" at line 1 (near \"a: {b, c}\")."
+    },
+    {
+        "yaml": "a: [\"x, y\", 'z']",
+        "ser": "a:1:{s:1:\"a\";a:2:{i:0;s:4:\"x, y\";i:1;s:1:\"z\";}}"
+    },
+    {
+        "yaml": "a: {'b': \"c\"}",
+        "ser": "a:1:{s:1:\"a\";a:1:{s:1:\"b\";s:1:\"c\";}}"
+    },
+    {
+        "yaml": "a: {1: a, 2: b}",
+        "ser": "a:1:{s:1:\"a\";a:2:{i:1;s:1:\"a\";i:2;s:1:\"b\";}}"
+    },
+    {
+        "yaml": "a: [true, null, ~, 1.5, '1']",
+        "ser": "a:1:{s:1:\"a\";a:5:{i:0;b:1;i:1;N;i:2;N;i:3;d:1.5;i:4;s:1:\"1\";}}"
+    },
+    {
+        "yaml": "a: plain\n  continued\n  lines",
+        "ser": "a:1:{s:1:\"a\";s:21:\"plain continued lines\";}"
+    },
+    {
+        "yaml": "a: plain\n\n  para",
+        "error": "Unable to parse at line 3 (near \"  para\")."
+    },
+    {
+        "yaml": "- plain\n  continued",
+        "ser": "a:1:{i:0;s:15:\"plain continued\";}"
+    },
+    {
+        "yaml": "a: x\n  # comment\n  y",
+        "error": "Unable to parse at line 3 (near \"  y\")."
+    },
+    {
+        "yaml": "a:\n  # comment\n  b: 1",
+        "ser": "a:1:{s:1:\"a\";a:1:{s:1:\"b\";i:1;}}"
+    },
+    {
+        "yaml": "a:\n\n  b: 1\n\nc: 2",
+        "ser": "a:2:{s:1:\"a\";a:1:{s:1:\"b\";i:1;}s:1:\"c\";i:2;}"
+    },
+    {
+        "yaml": "a:\n    b: 1\n    c: 2",
+        "ser": "a:1:{s:1:\"a\";a:2:{s:1:\"b\";i:1;s:1:\"c\";i:2;}}"
+    },
+    {
+        "yaml": "a:\n  b: 1\n   c: 2",
+        "error": "A colon cannot be used in an unquoted mapping value at line 3 (near \" c: 2\")."
+    },
+    {
+        "yaml": "a: 1\na: 2",
+        "error": "Duplicate key \"a\" detected at line 2 (near \"a: 2\")."
+    },
+    {
+        "yaml": "a: \nb: 2",
+        "ser": "a:2:{s:1:\"a\";N;s:1:\"b\";i:2;}"
+    },
+    {
+        "yaml": "a: null\na: 2",
+        "error": "Duplicate key \"a\" detected at line 2 (near \"a: 2\")."
+    },
+    {
+        "yaml": "a:\n  - b\n  c: d",
+        "error": "You cannot define a mapping item when in a sequence at line 2 (near \"c: d\")."
+    },
+    {
+        "yaml": "  a: 1\n  b: 2",
+        "error": "Unable to parse at line 1 (near \"  a: 1\")."
+    },
+    {
+        "yaml": "a: 1\n b: 2",
+        "error": "A colon cannot be used in an unquoted mapping value at line 2 (near \" b: 2\")."
+    },
+    {
+        "yaml": "a: &x 1\nb: *x",
+        "ser": "a:2:{s:1:\"a\";i:1;s:1:\"b\";i:1;}"
+    },
+    {
+        "yaml": "a: &x\n  k: v\nb: *x",
+        "ser": "a:2:{s:1:\"a\";a:1:{s:1:\"k\";s:1:\"v\";}s:1:\"b\";a:1:{s:1:\"k\";s:1:\"v\";}}"
+    },
+    {
+        "yaml": "base: &b\n  k: v\nc:\n  <<: *b\n  z: 1",
+        "ser": "a:2:{s:4:\"base\";a:1:{s:1:\"k\";s:1:\"v\";}s:1:\"c\";a:2:{s:1:\"k\";s:1:\"v\";s:1:\"z\";i:1;}}"
+    },
+    {
+        "yaml": "c:\n  <<: [{a: 1}, {b: 2}]",
+        "ser": "a:1:{s:1:\"c\";a:2:{s:1:\"a\";i:1;s:1:\"b\";i:2;}}"
+    },
+    {
+        "yaml": "a: !foo bar",
+        "ser": "a:1:{s:1:\"a\";O:38:\"Symfony\\Component\\Yaml\\Tag\\TaggedValue\":2:{s:43:\"\u0000Symfony\\Component\\Yaml\\Tag\\TaggedValue\u0000tag\";s:3:\"foo\";s:45:\"\u0000Symfony\\Component\\Yaml\\Tag\\TaggedValue\u0000value\";s:3:\"bar\";}}"
+    },
+    {
+        "yaml": "a: !foo\n  b: c",
+        "ser": "a:1:{s:1:\"a\";O:38:\"Symfony\\Component\\Yaml\\Tag\\TaggedValue\":2:{s:43:\"\u0000Symfony\\Component\\Yaml\\Tag\\TaggedValue\u0000tag\";s:3:\"foo\";s:45:\"\u0000Symfony\\Component\\Yaml\\Tag\\TaggedValue\u0000value\";a:1:{s:1:\"b\";s:1:\"c\";}}}"
+    },
+    {
+        "yaml": "- !foo bar",
+        "ser": "a:1:{i:0;O:38:\"Symfony\\Component\\Yaml\\Tag\\TaggedValue\":2:{s:43:\"\u0000Symfony\\Component\\Yaml\\Tag\\TaggedValue\u0000tag\";s:3:\"foo\";s:45:\"\u0000Symfony\\Component\\Yaml\\Tag\\TaggedValue\u0000value\";s:3:\"bar\";}}"
+    },
+    {
+        "yaml": "a: !!str 123",
+        "ser": "a:1:{s:1:\"a\";s:3:\"123\";}"
+    },
+    {
+        "yaml": "a: !!int '12'",
+        "ser": "a:1:{s:1:\"a\";i:12;}"
+    },
+    {
+        "yaml": "a: !!float 1",
+        "ser": "a:1:{s:1:\"a\";d:1;}"
+    },
+    {
+        "yaml": "a: !!binary aGVsbG8=",
+        "ser": "a:1:{s:1:\"a\";s:5:\"hello\";}"
+    },
+    {
+        "yaml": "a: !!null ''",
+        "ser": "a:1:{s:1:\"a\";N;}"
+    },
+    {
+        "yaml": "a: !!bool true",
+        "ser": "a:1:{s:1:\"a\";b:1;}"
+    },
+    {
+        "yaml": "a: !!binary |\n  aGVs\n  bG8=",
+        "ser": "a:1:{s:1:\"a\";s:5:\"hello\";}"
+    },
+    {
+        "yaml": "a: !foo |\n  x",
+        "ser": "a:1:{s:1:\"a\";O:38:\"Symfony\\Component\\Yaml\\Tag\\TaggedValue\":2:{s:43:\"\u0000Symfony\\Component\\Yaml\\Tag\\TaggedValue\u0000tag\";s:3:\"foo\";s:45:\"\u0000Symfony\\Component\\Yaml\\Tag\\TaggedValue\u0000value\";s:1:\"x\";}}"
+    },
+    {
+        "yaml": "!foo\na: 1",
+        "ser": "O:38:\"Symfony\\Component\\Yaml\\Tag\\TaggedValue\":2:{s:43:\"\u0000Symfony\\Component\\Yaml\\Tag\\TaggedValue\u0000tag\";s:3:\"foo\";s:45:\"\u0000Symfony\\Component\\Yaml\\Tag\\TaggedValue\u0000value\";a:1:{s:1:\"a\";i:1;}}"
+    },
+    {
+        "yaml": "a: ! x",
+        "ser": "a:1:{s:1:\"a\";s:1:\"x\";}"
+    },
+    {
+        "yaml": "a: !php/const PHP_EOL",
+        "ser": "a:1:{s:1:\"a\";s:1:\"\n\";}"
+    },
+    {
+        "yaml": "a: @x",
+        "error": "The reserved indicator \"@\" cannot start a plain scalar; you need to quote the scalar at line 1 (near \"a: @x\")."
+    },
+    {
+        "yaml": "a: `x",
+        "error": "The reserved indicator \"`\" cannot start a plain scalar; you need to quote the scalar at line 1 (near \"a: `x\")."
+    },
+    {
+        "yaml": "a: %x",
+        "error": "The reserved indicator \"%\" cannot start a plain scalar; you need to quote the scalar at line 1 (near \"a: %x\")."
+    },
+    {
+        "yaml": "a: |x",
+        "error": "The reserved indicator \"|\" cannot start a plain scalar; you need to quote the scalar at line 1 (near \"a: |x\")."
+    },
+    {
+        "yaml": "a: >x",
+        "error": "The reserved indicator \">\" cannot start a plain scalar; you need to quote the scalar at line 1 (near \"a: >x\")."
+    },
+    {
+        "yaml": "a: 'x' y",
+        "error": "Unexpected characters near \" y\" at line 1 (near \"a: 'x' y\")."
+    },
+    {
+        "yaml": "a: [1, 2] x",
+        "error": "Unexpected token \"x\" at line 1 (near \"a: [1, 2] x\")."
+    },
+    {
+        "yaml": "a: \"x",
+        "error": "Unterminated quoted string. If it spans multiple lines, its continuation lines must be indented at least as deeply as where it starts at line 1 (near \"a: \"x\")."
+    },
+    {
+        "yaml": "a: [1, 2",
+        "error": "Malformed inline YAML string at line 1 (near \"a: [1, 2\")."
+    },
+    {
+        "yaml": "a: b: c",
+        "error": "A colon cannot be used in an unquoted mapping value at line 1 (near \"a: b: c\")."
+    },
+    {
+        "yaml": "a:b",
+        "ser": "s:3:\"a:b\";"
+    },
+    {
+        "yaml": "a :b",
+        "ser": "s:4:\"a :b\";"
+    },
+    {
+        "yaml": "'a': b",
+        "ser": "a:1:{s:1:\"a\";s:1:\"b\";}"
+    },
+    {
+        "yaml": "a\tb: c",
+        "ser": "a:1:{s:3:\"a\tb\";s:1:\"c\";}"
+    },
+    {
+        "yaml": "\ta: 1",
+        "error": "A YAML file cannot contain tabs as indentation at line 1 (near \"\ta: 1\")."
+    },
+    {
+        "yaml": "a: \tb",
+        "ser": "a:1:{s:1:\"a\";s:1:\"b\";}"
+    },
+    {
+        "yaml": "a: b\t",
+        "ser": "a:1:{s:1:\"a\";s:1:\"b\";}"
+    },
+    {
+        "yaml": "- a\n-b",
+        "error": "Unable to parse at line 2 (near \"-b\")."
+    },
+    {
+        "yaml": "? a\n: b",
+        "error": "Complex mappings are not supported at line 1 (near \"? a\")."
+    },
+    {
+        "yaml": "a: {? b: c}",
+        "error": "Complex mappings are not supported at line 1 (near \"a: {? b: c}\")."
+    },
+    {
+        "yaml": "a: 'x'\n  y: z",
+        "error": "Unable to parse at line 2 (near \"  y: z\")."
+    },
+    {
+        "yaml": "a: -",
+        "ser": "a:1:{s:1:\"a\";s:1:\"-\";}"
+    },
+    {
+        "yaml": "a: - b",
+        "ser": "a:1:{s:1:\"a\";s:3:\"- b\";}"
+    },
+    {
+        "yaml": "a: '-'",
+        "ser": "a:1:{s:1:\"a\";s:1:\"-\";}"
+    },
+    {
+        "yaml": "- - - x",
+        "ser": "a:1:{i:0;a:1:{i:0;a:1:{i:0;s:1:\"x\";}}}"
+    },
+    {
+        "yaml": "-  a\n-   b",
+        "ser": "a:2:{i:0;s:1:\"a\";i:1;s:1:\"b\";}"
+    },
+    {
+        "yaml": "- a\n  - b",
+        "ser": "a:1:{i:0;s:5:\"a - b\";}"
+    },
+    {
+        "yaml": "a: été\nb: 日本",
+        "ser": "a:2:{s:1:\"a\";s:5:\"été\";s:1:\"b\";s:6:\"日本\";}"
+    },
+    {
+        "yaml": "a: \"\u2028\"",
+        "ser": "a:1:{s:1:\"a\";s:3:\"\u2028\";}"
+    },
+    {
+        "yaml": "key with spaces: value with spaces",
+        "ser": "a:1:{s:15:\"key with spaces\";s:17:\"value with spaces\";}"
+    },
+    {
+        "yaml": "\"quoted # key\": v\n'x: y': z",
+        "ser": "a:2:{s:12:\"quoted # key\";s:1:\"v\";s:4:\"x: y\";s:1:\"z\";}"
+    },
+    {
+        "yaml": "a#b: c",
+        "ser": "a:1:{s:3:\"a#b\";s:1:\"c\";}"
+    },
+    {
+        "yaml": "a #b: c",
+        "ser": "s:1:\"a\";"
+    },
+    {
+        "yaml": "a: 'b'\"c\"",
+        "error": "Unexpected characters near \"\"c\"\" at line 1 (near \"a: 'b'\"c\"\")."
+    },
+    {
+        "yaml": "a: >\n\n  x\n",
+        "ser": "a:1:{s:1:\"a\";s:3:\"\nx\n\";}"
+    },
+    {
+        "yaml": "a: >\n    x\n  y\n",
+        "error": "Unable to parse at line 3 (near \"  y\")."
+    },
+    {
+        "yaml": "a:\n  b: |\n    nested\n    block\n  c: d",
+        "ser": "a:1:{s:1:\"a\";a:2:{s:1:\"b\";s:13:\"nested\nblock\n\";s:1:\"c\";s:1:\"d\";}}"
+    },
+    {
+        "yaml": "a:\n  - |\n    in seq\n  - x",
+        "ser": "a:1:{s:1:\"a\";a:2:{i:0;s:7:\"in seq\n\";i:1;s:1:\"x\";}}"
+    },
+    {
+        "yaml": "- |\n  root seq block\n- y",
+        "ser": "a:2:{i:0;s:15:\"root seq block\n\";i:1;s:1:\"y\";}"
+    },
+    {
+        "yaml": "|\n  root block\n",
+        "ser": "s:11:\"root block\n\";"
+    },
+    {
+        "yaml": ">\n  root folded\n",
+        "ser": "s:12:\"root folded\n\";"
+    },
+    {
+        "yaml": "- 1\n# comment\n- 2",
+        "ser": "a:2:{i:0;i:1;i:1;i:2;}"
+    },
+    {
+        "yaml": "a: 1 # c\n# c2\nb: 2\n\n\n",
+        "ser": "a:2:{s:1:\"a\";i:1;s:1:\"b\";i:2;}"
+    }
+]

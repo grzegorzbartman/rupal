@@ -1,0 +1,56 @@
+id: rmt_tags
+label: 'RMT tags'
+migration_tags:
+  - rmt
+source:
+  plugin: embedded_data
+  data_rows:
+    -
+      id: 10
+      name: Fruit
+      parent: 0
+      weight: 0
+      description: 'All <em>fruit</em>.'
+    -
+      id: 11
+      name: Apple
+      parent: 10
+      weight: 1
+      description: ''
+    -
+      id: 12
+      name: Cherry
+      parent: 14
+      weight: 2
+      description: Red
+    -
+      id: 14
+      name: 'Stone fruit'
+      parent: 10
+      weight: 3
+      description: 'Fruit with a stone.'
+  ids:
+    id:
+      type: integer
+  constants:
+    vid: tags
+    format: basic_html
+process:
+  vid: constants/vid
+  name:
+    plugin: default_value
+    source: name
+    default_value: 'Stub term'
+  description/value: description
+  description/format: constants/format
+  weight: weight
+  parent:
+    -
+      plugin: skip_on_empty
+      method: process
+      source: parent
+    -
+      plugin: migration_lookup
+      migration: rmt_tags
+destination:
+  plugin: 'entity:taxonomy_term'

@@ -1,0 +1,11 @@
+<select{{ attributes.addClass('r-select') }}>
+  {% for option in options %}
+    {% if option.type == 'optgroup' %}
+      <optgroup label="{{ option.label }}">
+        {% for sub in option.options %}<option value="{{ sub.value }}"{{ ' selected' if sub.selected }}>{{ sub.label }}</option>{% endfor %}
+      </optgroup>
+    {% elif option.type == 'option' %}
+      <option value="{{ option.value }}"{{ ' selected' if option.selected }}>{{ option.label }}</option>
+    {% endif %}
+  {% endfor %}
+</select>

@@ -1,0 +1,16 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "string": "été",
+                "markup": {
+                    "__markup": "foo"
+                }
+            },
+            "config": {},
+            "objects": [],
+            "skip": null
+        }
+    ]
+}

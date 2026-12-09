@@ -1,0 +1,1821 @@
+{
+ "source": "PHP Drupal 12.0.0-rc1 reference site, parity/journeys/field_ui/journey.py (fui journey), rows after each step; uuid masked",
+ "steps": {
+  "deltext": {
+   "config": {
+    "core.base_field_override.node.rjourney.sticky": {
+     "bundle": "rjourney",
+     "default_value": {
+      "0": {
+       "value": 1
+      }
+     },
+     "default_value_callback": "",
+     "dependencies": {
+      "config": {
+       "0": "node.type.rjourney"
+      }
+     },
+     "description": "",
+     "entity_type": "node",
+     "field_name": "sticky",
+     "field_type": "boolean",
+     "id": "node.rjourney.sticky",
+     "label": "Sticky at top of lists",
+     "langcode": "en",
+     "required": false,
+     "settings": {
+      "off_label": "Off",
+      "on_label": "On"
+     },
+     "status": true,
+     "translatable": true,
+     "uuid": "UUID"
+    },
+    "core.base_field_override.node.rjourney.title": {
+     "bundle": "rjourney",
+     "default_value": {},
+     "default_value_callback": "",
+     "dependencies": {
+      "config": {
+       "0": "node.type.rjourney"
+      }
+     },
+     "description": "",
+     "entity_type": "node",
+     "field_name": "title",
+     "field_type": "string",
+     "id": "node.rjourney.title",
+     "label": "Headline",
+     "langcode": "en",
+     "required": true,
+     "settings": {},
+     "status": true,
+     "translatable": true,
+     "uuid": "UUID"
+    },
+    "core.entity_form_display.node.rjourney.default": {
+     "bundle": "rjourney",
+     "content": {
+      "created": {
+       "region": "content",
+       "settings": {},
+       "third_party_settings": {},
+       "type": "datetime_timestamp",
+       "weight": 10
+      },
+      "field_rj_int": {
+       "region": "content",
+       "settings": {
+        "placeholder": ""
+       },
+       "third_party_settings": {},
+       "type": "number",
+       "weight": 121
+      },
+      "path": {
+       "region": "content",
+       "settings": {},
+       "third_party_settings": {},
+       "type": "path",
+       "weight": 30
+      },
+      "status": {
+       "region": "content",
+       "settings": {
+        "display_label": true
+       },
+       "third_party_settings": {},
+       "type": "boolean_checkbox",
+       "weight": 120
+      },
+      "title": {
+       "region": "content",
+       "settings": {
+        "placeholder": "",
+        "size": 60
+       },
+       "third_party_settings": {},
+       "type": "string_textfield",
+       "weight": -5
+      },
+      "uid": {
+       "region": "content",
+       "settings": {
+        "match_limit": 10,
+        "match_operator": "CONTAINS",
+        "placeholder": "",
+        "size": 60
+       },
+       "third_party_settings": {},
+       "type": "entity_reference_autocomplete",
+       "weight": 5
+      }
+     },
+     "dependencies": {
+      "config": {
+       "0": "field.field.node.rjourney.field_rj_int",
+       "1": "node.type.rjourney"
+      },
+      "module": {
+       "0": "path"
+      }
+     },
+     "hidden": {
+      "promote": true,
+      "sticky": true
+     },
+     "id": "node.rjourney.default",
+     "langcode": "en",
+     "mode": "default",
+     "status": true,
+     "targetEntityType": "node",
+     "uuid": "UUID"
+    },
+    "core.entity_view_display.node.rjourney.default": {
+     "bundle": "rjourney",
+     "content": {
+      "field_rj_int": {
+       "label": "inline",
+       "region": "content",
+       "settings": {},
+       "third_party_settings": {},
+       "type": "number_unformatted",
+       "weight": 102
+      },
+      "links": {
+       "region": "content",
+       "settings": {},
+       "third_party_settings": {},
+       "weight": 100
+      }
+     },
+     "dependencies": {
+      "config": {
+       "0": "field.field.node.rjourney.field_rj_int",
+       "1": "node.type.rjourney"
+      },
+      "module": {
+       "0": "user"
+      }
+     },
+     "hidden": {},
+     "id": "node.rjourney.default",
+     "langcode": "en",
+     "mode": "default",
+     "status": true,
+     "targetEntityType": "node",
+     "uuid": "UUID"
+    },
+    "field.field.node.rjourney.field_rj_int": {
+     "bundle": "rjourney",
+     "default_value": {},
+     "default_value_callback": "",
+     "dependencies": {
+      "config": {
+       "0": "field.storage.node.field_rj_int",
+       "1": "node.type.rjourney"
+      }
+     },
+     "description": "",
+     "entity_type": "node",
+     "field_name": "field_rj_int",
+     "field_type": "integer",
+     "id": "node.rjourney.field_rj_int",
+     "label": "RJ Int",
+     "langcode": "en",
+     "required": false,
+     "settings": {
+      "max": null,
+      "min": null,
+      "prefix": "",
+      "suffix": ""
+     },
+     "status": true,
+     "translatable": false,
+     "uuid": "UUID"
+    },
+    "field.storage.node.field_rj_int": {
+     "cardinality": 1,
+     "custom_storage": false,
+     "dependencies": {
+      "module": {
+       "0": "node"
+      }
+     },
+     "entity_type": "node",
+     "field_name": "field_rj_int",
+     "id": "node.field_rj_int",
+     "indexes": {},
+     "langcode": "en",
+     "locked": false,
+     "module": "core",
+     "persist_with_no_fields": false,
+     "settings": {
+      "size": "normal",
+      "unsigned": false
+     },
+     "status": true,
+     "translatable": true,
+     "type": "integer",
+     "uuid": "UUID"
+    },
+    "node.type.rjourney": {
+     "dependencies": {
+      "module": {
+       "0": "menu_ui"
+      }
+     },
+     "description": "A content type of the fui journey.",
+     "display_submitted": false,
+     "help": "Fill in the headline.",
+     "langcode": "en",
+     "name": "R Journey",
+     "new_revision": true,
+     "preview_mode": 0,
+     "status": true,
+     "third_party_settings": {
+      "menu_ui": {
+       "available_menus": {
+        "0": "main"
+       },
+       "parent": "main:"
+      }
+     },
+     "type": "rjourney",
+     "uuid": "UUID"
+    }
+   }
+  },
+  "display": {
+   "config": {
+    "core.base_field_override.node.rjourney.sticky": {
+     "bundle": "rjourney",
+     "default_value": {
+      "0": {
+       "value": 1
+      }
+     },
+     "default_value_callback": "",
+     "dependencies": {
+      "config": {
+       "0": "node.type.rjourney"
+      }
+     },
+     "description": "",
+     "entity_type": "node",
+     "field_name": "sticky",
+     "field_type": "boolean",
+     "id": "node.rjourney.sticky",
+     "label": "Sticky at top of lists",
+     "langcode": "en",
+     "required": false,
+     "settings": {
+      "off_label": "Off",
+      "on_label": "On"
+     },
+     "status": true,
+     "translatable": true,
+     "uuid": "UUID"
+    },
+    "core.base_field_override.node.rjourney.title": {
+     "bundle": "rjourney",
+     "default_value": {},
+     "default_value_callback": "",
+     "dependencies": {
+      "config": {
+       "0": "node.type.rjourney"
+      }
+     },
+     "description": "",
+     "entity_type": "node",
+     "field_name": "title",
+     "field_type": "string",
+     "id": "node.rjourney.title",
+     "label": "Headline",
+     "langcode": "en",
+     "required": true,
+     "settings": {},
+     "status": true,
+     "translatable": true,
+     "uuid": "UUID"
+    },
+    "core.entity_form_display.node.rjourney.default": {
+     "bundle": "rjourney",
+     "content": {
+      "created": {
+       "region": "content",
+       "settings": {},
+       "third_party_settings": {},
+       "type": "datetime_timestamp",
+       "weight": 10
+      },
+      "field_rj_int": {
+       "region": "content",
+       "settings": {
+        "placeholder": ""
+       },
+       "third_party_settings": {},
+       "type": "number",
+       "weight": 121
+      },
+      "field_rj_text": {
+       "region": "content",
+       "settings": {
+        "placeholder": "",
+        "size": 60
+       },
+       "third_party_settings": {},
+       "type": "string_textfield",
+       "weight": 122
+      },
+      "path": {
+       "region": "content",
+       "settings": {},
+       "third_party_settings": {},
+       "type": "path",
+       "weight": 30
+      },
+      "status": {
+       "region": "content",
+       "settings": {
+        "display_label": true
+       },
+       "third_party_settings": {},
+       "type": "boolean_checkbox",
+       "weight": 120
+      },
+      "title": {
+       "region": "content",
+       "settings": {
+        "placeholder": "",
+        "size": 60
+       },
+       "third_party_settings": {},
+       "type": "string_textfield",
+       "weight": -5
+      },
+      "uid": {
+       "region": "content",
+       "settings": {
+        "match_limit": 10,
+        "match_operator": "CONTAINS",
+        "placeholder": "",
+        "size": 60
+       },
+       "third_party_settings": {},
+       "type": "entity_reference_autocomplete",
+       "weight": 5
+      }
+     },
+     "dependencies": {
+      "config": {
+       "0": "field.field.node.rjourney.field_rj_int",
+       "1": "field.field.node.rjourney.field_rj_text",
+       "2": "node.type.rjourney"
+      },
+      "module": {
+       "0": "path"
+      }
+     },
+     "hidden": {
+      "promote": true,
+      "sticky": true
+     },
+     "id": "node.rjourney.default",
+     "langcode": "en",
+     "mode": "default",
+     "status": true,
+     "targetEntityType": "node",
+     "uuid": "UUID"
+    },
+    "core.entity_view_display.node.rjourney.default": {
+     "bundle": "rjourney",
+     "content": {
+      "field_rj_int": {
+       "label": "inline",
+       "region": "content",
+       "settings": {},
+       "third_party_settings": {},
+       "type": "number_unformatted",
+       "weight": 102
+      },
+      "field_rj_text": {
+       "label": "above",
+       "region": "content",
+       "settings": {
+        "link_rel": "canonical",
+        "link_to_entity": false
+       },
+       "third_party_settings": {},
+       "type": "string",
+       "weight": 101
+      },
+      "links": {
+       "region": "content",
+       "settings": {},
+       "third_party_settings": {},
+       "weight": 100
+      }
+     },
+     "dependencies": {
+      "config": {
+       "0": "field.field.node.rjourney.field_rj_int",
+       "1": "field.field.node.rjourney.field_rj_text",
+       "2": "node.type.rjourney"
+      },
+      "module": {
+       "0": "user"
+      }
+     },
+     "hidden": {},
+     "id": "node.rjourney.default",
+     "langcode": "en",
+     "mode": "default",
+     "status": true,
+     "targetEntityType": "node",
+     "uuid": "UUID"
+    },
+    "field.field.node.rjourney.field_rj_int": {
+     "bundle": "rjourney",
+     "default_value": {},
+     "default_value_callback": "",
+     "dependencies": {
+      "config": {
+       "0": "field.storage.node.field_rj_int",
+       "1": "node.type.rjourney"
+      }
+     },
+     "description": "",
+     "entity_type": "node",
+     "field_name": "field_rj_int",
+     "field_type": "integer",
+     "id": "node.rjourney.field_rj_int",
+     "label": "RJ Int",
+     "langcode": "en",
+     "required": false,
+     "settings": {
+      "max": null,
+      "min": null,
+      "prefix": "",
+      "suffix": ""
+     },
+     "status": true,
+     "translatable": false,
+     "uuid": "UUID"
+    },
+    "field.field.node.rjourney.field_rj_text": {
+     "bundle": "rjourney",
+     "default_value": {},
+     "default_value_callback": "",
+     "dependencies": {
+      "config": {
+       "0": "field.storage.node.field_rj_text",
+       "1": "node.type.rjourney"
+      }
+     },
+     "description": "",
+     "entity_type": "node",
+     "field_name": "field_rj_text",
+     "field_type": "string",
+     "id": "node.rjourney.field_rj_text",
+     "label": "RJ Text",
+     "langcode": "en",
+     "required": false,
+     "settings": {},
+     "status": true,
+     "translatable": false,
+     "uuid": "UUID"
+    },
+    "field.storage.node.field_rj_int": {
+     "cardinality": 1,
+     "custom_storage": false,
+     "dependencies": {
+      "module": {
+       "0": "node"
+      }
+     },
+     "entity_type": "node",
+     "field_name": "field_rj_int",
+     "id": "node.field_rj_int",
+     "indexes": {},
+     "langcode": "en",
+     "locked": false,
+     "module": "core",
+     "persist_with_no_fields": false,
+     "settings": {
+      "size": "normal",
+      "unsigned": false
+     },
+     "status": true,
+     "translatable": true,
+     "type": "integer",
+     "uuid": "UUID"
+    },
+    "field.storage.node.field_rj_text": {
+     "cardinality": 1,
+     "custom_storage": false,
+     "dependencies": {
+      "module": {
+       "0": "node"
+      }
+     },
+     "entity_type": "node",
+     "field_name": "field_rj_text",
+     "id": "node.field_rj_text",
+     "indexes": {},
+     "langcode": "en",
+     "locked": false,
+     "module": "core",
+     "persist_with_no_fields": false,
+     "settings": {
+      "case_sensitive": false,
+      "is_ascii": false,
+      "max_length": 255
+     },
+     "status": true,
+     "translatable": true,
+     "type": "string",
+     "uuid": "UUID"
+    },
+    "node.type.rjourney": {
+     "dependencies": {
+      "module": {
+       "0": "menu_ui"
+      }
+     },
+     "description": "A content type of the fui journey.",
+     "display_submitted": false,
+     "help": "Fill in the headline.",
+     "langcode": "en",
+     "name": "R Journey",
+     "new_revision": true,
+     "preview_mode": 0,
+     "status": true,
+     "third_party_settings": {
+      "menu_ui": {
+       "available_menus": {
+        "0": "main"
+       },
+       "parent": "main:"
+      }
+     },
+     "type": "rjourney",
+     "uuid": "UUID"
+    }
+   }
+  },
+  "form": {
+   "config": {
+    "core.base_field_override.node.rjourney.sticky": {
+     "bundle": "rjourney",
+     "default_value": {
+      "0": {
+       "value": 1
+      }
+     },
+     "default_value_callback": "",
+     "dependencies": {
+      "config": {
+       "0": "node.type.rjourney"
+      }
+     },
+     "description": "",
+     "entity_type": "node",
+     "field_name": "sticky",
+     "field_type": "boolean",
+     "id": "node.rjourney.sticky",
+     "label": "Sticky at top of lists",
+     "langcode": "en",
+     "required": false,
+     "settings": {
+      "off_label": "Off",
+      "on_label": "On"
+     },
+     "status": true,
+     "translatable": true,
+     "uuid": "UUID"
+    },
+    "core.base_field_override.node.rjourney.title": {
+     "bundle": "rjourney",
+     "default_value": {},
+     "default_value_callback": "",
+     "dependencies": {
+      "config": {
+       "0": "node.type.rjourney"
+      }
+     },
+     "description": "",
+     "entity_type": "node",
+     "field_name": "title",
+     "field_type": "string",
+     "id": "node.rjourney.title",
+     "label": "Headline",
+     "langcode": "en",
+     "required": true,
+     "settings": {},
+     "status": true,
+     "translatable": true,
+     "uuid": "UUID"
+    },
+    "core.entity_form_display.node.rjourney.default": {
+     "bundle": "rjourney",
+     "content": {
+      "created": {
+       "region": "content",
+       "settings": {},
+       "third_party_settings": {},
+       "type": "datetime_timestamp",
+       "weight": 10
+      },
+      "field_rj_int": {
+       "region": "content",
+       "settings": {
+        "placeholder": ""
+       },
+       "third_party_settings": {},
+       "type": "number",
+       "weight": 121
+      },
+      "field_rj_text": {
+       "region": "content",
+       "settings": {
+        "placeholder": "",
+        "size": 60
+       },
+       "third_party_settings": {},
+       "type": "string_textfield",
+       "weight": 122
+      },
+      "path": {
+       "region": "content",
+       "settings": {},
+       "third_party_settings": {},
+       "type": "path",
+       "weight": 30
+      },
+      "status": {
+       "region": "content",
+       "settings": {
+        "display_label": true
+       },
+       "third_party_settings": {},
+       "type": "boolean_checkbox",
+       "weight": 120
+      },
+      "title": {
+       "region": "content",
+       "settings": {
+        "placeholder": "",
+        "size": 60
+       },
+       "third_party_settings": {},
+       "type": "string_textfield",
+       "weight": -5
+      },
+      "uid": {
+       "region": "content",
+       "settings": {
+        "match_limit": 10,
+        "match_operator": "CONTAINS",
+        "placeholder": "",
+        "size": 60
+       },
+       "third_party_settings": {},
+       "type": "entity_reference_autocomplete",
+       "weight": 5
+      }
+     },
+     "dependencies": {
+      "config": {
+       "0": "field.field.node.rjourney.field_rj_int",
+       "1": "field.field.node.rjourney.field_rj_text",
+       "2": "node.type.rjourney"
+      },
+      "module": {
+       "0": "path"
+      }
+     },
+     "hidden": {
+      "promote": true,
+      "sticky": true
+     },
+     "id": "node.rjourney.default",
+     "langcode": "en",
+     "mode": "default",
+     "status": true,
+     "targetEntityType": "node",
+     "uuid": "UUID"
+    },
+    "core.entity_view_display.node.rjourney.default": {
+     "bundle": "rjourney",
+     "content": {
+      "field_rj_int": {
+       "label": "above",
+       "region": "content",
+       "settings": {
+        "prefix_suffix": true,
+        "thousand_separator": ""
+       },
+       "third_party_settings": {},
+       "type": "number_integer",
+       "weight": 102
+      },
+      "field_rj_text": {
+       "label": "above",
+       "region": "content",
+       "settings": {
+        "link_rel": "canonical",
+        "link_to_entity": false
+       },
+       "third_party_settings": {},
+       "type": "string",
+       "weight": 101
+      },
+      "links": {
+       "region": "content",
+       "settings": {},
+       "third_party_settings": {},
+       "weight": 100
+      }
+     },
+     "dependencies": {
+      "config": {
+       "0": "field.field.node.rjourney.field_rj_int",
+       "1": "field.field.node.rjourney.field_rj_text",
+       "2": "node.type.rjourney"
+      },
+      "module": {
+       "0": "user"
+      }
+     },
+     "hidden": {},
+     "id": "node.rjourney.default",
+     "langcode": "en",
+     "mode": "default",
+     "status": true,
+     "targetEntityType": "node",
+     "uuid": "UUID"
+    },
+    "field.field.node.rjourney.field_rj_int": {
+     "bundle": "rjourney",
+     "default_value": {},
+     "default_value_callback": "",
+     "dependencies": {
+      "config": {
+       "0": "field.storage.node.field_rj_int",
+       "1": "node.type.rjourney"
+      }
+     },
+     "description": "",
+     "entity_type": "node",
+     "field_name": "field_rj_int",
+     "field_type": "integer",
+     "id": "node.rjourney.field_rj_int",
+     "label": "RJ Int",
+     "langcode": "en",
+     "required": false,
+     "settings": {
+      "max": null,
+      "min": null,
+      "prefix": "",
+      "suffix": ""
+     },
+     "status": true,
+     "translatable": false,
+     "uuid": "UUID"
+    },
+    "field.field.node.rjourney.field_rj_text": {
+     "bundle": "rjourney",
+     "default_value": {},
+     "default_value_callback": "",
+     "dependencies": {
+      "config": {
+       "0": "field.storage.node.field_rj_text",
+       "1": "node.type.rjourney"
+      }
+     },
+     "description": "",
+     "entity_type": "node",
+     "field_name": "field_rj_text",
+     "field_type": "string",
+     "id": "node.rjourney.field_rj_text",
+     "label": "RJ Text",
+     "langcode": "en",
+     "required": false,
+     "settings": {},
+     "status": true,
+     "translatable": false,
+     "uuid": "UUID"
+    },
+    "field.storage.node.field_rj_int": {
+     "cardinality": 1,
+     "custom_storage": false,
+     "dependencies": {
+      "module": {
+       "0": "node"
+      }
+     },
+     "entity_type": "node",
+     "field_name": "field_rj_int",
+     "id": "node.field_rj_int",
+     "indexes": {},
+     "langcode": "en",
+     "locked": false,
+     "module": "core",
+     "persist_with_no_fields": false,
+     "settings": {
+      "size": "normal",
+      "unsigned": false
+     },
+     "status": true,
+     "translatable": true,
+     "type": "integer",
+     "uuid": "UUID"
+    },
+    "field.storage.node.field_rj_text": {
+     "cardinality": 1,
+     "custom_storage": false,
+     "dependencies": {
+      "module": {
+       "0": "node"
+      }
+     },
+     "entity_type": "node",
+     "field_name": "field_rj_text",
+     "id": "node.field_rj_text",
+     "indexes": {},
+     "langcode": "en",
+     "locked": false,
+     "module": "core",
+     "persist_with_no_fields": false,
+     "settings": {
+      "case_sensitive": false,
+      "is_ascii": false,
+      "max_length": 255
+     },
+     "status": true,
+     "translatable": true,
+     "type": "string",
+     "uuid": "UUID"
+    },
+    "node.type.rjourney": {
+     "dependencies": {
+      "module": {
+       "0": "menu_ui"
+      }
+     },
+     "description": "A content type of the fui journey.",
+     "display_submitted": false,
+     "help": "Fill in the headline.",
+     "langcode": "en",
+     "name": "R Journey",
+     "new_revision": true,
+     "preview_mode": 0,
+     "status": true,
+     "third_party_settings": {
+      "menu_ui": {
+       "available_menus": {
+        "0": "main"
+       },
+       "parent": "main:"
+      }
+     },
+     "type": "rjourney",
+     "uuid": "UUID"
+    }
+   }
+  },
+  "int": {
+   "bundle_field_map": {
+    "field_rj_int": {
+     "bundles": {
+      "rjourney": "rjourney"
+     },
+     "type": "integer"
+    },
+    "field_rj_text": {
+     "bundles": {
+      "rjourney": "rjourney"
+     },
+     "type": "string"
+    }
+   },
+   "config": {
+    "core.base_field_override.node.rjourney.sticky": {
+     "bundle": "rjourney",
+     "default_value": {
+      "0": {
+       "value": 1
+      }
+     },
+     "default_value_callback": "",
+     "dependencies": {
+      "config": {
+       "0": "node.type.rjourney"
+      }
+     },
+     "description": "",
+     "entity_type": "node",
+     "field_name": "sticky",
+     "field_type": "boolean",
+     "id": "node.rjourney.sticky",
+     "label": "Sticky at top of lists",
+     "langcode": "en",
+     "required": false,
+     "settings": {
+      "off_label": "Off",
+      "on_label": "On"
+     },
+     "status": true,
+     "translatable": true,
+     "uuid": "UUID"
+    },
+    "core.base_field_override.node.rjourney.title": {
+     "bundle": "rjourney",
+     "default_value": {},
+     "default_value_callback": "",
+     "dependencies": {
+      "config": {
+       "0": "node.type.rjourney"
+      }
+     },
+     "description": "",
+     "entity_type": "node",
+     "field_name": "title",
+     "field_type": "string",
+     "id": "node.rjourney.title",
+     "label": "Headline",
+     "langcode": "en",
+     "required": true,
+     "settings": {},
+     "status": true,
+     "translatable": true,
+     "uuid": "UUID"
+    },
+    "core.entity_form_display.node.rjourney.default": {
+     "bundle": "rjourney",
+     "content": {
+      "created": {
+       "region": "content",
+       "settings": {},
+       "third_party_settings": {},
+       "type": "datetime_timestamp",
+       "weight": 10
+      },
+      "field_rj_int": {
+       "region": "content",
+       "settings": {
+        "placeholder": ""
+       },
+       "third_party_settings": {},
+       "type": "number",
+       "weight": 122
+      },
+      "field_rj_text": {
+       "region": "content",
+       "settings": {
+        "placeholder": "",
+        "size": 60
+       },
+       "third_party_settings": {},
+       "type": "string_textfield",
+       "weight": 121
+      },
+      "path": {
+       "region": "content",
+       "settings": {},
+       "third_party_settings": {},
+       "type": "path",
+       "weight": 30
+      },
+      "status": {
+       "region": "content",
+       "settings": {
+        "display_label": true
+       },
+       "third_party_settings": {},
+       "type": "boolean_checkbox",
+       "weight": 120
+      },
+      "title": {
+       "region": "content",
+       "settings": {
+        "placeholder": "",
+        "size": 60
+       },
+       "third_party_settings": {},
+       "type": "string_textfield",
+       "weight": -5
+      },
+      "uid": {
+       "region": "content",
+       "settings": {
+        "match_limit": 10,
+        "match_operator": "CONTAINS",
+        "placeholder": "",
+        "size": 60
+       },
+       "third_party_settings": {},
+       "type": "entity_reference_autocomplete",
+       "weight": 5
+      }
+     },
+     "dependencies": {
+      "config": {
+       "0": "field.field.node.rjourney.field_rj_int",
+       "1": "field.field.node.rjourney.field_rj_text",
+       "2": "node.type.rjourney"
+      },
+      "module": {
+       "0": "path"
+      }
+     },
+     "hidden": {
+      "promote": true,
+      "sticky": true
+     },
+     "id": "node.rjourney.default",
+     "langcode": "en",
+     "mode": "default",
+     "status": true,
+     "targetEntityType": "node",
+     "uuid": "UUID"
+    },
+    "core.entity_view_display.node.rjourney.default": {
+     "bundle": "rjourney",
+     "content": {
+      "field_rj_int": {
+       "label": "above",
+       "region": "content",
+       "settings": {
+        "prefix_suffix": true,
+        "thousand_separator": ""
+       },
+       "third_party_settings": {},
+       "type": "number_integer",
+       "weight": 102
+      },
+      "field_rj_text": {
+       "label": "above",
+       "region": "content",
+       "settings": {
+        "link_rel": "canonical",
+        "link_to_entity": false
+       },
+       "third_party_settings": {},
+       "type": "string",
+       "weight": 101
+      },
+      "links": {
+       "region": "content",
+       "settings": {},
+       "third_party_settings": {},
+       "weight": 100
+      }
+     },
+     "dependencies": {
+      "config": {
+       "0": "field.field.node.rjourney.field_rj_int",
+       "1": "field.field.node.rjourney.field_rj_text",
+       "2": "node.type.rjourney"
+      },
+      "module": {
+       "0": "user"
+      }
+     },
+     "hidden": {},
+     "id": "node.rjourney.default",
+     "langcode": "en",
+     "mode": "default",
+     "status": true,
+     "targetEntityType": "node",
+     "uuid": "UUID"
+    },
+    "field.field.node.rjourney.field_rj_int": {
+     "bundle": "rjourney",
+     "default_value": {},
+     "default_value_callback": "",
+     "dependencies": {
+      "config": {
+       "0": "field.storage.node.field_rj_int",
+       "1": "node.type.rjourney"
+      }
+     },
+     "description": "",
+     "entity_type": "node",
+     "field_name": "field_rj_int",
+     "field_type": "integer",
+     "id": "node.rjourney.field_rj_int",
+     "label": "RJ Int",
+     "langcode": "en",
+     "required": false,
+     "settings": {
+      "max": null,
+      "min": null,
+      "prefix": "",
+      "suffix": ""
+     },
+     "status": true,
+     "translatable": false,
+     "uuid": "UUID"
+    },
+    "field.field.node.rjourney.field_rj_text": {
+     "bundle": "rjourney",
+     "default_value": {},
+     "default_value_callback": "",
+     "dependencies": {
+      "config": {
+       "0": "field.storage.node.field_rj_text",
+       "1": "node.type.rjourney"
+      }
+     },
+     "description": "",
+     "entity_type": "node",
+     "field_name": "field_rj_text",
+     "field_type": "string",
+     "id": "node.rjourney.field_rj_text",
+     "label": "RJ Text",
+     "langcode": "en",
+     "required": false,
+     "settings": {},
+     "status": true,
+     "translatable": false,
+     "uuid": "UUID"
+    },
+    "field.storage.node.field_rj_int": {
+     "cardinality": 1,
+     "custom_storage": false,
+     "dependencies": {
+      "module": {
+       "0": "node"
+      }
+     },
+     "entity_type": "node",
+     "field_name": "field_rj_int",
+     "id": "node.field_rj_int",
+     "indexes": {},
+     "langcode": "en",
+     "locked": false,
+     "module": "core",
+     "persist_with_no_fields": false,
+     "settings": {
+      "size": "normal",
+      "unsigned": false
+     },
+     "status": true,
+     "translatable": true,
+     "type": "integer",
+     "uuid": "UUID"
+    },
+    "field.storage.node.field_rj_text": {
+     "cardinality": 1,
+     "custom_storage": false,
+     "dependencies": {
+      "module": {
+       "0": "node"
+      }
+     },
+     "entity_type": "node",
+     "field_name": "field_rj_text",
+     "id": "node.field_rj_text",
+     "indexes": {},
+     "langcode": "en",
+     "locked": false,
+     "module": "core",
+     "persist_with_no_fields": false,
+     "settings": {
+      "case_sensitive": false,
+      "is_ascii": false,
+      "max_length": 255
+     },
+     "status": true,
+     "translatable": true,
+     "type": "string",
+     "uuid": "UUID"
+    },
+    "node.type.rjourney": {
+     "dependencies": {
+      "module": {
+       "0": "menu_ui"
+      }
+     },
+     "description": "A content type of the fui journey.",
+     "display_submitted": false,
+     "help": "Fill in the headline.",
+     "langcode": "en",
+     "name": "R Journey",
+     "new_revision": true,
+     "preview_mode": 0,
+     "status": true,
+     "third_party_settings": {
+      "menu_ui": {
+       "available_menus": {
+        "0": "main"
+       },
+       "parent": "main:"
+      }
+     },
+     "type": "rjourney",
+     "uuid": "UUID"
+    }
+   },
+   "ddl": {
+    "node__field_rj_int": "CREATE TABLE `node__field_rj_int` (\n  `bundle` varchar(128) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL DEFAULT '' COMMENT 'The field instance bundle to which this row belongs, used when deleting a field instance',\n  `deleted` tinyint NOT NULL DEFAULT '0' COMMENT 'A boolean indicating whether this data item has been deleted',\n  `entity_id` int unsigned NOT NULL COMMENT 'The entity id this data is attached to',\n  `revision_id` int unsigned NOT NULL COMMENT 'The entity revision id this data is attached to',\n  `langcode` varchar(32) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL DEFAULT '' COMMENT 'The language code for this data item.',\n  `delta` int unsigned NOT NULL COMMENT 'The sequence number for this data item, used for multi-value fields',\n  `field_rj_int_value` int NOT NULL,\n  PRIMARY KEY (`entity_id`,`deleted`,`delta`,`langcode`),\n  KEY `bundle` (`bundle`),\n  KEY `revision_id` (`revision_id`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Data storage for node field field_rj_int.'",
+    "node__field_rj_text": "CREATE TABLE `node__field_rj_text` (\n  `bundle` varchar(128) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL DEFAULT '' COMMENT 'The field instance bundle to which this row belongs, used when deleting a field instance',\n  `deleted` tinyint NOT NULL DEFAULT '0' COMMENT 'A boolean indicating whether this data item has been deleted',\n  `entity_id` int unsigned NOT NULL COMMENT 'The entity id this data is attached to',\n  `revision_id` int unsigned NOT NULL COMMENT 'The entity revision id this data is attached to',\n  `langcode` varchar(32) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL DEFAULT '' COMMENT 'The language code for this data item.',\n  `delta` int unsigned NOT NULL COMMENT 'The sequence number for this data item, used for multi-value fields',\n  `field_rj_text_value` varchar(255) NOT NULL,\n  PRIMARY KEY (`entity_id`,`deleted`,`delta`,`langcode`),\n  KEY `bundle` (`bundle`),\n  KEY `revision_id` (`revision_id`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Data storage for node field field_rj_text.'",
+    "node_revision__field_rj_int": "CREATE TABLE `node_revision__field_rj_int` (\n  `bundle` varchar(128) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL DEFAULT '' COMMENT 'The field instance bundle to which this row belongs, used when deleting a field instance',\n  `deleted` tinyint NOT NULL DEFAULT '0' COMMENT 'A boolean indicating whether this data item has been deleted',\n  `entity_id` int unsigned NOT NULL COMMENT 'The entity id this data is attached to',\n  `revision_id` int unsigned NOT NULL COMMENT 'The entity revision id this data is attached to',\n  `langcode` varchar(32) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL DEFAULT '' COMMENT 'The language code for this data item.',\n  `delta` int unsigned NOT NULL COMMENT 'The sequence number for this data item, used for multi-value fields',\n  `field_rj_int_value` int NOT NULL,\n  PRIMARY KEY (`entity_id`,`revision_id`,`deleted`,`delta`,`langcode`),\n  KEY `bundle` (`bundle`),\n  KEY `revision_id` (`revision_id`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Revision archive storage for node field field_rj_int.'",
+    "node_revision__field_rj_text": "CREATE TABLE `node_revision__field_rj_text` (\n  `bundle` varchar(128) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL DEFAULT '' COMMENT 'The field instance bundle to which this row belongs, used when deleting a field instance',\n  `deleted` tinyint NOT NULL DEFAULT '0' COMMENT 'A boolean indicating whether this data item has been deleted',\n  `entity_id` int unsigned NOT NULL COMMENT 'The entity id this data is attached to',\n  `revision_id` int unsigned NOT NULL COMMENT 'The entity revision id this data is attached to',\n  `langcode` varchar(32) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL DEFAULT '' COMMENT 'The language code for this data item.',\n  `delta` int unsigned NOT NULL COMMENT 'The sequence number for this data item, used for multi-value fields',\n  `field_rj_text_value` varchar(255) NOT NULL,\n  PRIMARY KEY (`entity_id`,`revision_id`,`deleted`,`delta`,`langcode`),\n  KEY `bundle` (`bundle`),\n  KEY `revision_id` (`revision_id`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Revision archive storage for node field field_rj_text.'"
+   },
+   "storage_schema": {
+    "node.field_schema_data.field_rj_int": {
+     "node__field_rj_int": {
+      "description": "Data storage for node field field_rj_int.",
+      "fields": {
+       "bundle": {
+        "default": "",
+        "description": "The field instance bundle to which this row belongs, used when deleting a field instance",
+        "length": 128,
+        "not null": true,
+        "type": "varchar_ascii"
+       },
+       "deleted": {
+        "default": 0,
+        "description": "A boolean indicating whether this data item has been deleted",
+        "not null": true,
+        "size": "tiny",
+        "type": "int"
+       },
+       "delta": {
+        "description": "The sequence number for this data item, used for multi-value fields",
+        "not null": true,
+        "type": "int",
+        "unsigned": true
+       },
+       "entity_id": {
+        "description": "The entity id this data is attached to",
+        "not null": true,
+        "type": "int",
+        "unsigned": true
+       },
+       "field_rj_int_value": {
+        "not null": true,
+        "size": "normal",
+        "type": "int",
+        "unsigned": false
+       },
+       "langcode": {
+        "default": "",
+        "description": "The language code for this data item.",
+        "length": 32,
+        "not null": true,
+        "type": "varchar_ascii"
+       },
+       "revision_id": {
+        "description": "The entity revision id this data is attached to",
+        "not null": true,
+        "type": "int",
+        "unsigned": true
+       }
+      },
+      "indexes": {
+       "bundle": {
+        "0": "bundle"
+       },
+       "revision_id": {
+        "0": "revision_id"
+       }
+      },
+      "primary key": {
+       "0": "entity_id",
+       "1": "deleted",
+       "2": "delta",
+       "3": "langcode"
+      }
+     },
+     "node_revision__field_rj_int": {
+      "description": "Revision archive storage for node field field_rj_int.",
+      "fields": {
+       "bundle": {
+        "default": "",
+        "description": "The field instance bundle to which this row belongs, used when deleting a field instance",
+        "length": 128,
+        "not null": true,
+        "type": "varchar_ascii"
+       },
+       "deleted": {
+        "default": 0,
+        "description": "A boolean indicating whether this data item has been deleted",
+        "not null": true,
+        "size": "tiny",
+        "type": "int"
+       },
+       "delta": {
+        "description": "The sequence number for this data item, used for multi-value fields",
+        "not null": true,
+        "type": "int",
+        "unsigned": true
+       },
+       "entity_id": {
+        "description": "The entity id this data is attached to",
+        "not null": true,
+        "type": "int",
+        "unsigned": true
+       },
+       "field_rj_int_value": {
+        "not null": true,
+        "size": "normal",
+        "type": "int",
+        "unsigned": false
+       },
+       "langcode": {
+        "default": "",
+        "description": "The language code for this data item.",
+        "length": 32,
+        "not null": true,
+        "type": "varchar_ascii"
+       },
+       "revision_id": {
+        "description": "The entity revision id this data is attached to",
+        "not null": true,
+        "type": "int",
+        "unsigned": true
+       }
+      },
+      "indexes": {
+       "bundle": {
+        "0": "bundle"
+       },
+       "revision_id": {
+        "0": "revision_id"
+       }
+      },
+      "primary key": {
+       "0": "entity_id",
+       "1": "revision_id",
+       "2": "deleted",
+       "3": "delta",
+       "4": "langcode"
+      }
+     }
+    },
+    "node.field_schema_data.field_rj_text": {
+     "node__field_rj_text": {
+      "description": "Data storage for node field field_rj_text.",
+      "fields": {
+       "bundle": {
+        "default": "",
+        "description": "The field instance bundle to which this row belongs, used when deleting a field instance",
+        "length": 128,
+        "not null": true,
+        "type": "varchar_ascii"
+       },
+       "deleted": {
+        "default": 0,
+        "description": "A boolean indicating whether this data item has been deleted",
+        "not null": true,
+        "size": "tiny",
+        "type": "int"
+       },
+       "delta": {
+        "description": "The sequence number for this data item, used for multi-value fields",
+        "not null": true,
+        "type": "int",
+        "unsigned": true
+       },
+       "entity_id": {
+        "description": "The entity id this data is attached to",
+        "not null": true,
+        "type": "int",
+        "unsigned": true
+       },
+       "field_rj_text_value": {
+        "binary": false,
+        "length": 255,
+        "not null": true,
+        "type": "varchar"
+       },
+       "langcode": {
+        "default": "",
+        "description": "The language code for this data item.",
+        "length": 32,
+        "not null": true,
+        "type": "varchar_ascii"
+       },
+       "revision_id": {
+        "description": "The entity revision id this data is attached to",
+        "not null": true,
+        "type": "int",
+        "unsigned": true
+       }
+      },
+      "indexes": {
+       "bundle": {
+        "0": "bundle"
+       },
+       "revision_id": {
+        "0": "revision_id"
+       }
+      },
+      "primary key": {
+       "0": "entity_id",
+       "1": "deleted",
+       "2": "delta",
+       "3": "langcode"
+      }
+     },
+     "node_revision__field_rj_text": {
+      "description": "Revision archive storage for node field field_rj_text.",
+      "fields": {
+       "bundle": {
+        "default": "",
+        "description": "The field instance bundle to which this row belongs, used when deleting a field instance",
+        "length": 128,
+        "not null": true,
+        "type": "varchar_ascii"
+       },
+       "deleted": {
+        "default": 0,
+        "description": "A boolean indicating whether this data item has been deleted",
+        "not null": true,
+        "size": "tiny",
+        "type": "int"
+       },
+       "delta": {
+        "description": "The sequence number for this data item, used for multi-value fields",
+        "not null": true,
+        "type": "int",
+        "unsigned": true
+       },
+       "entity_id": {
+        "description": "The entity id this data is attached to",
+        "not null": true,
+        "type": "int",
+        "unsigned": true
+       },
+       "field_rj_text_value": {
+        "binary": false,
+        "length": 255,
+        "not null": true,
+        "type": "varchar"
+       },
+       "langcode": {
+        "default": "",
+        "description": "The language code for this data item.",
+        "length": 32,
+        "not null": true,
+        "type": "varchar_ascii"
+       },
+       "revision_id": {
+        "description": "The entity revision id this data is attached to",
+        "not null": true,
+        "type": "int",
+        "unsigned": true
+       }
+      },
+      "indexes": {
+       "bundle": {
+        "0": "bundle"
+       },
+       "revision_id": {
+        "0": "revision_id"
+       }
+      },
+      "primary key": {
+       "0": "entity_id",
+       "1": "revision_id",
+       "2": "deleted",
+       "3": "delta",
+       "4": "langcode"
+      }
+     }
+    }
+   }
+  },
+  "text": {
+   "config": {
+    "core.base_field_override.node.rjourney.sticky": {
+     "bundle": "rjourney",
+     "default_value": {
+      "0": {
+       "value": 1
+      }
+     },
+     "default_value_callback": "",
+     "dependencies": {
+      "config": {
+       "0": "node.type.rjourney"
+      }
+     },
+     "description": "",
+     "entity_type": "node",
+     "field_name": "sticky",
+     "field_type": "boolean",
+     "id": "node.rjourney.sticky",
+     "label": "Sticky at top of lists",
+     "langcode": "en",
+     "required": false,
+     "settings": {
+      "off_label": "Off",
+      "on_label": "On"
+     },
+     "status": true,
+     "translatable": true,
+     "uuid": "UUID"
+    },
+    "core.base_field_override.node.rjourney.title": {
+     "bundle": "rjourney",
+     "default_value": {},
+     "default_value_callback": "",
+     "dependencies": {
+      "config": {
+       "0": "node.type.rjourney"
+      }
+     },
+     "description": "",
+     "entity_type": "node",
+     "field_name": "title",
+     "field_type": "string",
+     "id": "node.rjourney.title",
+     "label": "Headline",
+     "langcode": "en",
+     "required": true,
+     "settings": {},
+     "status": true,
+     "translatable": true,
+     "uuid": "UUID"
+    },
+    "core.entity_form_display.node.rjourney.default": {
+     "bundle": "rjourney",
+     "content": {
+      "created": {
+       "region": "content",
+       "settings": {},
+       "third_party_settings": {},
+       "type": "datetime_timestamp",
+       "weight": 10
+      },
+      "field_rj_text": {
+       "region": "content",
+       "settings": {
+        "placeholder": "",
+        "size": 60
+       },
+       "third_party_settings": {},
+       "type": "string_textfield",
+       "weight": 121
+      },
+      "path": {
+       "region": "content",
+       "settings": {},
+       "third_party_settings": {},
+       "type": "path",
+       "weight": 30
+      },
+      "status": {
+       "region": "content",
+       "settings": {
+        "display_label": true
+       },
+       "third_party_settings": {},
+       "type": "boolean_checkbox",
+       "weight": 120
+      },
+      "title": {
+       "region": "content",
+       "settings": {
+        "placeholder": "",
+        "size": 60
+       },
+       "third_party_settings": {},
+       "type": "string_textfield",
+       "weight": -5
+      },
+      "uid": {
+       "region": "content",
+       "settings": {
+        "match_limit": 10,
+        "match_operator": "CONTAINS",
+        "placeholder": "",
+        "size": 60
+       },
+       "third_party_settings": {},
+       "type": "entity_reference_autocomplete",
+       "weight": 5
+      }
+     },
+     "dependencies": {
+      "config": {
+       "0": "field.field.node.rjourney.field_rj_text",
+       "1": "node.type.rjourney"
+      },
+      "module": {
+       "0": "path"
+      }
+     },
+     "hidden": {
+      "promote": true,
+      "sticky": true
+     },
+     "id": "node.rjourney.default",
+     "langcode": "en",
+     "mode": "default",
+     "status": true,
+     "targetEntityType": "node",
+     "uuid": "UUID"
+    },
+    "core.entity_view_display.node.rjourney.default": {
+     "bundle": "rjourney",
+     "content": {
+      "field_rj_text": {
+       "label": "above",
+       "region": "content",
+       "settings": {
+        "link_rel": "canonical",
+        "link_to_entity": false
+       },
+       "third_party_settings": {},
+       "type": "string",
+       "weight": 101
+      },
+      "links": {
+       "region": "content",
+       "settings": {},
+       "third_party_settings": {},
+       "weight": 100
+      }
+     },
+     "dependencies": {
+      "config": {
+       "0": "field.field.node.rjourney.field_rj_text",
+       "1": "node.type.rjourney"
+      },
+      "module": {
+       "0": "user"
+      }
+     },
+     "hidden": {},
+     "id": "node.rjourney.default",
+     "langcode": "en",
+     "mode": "default",
+     "status": true,
+     "targetEntityType": "node",
+     "uuid": "UUID"
+    },
+    "field.field.node.rjourney.field_rj_text": {
+     "bundle": "rjourney",
+     "default_value": {},
+     "default_value_callback": "",
+     "dependencies": {
+      "config": {
+       "0": "field.storage.node.field_rj_text",
+       "1": "node.type.rjourney"
+      }
+     },
+     "description": "",
+     "entity_type": "node",
+     "field_name": "field_rj_text",
+     "field_type": "string",
+     "id": "node.rjourney.field_rj_text",
+     "label": "RJ Text",
+     "langcode": "en",
+     "required": false,
+     "settings": {},
+     "status": true,
+     "translatable": false,
+     "uuid": "UUID"
+    },
+    "field.storage.node.field_rj_text": {
+     "cardinality": 1,
+     "custom_storage": false,
+     "dependencies": {
+      "module": {
+       "0": "node"
+      }
+     },
+     "entity_type": "node",
+     "field_name": "field_rj_text",
+     "id": "node.field_rj_text",
+     "indexes": {},
+     "langcode": "en",
+     "locked": false,
+     "module": "core",
+     "persist_with_no_fields": false,
+     "settings": {
+      "case_sensitive": false,
+      "is_ascii": false,
+      "max_length": 255
+     },
+     "status": true,
+     "translatable": true,
+     "type": "string",
+     "uuid": "UUID"
+    },
+    "node.type.rjourney": {
+     "dependencies": {
+      "module": {
+       "0": "menu_ui"
+      }
+     },
+     "description": "A content type of the fui journey.",
+     "display_submitted": false,
+     "help": "Fill in the headline.",
+     "langcode": "en",
+     "name": "R Journey",
+     "new_revision": true,
+     "preview_mode": 0,
+     "status": true,
+     "third_party_settings": {
+      "menu_ui": {
+       "available_menus": {
+        "0": "main"
+       },
+       "parent": "main:"
+      }
+     },
+     "type": "rjourney",
+     "uuid": "UUID"
+    }
+   }
+  },
+  "type": {
+   "config": {
+    "core.base_field_override.node.rjourney.sticky": {
+     "bundle": "rjourney",
+     "default_value": {
+      "0": {
+       "value": 1
+      }
+     },
+     "default_value_callback": "",
+     "dependencies": {
+      "config": {
+       "0": "node.type.rjourney"
+      }
+     },
+     "description": "",
+     "entity_type": "node",
+     "field_name": "sticky",
+     "field_type": "boolean",
+     "id": "node.rjourney.sticky",
+     "label": "Sticky at top of lists",
+     "langcode": "en",
+     "required": false,
+     "settings": {
+      "off_label": "Off",
+      "on_label": "On"
+     },
+     "status": true,
+     "translatable": true,
+     "uuid": "UUID"
+    },
+    "core.base_field_override.node.rjourney.title": {
+     "bundle": "rjourney",
+     "default_value": {},
+     "default_value_callback": "",
+     "dependencies": {
+      "config": {
+       "0": "node.type.rjourney"
+      }
+     },
+     "description": "",
+     "entity_type": "node",
+     "field_name": "title",
+     "field_type": "string",
+     "id": "node.rjourney.title",
+     "label": "Headline",
+     "langcode": "en",
+     "required": true,
+     "settings": {},
+     "status": true,
+     "translatable": true,
+     "uuid": "UUID"
+    },
+    "node.type.rjourney": {
+     "dependencies": {
+      "module": {
+       "0": "menu_ui"
+      }
+     },
+     "description": "A content type of the fui journey.",
+     "display_submitted": false,
+     "help": "Fill in the headline.",
+     "langcode": "en",
+     "name": "R Journey",
+     "new_revision": true,
+     "preview_mode": 0,
+     "status": true,
+     "third_party_settings": {
+      "menu_ui": {
+       "available_menus": {
+        "0": "main"
+       },
+       "parent": "main:"
+      }
+     },
+     "type": "rjourney",
+     "uuid": "UUID"
+    }
+   }
+  }
+ }
+}

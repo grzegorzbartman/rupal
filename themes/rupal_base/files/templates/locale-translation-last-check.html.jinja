@@ -1,0 +1,9 @@
+{# When the translation status was last checked: `last_checked`, `time` (the time since), `link` ("Check manually"). #}
+<p class="r-locale-last-check">
+  {%- if last_checked and time -%}
+    {{ 'Last checked: @time ago'|t({'@time': time}) }}
+  {%- else -%}
+    {{ 'Last checked: never'|t }}
+  {%- endif %}
+  {% if link %}<span class="r-locale-last-check__link">({{ link }})</span>{% endif -%}
+</p>

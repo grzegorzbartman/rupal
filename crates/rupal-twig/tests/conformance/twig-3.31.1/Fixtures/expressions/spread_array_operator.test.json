@@ -1,0 +1,26 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "moreNumbers": [
+                    5,
+                    6,
+                    7,
+                    8
+                ],
+                "iterableNumbers": [
+                    6,
+                    7,
+                    8,
+                    9
+                ]
+            },
+            "config": {},
+            "objects": [
+                "ArrayObject (as array)"
+            ],
+            "skip": null
+        }
+    ]
+}

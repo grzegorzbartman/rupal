@@ -1,0 +1,15 @@
+# The workspaces UI with the `stage` workspace active:
+# the first request switches through the query negotiator (`token`: the
+# first 8 characters of Crypt::hmacBase64('stage', hash_salt), the fixed salt
+# of parity/journeys/workspaces/scratch.sh; `persist` keeps it in the session).
+name: workspaces-active
+user: admin
+requests:
+  - GET /admin/config/workflow/workspaces?workspace=stage&token=pc8rCVdx
+  - GET /admin/config/workflow/workspaces
+  - GET /admin/config/workflow/workspaces/manage/stage
+  - GET /admin/config/workflow/workspaces/manage/stage/activate
+  - GET /admin/config/workflow/workspaces/manage/stage/publish
+  - GET /admin/config/workflow/workspaces/switch-to-live
+  - GET /admin/content
+  - GET /node/add/article

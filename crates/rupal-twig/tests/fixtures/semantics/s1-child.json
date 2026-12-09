@@ -1,0 +1,4 @@
+{
+ "source": "s1-child.html.twig",
+ "vars": {"label": "L", "attributes": {"__attribute": {"id": "i1", "class": ["c0"]}}}
+}

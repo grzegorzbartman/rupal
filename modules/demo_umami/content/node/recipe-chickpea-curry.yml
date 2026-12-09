@@ -1,0 +1,128 @@
+_meta:
+  version: '1.0'
+  entity_type: 'node'
+  uuid: '573f8f7c-5308-5b84-8a4b-b87b81d82832'
+  bundle: 'recipe'
+  default_langcode: 'en'
+  depends:
+    8ca026a8-2907-5bf0-803d-2e3e8c7b1667: 'media'
+    bd696196-4898-58a5-a3a9-572f19e79075: 'taxonomy_term'
+    48b6f377-95ea-58b8-8ef3-6848e6499caa: 'taxonomy_term'
+    b326cdad-6b5b-5676-832c-a17f0bb4d315: 'taxonomy_term'
+    c7d7a402-b4bf-55d1-9489-c699afa9d74e: 'taxonomy_term'
+default:
+  title:
+    -
+      value: 'Chickpea and tomato curry'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  created:
+    -
+      value: 1793779200
+  changed:
+    -
+      value: 1793779200
+  promote:
+    -
+      value: true
+  sticky:
+    -
+      value: false
+  moderation_state:
+    -
+      value: 'published'
+  path:
+    -
+      alias: '/recipes/chickpea-tomato-curry'
+      langcode: 'en'
+  field_summary:
+    -
+      value: '<p>A pantry dinner with warm spices. It tastes even better the next day.</p>'
+      format: 'basic_html'
+  field_ingredients:
+    -
+      value: '2 tins of chickpeas'
+    -
+      value: '1 tin of chopped tomatoes'
+    -
+      value: '200 ml coconut milk'
+    -
+      value: '1 onion'
+    -
+      value: '2 cloves garlic'
+    -
+      value: '1 tbsp curry powder'
+    -
+      value: '1 tsp cumin seeds'
+    -
+      value: 'A handful of coriander'
+  field_recipe_instruction:
+    -
+      value: '<ol><li>Fry the cumin seeds in a little oil until fragrant.</li><li>Add the chopped onion and garlic and cook until soft.</li><li>Stir in the curry powder, then the tomatoes and the drained chickpeas.</li><li>Simmer for 15 minutes, add the coconut milk and warm through.</li><li>Finish with coriander and serve with rice or flatbread.</li></ol>'
+      format: 'basic_html'
+  field_media_image:
+    -
+      entity: '8ca026a8-2907-5bf0-803d-2e3e8c7b1667'
+  field_recipe_category:
+    -
+      entity: 'bd696196-4898-58a5-a3a9-572f19e79075'
+  field_tags:
+    -
+      entity: '48b6f377-95ea-58b8-8ef3-6848e6499caa'
+    -
+      entity: 'b326cdad-6b5b-5676-832c-a17f0bb4d315'
+    -
+      entity: 'c7d7a402-b4bf-55d1-9489-c699afa9d74e'
+  field_difficulty:
+    -
+      value: 'easy'
+  field_preparation_time:
+    -
+      value: 10
+  field_cooking_time:
+    -
+      value: 25
+  field_number_of_servings:
+    -
+      value: 4
+translations:
+  es:
+    title:
+      -
+        value: 'Curry de garbanzos y tomate'
+    moderation_state:
+      -
+        value: 'published'
+    path:
+      -
+        alias: '/recetas/curry-de-garbanzos-y-tomate'
+        langcode: 'es'
+    field_summary:
+      -
+        value: '<p>Una cena de despensa con especias suaves. Al día siguiente está todavía mejor.</p>'
+        format: 'basic_html'
+    field_ingredients:
+      -
+        value: '2 latas de garbanzos'
+      -
+        value: '1 lata de tomate troceado'
+      -
+        value: '200 ml de leche de coco'
+      -
+        value: '1 cebolla'
+      -
+        value: '2 dientes de ajo'
+      -
+        value: '1 cucharada de curry en polvo'
+      -
+        value: '1 cucharadita de comino en grano'
+      -
+        value: 'Un puñado de cilantro'
+    field_recipe_instruction:
+      -
+        value: '<ol><li>Fríe el comino en un poco de aceite hasta que suelte su aroma.</li><li>Añade la cebolla y el ajo picados y cocina hasta que estén blandos.</li><li>Incorpora el curry, luego el tomate y los garbanzos escurridos.</li><li>Cuece 15 minutos, añade la leche de coco y calienta.</li><li>Termina con cilantro y sirve con arroz o pan plano.</li></ol>'
+        format: 'basic_html'

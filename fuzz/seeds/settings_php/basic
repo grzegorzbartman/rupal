@@ -1,0 +1,11 @@
+<?php
+$databases['default']['default'] = array (
+  'database' => 'db', 'username' => 'db', 'password' => "p\"w", 'host' => 'db', 'port' => 3306,
+  'driver' => 'mysql', 'prefix' => '', 'collation' => 'utf8mb4_general_ci',
+);
+$settings['hash_salt'] = 'abc';
+$settings['trusted_host_patterns'] = ['^example\.com$', 0 => 1.5e3, -1 => NULL, TRUE];
+$config['system.site']['name'] = 'Site' . 'x';
+if (file_exists($app_root . '/' . $site_path . '/settings.local.php')) {
+  include $app_root . '/' . $site_path . '/settings.local.php';
+}

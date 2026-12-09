@@ -1,0 +1,1705 @@
+{
+    "theme": "default_admin",
+    "cases": [
+        {
+            "path": "/node/1",
+            "route": "entity.node.canonical",
+            "raw_parameters": {
+                "node": "1"
+            },
+            "is_front": false,
+            "menu": "main",
+            "config": "default",
+            "configuration": {
+                "id": "system_menu_block:main",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": null,
+                "expand_all_items": false
+            },
+            "contexts": [
+                "route.menu_active_trails:main"
+            ],
+            "tags": [
+                "config:system.menu.main"
+            ],
+            "build_cache": {
+                "contexts": [],
+                "tags": [
+                    "config:system.menu.main"
+                ],
+                "max-age": -1
+            },
+            "theme_hook": "menu__main",
+            "items": [
+                {
+                    "id": "standard.front_page",
+                    "title": "Home",
+                    "url": "/",
+                    "is_expanded": false,
+                    "is_collapsed": false,
+                    "in_active_trail": false,
+                    "below": []
+                }
+            ],
+            "html": "\n              <ul class=\"menu\">\n                    <li class=\"menu-item\">\n        <a href=\"/\" data-drupal-link-system-path=\"&lt;front&gt;\">Home</a>\n              </li>\n        </ul>\n  \n\n"
+        },
+        {
+            "path": "/node/1",
+            "route": "entity.node.canonical",
+            "raw_parameters": {
+                "node": "1"
+            },
+            "is_front": false,
+            "menu": "main",
+            "config": "depth_1",
+            "configuration": {
+                "id": "system_menu_block:main",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": 1,
+                "expand_all_items": false
+            },
+            "contexts": [
+                "route.menu_active_trails:main"
+            ],
+            "tags": [
+                "config:system.menu.main"
+            ],
+            "build_cache": {
+                "contexts": [],
+                "tags": [
+                    "config:system.menu.main"
+                ],
+                "max-age": -1
+            },
+            "theme_hook": "menu__main",
+            "items": [
+                {
+                    "id": "standard.front_page",
+                    "title": "Home",
+                    "url": "/",
+                    "is_expanded": false,
+                    "is_collapsed": false,
+                    "in_active_trail": false,
+                    "below": []
+                }
+            ],
+            "html": "\n              <ul class=\"menu\">\n                    <li class=\"menu-item\">\n        <a href=\"/\" data-drupal-link-system-path=\"&lt;front&gt;\">Home</a>\n              </li>\n        </ul>\n  \n\n"
+        },
+        {
+            "path": "/node/1",
+            "route": "entity.node.canonical",
+            "raw_parameters": {
+                "node": "1"
+            },
+            "is_front": false,
+            "menu": "main",
+            "config": "expand_all",
+            "configuration": {
+                "id": "system_menu_block:main",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": null,
+                "expand_all_items": true
+            },
+            "contexts": [
+                "route.menu_active_trails:main"
+            ],
+            "tags": [
+                "config:system.menu.main"
+            ],
+            "build_cache": {
+                "contexts": [],
+                "tags": [
+                    "config:system.menu.main"
+                ],
+                "max-age": -1
+            },
+            "theme_hook": "menu__main",
+            "items": [
+                {
+                    "id": "standard.front_page",
+                    "title": "Home",
+                    "url": "/",
+                    "is_expanded": false,
+                    "is_collapsed": false,
+                    "in_active_trail": false,
+                    "below": []
+                }
+            ],
+            "html": "\n              <ul class=\"menu\">\n                    <li class=\"menu-item\">\n        <a href=\"/\" data-drupal-link-system-path=\"&lt;front&gt;\">Home</a>\n              </li>\n        </ul>\n  \n\n"
+        },
+        {
+            "path": "/node/1",
+            "route": "entity.node.canonical",
+            "raw_parameters": {
+                "node": "1"
+            },
+            "is_front": false,
+            "menu": "main",
+            "config": "ignore_trail",
+            "configuration": {
+                "id": "system_menu_block:main",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": 1,
+                "expand_all_items": false,
+                "ignore_active_trail": true
+            },
+            "contexts": [],
+            "tags": [
+                "config:system.menu.main"
+            ],
+            "build_cache": {
+                "contexts": [],
+                "tags": [
+                    "config:system.menu.main"
+                ],
+                "max-age": -1
+            },
+            "theme_hook": "menu__main",
+            "items": [
+                {
+                    "id": "standard.front_page",
+                    "title": "Home",
+                    "url": "/",
+                    "is_expanded": false,
+                    "is_collapsed": false,
+                    "in_active_trail": false,
+                    "below": []
+                }
+            ],
+            "html": "\n              <ul class=\"menu\">\n                    <li class=\"menu-item\">\n        <a href=\"/\" data-drupal-link-system-path=\"&lt;front&gt;\">Home</a>\n              </li>\n        </ul>\n  \n\n"
+        },
+        {
+            "path": "/node/1",
+            "route": "entity.node.canonical",
+            "raw_parameters": {
+                "node": "1"
+            },
+            "is_front": false,
+            "menu": "main",
+            "config": "level_2",
+            "configuration": {
+                "id": "system_menu_block:main",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 2,
+                "depth": null,
+                "expand_all_items": false
+            },
+            "contexts": [
+                "route.menu_active_trails:main"
+            ],
+            "tags": [
+                "config:system.menu.main"
+            ],
+            "build_cache": null,
+            "theme_hook": null,
+            "items": null,
+            "html": ""
+        },
+        {
+            "path": "/node/1",
+            "route": "entity.node.canonical",
+            "raw_parameters": {
+                "node": "1"
+            },
+            "is_front": false,
+            "menu": "account",
+            "config": "default",
+            "configuration": {
+                "id": "system_menu_block:account",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": null,
+                "expand_all_items": false
+            },
+            "contexts": [
+                "route.menu_active_trails:account"
+            ],
+            "tags": [
+                "config:system.menu.account"
+            ],
+            "build_cache": {
+                "contexts": [
+                    "user.roles:authenticated"
+                ],
+                "tags": [
+                    "config:system.menu.account"
+                ],
+                "max-age": -1
+            },
+            "theme_hook": "menu__account",
+            "items": [
+                {
+                    "id": "user.logout",
+                    "title": "Log in",
+                    "url": "/user/login",
+                    "is_expanded": false,
+                    "is_collapsed": false,
+                    "in_active_trail": false,
+                    "below": []
+                }
+            ],
+            "html": "\n              <ul class=\"menu\">\n                    <li class=\"menu-item\">\n        <a href=\"/user/login\" data-drupal-link-system-path=\"user/login\">Log in</a>\n              </li>\n        </ul>\n  \n\n"
+        },
+        {
+            "path": "/node/1",
+            "route": "entity.node.canonical",
+            "raw_parameters": {
+                "node": "1"
+            },
+            "is_front": false,
+            "menu": "account",
+            "config": "depth_1",
+            "configuration": {
+                "id": "system_menu_block:account",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": 1,
+                "expand_all_items": false
+            },
+            "contexts": [
+                "route.menu_active_trails:account"
+            ],
+            "tags": [
+                "config:system.menu.account"
+            ],
+            "build_cache": {
+                "contexts": [
+                    "user.roles:authenticated"
+                ],
+                "tags": [
+                    "config:system.menu.account"
+                ],
+                "max-age": -1
+            },
+            "theme_hook": "menu__account",
+            "items": [
+                {
+                    "id": "user.logout",
+                    "title": "Log in",
+                    "url": "/user/login",
+                    "is_expanded": false,
+                    "is_collapsed": false,
+                    "in_active_trail": false,
+                    "below": []
+                }
+            ],
+            "html": "\n              <ul class=\"menu\">\n                    <li class=\"menu-item\">\n        <a href=\"/user/login\" data-drupal-link-system-path=\"user/login\">Log in</a>\n              </li>\n        </ul>\n  \n\n"
+        },
+        {
+            "path": "/node/1",
+            "route": "entity.node.canonical",
+            "raw_parameters": {
+                "node": "1"
+            },
+            "is_front": false,
+            "menu": "account",
+            "config": "expand_all",
+            "configuration": {
+                "id": "system_menu_block:account",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": null,
+                "expand_all_items": true
+            },
+            "contexts": [
+                "route.menu_active_trails:account"
+            ],
+            "tags": [
+                "config:system.menu.account"
+            ],
+            "build_cache": {
+                "contexts": [
+                    "user.roles:authenticated"
+                ],
+                "tags": [
+                    "config:system.menu.account"
+                ],
+                "max-age": -1
+            },
+            "theme_hook": "menu__account",
+            "items": [
+                {
+                    "id": "user.logout",
+                    "title": "Log in",
+                    "url": "/user/login",
+                    "is_expanded": false,
+                    "is_collapsed": false,
+                    "in_active_trail": false,
+                    "below": []
+                }
+            ],
+            "html": "\n              <ul class=\"menu\">\n                    <li class=\"menu-item\">\n        <a href=\"/user/login\" data-drupal-link-system-path=\"user/login\">Log in</a>\n              </li>\n        </ul>\n  \n\n"
+        },
+        {
+            "path": "/node/1",
+            "route": "entity.node.canonical",
+            "raw_parameters": {
+                "node": "1"
+            },
+            "is_front": false,
+            "menu": "account",
+            "config": "ignore_trail",
+            "configuration": {
+                "id": "system_menu_block:account",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": 1,
+                "expand_all_items": false,
+                "ignore_active_trail": true
+            },
+            "contexts": [],
+            "tags": [
+                "config:system.menu.account"
+            ],
+            "build_cache": {
+                "contexts": [
+                    "user.roles:authenticated"
+                ],
+                "tags": [
+                    "config:system.menu.account"
+                ],
+                "max-age": -1
+            },
+            "theme_hook": "menu__account",
+            "items": [
+                {
+                    "id": "user.logout",
+                    "title": "Log in",
+                    "url": "/user/login",
+                    "is_expanded": false,
+                    "is_collapsed": false,
+                    "in_active_trail": false,
+                    "below": []
+                }
+            ],
+            "html": "\n              <ul class=\"menu\">\n                    <li class=\"menu-item\">\n        <a href=\"/user/login\" data-drupal-link-system-path=\"user/login\">Log in</a>\n              </li>\n        </ul>\n  \n\n"
+        },
+        {
+            "path": "/node/1",
+            "route": "entity.node.canonical",
+            "raw_parameters": {
+                "node": "1"
+            },
+            "is_front": false,
+            "menu": "account",
+            "config": "level_2",
+            "configuration": {
+                "id": "system_menu_block:account",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 2,
+                "depth": null,
+                "expand_all_items": false
+            },
+            "contexts": [
+                "route.menu_active_trails:account"
+            ],
+            "tags": [
+                "config:system.menu.account"
+            ],
+            "build_cache": null,
+            "theme_hook": null,
+            "items": null,
+            "html": ""
+        },
+        {
+            "path": "/node/1",
+            "route": "entity.node.canonical",
+            "raw_parameters": {
+                "node": "1"
+            },
+            "is_front": false,
+            "menu": "footer",
+            "config": "default",
+            "configuration": {
+                "id": "system_menu_block:footer",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": null,
+                "expand_all_items": false
+            },
+            "contexts": [
+                "route.menu_active_trails:footer"
+            ],
+            "tags": [
+                "config:system.menu.footer"
+            ],
+            "build_cache": {
+                "contexts": [],
+                "tags": [],
+                "max-age": -1
+            },
+            "theme_hook": null,
+            "items": null,
+            "html": ""
+        },
+        {
+            "path": "/node/1",
+            "route": "entity.node.canonical",
+            "raw_parameters": {
+                "node": "1"
+            },
+            "is_front": false,
+            "menu": "footer",
+            "config": "depth_1",
+            "configuration": {
+                "id": "system_menu_block:footer",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": 1,
+                "expand_all_items": false
+            },
+            "contexts": [
+                "route.menu_active_trails:footer"
+            ],
+            "tags": [
+                "config:system.menu.footer"
+            ],
+            "build_cache": {
+                "contexts": [],
+                "tags": [],
+                "max-age": -1
+            },
+            "theme_hook": null,
+            "items": null,
+            "html": ""
+        },
+        {
+            "path": "/node/1",
+            "route": "entity.node.canonical",
+            "raw_parameters": {
+                "node": "1"
+            },
+            "is_front": false,
+            "menu": "footer",
+            "config": "expand_all",
+            "configuration": {
+                "id": "system_menu_block:footer",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": null,
+                "expand_all_items": true
+            },
+            "contexts": [
+                "route.menu_active_trails:footer"
+            ],
+            "tags": [
+                "config:system.menu.footer"
+            ],
+            "build_cache": {
+                "contexts": [],
+                "tags": [],
+                "max-age": -1
+            },
+            "theme_hook": null,
+            "items": null,
+            "html": ""
+        },
+        {
+            "path": "/node/1",
+            "route": "entity.node.canonical",
+            "raw_parameters": {
+                "node": "1"
+            },
+            "is_front": false,
+            "menu": "footer",
+            "config": "ignore_trail",
+            "configuration": {
+                "id": "system_menu_block:footer",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": 1,
+                "expand_all_items": false,
+                "ignore_active_trail": true
+            },
+            "contexts": [],
+            "tags": [
+                "config:system.menu.footer"
+            ],
+            "build_cache": {
+                "contexts": [],
+                "tags": [],
+                "max-age": -1
+            },
+            "theme_hook": null,
+            "items": null,
+            "html": ""
+        },
+        {
+            "path": "/node/1",
+            "route": "entity.node.canonical",
+            "raw_parameters": {
+                "node": "1"
+            },
+            "is_front": false,
+            "menu": "footer",
+            "config": "level_2",
+            "configuration": {
+                "id": "system_menu_block:footer",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 2,
+                "depth": null,
+                "expand_all_items": false
+            },
+            "contexts": [
+                "route.menu_active_trails:footer"
+            ],
+            "tags": [
+                "config:system.menu.footer"
+            ],
+            "build_cache": null,
+            "theme_hook": null,
+            "items": null,
+            "html": ""
+        },
+        {
+            "path": "/",
+            "route": "standard.welcome",
+            "raw_parameters": [],
+            "is_front": true,
+            "menu": "main",
+            "config": "default",
+            "configuration": {
+                "id": "system_menu_block:main",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": null,
+                "expand_all_items": false
+            },
+            "contexts": [
+                "route.menu_active_trails:main"
+            ],
+            "tags": [
+                "config:system.menu.main"
+            ],
+            "build_cache": {
+                "contexts": [],
+                "tags": [
+                    "config:system.menu.main"
+                ],
+                "max-age": -1
+            },
+            "theme_hook": "menu__main",
+            "items": [
+                {
+                    "id": "standard.front_page",
+                    "title": "Home",
+                    "url": "/",
+                    "is_expanded": false,
+                    "is_collapsed": false,
+                    "in_active_trail": true,
+                    "below": []
+                }
+            ],
+            "html": "\n              <ul class=\"menu\">\n                    <li class=\"menu-item menu-item--active-trail\">\n        <a href=\"/\" data-drupal-link-system-path=\"&lt;front&gt;\">Home</a>\n              </li>\n        </ul>\n  \n\n"
+        },
+        {
+            "path": "/",
+            "route": "standard.welcome",
+            "raw_parameters": [],
+            "is_front": true,
+            "menu": "main",
+            "config": "depth_1",
+            "configuration": {
+                "id": "system_menu_block:main",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": 1,
+                "expand_all_items": false
+            },
+            "contexts": [
+                "route.menu_active_trails:main"
+            ],
+            "tags": [
+                "config:system.menu.main"
+            ],
+            "build_cache": {
+                "contexts": [],
+                "tags": [
+                    "config:system.menu.main"
+                ],
+                "max-age": -1
+            },
+            "theme_hook": "menu__main",
+            "items": [
+                {
+                    "id": "standard.front_page",
+                    "title": "Home",
+                    "url": "/",
+                    "is_expanded": false,
+                    "is_collapsed": false,
+                    "in_active_trail": true,
+                    "below": []
+                }
+            ],
+            "html": "\n              <ul class=\"menu\">\n                    <li class=\"menu-item menu-item--active-trail\">\n        <a href=\"/\" data-drupal-link-system-path=\"&lt;front&gt;\">Home</a>\n              </li>\n        </ul>\n  \n\n"
+        },
+        {
+            "path": "/",
+            "route": "standard.welcome",
+            "raw_parameters": [],
+            "is_front": true,
+            "menu": "main",
+            "config": "expand_all",
+            "configuration": {
+                "id": "system_menu_block:main",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": null,
+                "expand_all_items": true
+            },
+            "contexts": [
+                "route.menu_active_trails:main"
+            ],
+            "tags": [
+                "config:system.menu.main"
+            ],
+            "build_cache": {
+                "contexts": [],
+                "tags": [
+                    "config:system.menu.main"
+                ],
+                "max-age": -1
+            },
+            "theme_hook": "menu__main",
+            "items": [
+                {
+                    "id": "standard.front_page",
+                    "title": "Home",
+                    "url": "/",
+                    "is_expanded": false,
+                    "is_collapsed": false,
+                    "in_active_trail": true,
+                    "below": []
+                }
+            ],
+            "html": "\n              <ul class=\"menu\">\n                    <li class=\"menu-item menu-item--active-trail\">\n        <a href=\"/\" data-drupal-link-system-path=\"&lt;front&gt;\">Home</a>\n              </li>\n        </ul>\n  \n\n"
+        },
+        {
+            "path": "/",
+            "route": "standard.welcome",
+            "raw_parameters": [],
+            "is_front": true,
+            "menu": "main",
+            "config": "ignore_trail",
+            "configuration": {
+                "id": "system_menu_block:main",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": 1,
+                "expand_all_items": false,
+                "ignore_active_trail": true
+            },
+            "contexts": [],
+            "tags": [
+                "config:system.menu.main"
+            ],
+            "build_cache": {
+                "contexts": [],
+                "tags": [
+                    "config:system.menu.main"
+                ],
+                "max-age": -1
+            },
+            "theme_hook": "menu__main",
+            "items": [
+                {
+                    "id": "standard.front_page",
+                    "title": "Home",
+                    "url": "/",
+                    "is_expanded": false,
+                    "is_collapsed": false,
+                    "in_active_trail": false,
+                    "below": []
+                }
+            ],
+            "html": "\n              <ul class=\"menu\">\n                    <li class=\"menu-item\">\n        <a href=\"/\" data-drupal-link-system-path=\"&lt;front&gt;\">Home</a>\n              </li>\n        </ul>\n  \n\n"
+        },
+        {
+            "path": "/",
+            "route": "standard.welcome",
+            "raw_parameters": [],
+            "is_front": true,
+            "menu": "main",
+            "config": "level_2",
+            "configuration": {
+                "id": "system_menu_block:main",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 2,
+                "depth": null,
+                "expand_all_items": false
+            },
+            "contexts": [
+                "route.menu_active_trails:main"
+            ],
+            "tags": [
+                "config:system.menu.main"
+            ],
+            "build_cache": {
+                "contexts": [],
+                "tags": [],
+                "max-age": -1
+            },
+            "theme_hook": null,
+            "items": null,
+            "html": ""
+        },
+        {
+            "path": "/",
+            "route": "standard.welcome",
+            "raw_parameters": [],
+            "is_front": true,
+            "menu": "account",
+            "config": "default",
+            "configuration": {
+                "id": "system_menu_block:account",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": null,
+                "expand_all_items": false
+            },
+            "contexts": [
+                "route.menu_active_trails:account"
+            ],
+            "tags": [
+                "config:system.menu.account"
+            ],
+            "build_cache": {
+                "contexts": [
+                    "user.roles:authenticated"
+                ],
+                "tags": [
+                    "config:system.menu.account"
+                ],
+                "max-age": -1
+            },
+            "theme_hook": "menu__account",
+            "items": [
+                {
+                    "id": "user.logout",
+                    "title": "Log in",
+                    "url": "/user/login",
+                    "is_expanded": false,
+                    "is_collapsed": false,
+                    "in_active_trail": false,
+                    "below": []
+                }
+            ],
+            "html": "\n              <ul class=\"menu\">\n                    <li class=\"menu-item\">\n        <a href=\"/user/login\" data-drupal-link-system-path=\"user/login\">Log in</a>\n              </li>\n        </ul>\n  \n\n"
+        },
+        {
+            "path": "/",
+            "route": "standard.welcome",
+            "raw_parameters": [],
+            "is_front": true,
+            "menu": "account",
+            "config": "depth_1",
+            "configuration": {
+                "id": "system_menu_block:account",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": 1,
+                "expand_all_items": false
+            },
+            "contexts": [
+                "route.menu_active_trails:account"
+            ],
+            "tags": [
+                "config:system.menu.account"
+            ],
+            "build_cache": {
+                "contexts": [
+                    "user.roles:authenticated"
+                ],
+                "tags": [
+                    "config:system.menu.account"
+                ],
+                "max-age": -1
+            },
+            "theme_hook": "menu__account",
+            "items": [
+                {
+                    "id": "user.logout",
+                    "title": "Log in",
+                    "url": "/user/login",
+                    "is_expanded": false,
+                    "is_collapsed": false,
+                    "in_active_trail": false,
+                    "below": []
+                }
+            ],
+            "html": "\n              <ul class=\"menu\">\n                    <li class=\"menu-item\">\n        <a href=\"/user/login\" data-drupal-link-system-path=\"user/login\">Log in</a>\n              </li>\n        </ul>\n  \n\n"
+        },
+        {
+            "path": "/",
+            "route": "standard.welcome",
+            "raw_parameters": [],
+            "is_front": true,
+            "menu": "account",
+            "config": "expand_all",
+            "configuration": {
+                "id": "system_menu_block:account",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": null,
+                "expand_all_items": true
+            },
+            "contexts": [
+                "route.menu_active_trails:account"
+            ],
+            "tags": [
+                "config:system.menu.account"
+            ],
+            "build_cache": {
+                "contexts": [
+                    "user.roles:authenticated"
+                ],
+                "tags": [
+                    "config:system.menu.account"
+                ],
+                "max-age": -1
+            },
+            "theme_hook": "menu__account",
+            "items": [
+                {
+                    "id": "user.logout",
+                    "title": "Log in",
+                    "url": "/user/login",
+                    "is_expanded": false,
+                    "is_collapsed": false,
+                    "in_active_trail": false,
+                    "below": []
+                }
+            ],
+            "html": "\n              <ul class=\"menu\">\n                    <li class=\"menu-item\">\n        <a href=\"/user/login\" data-drupal-link-system-path=\"user/login\">Log in</a>\n              </li>\n        </ul>\n  \n\n"
+        },
+        {
+            "path": "/",
+            "route": "standard.welcome",
+            "raw_parameters": [],
+            "is_front": true,
+            "menu": "account",
+            "config": "ignore_trail",
+            "configuration": {
+                "id": "system_menu_block:account",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": 1,
+                "expand_all_items": false,
+                "ignore_active_trail": true
+            },
+            "contexts": [],
+            "tags": [
+                "config:system.menu.account"
+            ],
+            "build_cache": {
+                "contexts": [
+                    "user.roles:authenticated"
+                ],
+                "tags": [
+                    "config:system.menu.account"
+                ],
+                "max-age": -1
+            },
+            "theme_hook": "menu__account",
+            "items": [
+                {
+                    "id": "user.logout",
+                    "title": "Log in",
+                    "url": "/user/login",
+                    "is_expanded": false,
+                    "is_collapsed": false,
+                    "in_active_trail": false,
+                    "below": []
+                }
+            ],
+            "html": "\n              <ul class=\"menu\">\n                    <li class=\"menu-item\">\n        <a href=\"/user/login\" data-drupal-link-system-path=\"user/login\">Log in</a>\n              </li>\n        </ul>\n  \n\n"
+        },
+        {
+            "path": "/",
+            "route": "standard.welcome",
+            "raw_parameters": [],
+            "is_front": true,
+            "menu": "account",
+            "config": "level_2",
+            "configuration": {
+                "id": "system_menu_block:account",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 2,
+                "depth": null,
+                "expand_all_items": false
+            },
+            "contexts": [
+                "route.menu_active_trails:account"
+            ],
+            "tags": [
+                "config:system.menu.account"
+            ],
+            "build_cache": null,
+            "theme_hook": null,
+            "items": null,
+            "html": ""
+        },
+        {
+            "path": "/",
+            "route": "standard.welcome",
+            "raw_parameters": [],
+            "is_front": true,
+            "menu": "footer",
+            "config": "default",
+            "configuration": {
+                "id": "system_menu_block:footer",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": null,
+                "expand_all_items": false
+            },
+            "contexts": [
+                "route.menu_active_trails:footer"
+            ],
+            "tags": [
+                "config:system.menu.footer"
+            ],
+            "build_cache": {
+                "contexts": [],
+                "tags": [],
+                "max-age": -1
+            },
+            "theme_hook": null,
+            "items": null,
+            "html": ""
+        },
+        {
+            "path": "/",
+            "route": "standard.welcome",
+            "raw_parameters": [],
+            "is_front": true,
+            "menu": "footer",
+            "config": "depth_1",
+            "configuration": {
+                "id": "system_menu_block:footer",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": 1,
+                "expand_all_items": false
+            },
+            "contexts": [
+                "route.menu_active_trails:footer"
+            ],
+            "tags": [
+                "config:system.menu.footer"
+            ],
+            "build_cache": {
+                "contexts": [],
+                "tags": [],
+                "max-age": -1
+            },
+            "theme_hook": null,
+            "items": null,
+            "html": ""
+        },
+        {
+            "path": "/",
+            "route": "standard.welcome",
+            "raw_parameters": [],
+            "is_front": true,
+            "menu": "footer",
+            "config": "expand_all",
+            "configuration": {
+                "id": "system_menu_block:footer",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": null,
+                "expand_all_items": true
+            },
+            "contexts": [
+                "route.menu_active_trails:footer"
+            ],
+            "tags": [
+                "config:system.menu.footer"
+            ],
+            "build_cache": {
+                "contexts": [],
+                "tags": [],
+                "max-age": -1
+            },
+            "theme_hook": null,
+            "items": null,
+            "html": ""
+        },
+        {
+            "path": "/",
+            "route": "standard.welcome",
+            "raw_parameters": [],
+            "is_front": true,
+            "menu": "footer",
+            "config": "ignore_trail",
+            "configuration": {
+                "id": "system_menu_block:footer",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": 1,
+                "expand_all_items": false,
+                "ignore_active_trail": true
+            },
+            "contexts": [],
+            "tags": [
+                "config:system.menu.footer"
+            ],
+            "build_cache": {
+                "contexts": [],
+                "tags": [],
+                "max-age": -1
+            },
+            "theme_hook": null,
+            "items": null,
+            "html": ""
+        },
+        {
+            "path": "/",
+            "route": "standard.welcome",
+            "raw_parameters": [],
+            "is_front": true,
+            "menu": "footer",
+            "config": "level_2",
+            "configuration": {
+                "id": "system_menu_block:footer",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 2,
+                "depth": null,
+                "expand_all_items": false
+            },
+            "contexts": [
+                "route.menu_active_trails:footer"
+            ],
+            "tags": [
+                "config:system.menu.footer"
+            ],
+            "build_cache": null,
+            "theme_hook": null,
+            "items": null,
+            "html": ""
+        },
+        {
+            "path": "/user",
+            "route": "user.page",
+            "raw_parameters": [],
+            "is_front": false,
+            "menu": "main",
+            "config": "default",
+            "configuration": {
+                "id": "system_menu_block:main",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": null,
+                "expand_all_items": false
+            },
+            "contexts": [
+                "route.menu_active_trails:main"
+            ],
+            "tags": [
+                "config:system.menu.main"
+            ],
+            "build_cache": {
+                "contexts": [],
+                "tags": [
+                    "config:system.menu.main"
+                ],
+                "max-age": -1
+            },
+            "theme_hook": "menu__main",
+            "items": [
+                {
+                    "id": "standard.front_page",
+                    "title": "Home",
+                    "url": "/",
+                    "is_expanded": false,
+                    "is_collapsed": false,
+                    "in_active_trail": false,
+                    "below": []
+                }
+            ],
+            "html": "\n              <ul class=\"menu\">\n                    <li class=\"menu-item\">\n        <a href=\"/\" data-drupal-link-system-path=\"&lt;front&gt;\">Home</a>\n              </li>\n        </ul>\n  \n\n"
+        },
+        {
+            "path": "/user",
+            "route": "user.page",
+            "raw_parameters": [],
+            "is_front": false,
+            "menu": "main",
+            "config": "depth_1",
+            "configuration": {
+                "id": "system_menu_block:main",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": 1,
+                "expand_all_items": false
+            },
+            "contexts": [
+                "route.menu_active_trails:main"
+            ],
+            "tags": [
+                "config:system.menu.main"
+            ],
+            "build_cache": {
+                "contexts": [],
+                "tags": [
+                    "config:system.menu.main"
+                ],
+                "max-age": -1
+            },
+            "theme_hook": "menu__main",
+            "items": [
+                {
+                    "id": "standard.front_page",
+                    "title": "Home",
+                    "url": "/",
+                    "is_expanded": false,
+                    "is_collapsed": false,
+                    "in_active_trail": false,
+                    "below": []
+                }
+            ],
+            "html": "\n              <ul class=\"menu\">\n                    <li class=\"menu-item\">\n        <a href=\"/\" data-drupal-link-system-path=\"&lt;front&gt;\">Home</a>\n              </li>\n        </ul>\n  \n\n"
+        },
+        {
+            "path": "/user",
+            "route": "user.page",
+            "raw_parameters": [],
+            "is_front": false,
+            "menu": "main",
+            "config": "expand_all",
+            "configuration": {
+                "id": "system_menu_block:main",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": null,
+                "expand_all_items": true
+            },
+            "contexts": [
+                "route.menu_active_trails:main"
+            ],
+            "tags": [
+                "config:system.menu.main"
+            ],
+            "build_cache": {
+                "contexts": [],
+                "tags": [
+                    "config:system.menu.main"
+                ],
+                "max-age": -1
+            },
+            "theme_hook": "menu__main",
+            "items": [
+                {
+                    "id": "standard.front_page",
+                    "title": "Home",
+                    "url": "/",
+                    "is_expanded": false,
+                    "is_collapsed": false,
+                    "in_active_trail": false,
+                    "below": []
+                }
+            ],
+            "html": "\n              <ul class=\"menu\">\n                    <li class=\"menu-item\">\n        <a href=\"/\" data-drupal-link-system-path=\"&lt;front&gt;\">Home</a>\n              </li>\n        </ul>\n  \n\n"
+        },
+        {
+            "path": "/user",
+            "route": "user.page",
+            "raw_parameters": [],
+            "is_front": false,
+            "menu": "main",
+            "config": "ignore_trail",
+            "configuration": {
+                "id": "system_menu_block:main",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": 1,
+                "expand_all_items": false,
+                "ignore_active_trail": true
+            },
+            "contexts": [],
+            "tags": [
+                "config:system.menu.main"
+            ],
+            "build_cache": {
+                "contexts": [],
+                "tags": [
+                    "config:system.menu.main"
+                ],
+                "max-age": -1
+            },
+            "theme_hook": "menu__main",
+            "items": [
+                {
+                    "id": "standard.front_page",
+                    "title": "Home",
+                    "url": "/",
+                    "is_expanded": false,
+                    "is_collapsed": false,
+                    "in_active_trail": false,
+                    "below": []
+                }
+            ],
+            "html": "\n              <ul class=\"menu\">\n                    <li class=\"menu-item\">\n        <a href=\"/\" data-drupal-link-system-path=\"&lt;front&gt;\">Home</a>\n              </li>\n        </ul>\n  \n\n"
+        },
+        {
+            "path": "/user",
+            "route": "user.page",
+            "raw_parameters": [],
+            "is_front": false,
+            "menu": "main",
+            "config": "level_2",
+            "configuration": {
+                "id": "system_menu_block:main",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 2,
+                "depth": null,
+                "expand_all_items": false
+            },
+            "contexts": [
+                "route.menu_active_trails:main"
+            ],
+            "tags": [
+                "config:system.menu.main"
+            ],
+            "build_cache": null,
+            "theme_hook": null,
+            "items": null,
+            "html": ""
+        },
+        {
+            "path": "/user",
+            "route": "user.page",
+            "raw_parameters": [],
+            "is_front": false,
+            "menu": "account",
+            "config": "default",
+            "configuration": {
+                "id": "system_menu_block:account",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": null,
+                "expand_all_items": false
+            },
+            "contexts": [
+                "route.menu_active_trails:account"
+            ],
+            "tags": [
+                "config:system.menu.account"
+            ],
+            "build_cache": {
+                "contexts": [
+                    "user.roles:authenticated"
+                ],
+                "tags": [
+                    "config:system.menu.account"
+                ],
+                "max-age": -1
+            },
+            "theme_hook": "menu__account",
+            "items": [
+                {
+                    "id": "user.logout",
+                    "title": "Log in",
+                    "url": "/user/login",
+                    "is_expanded": false,
+                    "is_collapsed": false,
+                    "in_active_trail": false,
+                    "below": []
+                }
+            ],
+            "html": "\n              <ul class=\"menu\">\n                    <li class=\"menu-item\">\n        <a href=\"/user/login\" data-drupal-link-system-path=\"user/login\">Log in</a>\n              </li>\n        </ul>\n  \n\n"
+        },
+        {
+            "path": "/user",
+            "route": "user.page",
+            "raw_parameters": [],
+            "is_front": false,
+            "menu": "account",
+            "config": "depth_1",
+            "configuration": {
+                "id": "system_menu_block:account",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": 1,
+                "expand_all_items": false
+            },
+            "contexts": [
+                "route.menu_active_trails:account"
+            ],
+            "tags": [
+                "config:system.menu.account"
+            ],
+            "build_cache": {
+                "contexts": [
+                    "user.roles:authenticated"
+                ],
+                "tags": [
+                    "config:system.menu.account"
+                ],
+                "max-age": -1
+            },
+            "theme_hook": "menu__account",
+            "items": [
+                {
+                    "id": "user.logout",
+                    "title": "Log in",
+                    "url": "/user/login",
+                    "is_expanded": false,
+                    "is_collapsed": false,
+                    "in_active_trail": false,
+                    "below": []
+                }
+            ],
+            "html": "\n              <ul class=\"menu\">\n                    <li class=\"menu-item\">\n        <a href=\"/user/login\" data-drupal-link-system-path=\"user/login\">Log in</a>\n              </li>\n        </ul>\n  \n\n"
+        },
+        {
+            "path": "/user",
+            "route": "user.page",
+            "raw_parameters": [],
+            "is_front": false,
+            "menu": "account",
+            "config": "expand_all",
+            "configuration": {
+                "id": "system_menu_block:account",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": null,
+                "expand_all_items": true
+            },
+            "contexts": [
+                "route.menu_active_trails:account"
+            ],
+            "tags": [
+                "config:system.menu.account"
+            ],
+            "build_cache": {
+                "contexts": [
+                    "user.roles:authenticated"
+                ],
+                "tags": [
+                    "config:system.menu.account"
+                ],
+                "max-age": -1
+            },
+            "theme_hook": "menu__account",
+            "items": [
+                {
+                    "id": "user.logout",
+                    "title": "Log in",
+                    "url": "/user/login",
+                    "is_expanded": false,
+                    "is_collapsed": false,
+                    "in_active_trail": false,
+                    "below": []
+                }
+            ],
+            "html": "\n              <ul class=\"menu\">\n                    <li class=\"menu-item\">\n        <a href=\"/user/login\" data-drupal-link-system-path=\"user/login\">Log in</a>\n              </li>\n        </ul>\n  \n\n"
+        },
+        {
+            "path": "/user",
+            "route": "user.page",
+            "raw_parameters": [],
+            "is_front": false,
+            "menu": "account",
+            "config": "ignore_trail",
+            "configuration": {
+                "id": "system_menu_block:account",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": 1,
+                "expand_all_items": false,
+                "ignore_active_trail": true
+            },
+            "contexts": [],
+            "tags": [
+                "config:system.menu.account"
+            ],
+            "build_cache": {
+                "contexts": [
+                    "user.roles:authenticated"
+                ],
+                "tags": [
+                    "config:system.menu.account"
+                ],
+                "max-age": -1
+            },
+            "theme_hook": "menu__account",
+            "items": [
+                {
+                    "id": "user.logout",
+                    "title": "Log in",
+                    "url": "/user/login",
+                    "is_expanded": false,
+                    "is_collapsed": false,
+                    "in_active_trail": false,
+                    "below": []
+                }
+            ],
+            "html": "\n              <ul class=\"menu\">\n                    <li class=\"menu-item\">\n        <a href=\"/user/login\" data-drupal-link-system-path=\"user/login\">Log in</a>\n              </li>\n        </ul>\n  \n\n"
+        },
+        {
+            "path": "/user",
+            "route": "user.page",
+            "raw_parameters": [],
+            "is_front": false,
+            "menu": "account",
+            "config": "level_2",
+            "configuration": {
+                "id": "system_menu_block:account",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 2,
+                "depth": null,
+                "expand_all_items": false
+            },
+            "contexts": [
+                "route.menu_active_trails:account"
+            ],
+            "tags": [
+                "config:system.menu.account"
+            ],
+            "build_cache": {
+                "contexts": [],
+                "tags": [],
+                "max-age": -1
+            },
+            "theme_hook": null,
+            "items": null,
+            "html": ""
+        },
+        {
+            "path": "/user",
+            "route": "user.page",
+            "raw_parameters": [],
+            "is_front": false,
+            "menu": "footer",
+            "config": "default",
+            "configuration": {
+                "id": "system_menu_block:footer",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": null,
+                "expand_all_items": false
+            },
+            "contexts": [
+                "route.menu_active_trails:footer"
+            ],
+            "tags": [
+                "config:system.menu.footer"
+            ],
+            "build_cache": {
+                "contexts": [],
+                "tags": [],
+                "max-age": -1
+            },
+            "theme_hook": null,
+            "items": null,
+            "html": ""
+        },
+        {
+            "path": "/user",
+            "route": "user.page",
+            "raw_parameters": [],
+            "is_front": false,
+            "menu": "footer",
+            "config": "depth_1",
+            "configuration": {
+                "id": "system_menu_block:footer",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": 1,
+                "expand_all_items": false
+            },
+            "contexts": [
+                "route.menu_active_trails:footer"
+            ],
+            "tags": [
+                "config:system.menu.footer"
+            ],
+            "build_cache": {
+                "contexts": [],
+                "tags": [],
+                "max-age": -1
+            },
+            "theme_hook": null,
+            "items": null,
+            "html": ""
+        },
+        {
+            "path": "/user",
+            "route": "user.page",
+            "raw_parameters": [],
+            "is_front": false,
+            "menu": "footer",
+            "config": "expand_all",
+            "configuration": {
+                "id": "system_menu_block:footer",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": null,
+                "expand_all_items": true
+            },
+            "contexts": [
+                "route.menu_active_trails:footer"
+            ],
+            "tags": [
+                "config:system.menu.footer"
+            ],
+            "build_cache": {
+                "contexts": [],
+                "tags": [],
+                "max-age": -1
+            },
+            "theme_hook": null,
+            "items": null,
+            "html": ""
+        },
+        {
+            "path": "/user",
+            "route": "user.page",
+            "raw_parameters": [],
+            "is_front": false,
+            "menu": "footer",
+            "config": "ignore_trail",
+            "configuration": {
+                "id": "system_menu_block:footer",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 1,
+                "depth": 1,
+                "expand_all_items": false,
+                "ignore_active_trail": true
+            },
+            "contexts": [],
+            "tags": [
+                "config:system.menu.footer"
+            ],
+            "build_cache": {
+                "contexts": [],
+                "tags": [],
+                "max-age": -1
+            },
+            "theme_hook": null,
+            "items": null,
+            "html": ""
+        },
+        {
+            "path": "/user",
+            "route": "user.page",
+            "raw_parameters": [],
+            "is_front": false,
+            "menu": "footer",
+            "config": "level_2",
+            "configuration": {
+                "id": "system_menu_block:footer",
+                "label": "",
+                "label_display": "visible",
+                "provider": "system",
+                "level": 2,
+                "depth": null,
+                "expand_all_items": false
+            },
+            "contexts": [
+                "route.menu_active_trails:footer"
+            ],
+            "tags": [
+                "config:system.menu.footer"
+            ],
+            "build_cache": null,
+            "theme_hook": null,
+            "items": null,
+            "html": ""
+        }
+    ]
+}

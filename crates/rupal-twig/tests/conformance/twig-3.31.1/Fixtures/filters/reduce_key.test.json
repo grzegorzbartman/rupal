@@ -1,0 +1,13 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "status_code": 404
+            },
+            "config": {},
+            "objects": [],
+            "skip": null
+        }
+    ]
+}

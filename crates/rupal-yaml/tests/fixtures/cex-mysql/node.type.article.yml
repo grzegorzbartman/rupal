@@ -1,0 +1,11 @@
+uuid: a6419d36-37e2-47d5-ae40-24c448547aa0
+langcode: en
+status: true
+dependencies: {}
+name: Article
+type: article
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

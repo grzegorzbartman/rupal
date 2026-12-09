@@ -1,0 +1,54 @@
+{
+ "drupal": "12.0.0-rc1",
+ "site": "standard + workflows, content_moderation, media (parity/journeys/content_moderation/scratch.sh with CM_ENTITIES=1)",
+ "routes": [
+  {
+   "name": "entity.media.latest_version",
+   "path": "/media/{media}/edit/latest",
+   "host": "",
+   "schemes": [],
+   "methods": [
+    "GET",
+    "POST"
+   ],
+   "condition": "",
+   "defaults": {
+    "_entity_view": "media.full",
+    "_title_callback": "\\Drupal\\Core\\Entity\\Controller\\EntityController::title"
+   },
+   "requirements": {
+    "_entity_access": "media.view",
+    "_content_moderation_latest_version": "TRUE",
+    "media": "\\d+"
+   },
+   "options": {
+    "compiler_class": "Drupal\\Core\\Routing\\RouteCompiler",
+    "_content_moderation_entity_type": "media",
+    "parameters": {
+     "media": {
+      "type": "entity:media",
+      "load_latest_revision": true,
+      "converter": "paramconverter.entity"
+     }
+    },
+    "_access_checks": [
+     "access_check.entity",
+     "access_check.latest_revision"
+    ],
+    "utf8": true
+   },
+   "compiled": {
+    "fit": 11,
+    "pattern_outline": "/media/%/edit/latest",
+    "num_parts": 4,
+    "regex": "{^/media/(?P<media>\\d+)/edit/latest$}sDu",
+    "path_variables": [
+     "media"
+    ],
+    "variables": [
+     "media"
+    ]
+   }
+  }
+ ]
+}

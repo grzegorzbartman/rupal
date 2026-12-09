@@ -1,0 +1,48 @@
+[package]
+name = "rupal-module-views-ui"
+description = "Rupal port of the Drupal core module `views_ui`: the views list (`ViewListBuilder`), enable/disable, delete and duplicate, and the add view wizard (`ViewAddForm` with the node wizard)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+# Rupal's library map: the names of the attached core libraries.
+rupal-template = { path = "../../crates/rupal-template" }
+async-trait = "0.1"
+inventory = "0.3"
+rupal-component.workspace = true
+rupal-cache = { path = "../../crates/rupal-cache" }
+rupal-config = { path = "../../crates/rupal-config" }
+rupal-database = { path = "../../crates/rupal-database" }
+rupal-field = { path = "../../crates/rupal-field" }
+rupal-form = { path = "../../crates/rupal-form" }
+rupal-hook = { path = "../../crates/rupal-hook" }
+rupal-kernel = { path = "../../crates/rupal-kernel" }
+rupal-menu = { path = "../../crates/rupal-menu" }
+rupal-keyvalue = { path = "../../crates/rupal-keyvalue" }
+rupal-page = { path = "../../crates/rupal-page" }
+rupal-php-compat = { path = "../../crates/rupal-php-compat" }
+rupal-plugin = { path = "../../crates/rupal-plugin" }
+rupal-render = { path = "../../crates/rupal-render" }
+rupal-routing = { path = "../../crates/rupal-routing" }
+rupal-string-translation = { path = "../../crates/rupal-string-translation" }
+rupal-theme = { path = "../../crates/rupal-theme" }
+rupal-token = { path = "../../crates/rupal-token" }
+rupal-typed-data = { path = "../../crates/rupal-typed-data" }
+rupal-module-views = { path = "../views" }
+rupal-yaml = { path = "../../crates/rupal-yaml" }
+
+[dev-dependencies]
+rupal-module-node = { path = "../node" }
+rupal-module-user = { path = "../user" }
+# The schema of rest's views plugins (the REST export wizard golden).
+rupal-module-rest = { path = "../rest" }
+rupal-test-support = { path = "../../crates/rupal-test-support" }
+serde_json = { version = "1", features = ["preserve_order"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }

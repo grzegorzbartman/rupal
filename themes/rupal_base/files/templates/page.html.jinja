@@ -1,0 +1,24 @@
+<div class="r-page">
+  <header class="r-header" role="banner">
+    <div class="r-container r-header__inner">
+      {{ page.header }}
+      {% if page.primary_menu %}<div class="r-header__primary">{{ page.primary_menu }}</div>{% endif %}
+      {% if page.secondary_menu %}<div class="r-header__secondary">{{ page.secondary_menu }}</div>{% endif %}
+    </div>
+  </header>
+  <div class="r-container r-page__body">
+    {{ page.breadcrumb }}
+    <main id="main-content" class="r-main" tabindex="-1">
+      {{ page.highlighted }}
+      {{ page.content_above }}
+      {{ page.help }}
+      <div class="r-layout{% if page.sidebar %} r-layout--sidebar{% endif %}">
+        <div class="r-layout__content">{{ page.content }}</div>
+        {% if page.sidebar %}<aside class="r-layout__sidebar">{{ page.sidebar }}</aside>{% endif %}
+      </div>
+    </main>
+  </div>
+  <footer class="r-footer" role="contentinfo">
+    <div class="r-container">{{ page.footer }}</div>
+  </footer>
+</div>

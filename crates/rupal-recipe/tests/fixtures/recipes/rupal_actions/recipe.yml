@@ -1,0 +1,112 @@
+name: 'Rupal actions'
+description: 'Recipe parity test of Rupal (revision 1): the config action plugins of core and its modules, applied on top of the standard recipe.'
+type: 'Test'
+config:
+  strict: false
+  actions:
+    user.role.content_editor:
+      cloneAs: rupal_editor
+    core.entity_view_display.node.*.default:
+      cloneAs: node.%.rss
+    node.type.*:
+      createForEachIfNotExists:
+        user.role.rupal_%bundle_author:
+          label: '%label author'
+          permissions:
+            - 'access content'
+        field.field.node.%bundle.rupal_note:
+          field_name: rupal_note
+          entity_type: node
+          bundle: '%bundle'
+          label: '%label note'
+    taxonomy.vocabulary.*:
+      createForEach:
+        user.role.rupal_%bundle_tagger:
+          label: '%label tagger'
+          permissions:
+            - 'access taxonomy overview'
+    field.storage.node.rupal_extra:
+      addToAllBundles:
+        label: Extra
+        description: 'On every content type.'
+    field.field.node.article.rupal_note:
+      setDefaultValue: 'A note'
+    field.field.node.page.rupal_note:
+      setDefaultValue:
+        value: 'A page note'
+    core.entity_view_display.node.article.default:
+      setComponent:
+        name: rupal_note
+        options:
+          type: string
+          label: inline
+          weight: 30
+    core.entity_view_display.node.article.rss:
+      setComponents:
+        -
+          name: rupal_note
+          options:
+            type: string
+        -
+          name: rupal_extra
+          options:
+            type: string
+            weight: 40
+            settings:
+              link_to_entity: true
+    image.style.thumbnail:
+      addImageEffect:
+        id: image_scale
+        weight: 5
+        data:
+          width: 40
+    image.style.large:
+      addImageEffects:
+        -
+          id: image_desaturate
+          weight: 3
+        -
+          id: image_rotate
+          weight: 4
+          data:
+            degrees: 90
+    filter.format.plain_text:
+      setFilterConfig:
+        instance_id: filter_url
+        configuration:
+          status: true
+          weight: 0
+          settings:
+            filter_url_length: 40
+    editor.editor.full_html:
+      addItemToToolbar:
+        item_name: alignment
+        position: 2
+    editor.editor.basic_html:
+      addItemsToToolbar:
+        - bold
+        - '|'
+        -
+          item_name: specialCharacters
+    workflows.workflow.editorial:
+      addNodeTypes:
+        - article
+      addTaxonomyVocabularies: '*'
+    core.menu.static_menu_link_overrides:
+      overrideMenuLinks:
+        system.admin_content:
+          weight: -20
+        user.page:
+          enabled: false
+    navigation.block_layout:
+      addNavigationBlock:
+        delta: 1
+        configuration:
+          id: navigation_link
+          label: 'Rupal docs'
+          label_display: '0'
+          provider: navigation
+          context_mapping: {  }
+          title: 'Rupal docs'
+          uri: 'internal:/admin/help'
+          icon_class: help

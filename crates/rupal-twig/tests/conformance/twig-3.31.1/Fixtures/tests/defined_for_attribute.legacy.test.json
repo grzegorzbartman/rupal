@@ -1,0 +1,31 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "nested": {
+                    "definedVar": "defined"
+                },
+                "definedVarName": "definedVar",
+                "undefinedVarName": "undefinedVar"
+            },
+            "config": {},
+            "objects": [],
+            "skip": null
+        },
+        {
+            "data": {
+                "nested": {
+                    "definedVar": "defined"
+                },
+                "definedVarName": "definedVar",
+                "undefinedVarName": "undefinedVar"
+            },
+            "config": {
+                "strict_variables": false
+            },
+            "objects": [],
+            "skip": null
+        }
+    ]
+}

@@ -1,0 +1,32 @@
+[package]
+name = "rupal-module-menu-link-content"
+description = "Rupal port of the Drupal core module `menu_link_content`: the menu link content entity forms (add, edit, delete), the menu link plugin definition of an entity and its `menu_tree` row."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+rupal-update = { path = "../../crates/rupal-update" }
+async-trait = "0.1"
+inventory = "0.3"
+rupal-cache = { path = "../../crates/rupal-cache" }
+rupal-config = { path = "../../crates/rupal-config" }
+rupal-database = { path = "../../crates/rupal-database" }
+rupal-entity = { path = "../../crates/rupal-entity" }
+rupal-entity-form = { path = "../../crates/rupal-entity-form" }
+rupal-form = { path = "../../crates/rupal-form" }
+rupal-hook = { path = "../../crates/rupal-hook" }
+rupal-menu = { path = "../../crates/rupal-menu" }
+rupal-logger = { path = "../../crates/rupal-logger" }
+rupal-page = { path = "../../crates/rupal-page" }
+rupal-php-compat = { path = "../../crates/rupal-php-compat" }
+rupal-plugin = { path = "../../crates/rupal-plugin" }
+rupal-render = { path = "../../crates/rupal-render" }
+rupal-routing = { path = "../../crates/rupal-routing" }
+rupal-theme = { path = "../../crates/rupal-theme" }

@@ -1,0 +1,10 @@
+name: 'Rupal migrate test'
+type: module
+description: 'Test migrations for the Rupal migrate parity proof. Not for production sites.'
+package: Testing
+core_version_requirement: ^12
+dependencies:
+  - drupal:migrate
+  - drupal:node
+  - drupal:taxonomy
+  - drupal:file

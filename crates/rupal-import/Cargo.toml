@@ -1,0 +1,36 @@
+[package]
+name = "rupal-import"
+description = "Import of a PHP Drupal 12 site into Rupal: inventory, dry-run report, safe conversion steps."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[features]
+# The legacy tooling: the PHP site's code version from `core/lib/Drupal.php`.
+drupal-themes = []
+
+[dependencies]
+rupal-component.workspace = true
+rupal-config = { path = "../rupal-config" }
+rupal-database = { path = "../rupal-database" }
+rupal-entity = { path = "../rupal-entity" }
+rupal-installer = { path = "../rupal-installer" }
+rupal-kernel = { path = "../rupal-kernel" }
+rupal-keyvalue = { path = "../rupal-keyvalue" }
+rupal-php-compat = { path = "../rupal-php-compat" }
+rupal-template = { path = "../rupal-template" }
+rupal-typed-data = { path = "../rupal-typed-data" }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true, features = ["preserve_order"] }
+sha2 = "0.10"
+thiserror.workspace = true
+
+[dev-dependencies]
+tempfile = "3"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }

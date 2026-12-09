@@ -1,0 +1,17 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "key": {
+                    "__php_object": "MyObj"
+                }
+            },
+            "config": {},
+            "objects": [
+                "MyObj"
+            ],
+            "skip": "php-object: MyObj"
+        }
+    ]
+}

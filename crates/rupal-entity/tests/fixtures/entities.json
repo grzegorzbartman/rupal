@@ -1,0 +1,306 @@
+[
+    {
+        "entity_type": "node",
+        "id": 1,
+        "bundle": "article",
+        "values": {
+            "nid": [
+                {
+                    "value": "1"
+                }
+            ],
+            "uuid": [
+                {
+                    "value": "e4f81251-568c-4a38-a1b2-4868d333ca8e"
+                }
+            ],
+            "vid": [
+                {
+                    "value": "2"
+                }
+            ],
+            "langcode": [
+                {
+                    "value": "en"
+                }
+            ],
+            "type": [
+                {
+                    "target_id": "article"
+                }
+            ],
+            "revision_timestamp": [
+                {
+                    "value": "1796183123"
+                }
+            ],
+            "revision_uid": [
+                {
+                    "target_id": "1"
+                }
+            ],
+            "revision_log": [
+                {
+                    "value": "Second revision"
+                }
+            ],
+            "status": [
+                {
+                    "value": "1"
+                }
+            ],
+            "uid": [
+                {
+                    "target_id": "1"
+                }
+            ],
+            "title": [
+                {
+                    "value": "S3 PHP node"
+                }
+            ],
+            "created": [
+                {
+                    "value": "1796183123"
+                }
+            ],
+            "changed": [
+                {
+                    "value": "1796183123"
+                }
+            ],
+            "promote": [
+                {
+                    "value": "0"
+                }
+            ],
+            "sticky": [
+                {
+                    "value": "0"
+                }
+            ],
+            "default_langcode": [
+                {
+                    "value": "1"
+                }
+            ],
+            "revision_default": [
+                {
+                    "value": "1"
+                }
+            ],
+            "revision_translation_affected": [
+                {
+                    "value": "1"
+                }
+            ],
+            "path": [
+                {
+                    "langcode": "en"
+                }
+            ],
+            "body": [
+                {
+                    "value": "<p>Hello from PHP, revision 2</p>",
+                    "format": "basic_html"
+                }
+            ],
+            "field_image": [
+                {
+                    "target_id": "1",
+                    "alt": "Pixel",
+                    "title": "One pixel",
+                    "width": "1",
+                    "height": "1"
+                }
+            ],
+            "field_tags": [
+                {
+                    "target_id": "3"
+                },
+                {
+                    "target_id": "2"
+                }
+            ]
+        }
+    },
+    {
+        "entity_type": "user",
+        "id": 1,
+        "bundle": "user",
+        "values": {
+            "uid": [
+                {
+                    "value": "1"
+                }
+            ],
+            "uuid": [
+                {
+                    "value": "289fb897-d888-4433-95f3-7f692096d927"
+                }
+            ],
+            "langcode": [
+                {
+                    "value": "en"
+                }
+            ],
+            "preferred_langcode": [
+                {
+                    "value": "en"
+                }
+            ],
+            "preferred_admin_langcode": [],
+            "name": [
+                {
+                    "value": "admin"
+                }
+            ],
+            "pass": [
+                {
+                    "value": "$argon2id$v=19$m=65536,t=4,p=1$YWV1bmE5QVhoLmpVSTUvag$GgUaJdX02CG/i+j7yOdXi/KF36PujAt2KBYR8ow8ak0"
+                }
+            ],
+            "mail": [
+                {
+                    "value": "admin@example.com"
+                }
+            ],
+            "timezone": [
+                {
+                    "value": "Etc/UTC"
+                }
+            ],
+            "status": [
+                {
+                    "value": "1"
+                }
+            ],
+            "created": [
+                {
+                    "value": "1796182837"
+                }
+            ],
+            "changed": [
+                {
+                    "value": "1796182837"
+                }
+            ],
+            "access": [
+                {
+                    "value": "1796183141"
+                }
+            ],
+            "login": [
+                {
+                    "value": "1767225600"
+                }
+            ],
+            "init": [
+                {
+                    "value": "admin@example.com"
+                }
+            ],
+            "roles": [
+                {
+                    "target_id": "administrator"
+                }
+            ],
+            "default_langcode": [
+                {
+                    "value": "1"
+                }
+            ],
+            "user_picture": []
+        }
+    },
+    {
+        "entity_type": "taxonomy_term",
+        "id": 1,
+        "bundle": "tags",
+        "values": {
+            "tid": [
+                {
+                    "value": "1"
+                }
+            ],
+            "uuid": [
+                {
+                    "value": "4b2ba2b3-37be-4475-99f6-dc7812dec31e"
+                }
+            ],
+            "revision_id": [
+                {
+                    "value": "1"
+                }
+            ],
+            "langcode": [
+                {
+                    "value": "en"
+                }
+            ],
+            "vid": [
+                {
+                    "target_id": "tags"
+                }
+            ],
+            "revision_created": [
+                {
+                    "value": "1796183117"
+                }
+            ],
+            "revision_user": [],
+            "revision_log_message": [],
+            "status": [
+                {
+                    "value": "1"
+                }
+            ],
+            "name": [
+                {
+                    "value": "Rust"
+                }
+            ],
+            "description": [
+                {
+                    "value": null,
+                    "format": null
+                }
+            ],
+            "weight": [
+                {
+                    "value": "0"
+                }
+            ],
+            "parent": [
+                {
+                    "target_id": "0"
+                }
+            ],
+            "changed": [
+                {
+                    "value": "1796183117"
+                }
+            ],
+            "default_langcode": [
+                {
+                    "value": "1"
+                }
+            ],
+            "revision_default": [
+                {
+                    "value": "1"
+                }
+            ],
+            "revision_translation_affected": [
+                {
+                    "value": "1"
+                }
+            ],
+            "path": [
+                {
+                    "langcode": "en"
+                }
+            ]
+        }
+    }
+]

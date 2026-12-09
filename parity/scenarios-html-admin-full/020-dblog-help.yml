@@ -1,0 +1,26 @@
+# dblog and help pages: full HTML and cache headers,
+# logged in as admin. The watchdog rows change all the time on the shared
+# site (cron trims to 1000 rows, other agents log 404s and 403s), so this
+# scenario is `paired`: scripts/parity-html-admin.sh captures each page on
+# PHP and at once on Rupal, with the fixture rows of
+# parity/dblog/fixture-rows.sql in the log (type `rupal_parity_fixture`,
+# and `page not found`/`access denied` rows for the top pages; deleted by
+# their location afterwards). The script adds the event detail pages of
+# the fixture rows (their wids change per run).
+name: dblog-help
+user: admin
+paired: true
+requests:
+  - GET /admin/help
+  - GET /admin/help/node
+  - GET /admin/help/block
+  - GET /admin/help/help
+  - GET /admin/help/dblog
+  - GET /admin/help/block_content
+  - GET /admin/reports/access-denied
+  - GET /admin/reports/access-denied?order=Message&sort=asc
+  - GET /admin/reports/page-not-found
+  - GET /admin/reports/dblog/confirm
+  - GET /admin/reports/dblog?type[]=rupal_parity_fixture
+  - GET /admin/reports/dblog?type[]=rupal_parity_fixture&order=name&sort=asc
+  - GET /admin/reports/dblog?type[]=rupal_parity_fixture&type[]=page+not+found&severity[]=3&severity[]=4

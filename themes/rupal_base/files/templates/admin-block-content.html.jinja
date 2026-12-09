@@ -1,0 +1,10 @@
+{% if content %}
+  <dl{{ attributes.addClass('r-admin-list', 'r-admin-list--compact' if compact) }}>
+    {% for key, item in content|items %}
+      <div class="r-admin-list__item">
+        <dt class="r-admin-list__title">{{ item.link }}</dt>
+        {% if item.description and not compact %}<dd class="r-admin-list__description">{{ item.description }}</dd>{% endif %}
+      </div>
+    {% endfor %}
+  </dl>
+{% endif %}

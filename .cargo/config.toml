@@ -1,0 +1,9 @@
+# Incremental compilation caches grow to several GB per target dir. Full builds are fast enough.
+[build]
+incremental = false
+
+# Test threads and the tokio workers of tests get the stack of `rupal serve`'s workers
+# (`WORKER_STACK_SIZE` = 16 MiB, crates/rupal-cli/src/main.rs). With the default 2 MiB the
+# request tests overflowed one after another as the render path grew.
+[env]
+RUST_MIN_STACK = "16777216"

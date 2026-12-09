@@ -1,0 +1,83 @@
+{
+ "config_added": {},
+ "config_changed": {},
+ "config_removed": [],
+ "content_rows": {},
+ "key_value": {
+  "state": {
+   "config.checkpoints": {
+    "#0": {
+     "__class": "Drupal\\Core\\Config\\Checkpoint\\Checkpoint",
+     "id": "#0",
+     "label": "Backup before the 'Remote video media' recipe.",
+     "parent": null,
+     "timestamp": "<time>"
+    },
+    "#1": {
+     "__class": "Drupal\\Core\\Config\\Checkpoint\\Checkpoint",
+     "id": "#1",
+     "label": "Backup before the 'Remote video media' recipe.",
+     "parent": "#0",
+     "timestamp": "<time>"
+    }
+   }
+  }
+ },
+ "menu_tree_added": [],
+ "menu_tree_removed": [],
+ "menu_tree_rows": {},
+ "runtime_counts": {
+  "cache_bootstrap": [
+   4,
+   5
+  ],
+  "cache_config": [
+   57,
+   57
+  ],
+  "cache_container": [
+   1,
+   1
+  ],
+  "cache_default": [
+   3,
+   4
+  ],
+  "cache_discovery": [
+   77,
+   77
+  ],
+  "cache_file_parsing": [
+   2,
+   2
+  ],
+  "cache_menu": [
+   0,
+   0
+  ],
+  "cachetags": [
+   30,
+   30
+  ],
+  "menu_tree": [
+   46,
+   46
+  ],
+  "router": [
+   215,
+   215
+  ],
+  "semaphore": [
+   0,
+   0
+  ],
+  "watchdog": [
+   21,
+   21
+  ]
+ },
+ "runtime_key_value": {},
+ "tables_added": {},
+ "tables_changed": {},
+ "tables_removed": []
+}

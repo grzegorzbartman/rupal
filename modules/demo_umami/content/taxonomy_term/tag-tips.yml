@@ -1,0 +1,21 @@
+_meta:
+  version: '1.0'
+  entity_type: 'taxonomy_term'
+  uuid: '9280c27c-2258-5e5c-801e-156ca29cd2b4'
+  bundle: 'tags'
+  default_langcode: 'en'
+default:
+  name:
+    -
+      value: 'Kitchen tips'
+  weight:
+    -
+      value: 7
+  status:
+    -
+      value: true
+translations:
+  es:
+    name:
+      -
+        value: 'Trucos de cocina'

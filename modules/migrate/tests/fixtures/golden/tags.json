@@ -1,0 +1,334 @@
+{
+ "config": {},
+ "key_value": {
+  "migrate_last_imported": {
+   "rmt_tags": "<time>"
+  },
+  "migrate_status": {
+   "rmt_tags": 0
+  }
+ },
+ "rows": {
+  "migrate_map_rmt_tags": {
+   "added": [
+    {
+     "destid1": 3,
+     "hash": "",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "dc02e97015db93eb1c8f10f452d2a88d0d4edc46893eefcf90707c42d9c65540",
+     "source_row_status": 0,
+     "sourceid1": 10
+    },
+    {
+     "destid1": 4,
+     "hash": "",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "e2ae6a3570a53932d73194d032328e43e6da28aa4d2eb460a02995cf295f72a8",
+     "source_row_status": 0,
+     "sourceid1": 11
+    },
+    {
+     "destid1": 5,
+     "hash": "",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "6ecf9f22f1c7dd82f259af5e3fca0608f96b8adb8baf95e80db6ee55b7077b20",
+     "source_row_status": 0,
+     "sourceid1": 14
+    },
+    {
+     "destid1": 6,
+     "hash": "",
+     "last_imported": "<time>",
+     "rollback_action": 0,
+     "source_ids_hash": "e0a53ef92e00955c955f13ff396dbffe60b3adb333be03fd0a334fae00f2a506",
+     "source_row_status": 0,
+     "sourceid1": 12
+    }
+   ],
+   "removed": []
+  },
+  "taxonomy_term__parent": {
+   "added": [
+    {
+     "bundle": "tags",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 3,
+     "langcode": "en",
+     "parent_target_id": 0,
+     "revision_id": 3
+    },
+    {
+     "bundle": "tags",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 4,
+     "langcode": "en",
+     "parent_target_id": 3,
+     "revision_id": 4
+    },
+    {
+     "bundle": "tags",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 5,
+     "langcode": "en",
+     "parent_target_id": 3,
+     "revision_id": 5
+    },
+    {
+     "bundle": "tags",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 6,
+     "langcode": "en",
+     "parent_target_id": 5,
+     "revision_id": 6
+    }
+   ],
+   "removed": []
+  },
+  "taxonomy_term_data": {
+   "added": [
+    {
+     "langcode": "en",
+     "revision_id": 3,
+     "tid": 3,
+     "uuid": "<uuid>",
+     "vid": "tags"
+    },
+    {
+     "langcode": "en",
+     "revision_id": 4,
+     "tid": 4,
+     "uuid": "<uuid>",
+     "vid": "tags"
+    },
+    {
+     "langcode": "en",
+     "revision_id": 5,
+     "tid": 5,
+     "uuid": "<uuid>",
+     "vid": "tags"
+    },
+    {
+     "langcode": "en",
+     "revision_id": 6,
+     "tid": 6,
+     "uuid": "<uuid>",
+     "vid": "tags"
+    }
+   ],
+   "removed": []
+  },
+  "taxonomy_term_field_data": {
+   "added": [
+    {
+     "changed": 1767225600,
+     "default_langcode": 1,
+     "description__format": "basic_html",
+     "description__value": "All <em>fruit</em>.",
+     "langcode": "en",
+     "name": "Fruit",
+     "revision_id": 3,
+     "revision_translation_affected": 1,
+     "status": 1,
+     "tid": 3,
+     "vid": "tags",
+     "weight": 0
+    },
+    {
+     "changed": 1767225600,
+     "default_langcode": 1,
+     "description__format": "basic_html",
+     "description__value": "Fruit with a stone.",
+     "langcode": "en",
+     "name": "Stone fruit",
+     "revision_id": 5,
+     "revision_translation_affected": 1,
+     "status": 1,
+     "tid": 5,
+     "vid": "tags",
+     "weight": 3
+    },
+    {
+     "changed": 1767225600,
+     "default_langcode": 1,
+     "description__format": "basic_html",
+     "description__value": "Red",
+     "langcode": "en",
+     "name": "Cherry",
+     "revision_id": 6,
+     "revision_translation_affected": 1,
+     "status": 1,
+     "tid": 6,
+     "vid": "tags",
+     "weight": 2
+    },
+    {
+     "changed": 1767225600,
+     "default_langcode": 1,
+     "description__format": null,
+     "description__value": null,
+     "langcode": "en",
+     "name": "Apple",
+     "revision_id": 4,
+     "revision_translation_affected": 1,
+     "status": 1,
+     "tid": 4,
+     "vid": "tags",
+     "weight": 1
+    }
+   ],
+   "removed": []
+  },
+  "taxonomy_term_field_revision": {
+   "added": [
+    {
+     "changed": 1767225600,
+     "default_langcode": 1,
+     "description__format": "basic_html",
+     "description__value": "All <em>fruit</em>.",
+     "langcode": "en",
+     "name": "Fruit",
+     "revision_id": 3,
+     "revision_translation_affected": 1,
+     "status": 1,
+     "tid": 3
+    },
+    {
+     "changed": 1767225600,
+     "default_langcode": 1,
+     "description__format": "basic_html",
+     "description__value": "Fruit with a stone.",
+     "langcode": "en",
+     "name": "Stone fruit",
+     "revision_id": 5,
+     "revision_translation_affected": 1,
+     "status": 1,
+     "tid": 5
+    },
+    {
+     "changed": 1767225600,
+     "default_langcode": 1,
+     "description__format": "basic_html",
+     "description__value": "Red",
+     "langcode": "en",
+     "name": "Cherry",
+     "revision_id": 6,
+     "revision_translation_affected": 1,
+     "status": 1,
+     "tid": 6
+    },
+    {
+     "changed": 1767225600,
+     "default_langcode": 1,
+     "description__format": null,
+     "description__value": null,
+     "langcode": "en",
+     "name": "Apple",
+     "revision_id": 4,
+     "revision_translation_affected": 1,
+     "status": 1,
+     "tid": 4
+    }
+   ],
+   "removed": []
+  },
+  "taxonomy_term_revision": {
+   "added": [
+    {
+     "langcode": "en",
+     "revision_created": 1767225600,
+     "revision_default": 1,
+     "revision_id": 3,
+     "revision_log_message": null,
+     "revision_user": null,
+     "tid": 3
+    },
+    {
+     "langcode": "en",
+     "revision_created": 1767225600,
+     "revision_default": 1,
+     "revision_id": 4,
+     "revision_log_message": null,
+     "revision_user": null,
+     "tid": 4
+    },
+    {
+     "langcode": "en",
+     "revision_created": 1767225600,
+     "revision_default": 1,
+     "revision_id": 5,
+     "revision_log_message": null,
+     "revision_user": null,
+     "tid": 5
+    },
+    {
+     "langcode": "en",
+     "revision_created": 1767225600,
+     "revision_default": 1,
+     "revision_id": 6,
+     "revision_log_message": null,
+     "revision_user": null,
+     "tid": 6
+    }
+   ],
+   "removed": []
+  },
+  "taxonomy_term_revision__parent": {
+   "added": [
+    {
+     "bundle": "tags",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 3,
+     "langcode": "en",
+     "parent_target_id": 0,
+     "revision_id": 3
+    },
+    {
+     "bundle": "tags",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 4,
+     "langcode": "en",
+     "parent_target_id": 3,
+     "revision_id": 4
+    },
+    {
+     "bundle": "tags",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 5,
+     "langcode": "en",
+     "parent_target_id": 3,
+     "revision_id": 5
+    },
+    {
+     "bundle": "tags",
+     "deleted": 0,
+     "delta": 0,
+     "entity_id": 6,
+     "langcode": "en",
+     "parent_target_id": 5,
+     "revision_id": 6
+    }
+   ],
+   "removed": []
+  }
+ },
+ "tables": {
+  "migrate_map_rmt_tags": {
+   "after": "CREATE TABLE `migrate_map_rmt_tags` (\n  `source_ids_hash` varchar(64) NOT NULL COMMENT 'Hash of source ids. Used as primary key',\n  `sourceid1` int NOT NULL,\n  `destid1` int unsigned DEFAULT NULL,\n  `source_row_status` tinyint unsigned NOT NULL DEFAULT '0' COMMENT 'Indicates current status of the source row',\n  `rollback_action` tinyint unsigned NOT NULL DEFAULT '0' COMMENT 'Flag indicating what to do for this item on rollback',\n  `last_imported` bigint unsigned NOT NULL DEFAULT '0' COMMENT 'UNIX timestamp of the last time this row was imported',\n  `hash` varchar(64) DEFAULT NULL COMMENT 'Hash of source row data, for detecting changes',\n  PRIMARY KEY (`source_ids_hash`),\n  KEY `source` (`sourceid1`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Mappings from source identifier value(s) to destination…'",
+   "before": null
+  },
+  "migrate_message_rmt_tags": {
+   "after": "CREATE TABLE `migrate_message_rmt_tags` (\n  `msgid` int unsigned NOT NULL AUTO_INCREMENT,\n  `source_ids_hash` varchar(64) NOT NULL COMMENT 'Hash of source ids. Used as primary key',\n  `level` int unsigned NOT NULL DEFAULT '1',\n  `message` mediumtext NOT NULL,\n  PRIMARY KEY (`msgid`),\n  KEY `source_ids_hash` (`source_ids_hash`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci COMMENT='Messages generated during a migration process'",
+   "before": null
+  }
+ }
+}

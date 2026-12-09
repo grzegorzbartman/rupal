@@ -1,0 +1,29 @@
+{# The translation updates of one language: `modules` (names with updates), `updates` (name, timestamp), `not_found` (name, version, info). A native disclosure: the summary line, the lists when opened. #}
+{% if modules or not_found %}
+  <details class="r-locale-update">
+    <summary class="r-locale-update__summary">
+      {%- if modules -%}
+        {{ 'Updates for: @modules'|t({'@modules': modules|safe_join(', ')}) }}
+      {%- elif not_found|length == 1 -%}
+        {{ 'Missing translations for 1 project'|t }}
+      {%- else -%}
+        {{ 'Missing translations for @count projects'|t({'@count': not_found|length}) }}
+      {%- endif -%}
+    </summary>
+    {% if updates %}
+      <ul class="r-locale-update__list">
+        {% for update in updates|values %}
+          <li>{{ update.name }}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+    {% if not_found %}
+      {% if updates %}<p>{{ 'Missing translations for:'|t }}</p>{% endif %}
+      <ul class="r-locale-update__list">
+        {% for update in not_found|values %}
+          <li>{{ update.name }} ({{ update.version or 'no version'|t }}). {{ update.info }}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+  </details>
+{% endif %}

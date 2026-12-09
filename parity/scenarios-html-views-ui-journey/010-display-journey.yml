@@ -1,0 +1,12 @@
+# The page display that parity/journeys/views-ui/display_journey.sh builds
+# through the Views UI: run on the scratch
+# site after the journey (Rupal's saved view, `drush cr` on PHP, Rupal
+# restarted) with scripts/parity-html-admin.sh (SCENARIOS=this folder,
+# SITE_URI, RUPAL_PARITY_HOST, RUPAL_DB, PHP_URL).
+name: views-ui-display-journey
+user: admin
+requests:
+  - GET /admin/content/journey
+  - GET /admin/content/journey?page=1
+  - GET /admin/content/journey?title=a&type=All&status=All&langcode=All
+  - GET /admin/structure/views/view/content/edit/page_2

@@ -1,0 +1,8 @@
+<item>
+  <title>{{ title }}</title>
+  <link>{{ link }}</link>
+  <description>{{ description }}</description>
+  {% for key, element in item_elements|items -%}
+    {% if element.value is empty %}<{{ element.key }}{{ element.attributes }} />{% else %}<{{ element.key }}{{ element.attributes }}>{{ element.value }}</{{ element.key }}>{% endif %}
+  {% endfor %}
+</item>

@@ -1,0 +1,55 @@
+{
+ "config": {},
+ "key_value": {},
+ "rows": {
+  "rmt_source": {
+   "added": [
+    {
+     "body": "Body four",
+     "changed": 1700000400,
+     "id": 4,
+     "kind": "page",
+     "title": "Fourth page"
+    },
+    {
+     "body": "Body two",
+     "changed": 1700000900,
+     "id": 2,
+     "kind": "page",
+     "title": "Second page (edited)"
+    },
+    {
+     "body": "T2 edited",
+     "changed": 1700000600,
+     "id": 6,
+     "kind": "tracked",
+     "title": "Tracked two"
+    },
+    {
+     "body": "T3",
+     "changed": 1700000700,
+     "id": 7,
+     "kind": "tracked",
+     "title": "Tracked three"
+    }
+   ],
+   "removed": [
+    {
+     "body": "Body two",
+     "changed": 1700000200,
+     "id": 2,
+     "kind": "page",
+     "title": "Second page"
+    },
+    {
+     "body": "T2",
+     "changed": 1700000600,
+     "id": 6,
+     "kind": "tracked",
+     "title": "Tracked two"
+    }
+   ]
+  }
+ },
+ "tables": {}
+}

@@ -1,0 +1,14 @@
+name: admin
+user: admin
+requests:
+  - GET /admin
+  - GET /admin/content
+  - GET /admin/structure
+  - GET /admin/structure/types
+  - GET /admin/people
+  - GET /admin/config
+  - GET /admin/modules
+  - GET /admin/appearance
+  - GET /admin/reports/status
+  - GET /node/add/article
+  - GET /user/1

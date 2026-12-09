@@ -1,0 +1,108 @@
+{
+ "source": "core/modules/system/templates/table.html.twig",
+ "vars": {
+  "attributes": {
+   "__attribute": {
+    "class": [
+     "sticky"
+    ]
+   }
+  },
+  "caption": "Caption & more",
+  "colgroups": [
+   {
+    "attributes": {
+     "__attribute": {
+      "class": [
+       "cg"
+      ]
+     }
+    },
+    "cols": [
+     {
+      "attributes": {
+       "__attribute": {
+        "span": "2"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "attributes": {
+     "__attribute": {}
+    },
+    "cols": []
+   }
+  ],
+  "header": [
+   {
+    "tag": "th",
+    "attributes": {
+     "__attribute": {}
+    },
+    "content": "Name"
+   },
+   {
+    "tag": "th",
+    "attributes": {
+     "__attribute": {
+      "class": [
+       "c2"
+      ]
+     }
+    },
+    "content": {
+     "__markup": "<b>Value</b>"
+    }
+   }
+  ],
+  "rows": [
+   {
+    "attributes": {
+     "__attribute": {
+      "class": [
+       "odd"
+      ]
+     }
+    },
+    "cells": [
+     {
+      "tag": "td",
+      "attributes": {
+       "__attribute": {}
+      },
+      "content": "x<y"
+     },
+     {
+      "tag": "td",
+      "attributes": {
+       "__attribute": {}
+      },
+      "content": 42
+     }
+    ]
+   }
+  ],
+  "footer": [
+   {
+    "attributes": {
+     "__attribute": {}
+    },
+    "cells": [
+     {
+      "tag": "td",
+      "attributes": {
+       "__attribute": {
+        "colspan": "2"
+       }
+      },
+      "content": "Total"
+     }
+    ]
+   }
+  ],
+  "empty": "",
+  "header_columns": 2
+ }
+}

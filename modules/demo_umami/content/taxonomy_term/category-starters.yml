@@ -1,0 +1,21 @@
+_meta:
+  version: '1.0'
+  entity_type: 'taxonomy_term'
+  uuid: '7333816b-05b4-5927-b7b9-359c89673114'
+  bundle: 'recipe_category'
+  default_langcode: 'en'
+default:
+  name:
+    -
+      value: 'Starters'
+  weight:
+    -
+      value: 0
+  status:
+    -
+      value: true
+translations:
+  es:
+    name:
+      -
+        value: 'Entrantes'

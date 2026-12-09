@@ -1,0 +1,12 @@
+{% if types %}
+  <dl class="r-admin-list">
+    {% for key, type in types|items %}
+      <div class="r-admin-list__item">
+        <dt class="r-admin-list__title">{{ type.add_link }}</dt>
+        <dd class="r-admin-list__description">{{ type.description }}</dd>
+      </div>
+    {% endfor %}
+  </dl>
+{% else %}
+  <p>{{ 'You have not created any content types yet.'|t }}</p>
+{% endif %}

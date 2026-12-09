@@ -1,0 +1,316 @@
+{
+ "1_add_form": {
+  "field_files": {
+   "fids": {},
+   "remove_buttons": [],
+   "upload_slots": [
+    "0"
+   ],
+   "weights": {
+    "0": "hidden"
+   }
+  },
+  "field_image": {
+   "fids": {},
+   "remove_buttons": [],
+   "upload_slots": [
+    "0"
+   ],
+   "weights": {
+    "0": "hidden"
+   }
+  }
+ },
+ "2_upload_a.png": {
+  "field_files": {
+   "fids": {},
+   "remove_buttons": [],
+   "upload_slots": [
+    "0"
+   ],
+   "weights": {
+    "0": "hidden"
+   }
+  },
+  "field_image": {
+   "fids": {
+    "0": "a.png"
+   },
+   "remove_buttons": [
+    "0"
+   ],
+   "upload_slots": [
+    "1"
+   ],
+   "weights": {
+    "0": "select",
+    "1": "hidden"
+   }
+  },
+  "status": 200
+ },
+ "3_upload_b.png": {
+  "field_files": {
+   "fids": {},
+   "remove_buttons": [],
+   "upload_slots": [
+    "0"
+   ],
+   "weights": {
+    "0": "hidden"
+   }
+  },
+  "field_image": {
+   "fids": {
+    "0": "a.png",
+    "1": "b.png"
+   },
+   "remove_buttons": [
+    "0",
+    "1"
+   ],
+   "upload_slots": [
+    "2"
+   ],
+   "weights": {
+    "0": "select",
+    "1": "select",
+    "2": "hidden"
+   }
+  },
+  "status": 200
+ },
+ "4_upload_c.png": {
+  "field_files": {
+   "fids": {},
+   "remove_buttons": [],
+   "upload_slots": [
+    "0"
+   ],
+   "weights": {
+    "0": "hidden"
+   }
+  },
+  "field_image": {
+   "fids": {
+    "0": "a.png",
+    "1": "b.png",
+    "2": "c.png"
+   },
+   "remove_buttons": [
+    "0",
+    "1",
+    "2"
+   ],
+   "upload_slots": [],
+   "weights": {
+    "0": "select",
+    "1": "select",
+    "2": "select"
+   }
+  },
+  "status": 200
+ },
+ "5_upload_x.txt": {
+  "field_files": {
+   "fids": {
+    "0": "x.txt"
+   },
+   "remove_buttons": [
+    "0"
+   ],
+   "upload_slots": [
+    "1"
+   ],
+   "weights": {
+    "0": "select",
+    "1": "hidden"
+   }
+  },
+  "field_image": {
+   "fids": {
+    "0": "a.png",
+    "1": "b.png",
+    "2": "c.png"
+   },
+   "remove_buttons": [
+    "0",
+    "1",
+    "2"
+   ],
+   "upload_slots": [],
+   "weights": {
+    "0": "select",
+    "1": "select",
+    "2": "select"
+   }
+  },
+  "status": 200
+ },
+ "6_upload_y.txt": {
+  "field_files": {
+   "fids": {
+    "0": "x.txt",
+    "1": "y.txt"
+   },
+   "remove_buttons": [
+    "0",
+    "1"
+   ],
+   "upload_slots": [
+    "2"
+   ],
+   "weights": {
+    "0": "select",
+    "1": "select",
+    "2": "hidden"
+   }
+  },
+  "field_image": {
+   "fids": {
+    "0": "a.png",
+    "1": "b.png",
+    "2": "c.png"
+   },
+   "remove_buttons": [
+    "0",
+    "1",
+    "2"
+   ],
+   "upload_slots": [],
+   "weights": {
+    "0": "select",
+    "1": "select",
+    "2": "select"
+   }
+  },
+  "status": 200
+ },
+ "7_remove_image_0": {
+  "field_files": {
+   "fids": {
+    "0": "x.txt",
+    "1": "y.txt"
+   },
+   "remove_buttons": [
+    "0",
+    "1"
+   ],
+   "upload_slots": [
+    "2"
+   ],
+   "weights": {
+    "0": "select",
+    "1": "select",
+    "2": "hidden"
+   }
+  },
+  "field_image": {
+   "fids": {
+    "0": "b.png",
+    "1": "c.png"
+   },
+   "remove_buttons": [
+    "0",
+    "1"
+   ],
+   "upload_slots": [
+    "2"
+   ],
+   "weights": {
+    "0": "select",
+    "1": "select",
+    "2": "hidden"
+   }
+  },
+  "status": 200
+ },
+ "8_save": {
+  "created": true,
+  "file_usage": [
+   [
+    "b.png",
+    "node",
+    "1"
+   ],
+   [
+    "c.png",
+    "node",
+    "1"
+   ],
+   [
+    "x.txt",
+    "node",
+    "1"
+   ],
+   [
+    "y.txt",
+    "node",
+    "1"
+   ]
+  ],
+  "rows": {
+   "field_files": [
+    [
+     0,
+     "y.txt"
+    ],
+    [
+     1,
+     "x.txt"
+    ]
+   ],
+   "field_image": [
+    [
+     0,
+     "b.png",
+     "Bee"
+    ],
+    [
+     1,
+     "c.png",
+     "Sea"
+    ]
+   ]
+  },
+  "status": 303
+ },
+ "9_edit_form": {
+  "field_files": {
+   "fids": {
+    "0": "y.txt",
+    "1": "x.txt"
+   },
+   "remove_buttons": [
+    "0",
+    "1"
+   ],
+   "upload_slots": [
+    "2"
+   ],
+   "weights": {
+    "0": "select",
+    "1": "select",
+    "2": "hidden"
+   }
+  },
+  "field_image": {
+   "fids": {
+    "0": "b.png",
+    "1": "c.png"
+   },
+   "remove_buttons": [
+    "0",
+    "1"
+   ],
+   "upload_slots": [
+    "2"
+   ],
+   "weights": {
+    "0": "select",
+    "1": "select",
+    "2": "hidden"
+   }
+  }
+ }
+}

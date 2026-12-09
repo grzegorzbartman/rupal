@@ -1,0 +1,17 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "user": {
+                    "__php_object": "UserForAutoEscapeTest"
+                }
+            },
+            "config": {},
+            "objects": [
+                "UserForAutoEscapeTest"
+            ],
+            "skip": "php-object: UserForAutoEscapeTest"
+        }
+    ]
+}

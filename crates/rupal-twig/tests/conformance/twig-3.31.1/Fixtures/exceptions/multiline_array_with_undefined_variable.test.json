@@ -1,0 +1,13 @@
+{
+    "condition": null,
+    "outputs": [
+        {
+            "data": {
+                "foobar": "foobar"
+            },
+            "config": {},
+            "objects": [],
+            "skip": null
+        }
+    ]
+}

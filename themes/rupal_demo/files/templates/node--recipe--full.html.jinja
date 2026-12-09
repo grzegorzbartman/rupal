@@ -1,0 +1,34 @@
+{#- Rupal Demo: a recipe page. The summary and the picture first, then a
+    row of facts (preparation, cooking, servings, difficulty, category), the
+    ingredients beside the numbered steps (stacked on phones), the tags.
+    Related recipes are a block below the content. -#}
+<article{{ attributes.addClass('d-node', 'd-node--recipe', 'd-recipe', 'd-node--unpublished' if not node.isPublished()) }}>
+  {{ title_prefix }}{{ title_suffix }}
+  {% if not node.isPublished() %}<p class="r-badge r-badge--warning">{{ 'Unpublished'|t }}</p>{% endif %}
+  {{ content.content_moderation_control }}
+  <div class="d-recipe__intro">
+    <div class="d-recipe__summary d-prose">{{ content.field_summary }}</div>
+    {% set picture = content.field_media_image|render %}
+    {% if picture|trim %}<figure class="d-recipe__media">{{ picture }}</figure>{% endif %}
+  </div>
+  <div class="d-facts" role="group" aria-label="{{ 'Recipe facts'|t }}">
+    {{ content.field_preparation_time }}
+    {{ content.field_cooking_time }}
+    {{ content.field_number_of_servings }}
+    {{ content.field_difficulty }}
+    {{ content.field_recipe_category }}
+  </div>
+  <div class="d-recipe__body">
+    <section class="d-recipe__ingredients" aria-labelledby="d-ingredients-title">
+      <h2 id="d-ingredients-title" class="d-section-title">{{ 'Ingredients'|t }}</h2>
+      {{ content.field_ingredients }}
+    </section>
+    <section class="d-recipe__steps" aria-labelledby="d-steps-title">
+      <h2 id="d-steps-title" class="d-section-title">{{ 'Method'|t }}</h2>
+      <div class="d-prose d-steps">{{ content.field_recipe_instruction }}</div>
+    </section>
+  </div>
+  {% set tags = content.field_tags|render %}
+  {% if tags|trim %}<div class="d-tags">{{ tags }}</div>{% endif %}
+  {{ content|without('field_summary', 'field_media_image', 'field_preparation_time', 'field_cooking_time', 'field_number_of_servings', 'field_difficulty', 'field_recipe_category', 'field_ingredients', 'field_recipe_instruction', 'field_tags', 'content_moderation_control', 'langcode') }}
+</article>

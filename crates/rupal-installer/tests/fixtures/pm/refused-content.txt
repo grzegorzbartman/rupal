@@ -1,0 +1,1 @@
+The following reasons prevent the modules from being uninstalled: There is content for the entity type: Custom menu link. <a href="/admin/modules/uninstall/entity/menu_link_content">Remove custom menu links</a>.

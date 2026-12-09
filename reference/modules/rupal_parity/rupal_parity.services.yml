@@ -1,0 +1,5 @@
+services:
+  rupal_parity.time:
+    class: Drupal\rupal_parity\FixedTime
+    decorates: datetime.time
+    arguments: ['@rupal_parity.time.inner']

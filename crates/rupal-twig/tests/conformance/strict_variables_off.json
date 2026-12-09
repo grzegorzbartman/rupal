@@ -1,0 +1,38 @@
+{
+    "exceptions/multiline_array_with_undefined_variable.test": {
+        "strict_error": "Twig\\Error\\RuntimeError: Variable \"foo2\" does not exist in \"index.twig\" at line 11.",
+        "output": ""
+    },
+    "exceptions/multiline_array_with_undefined_variable_again.test": {
+        "strict_error": "Twig\\Error\\RuntimeError: Variable \"foobar\" does not exist in \"index.twig\" at line 7.",
+        "output": ""
+    },
+    "exceptions/multiline_function_with_undefined_variable.test": {
+        "strict_error": "Twig\\Error\\RuntimeError: Variable \"with_context\" does not exist in \"index.twig\" at line 3.",
+        "output": "Foo"
+    },
+    "regression/combined_debug_info.test": {
+        "strict_error": "Twig\\Error\\RuntimeError: Impossible to access an attribute (\"bar\") on a string variable (\"foo\") in \"foo\" at line 3.",
+        "output": "foo\n    \nfoo\n\nindex"
+    },
+    "tags/embed/error_line.test": {
+        "strict_error": "Twig\\Error\\RuntimeError: Variable \"nothing\" does not exist in \"index.twig\" at line 5.",
+        "output": "FOO\n\n        \n    BAR"
+    },
+    "tags/macro/import_embed_with_global_macro.test": {
+        "strict_error": "Twig\\Error\\RuntimeError: Variable \"macros\" does not exist in \"index.twig\" at line 6.",
+        "output": ""
+    },
+    "tags/macro/import_in_block_is_local.test": {
+        "strict_error": "Twig\\Error\\RuntimeError: Variable \"lmacros\" does not exist in \"index.twig\" at line 7.",
+        "output": ""
+    },
+    "tags/macro/import_nested_blocks.test": {
+        "strict_error": "Twig\\Error\\RuntimeError: Variable \"lmacros\" does not exist in \"index.twig\" at line 6.",
+        "output": ""
+    },
+    "tags/with/with_only.test": {
+        "strict_error": "Twig\\Error\\RuntimeError: Variable \"baz\" does not exist in \"index.twig\" at line 3.",
+        "output": "fooBAZ"
+    }
+}

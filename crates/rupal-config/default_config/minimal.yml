@@ -1,0 +1,185 @@
+# Default config of `minimal` (Rupal): `install` is
+# installed with the extension, `optional` when its dependencies are met.
+# Config names and keys are Drupal's.
+install:
+  block.block.stark_admin:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - system.menu.admin
+      module:
+        - system
+      theme:
+        - stark
+    id: stark_admin
+    theme: stark
+    region: sidebar_first
+    weight: 1
+    provider: null
+    plugin: 'system_menu_block:admin'
+    settings:
+      id: 'system_menu_block:admin'
+      label: Administration
+      label_display: visible
+      provider: system
+      level: 1
+      depth: null
+      expand_all_items: false
+    visibility: {}
+  block.block.stark_branding:
+    langcode: en
+    status: true
+    dependencies:
+      module:
+        - system
+      theme:
+        - stark
+    id: stark_branding
+    theme: stark
+    region: header
+    weight: 0
+    provider: null
+    plugin: system_branding_block
+    settings:
+      id: system_branding_block
+      label: 'Site branding'
+      label_display: '0'
+      provider: system
+      use_site_logo: true
+      use_site_name: true
+      use_site_slogan: true
+    visibility: {}
+  block.block.stark_local_actions:
+    langcode: en
+    status: true
+    dependencies:
+      theme:
+        - stark
+    id: stark_local_actions
+    theme: stark
+    region: content
+    weight: -10
+    provider: null
+    plugin: local_actions_block
+    settings:
+      id: local_actions_block
+      label: 'Primary admin actions'
+      label_display: '0'
+      provider: core
+    visibility: {}
+  block.block.stark_local_tasks:
+    langcode: en
+    status: true
+    dependencies:
+      theme:
+        - stark
+    id: stark_local_tasks
+    theme: stark
+    region: content
+    weight: -20
+    provider: null
+    plugin: local_tasks_block
+    settings:
+      id: local_tasks_block
+      label: Tabs
+      label_display: '0'
+      provider: core
+      primary: true
+      secondary: true
+    visibility: {}
+  block.block.stark_messages:
+    langcode: en
+    status: true
+    dependencies:
+      module:
+        - system
+      theme:
+        - stark
+    id: stark_messages
+    theme: stark
+    region: highlighted
+    weight: 0
+    provider: null
+    plugin: system_messages_block
+    settings:
+      id: system_messages_block
+      label: 'Status messages'
+      label_display: '0'
+      provider: system
+    visibility: {}
+  block.block.stark_page_title:
+    langcode: en
+    status: true
+    dependencies:
+      theme:
+        - stark
+    id: stark_page_title
+    theme: stark
+    region: content
+    weight: -30
+    provider: null
+    plugin: page_title_block
+    settings:
+      id: page_title_block
+      label: 'Page title'
+      label_display: '0'
+      provider: core
+    visibility: {}
+  block.block.stark_tools:
+    langcode: en
+    status: true
+    dependencies:
+      config:
+        - system.menu.tools
+      module:
+        - system
+      theme:
+        - stark
+    id: stark_tools
+    theme: stark
+    region: sidebar_first
+    weight: 0
+    provider: null
+    plugin: 'system_menu_block:tools'
+    settings:
+      id: 'system_menu_block:tools'
+      label: Tools
+      label_display: visible
+      provider: system
+      level: 1
+      depth: null
+      expand_all_items: false
+    visibility: {}
+  system.theme.global:
+    favicon:
+      mimetype: image/vnd.microsoft.icon
+      path: ''
+      url: ''
+      use_default: true
+    features:
+      comment_user_picture: true
+      comment_user_verification: true
+      favicon: true
+      node_user_picture: false
+    logo:
+      path: ''
+      url: null
+      use_default: true
+  user.settings:
+    langcode: en
+    anonymous: Anonymous
+    verify_mail: true
+    notify:
+      cancel_confirm: true
+      password_reset: true
+      status_activated: true
+      status_blocked: false
+      status_canceled: false
+      register_admin_created: true
+      register_no_approval_required: true
+      register_pending_approval: true
+    register: admin_only
+    cancel_method: user_cancel_block
+    password_reset_timeout: 86400
+    password_strength: true
